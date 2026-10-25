@@ -116,7 +116,10 @@ $lines = $worktrees | Where-Object { $_ -match '\S' }
 Write-Log "$($lines.Count) worktree(s) détecté(s)."
 
 # 2. Déterminer la branche par défaut
+$prevEAP = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
 $defaultBranch = git symbolic-ref refs/remotes/origin/HEAD 2>$null | ForEach-Object { $_.Split('/') | Select-Object -Last 1 }
+$ErrorActionPreference = $prevEAP
 if (-not $defaultBranch) { $defaultBranch = "main" }
 Write-Log "Branche par défaut : $defaultBranch"
 
