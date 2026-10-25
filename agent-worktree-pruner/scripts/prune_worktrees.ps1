@@ -1,5 +1,5 @@
 # prune_worktrees.ps1
-# Agent Worktree Pruner — Nettoyage et GC des worktrees Git orphelins
+# Agent Worktree Pruner - Nettoyage et GC des worktrees Git orphelins
 # Conforme à la règle agent-worktree-pruner (intent_hash: 0xAGENT_WORKTREE_PRUNER_20261025)
 
 $ErrorActionPreference = "Stop"

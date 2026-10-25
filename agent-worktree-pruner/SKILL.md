@@ -23,30 +23,30 @@ Maintenir l'hygiène du workspace Git en supprimant les worktrees orphelins, les
 
 ## Protocole
 
-### Étape 1 — Lister les worktrees actifs
+### Étape 1 - Lister les worktrees actifs
 ```powershell
 git worktree list
 ```
 
-### Étape 2 — Comparer avec les branches mergées dans main
+### Étape 2 - Comparer avec les branches mergées dans main
 ```powershell
 $defaultBranch = git symbolic-ref refs/remotes/origin/HEAD | ForEach-Object { $_.Split('/') | Select-Object -Last 1 }
 $merged = git branch --merged origin/$defaultBranch | ForEach-Object { $_.Trim() -replace '^\*', '' -replace '\s+', '' }
 ```
 
-### Étape 3 — Détecter les worktrees orphelins (> 48h sans commit)
+### Étape 3 - Détecter les worktrees orphelins (> 48h sans commit)
 Pour chaque worktree :
 1. Vérifier `git -C <worktree_path> log -1 --format=%ct`
-2. Si l'âge > 48h et que la branche est mergée → candidat à suppression
+2. Si l'âge > 48h et que la branche est mergée -> candidat à suppression
 3. Sauvegarder les diffs non committés avant suppression si nécessaire
 
-### Étape 4 — Suppression sécurisée
+### Étape 4 - Suppression sécurisée
 ```powershell
 git worktree remove <worktree_path> --force
 git branch -d <branch_name>
 ```
 
-### Étape 5 — Réconcilier agent-manager.json
+### Étape 5 - Réconcilier agent-manager.json
 Supprimer les entrées `worktrees` orphelines et les sessions rattachées aux worktrees supprimés.
 
 ## Sortie standard
