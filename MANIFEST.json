@@ -1,6 +1,1660 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-06-17T07:11:27Z",
-  "skillsCount": 0,
-  "skills": []
+  "generatedAt": "2026-10-25T05:10:35.861536+00:00",
+  "skillsCount": 102,
+  "skills": [
+    {
+      "name": "admg-ml-benchmark",
+      "version": "1.0.0",
+      "description": "Skill admg-ml-benchmark — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "admg-ml-benchmark"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "admg-ml-debug",
+      "version": "1.0.0",
+      "description": "Skill admg-ml-debug — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "admg-ml-debug"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "admg-ml-doc-generator",
+      "version": "1.0.0",
+      "description": "Skill admg-ml-doc-generator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "admg-ml-doc-generator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "admg-ml-lint",
+      "version": "1.0.0",
+      "description": "Skill admg-ml-lint — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "admg-ml-lint"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "admg-ml-parser",
+      "version": "1.0.0",
+      "description": "Skill admg-ml-parser — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "admg-ml-parser"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "admg-ml-test-generator",
+      "version": "1.0.0",
+      "description": "Skill admg-ml-test-generator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "admg-ml-test-generator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-ipc-socket-triage",
+      "version": "1.0.0",
+      "description": "Skill agent-ipc-socket-triage — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-ipc-socket-triage"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-lease-arbiter",
+      "version": "1.0.0",
+      "description": "Skill agent-lease-arbiter — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-lease-arbiter"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-manager-api-server",
+      "version": "1.0.0",
+      "description": "Skill agent-manager-api-server — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-manager-api-server"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-manager-diagnostics",
+      "version": "1.0.0",
+      "description": "Skill agent-manager-diagnostics — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-manager-diagnostics"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-manager-mode-router",
+      "version": "1.0.0",
+      "description": "Skill agent-manager-mode-router — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-manager-mode-router"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-manager-session-orchestrator",
+      "version": "1.0.0",
+      "description": "Skill agent-manager-session-orchestrator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-manager-session-orchestrator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-process-forensics",
+      "version": "1.0.0",
+      "description": "Skill agent-process-forensics — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-process-forensics"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-worktree-pruner",
+      "version": "1.0.0",
+      "description": "Skill agent-worktree-pruner — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "agent-worktree-pruner"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "artifact-quality-checker",
+      "version": "1.0.0",
+      "description": "Skill artifact-quality-checker — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "verifier qualite artefact",
+        "probes P-101 P-109",
+        "artifact quality",
+        "MOX validation"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "audit-repo",
+      "version": "1.0.0",
+      "description": "Skill audit-repo — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "audit-repo"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "branch-auditor",
+      "version": "1.0.0",
+      "description": "Skill branch-auditor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "branch-auditor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "branch-hygiene-auditor",
+      "version": "1.0.0",
+      "description": "Skill branch-hygiene-auditor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "branch-hygiene-auditor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "branch-name-validator",
+      "version": "1.0.0",
+      "description": "Skill branch-name-validator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "branch-name-validator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "bridge-auditor",
+      "version": "1.0.0",
+      "description": "Skill bridge-auditor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "bridge-auditor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "causal-bisimulation",
+      "version": "1.0.0",
+      "description": "Skill causal-bisimulation — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "causal-bisimulation"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "causal-conflict-resolver",
+      "version": "1.0.0",
+      "description": "Skill causal-conflict-resolver — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "causal-conflict-resolver"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "causal-edge-validator",
+      "version": "1.0.0",
+      "description": "Skill causal-edge-validator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "causal-edge-validator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "causal-graph-diff",
+      "version": "1.0.0",
+      "description": "Skill causal-graph-diff — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "causal-graph-diff"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "certified-code-generator",
+      "version": "1.0.0",
+      "description": "Skill certified-code-generator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "certified-code-generator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "citizenship-auditor",
+      "version": "1.1.0",
+      "description": "Skill citizenship-auditor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "citizenship-auditor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "close-loop-detector",
+      "version": "1.0.0",
+      "description": "Skill close-loop-detector — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "close-loop-detector"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "conditional-validation",
+      "version": "1.0.0",
+      "description": "Skill conditional-validation — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "conditional-validation"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "context-engineering",
+      "version": "1.0.0",
+      "description": "Skill context-engineering — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "context-engineering"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "dbc-scaffolder",
+      "version": "1.0.0",
+      "description": "Skill dbc-scaffolder — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "dbc-scaffolder"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "delta-optimizer",
+      "version": "1.0.0",
+      "description": "Skill delta-optimizer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "delta-optimizer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "drift-axis-scaffolder",
+      "version": "1.0.0",
+      "description": "Skill drift-axis-scaffolder — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "drift-axis-scaffolder"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "ecosystem-brain",
+      "version": "1.0.0",
+      "description": "Skill ecosystem-brain — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "ecosystem-brain"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "ecosystem-probe",
+      "version": "1.0.0",
+      "description": "Skill ecosystem-probe — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "ecosystem-probe"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "forensic-runners",
+      "version": "1.0.0",
+      "description": "Skill forensic-runners — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "forensic-runners"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "frontmatter-guardian",
+      "version": "1.1.0",
+      "description": "Skill frontmatter-guardian — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "frontmatter-guardian"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "git-lock-rescuer",
+      "version": "1.0.0",
+      "description": "Skill git-lock-rescuer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "git-lock-rescuer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "git-workflow-enforcer",
+      "version": "1.0.0",
+      "description": "Skill git-workflow-enforcer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "git-workflow-enforcer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "gitignore-harmonizer",
+      "version": "1.0.0",
+      "description": "Skill gitignore-harmonizer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "gitignore-harmonizer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "hadmg-omega",
+      "version": "1.0.0",
+      "description": "Skill hadmg-omega — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "hadmg-omega"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "hexagonal-scaffolder",
+      "version": "1.0.0",
+      "description": "Skill hexagonal-scaffolder — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "hexagonal-scaffolder"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "intent-hash-branch-mapper",
+      "version": "1.0.0",
+      "description": "Skill intent-hash-branch-mapper — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "intent-hash-branch-mapper"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "jest-chai-migration",
+      "version": "1.0.0",
+      "description": "Skill jest-chai-migration — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "jest-chai-migration"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "keel-meta-loop",
+      "version": "1.0.0",
+      "description": "Skill keel-meta-loop — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "keel-meta-loop"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kg-l-builder",
+      "version": "1.0.0",
+      "description": "Skill kg-l-builder — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kg-l-builder"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kg-l-indexer",
+      "version": "1.0.0",
+      "description": "Skill kg-l-indexer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kg-l-indexer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kg-l-migrator",
+      "version": "1.0.0",
+      "description": "Skill kg-l-migrator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kg-l-migrator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kg-l-query",
+      "version": "1.0.0",
+      "description": "Skill kg-l-query — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kg-l-query"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kg-l-rollback",
+      "version": "1.0.0",
+      "description": "Skill kg-l-rollback — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kg-l-rollback"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kg-l-visualizer",
+      "version": "1.0.0",
+      "description": "Skill kg-l-visualizer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kg-l-visualizer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kilo-rule-auditor",
+      "version": "1.0.0",
+      "description": "Skill kilo-rule-auditor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kilo-rule-auditor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kilo-worktree-reconciler",
+      "version": "1.0.0",
+      "description": "Skill kilo-worktree-reconciler — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kilo-worktree-reconciler"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "kiva-ci-local",
+      "version": "1.0.0",
+      "description": "Skill kiva-ci-local — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "kiva-ci-local"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "known-repositories-updater",
+      "version": "1.0.0",
+      "description": "Skill known-repositories-updater — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "known-repositories-updater"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "laplace-proof-writer",
+      "version": "1.0.0",
+      "description": "Skill laplace-proof-writer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "laplace-proof-writer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "laplace-spectrum-analyzer",
+      "version": "1.0.0",
+      "description": "Skill laplace-spectrum-analyzer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "laplace-spectrum-analyzer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "m5-production-monitor",
+      "version": "1.0.0",
+      "description": "Skill m5-production-monitor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "m5-production-monitor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "meta-coherence-validator",
+      "version": "1.0.0",
+      "description": "Skill meta-coherence-validator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "meta-coherence-validator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "mox-plan-consultant",
+      "version": "1.1.0",
+      "description": "Skill mox-plan-consultant — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "mox-plan-consultant"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "mox-validator",
+      "version": "1.0.0",
+      "description": "Skill mox-validator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "valider document MOX",
+        "coherence cross-repo",
+        "detecter contradictions",
+        "classifier document",
+        "convertir PRD vers PRD_MOC",
+        "MOX validation"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "n243-graph-builder",
+      "version": "1.0.0",
+      "description": "Skill n243-graph-builder — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "construire graphe N243",
+        "ingerer repos",
+        "mettre a jour index N243",
+        "cross-repo graph"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "n243-query-engine",
+      "version": "1.0.0",
+      "description": "Skill n243-query-engine — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "requete N243",
+        "TQL query",
+        "cross-repo search",
+        "graph query N243"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "ontology-guardian",
+      "version": "1.0.0",
+      "description": "Skill ontology-guardian — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "terme ontologique",
+        "verifier terme",
+        "bloquer terme",
+        "ONTOLOGY validation",
+        "concept non declare"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "ontology-verses-validator",
+      "version": "1.0.0",
+      "description": "Skill ontology-verses-validator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "ontology-verses-validator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "operational-verification",
+      "version": "1.0.0",
+      "description": "Skill operational-verification — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "operational-verification"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "skills-pack",
+      "version": "1.0.0",
+      "description": "Skill perplexity — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "perplexity"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "powershell-json-safe",
+      "version": "1.0.0",
+      "description": "Skill powershell-json-safe — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "powershell-json-safe"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "prd-moc-generator",
+      "version": "1.0.0",
+      "description": "Skill prd-moc-generator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "prd-moc-generator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "pre-impl-inventory",
+      "version": "1.0.0",
+      "description": "Skill pre-impl-inventory — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "inventaire pre-implementation",
+        "asset inventory",
+        "pre-impl scan",
+        "V21 prophetique"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "process-hygiene",
+      "version": "1.0.0",
+      "description": "Skill process-hygiene — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "process-hygiene"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "recall-ouroboros",
+      "version": "1.0.0",
+      "description": "Skill recall-ouroboros — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "recall-ouroboros"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "registry-prune",
+      "version": "1.0.0",
+      "description": "Skill registry-prune — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "registry-prune"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "registry-sync",
+      "version": "1.0.0",
+      "description": "Skill registry-sync — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "registry-sync"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "repo-citizen-manager",
+      "version": "1.0.0",
+      "description": "Skill repo-citizen-manager — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "repo-citizen-manager"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "report-template",
+      "version": "1.0.0",
+      "description": "Skill report-template — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "report-template"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "rlm-243-benchmark",
+      "version": "1.0.0",
+      "description": "Skill rlm-243-benchmark — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "rlm-243-benchmark"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "self-improvement-loop",
+      "version": "1.0.0",
+      "description": "Skill self-improvement-loop — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "self-improvement-loop"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "session-start-checklist",
+      "version": "1.0.0",
+      "description": "Skill session-start-checklist — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "session-start-checklist"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "skill-auto-enroller",
+      "version": "1.0.0",
+      "description": "Skill skill-auto-enroller — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "skill-auto-enroller"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "skill-scaffold",
+      "version": "1.0.0",
+      "description": "Skill skill-scaffold — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "skill-scaffold"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "skill-test-scaffolder",
+      "version": "1.0.0",
+      "description": "Skill skill-test-scaffolder — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "skill-test-scaffolder"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "skills-validator",
+      "version": "1.0.0",
+      "description": "Skill skills-validator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "skills-validator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "sot-registry-guardian",
+      "version": "1.0.0",
+      "description": "Skill sot-registry-guardian — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "sot-registry-guardian"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "spectrum-updater",
+      "version": "1.0.0",
+      "description": "Skill spectrum-updater — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "spectrum-updater"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "ssm-matrix-extractor",
+      "version": "1.0.0",
+      "description": "Skill ssm-matrix-extractor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "ssm-matrix-extractor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "ssot-referential-integrity",
+      "version": "1.0.0",
+      "description": "Skill ssot-referential-integrity — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "ssot-referential-integrity"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "stack-validation",
+      "version": "1.0.0",
+      "description": "Skill stack-validation — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "stack-validation"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "stash-hygiene-auditor",
+      "version": "1.0.0",
+      "description": "Skill stash-hygiene-auditor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "stash-hygiene-auditor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "state-reducer",
+      "version": "1.0.0",
+      "description": "Skill state-reducer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "state-reducer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "swarm-git-coordinator",
+      "version": "1.0.0",
+      "description": "Skill swarm-git-coordinator — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "swarm-git-coordinator"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "thermal-predictor",
+      "version": "1.0.0",
+      "description": "Skill thermal-predictor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "thermal-predictor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "traceability",
+      "version": "1.0.0",
+      "description": "Skill traceability — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "traceability"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "typescript-compile-fixer",
+      "version": "1.0.0",
+      "description": "Skill typescript-compile-fixer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "typescript-compile-fixer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "validation-checklist",
+      "version": "1.0.0",
+      "description": "Skill validation-checklist — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "validation-checklist"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "verify-dispatcher-cycle",
+      "version": "1.0.0",
+      "description": "Skill verify-dispatcher-cycle — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "verify-dispatcher-cycle"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "vscode-storage-memento-inspector",
+      "version": "1.0.0",
+      "description": "Skill vscode-storage-memento-inspector — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "vscode-storage-memento-inspector"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "vsx-packager",
+      "version": "1.0.0",
+      "description": "Skill vsx-packager — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "vsx-packager"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "wal-auto-logger",
+      "version": "1.0.0",
+      "description": "Skill wal-auto-logger — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "wal-auto-logger"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "webview-runtime-crash-analyzer",
+      "version": "1.0.0",
+      "description": "Skill webview-runtime-crash-analyzer — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "webview-runtime-crash-analyzer"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Active",
+      "license": "MIT"
+    },
+    {
+      "name": "worktree-hygiene-auditor",
+      "version": "1.0.0",
+      "description": "Skill worktree-hygiene-auditor — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "worktree-hygiene-auditor"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "yaml-debug-forensic",
+      "version": "1.0.0",
+      "description": "Skill yaml-debug-forensic — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "yaml-debug-forensic"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    },
+    {
+      "name": "yaml-safe-injector",
+      "version": "1.0.0",
+      "description": "Skill yaml-safe-injector — importé depuis répertoire physique L4-TOOLS",
+      "triggers": [
+        "yaml-safe-injector"
+      ],
+      "layer": "L4-TOOLS",
+      "nexusTags": [
+        "CONFORME_NEXUS"
+      ],
+      "prerequisites": [],
+      "slotWeight": 1,
+      "status": "Legacy-Passive",
+      "license": "MIT"
+    }
+  ]
 }
