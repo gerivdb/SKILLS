@@ -34,11 +34,38 @@ Toute mention de : 'navigateur', 'browser', 'Chromium', 'Playwright', 'CDP', 'pr
 - ❌ Pas de serveur MCP interne
 - ❌ Pas de service REST
 
-## Limite connue
-WEBX crée des profils temporaires isolés. Pour accéder à un playground authentifié (ex: `https://chat.qwen.ai/c/...` sur un compte personnel), il faut un profil utilisateur chargé avec ses cookies, ce qui sort du périmètre WEBX et nécessite un lancement externe avec `--user-data-dir` pointant vers le profil authentifié.
+## Accès CDP natif — port 9222 (vrai profil 2 authentifié)
+Le port `127.0.0.1:9222` est un **serveur CDP natif** (HTTP + WebSocket). Il n'a **pas besoin de Playwright** pour être interrogé. Une instance Chromium avec le vrai profil 2 authentifié peut y écouter en permanence.
+
+### Procédure d'accès sans Playwright
+1. Lister les targets CDP : `curl http://127.0.0.1:9222/json` ou utiliser le helper ci-dessous.
+2. Se connecter en WebSocket à `ws://127.0.0.1:9222/devtools/page/<targetId>`.
+3. Évaluer `Runtime.evaluate` avec `document.body.innerText` pour extraire le texte de la page.
+4. Aucun cookie, aucune authentification supplémentaire requise : l'instance sur 9222 utilise déjà le vrai profil 2 avec ses cookies de session.
+
+### Helper canonique
+**Fichier** : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\dump_cdp_page.py`  
+**Usage** :
+```powershell
+# Lister les targets CDP disponibles
+python dump_cdp_page.py
+
+# Dump la target dont l'URL contient "qwen.ai" vers un fichier
+python dump_cdp_page.py --url qwen.ai --output qwen_dump.md
+
+# Afficher le texte brut sur stdout
+python dump_cdp_page.py --url qwen.ai
+```
+**Dépendances** : `websockets` (déjà installé), bibliothèque standard Python uniquement.
+
+### Preuve d'extraction réussie
+Le dump de `https://chat.qwen.ai/c/edf26c0c-2f45-41ff-9579-283573de1b18` a été extrait via ce procédé et enregistré dans `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\qwen_conversation_dump.md` (SHA-256 : `b806d95757dd0dc3295dd5766b6d8191ac5fa86d90d0e66a71badce251a2769e`).
+
+## Limite connue (WEBX)
+WEBX crée des profils temporaires isolés. Pour accéder à un playground authentifié (ex: `https://chat.qwen.ai/c/...` sur un compte personnel) **via WEBX**, il faut un profil utilisateur chargé avec ses cookies, ce qui sort du périmètre WEBX. L'accès au vrai profil 2 se fait **directement via le CDP natif sur le port 9222**, pas via WEBX.
 
 ## IntentHash
 `0xSKILL_WEBX_NAVIGATION_20261122`
 
 ## Version
-1.0.0
+1.0.1
