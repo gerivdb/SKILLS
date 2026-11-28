@@ -503,9 +503,9 @@
     "mcp-gateway-protocol-harmonizer": {
       "name": "mcp-gateway-protocol-harmonizer",
       "type": "SKILL",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "active",
-      "date": "2026-11-03",
+      "date": "2026-11-28",
       "intent_hash": "0xSKILL_MGPH_20261103",
       "layer": "L4-TOOLS",
       "author": "gerivdb",
@@ -1499,6 +1499,71 @@
       "source_repo": "gerivdb/SKILLS",
       "source_path": "skills/m3-synaptic-trace/SKILL.md",
       "path": "m3-synaptic-trace"
+    },
+    "gemini-synaptic-bridge": {
+      "name": "gemini-synaptic-bridge",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_GEMINI_SYNAPTIC_BRIDGE_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/gemini-synaptic-bridge/SKILL.md",
+      "path": "gemini-synaptic-bridge"
+    },
+    "qwen-synaptic-bridge": {
+      "name": "qwen-synaptic-bridge",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_QWEN_SYNAPTIC_BRIDGE_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/qwen-synaptic-bridge/SKILL.md",
+      "path": "qwen-synaptic-bridge"
+    },
+    "deepseek-synaptic-bridge": {
+      "name": "deepseek-synaptic-bridge",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_DEEPSEEK_SYNAPTIC_BRIDGE_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/deepseek-synaptic-bridge/SKILL.md",
+      "path": "deepseek-synaptic-bridge"
+    },
+    "keep-synaptic-bridge": {
+      "name": "keep-synaptic-bridge",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_KEEP_SYNAPTIC_BRIDGE_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/keep-synaptic-bridge/SKILL.md",
+      "path": "keep-synaptic-bridge"
+    },
+    "m3-synaptic-wal-archiver": {
+      "name": "m3-synaptic-wal-archiver",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_M3_WAL_ARCHIVER_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/m3-synaptic-wal-archiver/SKILL.md",
+      "path": "m3-synaptic-wal-archiver"
     },
     "agentic-flow": {
       "name": "agentic-flow",
@@ -3724,9 +3789,9 @@
     "mcp-stdio-multiplexer": {
       "name": "mcp-stdio-multiplexer",
       "type": "SKILL",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "active",
-      "date": "2026-11-03",
+      "date": "2026-11-28",
       "intent_hash": "0xSKILL_MSM_20261103",
       "layer": "L4-TOOLS",
       "author": "gerivdb",
@@ -5062,6 +5127,44 @@
       "source_repo": "gerivdb/SKILLS",
       "source_path": "skills/citizen-credential-attestor/SKILL.md",
       "path": "skills\\citizen-credential-attestor"
+    },
+    "cdp-qwen-native-send": {
+      "name": "cdp-qwen-native-send",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_CDP_QWEN_NATIVE_SEND_20261128",
+      "layer": "L4-TOOLS",
+      "author": "Kilo (Shard G, ENV2)",
+      "path": "cdp-qwen-native-send\\impl\\cdp_qwen_native_send.py",
+      "description": "Envoi de message à Qwen.ai via CDP 100% Input Domain (focus souris physique + Input.insertText natif + Entrée physique). Protocole CDP canonique sans injection JS dans le DOM, contournant la protection isTrusted. Cible l'onglet Qwen sur CDP port 9222 (Profil 2)."
+    },
+    "gateway-manager-stdio-fix": {
+      "name": "gateway-manager-stdio-fix",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSTDIO_CLIENT_ASYNCIO_FIX_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/gateway-manager-stdio-fix/SKILL.md",
+      "path": "gateway-manager-stdio-fix"
+    },
+    "mcp-filesystem-gateway-integration": {
+      "name": "mcp-filesystem-gateway-integration",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xMCP_FILESYSTEM_GATEWAY_INTEGRATION_20261128",
+      "layer": "L1-INFRA",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/mcp-filesystem-gateway-integration/SKILL.md",
+      "path": "mcp-filesystem-gateway-integration"
     }
   }
 }
