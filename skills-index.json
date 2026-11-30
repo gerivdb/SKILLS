@@ -5564,6 +5564,14 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_CLEANUP_20261130",
       "path": "dax-loop-cleanup"
+    },
+    "dax-loopx-integration": {
+      "name": "dax-loopx-integration",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOPX_INTEGRATION_20261130",
+      "path": "dax-loopx-integration"
     }
   }
 }
