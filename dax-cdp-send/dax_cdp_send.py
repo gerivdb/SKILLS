@@ -292,6 +292,16 @@ def cdp_watchdog_monitor(cdp, input_selector, target_fragment):
     print("[CIBLE] Fragment: %s" % target_fragment)
     print("[CIBLE] Selecteur primaire: %s" % input_selector)
 
+    # Liste ordonnée de selecteurs candidats par interface
+    selectors_to_try = [input_selector]
+    if "aria-label" in input_selector:
+        # Selecteurs secondaires pour Gemini
+        selectors_to_try.extend([
+            'textarea, input[type="text"], [contenteditable="true"]',
+            '[role="textbox"]',
+            '[data-testid="chat-input"]',
+        ])
+
     # Test du selecteur primaire
     field = get_field(cdp, input_selector)
     if field is not None:
@@ -300,10 +310,22 @@ def cdp_watchdog_monitor(cdp, input_selector, target_fragment):
         print("[RESULTAT] Hash SHA-256 du champ: %s" % h)
         print("[VERDICT] Selecteur primaire valide, aucun repli necessaire")
         return "primary", h
-    else:
-        print("[RESULTAT] Selecteur primaire ECHEC: champ vide ou absent")
-        print("[VERDICT] Risque de troncature DOM - repli sur selecteur secondaire necessaire")
-        return "fallback", None
+
+    # Repli sur les selecteurs secondaires
+    for secondary in selectors_to_try[1:]:
+        print("[RESULTAT] Test selecteur secondaire: %s" % secondary)
+        field = get_field(cdp, secondary)
+        if field is not None:
+            print("[RESULTAT] Selecteur secondaire OK: longueur %d" % len(field))
+            h = hashlib.sha256(field.encode("utf-8")).hexdigest() if field else ""
+            print("[RESULTAT] Hash SHA-256 du champ: %s" % h)
+            print("[VERDICT] Repli sur selecteur secondaire reussi: %s" % secondary)
+            return "secondary", h
+
+    # Tous les selecteurs ont echoue
+    print("[RESULTAT] Tous les selecteurs ont echoue: champ vide ou absent")
+    print("[VERDICT] ECHEC CRITIQUE: impossibilite de lire le DOM - troncature ou interface changee")
+    return "failed", None
 
 
 def frame_message(message):
