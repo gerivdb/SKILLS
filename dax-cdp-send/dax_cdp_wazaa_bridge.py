@@ -161,7 +161,7 @@ def wazaa_health(port=WAZAA_PORT):
 
 def wazaa_send(message, port=WAZAA_PORT):
     """Envoie un message au bus WAZAA via HTTP POST."""
-    url = "http://%d:%d/write" % (WAZAA_HOST, port)
+    url = "http://%s:%d/write" % (WAZAA_HOST, port)
     data = json.dumps({"message": message, "timestamp_utc": now_utc()}).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
     try:
