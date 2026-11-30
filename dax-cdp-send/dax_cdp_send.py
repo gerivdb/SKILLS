@@ -468,14 +468,20 @@ def main():
     parser.add_argument(
         "--max-loops",
         type=int,
-        default=0,
-        help="Nombre max de tours en mode --auto-loop (0 = illimite)",
+        default=5,
+        help="Nombre max de tours en mode --auto-loop (0 = illimite, par defaut 5)",
     )
     parser.add_argument(
         "--loop-delay",
         type=float,
         default=5.0,
         help="Delai en secondes entre deux tours en mode --auto-loop (défaut: 5s)",
+    )
+    parser.add_argument(
+        "--max-identical-replies",
+        type=int,
+        default=3,
+        help="Nombre max de reponses identiques (meme hash SHA-256) avant arret anti-cycle (défaut: 3)",
     )
     args = parser.parse_args()
 
@@ -574,6 +580,8 @@ def main():
         t0 = time.perf_counter()
         results = []
         loop_count = 0
+        identical_reply_count = 0
+        last_reply_hash = None
 
         # Boucle automatique si --auto-loop est active
         while True:
@@ -598,6 +606,20 @@ def main():
                     "tour": loop_count,
                 })
 
+                # Detection de cycle: meme hash SHA-256 = reponse identique = boucle
+                if success and reply_text and h:
+                    if h == last_reply_hash:
+                        identical_reply_count += 1
+                        print("[%s] REPONSE IDENTIQUE (tour %d) - identique #%d/%d" % (
+                            now_utc(), loop_count, identical_reply_count, args.max_identical_replies))
+                        if identical_reply_count >= args.max_identical_replies:
+                            print("[%s] CYCLE DETECTE: %d reponses identiques consecutives, arret anti-cycle" % (
+                                now_utc(), args.max_identical_replies))
+                            break
+                    else:
+                        identical_reply_count = 0
+                        last_reply_hash = h
+
                 # Si echec, arreter la boucle
                 if not success:
                     print("[%s] ECHEC au tour %d, arret de la boucle auto-loop" % (now_utc(), loop_count))
@@ -605,6 +627,10 @@ def main():
 
             # Verifier si on doit continuer la boucle auto
             if not args.auto_loop:
+                break
+
+            # Verifier arret anti-cycle
+            if identical_reply_count >= args.max_identical_replies:
                 break
 
             loop_count += 1
