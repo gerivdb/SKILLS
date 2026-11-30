@@ -2,9 +2,10 @@
 """
 dax_cdp_send.py — Envoi de message via CDP à une conversation chat (Gemini, DeepSeek, Qwen...).
 Transport CDP générique sur 127.0.0.1:9222. Sélecteur DOM spécifique par interface.
-Dry run causal + fallback interface + verrou concurrent par onglet + mode batch.
+Dry run causal + fallback interface + verrou concurrent par onglet + mode batch + CDP Router (listage onglets).
 Usage : python dax_cdp_send.py "<message>" [--interface gemini] [--target <fragment>] [--no-fallback]
         python dax_cdp_send.py --batch "<msg1>" "<msg2>" ... [--interface gemini] [--target <fragment>]
+        python dax_cdp_send.py --tabs
 Lit la réponse dans le DOM, affiche hash SHA-256 + horodatage UTC.
 """
 import argparse
@@ -49,6 +50,12 @@ def find_target_tab(target_fragment=TARGET_URL_FRAGMENT):
         if target_fragment in t.get("url", ""):
             return t
     return None
+
+
+def list_tabs():
+    """Liste tous les onglets CDP disponibles (etape 1 CDP Router)."""
+    tabs = json.loads(urllib.request.urlopen(CDP + "/json/list", timeout=5).read())
+    return tabs
 
 
 def acquire_lock(target_fragment):
@@ -276,7 +283,22 @@ def main():
         default=False,
         help="Désactiver le fallback automatique sur d'autres interfaces",
     )
+    parser.add_argument(
+        "--tabs",
+        action="store_true",
+        default=False,
+        help="Liste tous les onglets CDP disponibles (etape 1 CDP Router) et quitte",
+    )
     args = parser.parse_args()
+
+    if args.tabs:
+        tabs = list_tabs()
+        print("[%s] Onglets CDP disponibles sur %s :" % (now_utc(), CDP))
+        for t in tabs:
+            print("  id=%s | type=%s | title=%s" % (t.get("id"), t.get("type"), t.get("title", "")[:60]))
+            print("    url=%s" % t.get("url", "")[:120])
+            print("    ws=%s" % t.get("webSocketDebuggerUrl", ""))
+        return 0
 
     if not args.message:
         print('Usage: python dax_cdp_send.py "<message>" [--interface <gemini|deepseek|qwen|generic>] [--target <fragment>] [--no-fallback]')
@@ -339,6 +361,8 @@ def main():
         for r in results:
             statut = "OK" if r["success"] else "ECHEC"
             print("  [%d] %s | hash=%s | utc=%s" % (r["index"], statut, r["hash"], r["utc"]))
+            if r["reply"]:
+                print("      Reponse: %s" % r["reply"][:300])
 
         if all(r["success"] for r in results):
             print("BOUCLE HOTL FERMEE : batch %d messages envoyes et lus" % len(messages))
