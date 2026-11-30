@@ -5356,6 +5356,14 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_ROCKET_PROBE_20261130",
       "path": "rocket-probe"
+    },
+    "dax-cdp-send": {
+      "name": "dax-cdp-send",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_CDP_SEND_20261130",
+      "path": "dax-cdp-send"
     }
   }
 }
