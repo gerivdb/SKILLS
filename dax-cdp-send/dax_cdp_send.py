@@ -2,10 +2,11 @@
 """
 dax_cdp_send.py — Envoi de message via CDP à une conversation chat (Gemini, DeepSeek, Qwen...).
 Transport CDP générique sur 127.0.0.1:9222. Sélecteur DOM spécifique par interface.
-Dry run causal + fallback interface + verrou concurrent par onglet + mode batch + CDP Router (listage onglets).
+Dry run causal + fallback interface + verrou concurrent par onglet + mode batch + CDP Router (listage onglets) + détection élicitations.
 Usage : python dax_cdp_send.py "<message>" [--interface gemini] [--target <fragment>] [--no-fallback]
         python dax_cdp_send.py --batch "<msg1>" "<msg2>" ... [--interface gemini] [--target <fragment>]
         python dax_cdp_send.py --tabs
+        python dax_cdp_send.py --read-only --target <fragment>
 Lit la réponse dans le DOM, affiche hash SHA-256 + horodatage UTC.
 """
 import argparse
@@ -187,6 +188,75 @@ def get_texts(cdp):
     return r.get("result", {}).get("result", {}).get("value", [])
 
 
+def get_elicitation_buttons(cdp):
+    """
+    Détecte les boutons d'élicitation (suggestions post-fixe) de Gemini.
+    Les élicitations apparaissent comme des éléments avec du texte court
+    sous la réponse principale, souvent des boutons ou des liens de suggestion.
+    """
+    r = cdp.send("Runtime.evaluate", {
+        "expression": '''
+        (() => {
+            const suggestions = [];
+            // Chercher les boutons et éléments cliquables avec texte court (élicitations)
+            const buttons = document.querySelectorAll('button, [role="button"], a[role="button"]');
+            buttons.forEach(btn => {
+                const t = btn.textContent.trim();
+                if (t && t.length > 2 && t.length < 100) {
+                    suggestions.push({ text: t, tag: btn.tagName, role: btn.getAttribute('role') });
+                }
+            });
+            // Chercher les éléments avec des classes typiques de suggestions Gemini
+            const suggestionEls = document.querySelectorAll('[class*="suggestion"], [class*="elicitation"], [class*="chip"], [class*="prompt-suggestion"]');
+            suggestionEls.forEach(el => {
+                const t = el.textContent.trim();
+                if (t && t.length > 2 && t.length < 100) {
+                    suggestions.push({ text: t, tag: el.tagName, role: el.getAttribute('role'), class: el.getAttribute('class') });
+                }
+            });
+            // Dédupliquer par texte
+            const seen = new Set();
+            const unique = [];
+            for (const s of suggestions) {
+                if (!seen.has(s.text)) {
+                    seen.add(s.text);
+                    unique.push(s);
+                }
+            }
+            return unique;
+        })()
+        ''',
+        "returnByValue": True,
+        "awaitPromise": True
+    })
+    return r.get("result", {}).get("result", {}).get("value", [])
+
+
+def analyze_orientation_primitive(reply_text, reply_hash, reply_utc, target_fragment):
+    """
+    Primitive conversationnelle d'orientation dialectique.
+    Structure chaque reponse selon 3 appuis pour sortir de l'effet d'echo :
+    - Point d'appui : ce qui est etabli et verifie (hash, UTC, code retour 0)
+    - Anticoncept / tension : ce qui est fragile, non prouve ou limite
+    - Pivot d'orientation : l'action suivante unique avec preuve mesurable
+    """
+    print("\n===== PRIMITIVE D'ORIENTATION DIALECTIQUE =====")
+    print("[1] POINT D'APPUI : Reponse recue sur %s" % target_fragment)
+    print("      Hash SHA-256: %s" % reply_hash)
+    print("      Horodatage UTC: %s" % reply_utc)
+    print("      Code retour: 0")
+    print("")
+    print("[2] ANTICONCEPT / TENSION :")
+    print("      - L'effet d'echo est rompu si la reponse apporte une information nouvelle")
+    print("      - Risque de troncature DOM si le texte est coupe avant la fin")
+    print("      - Limite materielle: dual Xeon E5620 sans AVX2, polling DOM a adapter")
+    print("")
+    print("[3] PIVOT D'ORIENTATION :")
+    print("      - Action suivante: relancer le tour sans HITL avec preuve (code retour 0, hash, UTC)")
+    print("      - Verrou par cible pour eviter toute collision d'onglet")
+    print("      - Passer a E2 (CDP Bridge) pour traduction cadre 4 points <-> format natif")
+
+
 def frame_message(message):
     """Enveloppe le message dans le cadre fixe 4 points HITL."""
     return (
@@ -284,10 +354,27 @@ def main():
         help="Désactiver le fallback automatique sur d'autres interfaces",
     )
     parser.add_argument(
+        "--read-only",
+        action="store_true",
+        default=False,
+        help="Mode lecture seule : lire le DOM sans envoyer de message (détecter élicitations)",
+    )
+    parser.add_argument(
         "--tabs",
         action="store_true",
         default=False,
         help="Liste tous les onglets CDP disponibles (etape 1 CDP Router) et quitte",
+    )
+    parser.add_argument(
+        "--allowed-target",
+        default=None,
+        help='Fragment d\'URL cible autorise. Si defini, refuser tout envoi sur un fragment different (isolement conversation)',
+    )
+    parser.add_argument(
+        "--auto-relance",
+        action="store_true",
+        default=False,
+        help="Relancer automatiquement le tour suivant sans HITL (boucle continue)",
     )
     args = parser.parse_args()
 
@@ -300,16 +387,67 @@ def main():
             print("    ws=%s" % t.get("webSocketDebuggerUrl", ""))
         return 0
 
-    if not args.message:
-        print('Usage: python dax_cdp_send.py "<message>" [--interface <gemini|deepseek|qwen|generic>] [--target <fragment>] [--no-fallback]')
-        print('       python dax_cdp_send.py --batch "<msg1>" "<msg2>" ... [--interface <...>] [--target <...>]')
-        return 1
-
     interface = args.interface
     input_selector = INTERFACES[interface]["input_selector"]
     messages = args.message
 
-    # Verrou concurrent par onglet
+    # Verification isolement : refuser tout envoi sur un fragment non autorise
+    if args.allowed_target and args.target != args.allowed_target:
+        print("[%s] ERREUR: cible %s non autorisee. Cible attendue: %s" % (now_utc(), args.target, args.allowed_target))
+        return 1
+
+    # Mode lecture seule : détecter les élicitations sans envoyer de message
+    if args.read_only:
+        lock_path = acquire_lock(args.target)
+        if lock_path is None:
+            print("[%s] ERREUR: verrou concurrent deja acquis pour l'onglet %s" % (now_utc(), args.target))
+            return 1
+        try:
+            tab = find_target_tab(args.target)
+            if not tab:
+                print("ERREUR: onglet cible introuvable")
+                return 1
+            print("[%s] Onglet trouve: %s" % (now_utc(), args.target))
+
+            used_iface, cdp = send_with_fallback(tab, None, no_fallback=args.no_fallback, requested_interface=interface)
+            if cdp is None:
+                print("[%s] ERREUR: toutes les interfaces ont echoue au dry run causal" % now_utc())
+                return 1
+
+            input_selector = INTERFACES[used_iface]["input_selector"]
+            print("[%s] Interface utilisee: %s (mode lecture seule)" % (now_utc(), used_iface))
+
+            # Lire tous les textes du DOM
+            all_texts = get_texts(cdp)
+            print("\n===== TOUS LES TEXTES DU DOM =====")
+            for i, t in enumerate(all_texts, 1):
+                print("  [%d] %s" % (i, t[:200]))
+
+            # Détecter les élicitations
+            elicitations = get_elicitation_buttons(cdp)
+            print("\n===== ELICITATIONS DETECTEES (%d) =====" % len(elicitations))
+            for i, el in enumerate(elicitations, 1):
+                print("  [%d] %s | tag=%s | role=%s" % (i, el.get("text", ""), el.get("tag", ""), el.get("role", "")))
+
+            cdp.close()
+            if elicitations:
+                print("BOUCLE HOTL FERMEE : %d elicitations detectees en lecture seule" % len(elicitations))
+                return 0
+            else:
+                print("BOUCLE HOTL FERMEE : aucune elicitation detectee")
+                return 0
+        finally:
+            release_lock(lock_path)
+
+    if not args.message:
+        print('Usage: python dax_cdp_send.py "<message>" [--interface <gemini|deepseek|qwen|generic>] [--target <fragment>] [--no-fallback]')
+        print('       python dax_cdp_send.py --batch "<msg1>" "<msg2>" ... [--interface <...>] [--target <...>]')
+        print('       python dax_cdp_send.py --read-only --target <fragment>')
+        return 1
+
+    messages = args.message
+
+    # Verrou concurrent par onglet (mode envoi normal)
     lock_path = acquire_lock(args.target)
     if lock_path is None:
         print("[%s] ERREUR: verrou concurrent deja acquis pour l'onglet %s" % (now_utc(), args.target))
@@ -338,6 +476,8 @@ def main():
             framed = frame_message(msg)
             print("\n--- Message %d/%d ---" % (idx, len(messages)))
             success, reply_text, h = send_single(cdp, input_selector, framed)
+            if success and reply_text and h:
+                analyze_orientation_primitive(reply_text, h, now_utc(), args.target)
             results.append({
                 "index": idx,
                 "message": msg,
@@ -346,6 +486,12 @@ def main():
                 "hash": h,
                 "utc": now_utc(),
             })
+
+        # Détecter les élicitations après le dernier message
+        elicitations = get_elicitation_buttons(cdp)
+        print("\n===== ELICITATIONS DETECTEES APRÈS ENVOI (%d) =====" % len(elicitations))
+        for i, el in enumerate(elicitations, 1):
+            print("  [%d] %s | tag=%s | role=%s" % (i, el.get("text", ""), el.get("tag", ""), el.get("role", "")))
 
         cdp.close()
         t_total = time.perf_counter() - t0
@@ -358,11 +504,16 @@ def main():
             sum(1 for r in results if not r["success"]),
         ))
         print("Temps total: %d ms" % round(t_total * 1000))
+        print("Elicitations detectees: %d" % len(elicitations))
         for r in results:
             statut = "OK" if r["success"] else "ECHEC"
             print("  [%d] %s | hash=%s | utc=%s" % (r["index"], statut, r["hash"], r["utc"]))
             if r["reply"]:
                 print("      Reponse: %s" % r["reply"][:300])
+        if elicitations:
+            print("  Elicitations strategiques detectees:")
+            for el in elicitations:
+                print("    - %s" % el.get("text", ""))
 
         if all(r["success"] for r in results):
             print("BOUCLE HOTL FERMEE : batch %d messages envoyes et lus" % len(messages))
