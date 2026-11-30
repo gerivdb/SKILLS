@@ -1139,19 +1139,19 @@
               "error_class": null,
               "evidence": "Fonction exécutée sans erreur",
               "evidence_full": "None",
-              "timestamp": "2026-11-21T04:09:46.725310+00:00",
+              "timestamp": "2026-11-25T21:31:07.739696+00:00",
               "script": "",
               "conclusion": "Synapse validée : test_build_causal_validator a retourné avec succès."
             },
             "rootx_causal_validator_health": {
               "name": "rootx_causal_validator_health",
-              "status": "VALIDATED_PATH",
-              "error_class": null,
-              "evidence": "Fonction exécutée sans erreur",
-              "evidence_full": "None",
-              "timestamp": "2026-11-21T04:09:49.210793+00:00",
+              "status": "DEAD_END",
+              "error_class": "AssertionError",
+              "evidence": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "evidence_full": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "timestamp": "2026-11-25T21:31:12.249633+00:00",
               "script": "",
-              "conclusion": "Synapse validée : test_health_causal_validator a retourné avec succès."
+              "conclusion": "Échec inattendu : test_health_causal_validator (assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded)."
             },
             "rootx_curriculum_validator_build": {
               "name": "rootx_curriculum_validator_build",
@@ -1159,7 +1159,7 @@
               "error_class": null,
               "evidence": "Fonction exécutée sans erreur",
               "evidence_full": "None",
-              "timestamp": "2026-11-21T04:09:49.301292+00:00",
+              "timestamp": "2026-11-25T21:31:41.023668+00:00",
               "script": "",
               "conclusion": "Synapse validée : test_build_curriculum_validator a retourné avec succès."
             },
@@ -1167,11 +1167,11 @@
               "name": "rootx_curriculum_validator_health",
               "status": "DEAD_END",
               "error_class": "AssertionError",
-              "evidence": "",
-              "evidence_full": "",
-              "timestamp": "2026-11-21T04:09:53.527934+00:00",
+              "evidence": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "evidence_full": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "timestamp": "2026-11-25T21:31:45.569326+00:00",
               "script": "",
-              "conclusion": "Échec inattendu : test_health_curriculum_validator ()."
+              "conclusion": "Échec inattendu : test_health_curriculum_validator (assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded)."
             },
             "rootx_meta_coherence_fixer_build": {
               "name": "rootx_meta_coherence_fixer_build",
@@ -1179,7 +1179,7 @@
               "error_class": null,
               "evidence": "Fonction exécutée sans erreur",
               "evidence_full": "None",
-              "timestamp": "2026-11-21T04:10:05.061873+00:00",
+              "timestamp": "2026-11-25T21:30:40.975088+00:00",
               "script": "",
               "conclusion": "Synapse validée : test_build_meta_coherence_fixer a retourné avec succès."
             },
@@ -1187,11 +1187,11 @@
               "name": "rootx_meta_coherence_fixer_health",
               "status": "DEAD_END",
               "error_class": "AssertionError",
-              "evidence": "",
-              "evidence_full": "",
-              "timestamp": "2026-11-21T04:10:09.203445+00:00",
+              "evidence": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "evidence_full": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "timestamp": "2026-11-25T21:30:45.472185+00:00",
               "script": "",
-              "conclusion": "Échec inattendu : test_health_meta_coherence_fixer ()."
+              "conclusion": "Échec inattendu : test_health_meta_coherence_fixer (assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded)."
             },
             "rootx_narrative_generator_build": {
               "name": "rootx_narrative_generator_build",
@@ -1199,7 +1199,7 @@
               "error_class": null,
               "evidence": "Fonction exécutée sans erreur",
               "evidence_full": "None",
-              "timestamp": "2026-11-21T04:10:09.297512+00:00",
+              "timestamp": "2026-11-25T21:29:37.642806+00:00",
               "script": "",
               "conclusion": "Synapse validée : test_build_narrative_generator a retourné avec succès."
             },
@@ -1207,11 +1207,11 @@
               "name": "rootx_narrative_generator_health",
               "status": "DEAD_END",
               "error_class": "AssertionError",
-              "evidence": "",
-              "evidence_full": "",
-              "timestamp": "2026-11-21T04:10:13.476588+00:00",
+              "evidence": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "evidence_full": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "timestamp": "2026-11-25T21:29:42.155125+00:00",
               "script": "",
-              "conclusion": "Échec inattendu : test_health_narrative_generator ()."
+              "conclusion": "Échec inattendu : test_health_narrative_generator (assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded)."
             },
             "rootx_client_build": {
               "name": "rootx_client_build",
@@ -1219,19 +1219,19 @@
               "error_class": null,
               "evidence": "Fonction exécutée sans erreur",
               "evidence_full": "None",
-              "timestamp": "2026-11-21T04:10:16.841138+00:00",
+              "timestamp": "2026-11-25T21:28:29.791255+00:00",
               "script": "",
               "conclusion": "Synapse validée : test_build_rootx_client a retourné avec succès."
             },
             "rootx_client_health": {
               "name": "rootx_client_health",
-              "status": "VALIDATED_PATH",
-              "error_class": null,
-              "evidence": "Fonction exécutée sans erreur",
-              "evidence_full": "None",
-              "timestamp": "2026-11-21T04:10:19.004399+00:00",
+              "status": "DEAD_END",
+              "error_class": "AssertionError",
+              "evidence": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "evidence_full": "assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded",
+              "timestamp": "2026-11-25T21:28:34.289182+00:00",
               "script": "",
-              "conclusion": "Synapse validée : test_health_rootx_client a retourné avec succès."
+              "conclusion": "Échec inattendu : test_health_rootx_client (assert 'degraded' == 'ok'\n  \n  - ok\n  + degraded)."
             }
           }
         }
@@ -4378,7 +4378,7 @@
     "validated_paths": 149,
     "dead_ends": 38,
     "blocked": 91,
-    "last_updated_utc": "2026-11-21T05:07:33.770872+00:00",
+    "last_updated_utc": "2026-11-25T21:31:45.569326+00:00",
     "generator": "m3_mapper_engine_v1",
     "blocked_paths": 90,
     "trees_count": 136,
