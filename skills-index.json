@@ -5165,6 +5165,197 @@
       "source_repo": "gerivdb/SKILLS",
       "source_path": "skills/mcp-filesystem-gateway-integration/SKILL.md",
       "path": "mcp-filesystem-gateway-integration"
+    },
+    "quantx-horizontal-coordinator": {
+      "name": "quantx-horizontal-coordinator",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_QUANTX_COORD_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/quantx-horizontal-coordinator/SKILL.md",
+      "path": "quantx-horizontal-coordinator"
+    },
+    "m3-tree-versioning-manager": {
+      "name": "m3-tree-versioning-manager",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_M3_TREE_VER_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/m3-tree-versioning-manager/SKILL.md",
+      "path": "m3-tree-versioning-manager"
+    },
+    "mcp-gateway-mesh-validator": {
+      "name": "mcp-gateway-mesh-validator",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_MCP_MESH_VAL_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/mcp-gateway-mesh-validator/SKILL.md",
+      "path": "mcp-gateway-mesh-validator"
+    },
+    "env2-extension-orchestrator": {
+      "name": "env2-extension-orchestrator",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_ENV2_EXT_ORCH_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/env2-extension-orchestrator/SKILL.md",
+      "path": "env2-extension-orchestrator"
+    },
+    "dax-watcher": {
+      "name": "dax-watcher",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_DAX_WATCHER_20261128",
+      "layer": "L1-INFRA",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/dax_watcher/SKILL.md",
+      "path": "dax-watcher"
+    },
+    "mcp-yaml-validator": {
+      "name": "mcp-yaml-validator",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_MCP_YAML_VAL_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/mcp-yaml-validator/SKILL.md",
+      "path": "mcp-yaml-validator"
+    },
+    "mcp-registry-sync": {
+      "name": "mcp-registry-sync",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_MCP_REG_SYNC_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/mcp-registry-sync/SKILL.md",
+      "path": "mcp-registry-sync"
+    },
+    "devtools-inventory": {
+      "name": "devtools-inventory",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_DEVTOOLS_INV_20261128",
+      "layer": "L1-INFRA",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/devtools-inventory/SKILL.md",
+      "path": "devtools-inventory"
+    },
+    "ctulu-inventory": {
+      "name": "ctulu-inventory",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_CTULU_INV_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/ctulu-inventory/SKILL.md",
+      "path": "ctulu-inventory"
+    },
+    "webx-inventory": {
+      "name": "webx-inventory",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xSKILL_WEBX_INV_20261128",
+      "layer": "L1-INFRA",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/webx-inventory/SKILL.md",
+      "path": "webx-inventory"
+    },
+    "ctulu-core": {
+      "name": "ctulu-core",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "date": "2026-11-28",
+      "intent_hash": "0xCORE_CTULU_20261128",
+      "layer": "L4-TOOLS",
+      "author": "gerivdb",
+      "source_repo": "gerivdb/SKILLS",
+      "source_path": "skills/ctulu-core/SKILL.md",
+      "path": "ctulu-core"
+    },
+    "dax-capture-cdp": {
+      "name": "dax-capture-cdp",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_CAPTURE_CDP_20261130",
+      "path": "dax-capture-cdp"
+    },
+    "dax-registre-validator": {
+      "name": "dax-registre-validator",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_REGISTRE_VALIDATOR_20261130",
+      "path": "dax-registre-validator"
+    },
+    "env2-checklist-executor": {
+      "name": "env2-checklist-executor",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_ENV2_CHECKLIST_EXECUTOR_20261130",
+      "path": "env2-checklist-executor"
+    },
+    "hotl-loop-closer": {
+      "name": "hotl-loop-closer",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_HOTL_LOOP_CLOSER_20261130",
+      "path": "hotl-loop-closer"
+    },
+    "pre-commit-guard-auditor": {
+      "name": "pre-commit-guard-auditor",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_PRE_COMMIT_GUARD_AUDITOR_20261130",
+      "path": "pre-commit-guard-auditor"
+    },
+    "rocket-probe": {
+      "name": "rocket-probe",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_ROCKET_PROBE_20261130",
+      "path": "rocket-probe"
     }
   }
 }
