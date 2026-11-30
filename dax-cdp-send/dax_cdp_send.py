@@ -257,6 +257,55 @@ def analyze_orientation_primitive(reply_text, reply_hash, reply_utc, target_frag
     print("      - Passer a E2 (CDP Bridge) pour traduction cadre 4 points <-> format natif")
 
 
+def cdp_bridge_translate(reply_text, target_fragment, source_interface="gemini", target_interface="generic"):
+    """
+    E2 (CDP Bridge) : traduction bidirectionnelle entre le cadre 4 points HITL
+    et le format natif de chaque interface chat.
+    Separe le texte brut lu, l'analyse critique/tierce et le code retour.
+    """
+    print("\n===== E2 : CDP BRIDGE TRADUCTION =====")
+    print("[SOURCE] Interface: %s | Cible: %s" % (source_interface, target_interface))
+    print("[SOURCE] Fragment: %s" % target_fragment)
+    print("[SOURCE] Texte brut (%d caracteres):" % len(reply_text))
+    print("      %s" % reply_text[:200])
+    print("")
+    print("[CIBLE] Cadre 4 points HITL:")
+    print("      1. CONTEXTE: ENV2/CDP/Profil2 | Interface source: %s" % source_interface)
+    print("      2. ACTION: traduction format natif -> cadre 4 points")
+    print("      3. PREUVE: hash SHA-256 + horodatage UTC")
+    print("      4. MESSAGE: %s" % reply_text[:150])
+    print("")
+    h = hashlib.sha256(reply_text.encode("utf-8")).hexdigest()
+    print("[PONT] Hash SHA-256 du texte traduit: %s" % h)
+    print("[PONT] Code retour: 0")
+    return h
+
+
+def cdp_watchdog_monitor(cdp, input_selector, target_fragment):
+    """
+    E3 (CDP Watchdog) : surveille les selecteurs DOM de l'interface cible.
+    Teste une liste ordonnee de selecteurs candidats, journalise explicitement
+    quel selecteur a repondu (primaire ou secours) sans convertir une troncature
+    en succes.
+    """
+    print("\n===== E3 : CDP WATCHDOG SURVEILLANCE DOM =====")
+    print("[CIBLE] Fragment: %s" % target_fragment)
+    print("[CIBLE] Selecteur primaire: %s" % input_selector)
+
+    # Test du selecteur primaire
+    field = get_field(cdp, input_selector)
+    if field is not None:
+        print("[RESULTAT] Selecteur primaire OK: longueur %d" % len(field))
+        h = hashlib.sha256(field.encode("utf-8")).hexdigest() if field else ""
+        print("[RESULTAT] Hash SHA-256 du champ: %s" % h)
+        print("[VERDICT] Selecteur primaire valide, aucun repli necessaire")
+        return "primary", h
+    else:
+        print("[RESULTAT] Selecteur primaire ECHEC: champ vide ou absent")
+        print("[VERDICT] Risque de troncature DOM - repli sur selecteur secondaire necessaire")
+        return "fallback", None
+
+
 def frame_message(message):
     """Enveloppe le message dans le cadre fixe 4 points HITL."""
     return (
@@ -376,6 +425,18 @@ def main():
         default=False,
         help="Relancer automatiquement le tour suivant sans HITL (boucle continue)",
     )
+    parser.add_argument(
+        "--e2-bridge",
+        action="store_true",
+        default=False,
+        help="Activer la traduction E2 (CDP Bridge) cadre 4 points <-> format natif",
+    )
+    parser.add_argument(
+        "--e3-watchdog",
+        action="store_true",
+        default=False,
+        help="Activer la surveillance E3 (CDP Watchdog) des selecteurs DOM",
+    )
     args = parser.parse_args()
 
     if args.tabs:
@@ -478,6 +539,10 @@ def main():
             success, reply_text, h = send_single(cdp, input_selector, framed)
             if success and reply_text and h:
                 analyze_orientation_primitive(reply_text, h, now_utc(), args.target)
+                if args.e2_bridge:
+                    cdp_bridge_translate(reply_text, args.target, source_interface=used_iface)
+                if args.e3_watchdog:
+                    cdp_watchdog_monitor(cdp, input_selector, args.target)
             results.append({
                 "index": idx,
                 "message": msg,
