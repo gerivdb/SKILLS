@@ -5460,6 +5460,30 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_SILENT_FAILURE_DETECTOR_20261130",
       "path": "dax-loop-silent-failure-detector"
+    },
+    "dax-loop-repair-read-missing": {
+      "name": "dax-loop-repair-read-missing",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_READ_MISSING_20261130",
+      "path": "dax-loop-repair-read-missing"
+    },
+    "dax-loop-repair-premature-close": {
+      "name": "dax-loop-repair-premature-close",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_PREMATURE_CLOSE_20261130",
+      "path": "dax-loop-repair-premature-close"
+    },
+    "dax-loop-repair-break-cycle": {
+      "name": "dax-loop-repair-break-cycle",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_BREAK_CYCLE_20261130",
+      "path": "dax-loop-repair-break-cycle"
     }
   }
 }
