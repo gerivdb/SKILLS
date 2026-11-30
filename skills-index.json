@@ -5420,6 +5420,22 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_CDP_TIMEOUT_HANDLER_20261130",
       "path": "dax-cdp-timeout-handler"
+    },
+    "dax-loop-rupture-detector": {
+      "name": "dax-loop-rupture-detector",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_RUPTURE_DETECTOR_20261130",
+      "path": "dax-loop-rupture-detector"
+    },
+    "dax-loop-repairer": {
+      "name": "dax-loop-repairer",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPAIRER_20261130",
+      "path": "dax-loop-repairer"
     }
   }
 }
