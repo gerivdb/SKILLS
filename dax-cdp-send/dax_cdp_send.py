@@ -5,6 +5,7 @@ Usage : python dax_cdp_send.py "<message>"
 Lit la réponse dans le DOM, affiche hash SHA-256 + horodatage UTC.
 Délai envoi → lecture < 10 s.
 """
+import argparse
 import json
 import sys
 import urllib.request
@@ -21,10 +22,10 @@ def now_utc():
     return datetime.now(timezone.utc).isoformat()
 
 
-def find_target_tab():
+def find_target_tab(target_fragment=TARGET_URL_FRAGMENT):
     tabs = json.loads(urllib.request.urlopen(CDP + "/json/list", timeout=5).read())
     for t in tabs:
-        if TARGET_URL_FRAGMENT in t.get("url", ""):
+        if target_fragment in t.get("url", ""):
             return t
     return None
 
@@ -82,14 +83,23 @@ def get_texts(cdp):
 
 
 def main():
-    if len(sys.argv) < 2:
-        print("Usage: python dax_cdp_send.py \"<message>\"")
+    parser = argparse.ArgumentParser(description="Envoi CDP à Gemini via onglet cible")
+    parser.add_argument("message", nargs="?", help="Message à envoyer")
+    parser.add_argument(
+        "--target", "-t",
+        default=TARGET_URL_FRAGMENT,
+        help='Fragment d\'URL de la conversation cible (défaut: "%s")' % TARGET_URL_FRAGMENT,
+    )
+    args = parser.parse_args()
+
+    if not args.message:
+        print('Usage: python dax_cdp_send.py "<message>" [--target <fragment>]')
         return 1
 
-    message = sys.argv[1]
+    message = args.message
     t0 = time.perf_counter()
 
-    tab = find_target_tab()
+    tab = find_target_tab(args.target)
     if not tab:
         print("ERREUR: onglet cible introuvable")
         return 1
