@@ -5444,6 +5444,22 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_CYCLE_DETECTOR_20261130",
       "path": "dax-loop-cycle-detector"
+    },
+    "dax-loop-premature-close-detector": {
+      "name": "dax-loop-premature-close-detector",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_PREMATURE_CLOSE_DETECTOR_20261130",
+      "path": "dax-loop-premature-close-detector"
+    },
+    "dax-loop-silent-failure-detector": {
+      "name": "dax-loop-silent-failure-detector",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_SILENT_FAILURE_DETECTOR_20261130",
+      "path": "dax-loop-silent-failure-detector"
     }
   }
 }
