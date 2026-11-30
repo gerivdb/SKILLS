@@ -5580,6 +5580,14 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_PERSISTENT_QUEUE_20261130",
       "path": "dax-loop-persistent-queue"
+    },
+    "dax-skill-crosscheck": {
+      "name": "dax-skill-crosscheck",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_CROSSCHECK_20261130",
+      "path": "dax-skill-crosscheck"
     }
   }
 }
