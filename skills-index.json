@@ -5508,6 +5508,38 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_ALERT_20261130",
       "path": "dax-loop-repair-alert"
+    },
+    "dax-loop-max-attempts-limiter": {
+      "name": "dax-loop-max-attempts-limiter",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_MAX_ATTEMPTS_LIMITER_20261130",
+      "path": "dax-loop-max-attempts-limiter"
+    },
+    "dax-loop-cooldown-enforcer": {
+      "name": "dax-loop-cooldown-enforcer",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_COOLDOWN_ENFORCER_20261130",
+      "path": "dax-loop-cooldown-enforcer"
+    },
+    "dax-loop-history-analyzer": {
+      "name": "dax-loop-history-analyzer",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_HISTORY_ANALYZER_20261130",
+      "path": "dax-loop-history-analyzer"
+    },
+    "dax-loop-break-strategy": {
+      "name": "dax-loop-break-strategy",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_BREAK_STRATEGY_20261130",
+      "path": "dax-loop-break-strategy"
     }
   }
 }
