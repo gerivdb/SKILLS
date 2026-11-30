@@ -459,6 +459,24 @@ def main():
         default=False,
         help="Activer la surveillance E3 (CDP Watchdog) des selecteurs DOM",
     )
+    parser.add_argument(
+        "--auto-loop",
+        action="store_true",
+        default=False,
+        help="Boucle automatique sans HITL: relancer le tour suivant sans intervention manuelle",
+    )
+    parser.add_argument(
+        "--max-loops",
+        type=int,
+        default=0,
+        help="Nombre max de tours en mode --auto-loop (0 = illimite)",
+    )
+    parser.add_argument(
+        "--loop-delay",
+        type=float,
+        default=5.0,
+        help="Delai en secondes entre deux tours en mode --auto-loop (défaut: 5s)",
+    )
     args = parser.parse_args()
 
     if args.tabs:
@@ -526,6 +544,7 @@ def main():
         print('Usage: python dax_cdp_send.py "<message>" [--interface <gemini|deepseek|qwen|generic>] [--target <fragment>] [--no-fallback]')
         print('       python dax_cdp_send.py --batch "<msg1>" "<msg2>" ... [--interface <...>] [--target <...>]')
         print('       python dax_cdp_send.py --read-only --target <fragment>')
+        print('       python dax_cdp_send.py --auto-loop "<message>" [--interface <...>] [--target <...>] [--max-loops <N>] [--loop-delay <sec>]')
         return 1
 
     messages = args.message
@@ -554,27 +573,53 @@ def main():
 
         t0 = time.perf_counter()
         results = []
+        loop_count = 0
 
-        for idx, msg in enumerate(messages, 1):
-            framed = frame_message(msg)
-            print("\n--- Message %d/%d ---" % (idx, len(messages)))
-            success, reply_text, h = send_single(cdp, input_selector, framed)
-            if success and reply_text and h:
-                analyze_orientation_primitive(reply_text, h, now_utc(), args.target)
-                if args.e2_bridge:
-                    cdp_bridge_translate(reply_text, args.target, source_interface=used_iface)
-                if args.e3_watchdog:
-                    cdp_watchdog_monitor(cdp, input_selector, args.target)
-            results.append({
-                "index": idx,
-                "message": msg,
-                "success": success,
-                "reply": reply_text,
-                "hash": h,
-                "utc": now_utc(),
-            })
+        # Boucle automatique si --auto-loop est active
+        while True:
+            for idx, msg in enumerate(messages, 1):
+                loop_count += 1
+                framed = frame_message(msg)
+                print("\n--- Tour %d, Message %d/%d ---" % (loop_count, idx, len(messages)))
+                success, reply_text, h = send_single(cdp, input_selector, framed)
+                if success and reply_text and h:
+                    analyze_orientation_primitive(reply_text, h, now_utc(), args.target)
+                    if args.e2_bridge:
+                        cdp_bridge_translate(reply_text, args.target, source_interface=used_iface)
+                    if args.e3_watchdog:
+                        cdp_watchdog_monitor(cdp, input_selector, args.target)
+                results.append({
+                    "index": idx,
+                    "message": msg,
+                    "success": success,
+                    "reply": reply_text,
+                    "hash": h,
+                    "utc": now_utc(),
+                    "tour": loop_count,
+                })
 
-        # Détecter les élicitations après le dernier message
+                # Si echec, arreter la boucle
+                if not success:
+                    print("[%s] ECHEC au tour %d, arret de la boucle auto-loop" % (now_utc(), loop_count))
+                    break
+
+            # Verifier si on doit continuer la boucle auto
+            if not args.auto_loop:
+                break
+
+            loop_count += 1
+            if args.max_loops > 0 and loop_count >= args.max_loops:
+                print("[%s] Nombre max de tours (%d) atteint, arret de la boucle auto-loop" % (now_utc(), args.max_loops))
+                break
+
+            print("[%s] Attente %ds avant le prochain tour (auto-loop)..." % (now_utc(), args.loop_delay))
+            time.sleep(args.loop_delay)
+
+            # Regenerer un nouveau message pour le prochain tour (si pas de messages specifiques)
+            if not messages:
+                messages = ["HOTL_AUTO_LOOP_TOUR_%d" % loop_count]
+
+        # Détecter les élicitations après la boucle
         elicitations = get_elicitation_buttons(cdp)
         print("\n===== ELICITATIONS DETECTEES APRÈS ENVOI (%d) =====" % len(elicitations))
         for i, el in enumerate(elicitations, 1):
@@ -584,9 +629,9 @@ def main():
         t_total = time.perf_counter() - t0
 
         # Rapport final
-        print("\n===== RAPPORT BATCH =====")
-        print("Interface: %s | Total messages: %d | Reussis: %d | Echecs: %d" % (
-            used_iface, len(messages),
+        print("\n===== RAPPORT BOUCLE HOTL =====")
+        print("Interface: %s | Total tours: %d | Total messages: %d | Reussis: %d | Echecs: %d" % (
+            used_iface, loop_count, len(results),
             sum(1 for r in results if r["success"]),
             sum(1 for r in results if not r["success"]),
         ))
@@ -594,7 +639,7 @@ def main():
         print("Elicitations detectees: %d" % len(elicitations))
         for r in results:
             statut = "OK" if r["success"] else "ECHEC"
-            print("  [%d] %s | hash=%s | utc=%s" % (r["index"], statut, r["hash"], r["utc"]))
+            print("  [tour %d, msg %d] %s | hash=%s | utc=%s" % (r["tour"], r["index"], statut, r["hash"], r["utc"]))
             if r["reply"]:
                 print("      Reponse: %s" % r["reply"][:300])
         if elicitations:
@@ -602,8 +647,12 @@ def main():
             for el in elicitations:
                 print("    - %s" % el.get("text", ""))
 
-        if all(r["success"] for r in results):
-            print("BOUCLE HOTL FERMEE : batch %d messages envoyes et lus" % len(messages))
+        all_ok = all(r["success"] for r in results) if results else False
+        if all_ok and args.auto_loop:
+            print("BOUCLE HOTL FERMEE : %d tours effectues sans HITL" % loop_count)
+            return 0
+        elif all_ok and not args.auto_loop:
+            print("BOUCLE HOTL FERMEE : %d messages envoyes et lus" % len(results))
             return 0
         else:
             print("BOUCLE HOTL PARTIELLE : certains messages ont echoue")
