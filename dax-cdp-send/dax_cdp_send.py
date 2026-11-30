@@ -360,24 +360,31 @@ def wait_for_reply(cdp, timeout=30):
 
 
 def send_single(cdp, input_selector, framed_message, timeout=30, inject_delay=0.5):
-    before = get_field(cdp, input_selector)
-    injected = inject_message(cdp, framed_message, input_selector)
-    time.sleep(inject_delay)
-    simulate_enter(cdp, input_selector)
-    t_sent = time.perf_counter()
-    print("[%s] Entree simulee - message envoye (length=%d)" % (now_utc(), len(injected)))
-    t_reply, reply_text = wait_for_reply(cdp)
-    t_total = time.perf_counter() - t_sent
-    if t_reply:
-        h = hashlib.sha256(reply_text.encode("utf-8")).hexdigest()
-        print("[%s] Reponse recue en %d ms | Hash SHA-256: %s | Horodatage UTC: %s" % (now_utc(), round((t_reply - t_sent) * 1000), h, now_utc()))
-        return True, reply_text, h
-    else:
-        print("[%s] Aucune reponse detectee dans les %d s" % (now_utc(), timeout))
+    try:
+        before = get_field(cdp, input_selector)
+        injected = inject_message(cdp, framed_message, input_selector)
+        if injected is None:
+            print("[%s] ERREUR: impossible d'injecter le message (selecteur DOM non trouve)" % now_utc())
+            return False, None, None
+        time.sleep(inject_delay)
+        simulate_enter(cdp, input_selector)
+        t_sent = time.perf_counter()
+        print("[%s] Entree simulee - message envoye (length=%d)" % (now_utc(), len(injected)))
+        t_reply, reply_text = wait_for_reply(cdp)
+        t_total = time.perf_counter() - t_sent
+        if t_reply:
+            h = hashlib.sha256(reply_text.encode("utf-8")).hexdigest()
+            print("[%s] Reponse recue en %d ms | Hash SHA-256: %s | Horodatage UTC: %s" % (now_utc(), round((t_reply - t_sent) * 1000), h, now_utc()))
+            return True, reply_text, h
+        else:
+            print("[%s] Aucune reponse detectee dans les %d s" % (now_utc(), timeout))
+            return False, None, None
+    except (ConnectionResetError, ConnectionAbortedError, websocket.WebSocketConnectionClosedException) as e:
+        print("[%s] Erreur de connexion CDP: %s" % (now_utc(), e))
         return False, None, None
 
 
-def send_with_fallback(tab, message, no_fallback=False, requested_interface=None):
+def send_with_fallback(tab, message, no_fallback=False, requested_interface=None, force_interface=False):
     interfaces_to_try = FALLBACK_CHAIN[:]
     if requested_interface and requested_interface in FALLBACK_CHAIN:
         interfaces_to_try = [requested_interface] + [i for i in FALLBACK_CHAIN if i != requested_interface]
@@ -387,6 +394,9 @@ def send_with_fallback(tab, message, no_fallback=False, requested_interface=None
         cdp = CDPSession(tab["webSocketDebuggerUrl"])
         try:
             if not dry_run_causal(cdp, input_selector):
+                if force_interface:
+                    print("[%s] DRY RUN CAUSAL ECHEC pour interface %s, mais --force-interface active" % (now_utc(), iface))
+                    return iface, cdp
                 print("[%s] DRY RUN CAUSAL ECHEC pour interface %s" % (now_utc(), iface))
                 cdp.close()
                 continue
@@ -413,6 +423,12 @@ def main():
         choices=list(INTERFACES.keys()),
         default="gemini",
         help='Interface de chat cible (défaut: gemini). Choix: %s' % ", ".join(INTERFACES.keys()),
+    )
+    parser.add_argument(
+        "--force-interface",
+        action="store_true",
+        default=False,
+        help="Forcer l'utilisation de l'interface meme si le selecteur DOM n'est pas trouve",
     )
     parser.add_argument(
         "--target", "-t",
@@ -523,7 +539,7 @@ def main():
                 return 1
             print("[%s] Onglet trouve: %s" % (now_utc(), args.target))
 
-            used_iface, cdp = send_with_fallback(tab, None, no_fallback=args.no_fallback, requested_interface=interface)
+            used_iface, cdp = send_with_fallback(tab, None, no_fallback=args.no_fallback, requested_interface=interface, force_interface=args.force_interface)
             if cdp is None:
                 print("[%s] ERREUR: toutes les interfaces ont echoue au dry run causal" % now_utc())
                 return 1
@@ -576,7 +592,7 @@ def main():
         print("[%s] Onglet trouve: %s" % (now_utc(), args.target))
 
         # Envoi avec fallback
-        used_iface, cdp = send_with_fallback(tab, None, no_fallback=args.no_fallback, requested_interface=interface)
+        used_iface, cdp = send_with_fallback(tab, None, no_fallback=args.no_fallback, requested_interface=interface, force_interface=args.force_interface)
         if cdp is None:
             print("[%s] ERREUR: toutes les interfaces ont echoue au dry run causal" % now_utc())
             return 1
