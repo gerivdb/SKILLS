@@ -5540,6 +5540,30 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_BREAK_STRATEGY_20261130",
       "path": "dax-loop-break-strategy"
+    },
+    "dax-loop-replay-tool": {
+      "name": "dax-loop-replay-tool",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPLAY_TOOL_20261130",
+      "path": "dax-loop-replay-tool"
+    },
+    "dax-loop-diff-tool": {
+      "name": "dax-loop-diff-tool",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_DIFF_TOOL_20261130",
+      "path": "dax-loop-diff-tool"
+    },
+    "dax-loop-cleanup": {
+      "name": "dax-loop-cleanup",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_CLEANUP_20261130",
+      "path": "dax-loop-cleanup"
     }
   }
 }
