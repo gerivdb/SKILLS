@@ -359,7 +359,7 @@ def wait_for_reply(cdp, timeout=30):
     return t_reply, reply_text
 
 
-def send_single(cdp, input_selector, framed_message):
+def send_single(cdp, input_selector, framed_message, timeout=30):
     before = get_field(cdp, input_selector)
     injected = inject_message(cdp, framed_message, input_selector)
     simulate_enter(cdp, input_selector)
