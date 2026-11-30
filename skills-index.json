@@ -5380,6 +5380,46 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_SELF_HEAL_20261130",
       "path": "dax-self-heal"
+    },
+    "dax-yaml-syntax-guard": {
+      "name": "dax-yaml-syntax-guard",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_YAML_SYNTAX_GUARD_20261130",
+      "path": "dax-yaml-syntax-guard"
+    },
+    "dax-dom-full-reader": {
+      "name": "dax-dom-full-reader",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_DOM_FULL_READER_20261130",
+      "path": "dax-dom-full-reader"
+    },
+    "dax-dom-turn-aligner": {
+      "name": "dax-dom-turn-aligner",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_DOM_TURN_ALIGNER_20261130",
+      "path": "dax-dom-turn-aligner"
+    },
+    "dax-hotl-reprompt-enforcer": {
+      "name": "dax-hotl-reprompt-enforcer",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_HOTL_REPROMPT_ENFORCER_20261130",
+      "path": "dax-hotl-reprompt-enforcer"
+    },
+    "dax-cdp-timeout-handler": {
+      "name": "dax-cdp-timeout-handler",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_CDP_TIMEOUT_HANDLER_20261130",
+      "path": "dax-cdp-timeout-handler"
     }
   }
 }
