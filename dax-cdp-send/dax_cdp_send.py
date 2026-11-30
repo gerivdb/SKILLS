@@ -2,8 +2,9 @@
 """
 dax_cdp_send.py — Envoi de message via CDP à une conversation chat (Gemini, DeepSeek, Qwen...).
 Transport CDP générique sur 127.0.0.1:9222. Sélecteur DOM spécifique par interface.
-Dry run causal + fallback interface + verrou concurrent par onglet.
+Dry run causal + fallback interface + verrou concurrent par onglet + mode batch.
 Usage : python dax_cdp_send.py "<message>" [--interface gemini] [--target <fragment>] [--no-fallback]
+        python dax_cdp_send.py --batch "<msg1>" "<msg2>" ... [--interface gemini] [--target <fragment>]
 Lit la réponse dans le DOM, affiche hash SHA-256 + horodatage UTC.
 """
 import argparse
@@ -20,7 +21,6 @@ CDP = "http://127.0.0.1:9222"
 TARGET_URL_FRAGMENT = "dc74e7b18d0c7f05"
 LOCK_DIR = "/tmp/dax_cdp_locks"
 
-# Sélecteurs DOM par interface de chat.
 INTERFACES = {
     "gemini": {
         "input_selector": '[aria-label="Saisissez un prompt pour Gemini"]',
@@ -52,13 +52,11 @@ def find_target_tab(target_fragment=TARGET_URL_FRAGMENT):
 
 
 def acquire_lock(target_fragment):
-    """Verrou concurrent par onglet (fichier de lock). Échec si déjà verrouillé."""
     os.makedirs(LOCK_DIR, exist_ok=True)
     lock_path = os.path.join(LOCK_DIR, "%s.lock" % hashlib.md5(target_fragment.encode()).hexdigest())
     if os.path.exists(lock_path):
         return None
     try:
-        # Création exclusive (O_CREAT | O_EXCL)
         fd = os.open(lock_path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
         os.write(fd, now_utc().encode())
         os.close(fd)
@@ -68,7 +66,6 @@ def acquire_lock(target_fragment):
 
 
 def release_lock(lock_path):
-    """Libère le verrou."""
     try:
         os.remove(lock_path)
     except OSError:
@@ -76,12 +73,6 @@ def release_lock(lock_path):
 
 
 def dry_run_causal(cdp, input_selector):
-    """
-    Dry run causal : vérifie avant envoi réel que
-    1. l'onglet est accessible (CDP répond)
-    2. le sélecteur DOM est présent dans la page
-    Retourne True si le dry run réussit, False sinon.
-    """
     try:
         cdp.send("Runtime.enable", {})
         cdp.send("DOM.enable", {})
@@ -189,18 +180,56 @@ def get_texts(cdp):
     return r.get("result", {}).get("result", {}).get("value", [])
 
 
-def send_with_fallback(tab, message, no_fallback=False):
-    """
-    Envoie le message avec l'interface demandée, puis en fallback sur les autres
-    interfaces de la chaîne si l'interface principale échoue au dry run causal.
-    Retourne (interface_utilisee, cdp_session, lock_path) ou None en cas d'échec total.
-    """
-    requested_interface = None
-    # On détermine l'interface demandée depuis les args globaux (passés via fermeture)
-    # Pour simplifier, on tente d'abord l'interface demandée, puis le fallback chain.
-    interfaces_to_try = FALLBACK_CHAIN if no_fallback is False else [requested_interface] if requested_interface else FALLBACK_CHAIN
+def frame_message(message):
+    """Enveloppe le message dans le cadre fixe 4 points HITL."""
+    return (
+        "1. CONTEXTE: KiloCode/ENV2 (HP Z600, CDP 127.0.0.1:9222, Profil 2)\n"
+        "2. ACTION: envoi message HITL via CDP pour lecture DOM et verification\n"
+        "3. PREUVE: hash SHA-256 + horodatage UTC de la reponse attendue\n"
+        "4. MESSAGE: %s"
+    ) % message
 
-    # Ré-ordonner : interface demandée en premier si elle est dans la liste
+
+def wait_for_reply(cdp, timeout=30):
+    last_texts = set(get_texts(cdp))
+    t_reply = None
+    reply_text = None
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        time.sleep(2)
+        current_texts = set(get_texts(cdp))
+        new_texts = current_texts - last_texts
+        if new_texts:
+            for t in new_texts:
+                if any(k in t.upper() for k in ["OUI", "NON", "CONFIRM", "REÇU", "RECU", "MESSAGE"]):
+                    t_reply = time.perf_counter()
+                    reply_text = t.strip()
+                    break
+            if t_reply:
+                break
+        last_texts = current_texts
+    return t_reply, reply_text
+
+
+def send_single(cdp, input_selector, framed_message):
+    before = get_field(cdp, input_selector)
+    injected = inject_message(cdp, framed_message, input_selector)
+    simulate_enter(cdp, input_selector)
+    t_sent = time.perf_counter()
+    print("[%s] Entree simulee - message envoye (length=%d)" % (now_utc(), len(injected)))
+    t_reply, reply_text = wait_for_reply(cdp)
+    t_total = time.perf_counter() - t_sent
+    if t_reply:
+        h = hashlib.sha256(reply_text.encode("utf-8")).hexdigest()
+        print("[%s] Reponse recue en %d ms | Hash SHA-256: %s | Horodatage UTC: %s" % (now_utc(), round((t_reply - t_sent) * 1000), h, now_utc()))
+        return True, reply_text, h
+    else:
+        print("[%s] Aucune reponse detectee dans les %d s" % (now_utc(), timeout))
+        return False, None, None
+
+
+def send_with_fallback(tab, message, no_fallback=False, requested_interface=None):
+    interfaces_to_try = FALLBACK_CHAIN[:]
     if requested_interface and requested_interface in FALLBACK_CHAIN:
         interfaces_to_try = [requested_interface] + [i for i in FALLBACK_CHAIN if i != requested_interface]
 
@@ -209,7 +238,7 @@ def send_with_fallback(tab, message, no_fallback=False):
         cdp = CDPSession(tab["webSocketDebuggerUrl"])
         try:
             if not dry_run_causal(cdp, input_selector):
-                print("[%s] DRY RUN CAUSAL ECHEC pour interface %s — sélecteur DOM absent" % (now_utc(), iface))
+                print("[%s] DRY RUN CAUSAL ECHEC pour interface %s" % (now_utc(), iface))
                 cdp.close()
                 continue
             print("[%s] DRY RUN CAUSAL OK pour interface %s" % (now_utc(), iface))
@@ -223,7 +252,13 @@ def send_with_fallback(tab, message, no_fallback=False):
 
 def main():
     parser = argparse.ArgumentParser(description="Envoi CDP à une conversation chat via onglet cible")
-    parser.add_argument("message", nargs="?", help="Message à envoyer")
+    parser.add_argument("message", nargs="*", help="Message(s) à envoyer. Utilisez --batch pour plusieurs.")
+    parser.add_argument(
+        "--batch",
+        action="store_true",
+        default=False,
+        help="Mode batch: envoyer tous les messages fournis avec une seule session CDP",
+    )
     parser.add_argument(
         "--interface", "-i",
         choices=list(INTERFACES.keys()),
@@ -239,98 +274,77 @@ def main():
         "--no-fallback",
         action="store_true",
         default=False,
-        help="Désactiver le fallback automatique sur d'autres interfaces en cas d'échec",
+        help="Désactiver le fallback automatique sur d'autres interfaces",
     )
     args = parser.parse_args()
 
     if not args.message:
         print('Usage: python dax_cdp_send.py "<message>" [--interface <gemini|deepseek|qwen|generic>] [--target <fragment>] [--no-fallback]')
+        print('       python dax_cdp_send.py --batch "<msg1>" "<msg2>" ... [--interface <...>] [--target <...>]')
         return 1
 
     interface = args.interface
     input_selector = INTERFACES[interface]["input_selector"]
-    message = args.message
-
-    # Cadre fixe en 4 points pour chaque message HITL vers Gemini
-    framed_message = (
-        "1. CONTEXTE: KiloCode/ENV2 (HP Z600, CDP 127.0.0.1:9222, Profil 2)\n"
-        "2. ACTION: envoi message HITL via CDP pour lecture DOM et verification\n"
-        "3. PREUVE: hash SHA-256 + horodatage UTC de la reponse attendue\n"
-        "4. MESSAGE: %s"
-    ) % message
+    messages = args.message
 
     # Verrou concurrent par onglet
     lock_path = acquire_lock(args.target)
     if lock_path is None:
-        print("[%s] ERREUR: verrou concurrent déjà acquis pour l'onglet %s" % (now_utc(), args.target))
+        print("[%s] ERREUR: verrou concurrent deja acquis pour l'onglet %s" % (now_utc(), args.target))
         return 1
-
-    t0 = time.perf_counter()
 
     try:
         tab = find_target_tab(args.target)
         if not tab:
             print("ERREUR: onglet cible introuvable")
             return 1
-        t1 = time.perf_counter()
-        print("[%s] Onglet trouve: %d ms" % (now_utc(), round((t1 - t0) * 1000)))
+        print("[%s] Onglet trouve: %s" % (now_utc(), args.target))
 
-        # Envoi avec fallback automatique
-        used_iface, cdp = send_with_fallback(tab, framed_message, no_fallback=args.no_fallback)
+        # Envoi avec fallback
+        used_iface, cdp = send_with_fallback(tab, None, no_fallback=args.no_fallback, requested_interface=interface)
         if cdp is None:
-            print("[%s] ERREUR: toutes les interfaces ont échoué au dry run causal" % now_utc())
+            print("[%s] ERREUR: toutes les interfaces ont echoue au dry run causal" % now_utc())
             return 1
 
         input_selector = INTERFACES[used_iface]["input_selector"]
-        print("[%s] Interface utilisee: %s" % (now_utc(), used_iface))
+        print("[%s] Interface utilisee: %s (session CDP ouverte pour batch=%s)" % (now_utc(), used_iface, args.batch))
 
-        before = get_field(cdp, input_selector)
-        print("[%s] Champ avant: length=%d" % (now_utc(), len(before)))
+        t0 = time.perf_counter()
+        results = []
 
-        injected = inject_message(cdp, framed_message, input_selector)
-        print("[%s] Message injecte: length=%d" % (now_utc(), len(injected)))
+        for idx, msg in enumerate(messages, 1):
+            framed = frame_message(msg)
+            print("\n--- Message %d/%d ---" % (idx, len(messages)))
+            success, reply_text, h = send_single(cdp, input_selector, framed)
+            results.append({
+                "index": idx,
+                "message": msg,
+                "success": success,
+                "reply": reply_text,
+                "hash": h,
+                "utc": now_utc(),
+            })
 
-        simulate_enter(cdp, input_selector)
-        t_sent = time.perf_counter()
-        print("[%s] Entree simulee - message envoye" % now_utc())
-
-        # Attendre la réponse, vérifier toutes les 2s, max 30s
-        last_texts = set(get_texts(cdp))
-        t_reply = None
-        reply_text = None
-        deadline = time.time() + 30
-        while time.time() < deadline:
-            time.sleep(2)
-            current_texts = set(get_texts(cdp))
-            new_texts = current_texts - last_texts
-            if new_texts:
-                for t in new_texts:
-                    if any(k in t.upper() for k in ["OUI", "NON", "CONFIRM", "REÇU", "RECU", "MESSAGE"]):
-                        t_reply = time.perf_counter()
-                        reply_text = t.strip()
-                        break
-                if t_reply:
-                    break
-            last_texts = current_texts
-
+        cdp.close()
         t_total = time.perf_counter() - t0
 
-        print("[%s] Temps injection+envoi: %d ms" % (now_utc(), round((t_sent - t0) * 1000)))
-        if t_reply:
-            print("[%s] Temps attente reponse: %d ms" % (now_utc(), round((t_reply - t_sent) * 1000)))
-            print("[%s] Temps total: %d ms" % (now_utc(), round(t_total * 1000)))
-            print("Reponse %s: %s" % (used_iface, reply_text[:500]))
-            h = hashlib.sha256(reply_text.encode("utf-8")).hexdigest()
-            print("Hash SHA-256: %s" % h)
-            print("Horodatage UTC: %s" % now_utc())
-            print("BOUCLE HOTL FERMEE : envoi + lecture de la reponse")
-            cdp.close()
+        # Rapport final
+        print("\n===== RAPPORT BATCH =====")
+        print("Interface: %s | Total messages: %d | Reussis: %d | Echecs: %d" % (
+            used_iface, len(messages),
+            sum(1 for r in results if r["success"]),
+            sum(1 for r in results if not r["success"]),
+        ))
+        print("Temps total: %d ms" % round(t_total * 1000))
+        for r in results:
+            statut = "OK" if r["success"] else "ECHEC"
+            print("  [%d] %s | hash=%s | utc=%s" % (r["index"], statut, r["hash"], r["utc"]))
+
+        if all(r["success"] for r in results):
+            print("BOUCLE HOTL FERMEE : batch %d messages envoyes et lus" % len(messages))
             return 0
         else:
-            print("[%s] Temps total (sans reponse): %d ms" % (now_utc(), round(t_total * 1000)))
-            print("Aucune reponse de %s détectée dans les 30s" % used_iface)
-            print("BOUCLE HOTL PAS FERMÉE")
-            cdp.close()
+            print("BOUCLE HOTL PARTIELLE : certains messages ont echoue")
             return 1
     finally:
         release_lock(lock_path)
