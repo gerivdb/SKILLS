@@ -359,9 +359,10 @@ def wait_for_reply(cdp, timeout=30):
     return t_reply, reply_text
 
 
-def send_single(cdp, input_selector, framed_message, timeout=30):
+def send_single(cdp, input_selector, framed_message, timeout=30, inject_delay=0.5):
     before = get_field(cdp, input_selector)
     injected = inject_message(cdp, framed_message, input_selector)
+    time.sleep(inject_delay)
     simulate_enter(cdp, input_selector)
     t_sent = time.perf_counter()
     print("[%s] Entree simulee - message envoye (length=%d)" % (now_utc(), len(injected)))
@@ -478,6 +479,12 @@ def main():
         help="Delai en secondes entre deux tours en mode --auto-loop (défaut: 5s)",
     )
     parser.add_argument(
+        "--inject-delay",
+        type=float,
+        default=0.5,
+        help="Delai en secondes entre l'injection du message et la simulation d'entree (défaut: 0.5s)",
+    )
+    parser.add_argument(
         "--max-identical-replies",
         type=int,
         default=3,
@@ -589,7 +596,7 @@ def main():
                 loop_count += 1
                 framed = frame_message(msg)
                 print("\n--- Tour %d, Message %d/%d ---" % (loop_count, idx, len(messages)))
-                success, reply_text, h = send_single(cdp, input_selector, framed)
+                success, reply_text, h = send_single(cdp, input_selector, framed, timeout=args.no_fallback and 30 or 30, inject_delay=args.inject_delay)
                 if success and reply_text and h:
                     analyze_orientation_primitive(reply_text, h, now_utc(), args.target)
                     if args.e2_bridge:
