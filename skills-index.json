@@ -5484,6 +5484,30 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_BREAK_CYCLE_20261130",
       "path": "dax-loop-repair-break-cycle"
+    },
+    "dax-loop-repair-auto": {
+      "name": "dax-loop-repair-auto",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_AUTO_20261130",
+      "path": "dax-loop-repair-auto"
+    },
+    "dax-loop-repair-logger": {
+      "name": "dax-loop-repair-logger",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_LOGGER_20261130",
+      "path": "dax-loop-repair-logger"
+    },
+    "dax-loop-repair-alert": {
+      "name": "dax-loop-repair-alert",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_REPAIR_ALERT_20261130",
+      "path": "dax-loop-repair-alert"
     }
   }
 }
