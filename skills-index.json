@@ -5364,6 +5364,22 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_CDP_SEND_20261130",
       "path": "dax-cdp-send"
+    },
+    "dax-repeatability-test": {
+      "name": "dax-repeatability-test",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_REPEATABILITY_TEST_20261130",
+      "path": "dax-repeatability-test"
+    },
+    "dax-self-heal": {
+      "name": "dax-self-heal",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_SELF_HEAL_20261130",
+      "path": "dax-self-heal"
     }
   }
 }
