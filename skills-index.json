@@ -5436,6 +5436,14 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_LOOP_REPAIRER_20261130",
       "path": "dax-loop-repairer"
+    },
+    "dax-loop-cycle-detector": {
+      "name": "dax-loop-cycle-detector",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_LOOP_CYCLE_DETECTOR_20261130",
+      "path": "dax-loop-cycle-detector"
     }
   }
 }
