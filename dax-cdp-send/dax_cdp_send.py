@@ -169,6 +169,14 @@ def main():
     interface = args.interface
     input_selector = INTERFACES[interface]["input_selector"]
     message = args.message
+
+    # Cadre fixe en 4 points pour chaque message HITL vers Gemini
+    framed_message = (
+        "1. CONTEXTE: KiloCode/ENV2 (HP Z600, CDP 127.0.0.1:9222, Profil 2)\n"
+        "2. ACTION: envoi message HITL via CDP pour lecture DOM et verification\n"
+        "3. PREUVE: hash SHA-256 + horodatage UTC de la reponse Gemini attendue\n"
+        "4. MESSAGE: %s"
+    ) % message
     t0 = time.perf_counter()
 
     tab = find_target_tab(args.target)
@@ -185,7 +193,7 @@ def main():
     before = get_field(cdp, input_selector)
     print("[%s] Champ avant: length=%d" % (now_utc(), len(before)))
 
-    injected = inject_message(cdp, message, input_selector)
+    injected = inject_message(cdp, framed_message, input_selector)
     print("[%s] Message injecte: length=%d" % (now_utc(), len(injected)))
 
     simulate_enter(cdp, input_selector)
