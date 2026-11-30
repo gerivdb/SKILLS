@@ -5588,6 +5588,14 @@
       "status": "active",
       "intent_hash": "0xDAX_SKILL_CROSSCHECK_20261130",
       "path": "dax-skill-crosscheck"
+    },
+    "dax-citizen-crosscheck": {
+      "name": "dax-citizen-crosscheck",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_CITIZEN_CROSSCHECK_20261130",
+      "path": "dax-citizen-crosscheck"
     }
   }
 }
