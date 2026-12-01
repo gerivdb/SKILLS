@@ -1,0 +1,210 @@
+# Tables DAX — Décryptage multiplexé SYNDOM (cdp-syndom-multiplexer)
+# IntentHash: 0xSKILL_CDP_SYNDOM_MULTIPLEXER_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:00:00Z"
+skill: cdp-syndom-multiplexer
+profil: "Profil 2"
+cdp_port: 9222
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — syndom_tree_nodes
+  # Nœuds DOM/Accessibilité extraits en une passe CDP (M3-Tree)
+  # ------------------------------------------------------------------
+  syndom_tree_nodes:
+    description: "Arbre DOM + AX normalisé d'une page capturé en une passe CDP"
+    primary_key: node_id
+    columns:
+      - name: node_id
+        type: TEXT
+        description: "Identifiant du nœud (backendNodeId ou nodeIndex)"
+        example: "42"
+      - name: node_index
+        type: INTEGER
+        description: "Index du nœud dans le snapshot DOM"
+        example: 42
+      - name: parent_index
+        type: INTEGER
+        description: "Index du nœud parent (-1 si racine)"
+        example: 5
+      - name: node_type
+        type: INTEGER
+        description: "Type de nœud DOM (1=élément, 3=texte, etc.)"
+        example: 1
+      - name: node_name
+        type: TEXT
+        description: "Nom de balise HTML (ex: div, a, span)"
+        example: "a"
+      - name: role
+        type: TEXT
+        description: "Rôle ARIA depuis l'arbre d'accessibilité"
+        example: "link"
+      - name: text
+        type: TEXT
+        description: "Contenu textuel du nœud (tronqué à 200 car.)"
+        example: "Extension VS Code pour ENV2"
+      - name: x
+        type: REAL
+        description: "Coordonnée X du bounding box (px)"
+        example: 0.0
+      - name: y
+        type: REAL
+        description: "Coordonnée Y du bounding box (px)"
+        example: 120.0
+      - name: width
+        type: REAL
+        description: "Largeur du bounding box (px)"
+        example: 300.0
+      - name: height
+        type: REAL
+        description: "Hauteur du bounding box (px)"
+        example: 48.0
+      - name: backend_node_id
+        type: INTEGER
+        description: "Identifiant backend du nœud DOM (corrélation AX)"
+        example: 1042
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement (calculé côté ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de l'extraction"
+        example: "2026-12-01T23:00:00Z"
+
+  # ------------------------------------------------------------------
+  # Table 2 — syndom_branch_points
+  # Nœuds de bifurcation détectés (M3-Branch)
+  # ------------------------------------------------------------------
+  syndom_branch_points:
+    description: "Nœuds de bifurcation de l'arbre (versions, éditions, régénérations)"
+    primary_key: branch_id
+    columns:
+      - name: branch_id
+        type: TEXT
+        description: "Identifiant de la branche détectée"
+        example: "bp_1042"
+      - name: node_index
+        type: INTEGER
+        description: "Index du nœud de bifurcation dans le DOM"
+        example: 42
+      - name: node_id
+        type: TEXT
+        description: "ID du nœud de bifurcation"
+        example: "1042"
+      - name: child_count
+        type: INTEGER
+        description: "Nombre d'enfants directs (>= 2 pour une bifurcation)"
+        example: 3
+      - name: subtree_hash
+        type: TEXT
+        description: "Hash SHA-256 du sous-arbre enraciné ici"
+        example: "0x..."
+      - name: role
+        type: TEXT
+        description: "Rôle ARIA du nœud de bifurcation"
+        example: "listitem"
+      - name: text
+        type: TEXT
+        description: "Texte du nœud (tronqué à 100 car.)"
+        example: "Conversation..."
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement"
+        example: "0x..."
+
+  # ------------------------------------------------------------------
+  # Table 3 — syndom_synapse_edges
+  # Arêtes de corrélation synaptique (M3-Synapse)
+  # ------------------------------------------------------------------
+  syndom_synapse_edges:
+    description: "Arêtes corrélant cible CDP <-> fragment <-> nœud AX <-> extension"
+    primary_key: edge_id
+    columns:
+      - name: edge_id
+        type: TEXT
+        description: "Identifiant de l'arête synaptique"
+        example: "se_abc123"
+      - name: source_type
+        type: TEXT
+        description: "Type de la source (cdp_target, extension, fragment, ax_node)"
+        example: "cdp_target"
+      - name: source_id
+        type: TEXT
+        description: "Identifiant de la source"
+        example: "target_42"
+      - name: target_type
+        type: TEXT
+        description: "Type de la cible (url, cdp_target, ax_node)"
+        example: "url"
+      - name: target_id
+        type: TEXT
+        description: "Identifiant de la cible"
+        example: "https://gemini.google.com/app/bae6bd6aab4e9ecf"
+      - name: correlation
+        type: TEXT
+        description: "Type de corrélation (cdp_target_url, extension_target, fragment_ax_node)"
+        example: "fragment_ax_node"
+      - name: title
+        type: TEXT
+        description: "Titre de la cible (tronqué à 100 car.)"
+        example: "Extension VS Code pour ENV2"
+      - name: fragment
+        type: TEXT
+        description: "Fragment d'URL de conversation lu depuis le DOM observé"
+        example: "bae6bd6aab4e9ecf"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement"
+        example: "0x..."
+
+  # ------------------------------------------------------------------
+  # Table 4 — syndom_extensions
+  # Extensions Chromium détectées dans les cibles CDP
+  # ------------------------------------------------------------------
+  syndom_extensions:
+    description: "Extensions Chromium actives détectées via Target.getTargets"
+    primary_key: extension_id
+    columns:
+      - name: extension_id
+        type: TEXT
+        description: "ID de l'extension Chrome (ou ID cible si inconnu)"
+        example: "clawx_extension_id"
+      - name: target_id
+        type: TEXT
+        description: "ID de la cible CDP associée"
+        example: "target_service_worker_42"
+      - name: type
+        type: TEXT
+        description: "Type de cible (service_worker, shared_worker, browser, etc.)"
+        example: "service_worker"
+      - name: url
+        type: TEXT
+        description: "URL de l'extension (tronqué à 300 car.)"
+        example: "chrome-extension://clawx/background.js"
+      - name: status
+        type: TEXT
+        description: "Statut détecté (actif / inactif / erreur)"
+        example: "actif"
+      - name: title
+        type: TEXT
+        description: "Titre de la cible (tronqué à 100 car.)"
+        example: "CLAW-X Background"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement"
+        example: "0x..."
+
+contraintes:
+  - lecture_seule_via_cdp: true
+  - une_seule_passe: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - fragment_lu_depuis_dom_jamais_devine: true
+  - timeout_max_secondes: 30
+  - headless_interdit: true
+  - profil_2_requis: true
