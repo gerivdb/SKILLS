@@ -5,12 +5,14 @@ Protocole : focus souris physique + Input.insertText natif + Entrée physique.
 Aucun JavaScript ne touche au DOM pour la saisie du texte.
 
 Cibles supportées :
-  - Qwen   (chat.qwen.ai) — onglet par défaut
+  - Qwen   (chat.qwen.ai) — onglet par défaut — TESTÉ RÉEL (injection validée)
   - Gemini (gemini.google.com) — via --target gemini
 
 Usage :
   python cdp_qwen_native_send.py "<message>" [tab_id]
   python cdp_qwen_native_send.py --target gemini "<message>"
+
+CORRIDOR ISOLÉ : bae6bd6aab4e9ecf#clawx-dombridge-kilo1 (Kilo v1.0.1.1)
 """
 import json, websocket, urllib.request, time, sys
 
