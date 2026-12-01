@@ -41,10 +41,20 @@ def list_tabs():
         fail(f"Impossible de joindre le port CDP {CDP} : {e}")
 
 
-def find_gemini_tab(tabs):
+def find_gemini_tab(tabs, target_id=None, fragment=None):
     for t in tabs:
-        if t.get("type") == "page" and "gemini.google.com" in t.get("url", ""):
-            return t
+        if t.get("type") != "page":
+            continue
+        url = t.get("url", "")
+        if "gemini.google.com" not in url:
+            continue
+        # Si un target_id est spécifié, matcher l'id de cible CDP
+        if target_id and t.get("id") != target_id:
+            continue
+        # Si un fragment est spécifié, matcher l'URL de la conversation
+        if fragment and f"/app/{fragment}" not in url:
+            continue
+        return t
     return None
 
 
@@ -111,7 +121,7 @@ def extract_col_g(cdp):
                 if (m) fragment = m[1];
             }
 
-            const key = text || aria || fragment;
+            const key = fragment || href || text;
             if (!key || seen.has(key)) {
                 return;
             }
@@ -268,12 +278,14 @@ def main():
     parser = argparse.ArgumentParser(description="Extraction col_G de Gemini via CDP (lecture seule)")
     parser.add_argument("--output", required=True, help="Chemin du fichier de sortie (yaml ou json)")
     parser.add_argument("--timeout", type=int, default=TIMEOUT_DEFAULT, help="Timeout max en secondes")
+    parser.add_argument("--target-id", help="ID de cible CDP de l'onglet Gemini (multi-shard)")
+    parser.add_argument("--fragment", help="Fragment d'URL de conversation pour cibler un onglet précis")
     args = parser.parse_args()
 
     t0 = datetime.now()
 
     tabs = list_tabs()
-    tab = find_gemini_tab(tabs)
+    tab = find_gemini_tab(tabs, target_id=args.target_id, fragment=args.fragment)
     if not tab:
         fail("Aucun onglet Gemini trouvé sur le port CDP", code=2)
 
