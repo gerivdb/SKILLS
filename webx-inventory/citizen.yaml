@@ -1,0 +1,31 @@
+name: WEBX-INVENTORY
+version: 1.0.0
+role: webx_repository_inventory
+description: Inventaire et documentation de l'absence du repo WEBX (références historiques uniquement) et enregistrement dans DAX.
+stratum: L1-INFRA
+status: active
+intent_hash: 0xSKILL_WEBX_INV_20261128
+daemons:
+  - id: webx-inventory-daemon
+    command: python register_webx_inventory.py
+    working_dir: D:/DO/WEB/TOOLS/L1-INFRA/DAX/scripts
+    auto_restart: false
+    restart_delay: 60
+    max_restarts: 3
+    health_check: python register_webx_inventory.py --help
+    lock_file: .kilo/locks/webx_inventory.lock
+    log_file: logs/webx_inventory.log
+    window:
+      visible: false
+      hitl_required: false
+    deployment:
+      windows:
+        method: schtasks
+        task_name: webx-inventory
+        auto_start: false
+semantic_clusters:
+  - webx
+  - inventory
+  - dax
+  - d-disk
+  - repo-missing

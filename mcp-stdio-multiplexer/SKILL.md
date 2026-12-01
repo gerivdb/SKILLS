@@ -1,8 +1,8 @@
 ---
 type: SKILL
-version: "1.0.0"
+version: "1.1.0"
 status: active
-date: "2026-11-03"
+date: "2026-11-28"
 intent_hash: 0xSKILL_MSM_20261103
 layer: L4-TOOLS
 author: gerivdb
@@ -14,39 +14,53 @@ source_path: skills/mcp-stdio-multiplexer/SKILL.md
 
 ## Objectif
 
-Pool et reutilise les processus stdio MCP persistants sans saturer la table des descripteurs sous Windows. Garantit une gestion efficace des connexions stdio entre le gateway et les backends MCP.
+Pool et réutilise les processus stdio MCP persistants sans saturer la table des descripteurs sous Windows. Garantit une gestion efficace des connexions stdio entre le gateway et les backends MCP, sans ouvrir de fenêtre console visible.
 
-## Declencheur
+## Déclencheur
 
 - Ouverture d'un nouveau processus stdio MCP pour un backend.
 - Saturation de la table des descripteurs de fichiers sous Windows.
 - Processus stdio MCP orphelins qui consomment des ressources.
+- `tools/call` retournant `{"error":"","status":"error"}` sur un backend stdio (conflit asyncio résolu v1.1.0).
 
-## Entrees
+## Entrées
 
-- Identifiant du backend MCP (ex: jupyter-ai, filesystem).
-- Chemin vers l'executable stdio MCP.
-- Parametres de lancement du processus.
+- Identifiant du backend MCP (ex: `jupyter-ai`, `filesystem`).
+- Chemin vers l'exécutable stdio MCP.
+- Paramètres de lancement du processus.
 
 ## Sorties
 
-- Processus stdio MCP reutilise depuis le pool, ou nouveau processus cree.
+- Processus stdio MCP réutilisé depuis le pool, ou nouveau processus créé.
 - Rapport d'utilisation des descripteurs de fichiers.
-- Code retour 0 si processus disponible, 1 si echec de creation, 2 si pool plein.
+- Code retour 0 si processus disponible, 1 si échec de création, 2 si pool plein.
 
-## Regles Operationnelles
+## Règles Opérationnelles
 
 ### 1. Pool de processus persistants
-Les processus stdio MCP sont maintenus dans un pool et reutilises pour plusieurs requetes, evitant la surcharge de creation/destruction.
 
-### 2. Limite de descripteurs sous Windows
-Le nombre de processus simultanes est limite pour ne pas saturer la table des descripteurs de fichiers Windows (par defaut : 10 processus concurrents).
+Les processus stdio MCP sont maintenus dans un pool et réutilisés pour plusieurs requêtes, évitant la surcharge de création/destruction.
 
-### 3. Nettoyage des processus orphelins
-Les processus stdio MCP inactifs depuis plus de 5 minutes sont arretes pour liberer les ressources.
+### 2. Pas de fenêtre console (règle win32-hidden-window-enforcement)
 
-### 4. Refus si pool plein
-Si le pool est plein et qu'aucun processus n'est disponible, la demande est refusee avec un message d'erreur indiquant d'attendre ou d'augmenter la limite.
+Tout processus stdio lancé sur Windows doit utiliser `CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP` via `subprocess.Popen` (jamais `asyncio.create_subprocess_exec` seul dans un contexte uvicorn).
 
-### 5. Sante des processus
-Avant de relayer une requete, le skill verifie que le processus stdio cible est toujours vivant (health check).
+### 3. Limite de descripteurs sous Windows
+
+Le nombre de processus simultanés est limité pour ne pas saturer la table des descripteurs de fichiers Windows (par défaut : 10 processus concurrents).
+
+### 4. Exécution I/O dans un executor
+
+Les opérations bloquantes (`stdin.write`, `stdout.readline`, `stderr.read`, `process.wait`) s'exécutent via `loop.run_in_executor()` pour éviter de bloquer l'event loop asyncio du gateway.
+
+### 5. Nettoyage des processus orphelins
+
+Les processus stdio MCP inactifs depuis plus de 5 minutes sont arrêtés pour libérer les ressources.
+
+### 6. Refus si pool plein
+
+Si le pool est plein et qu'aucun processus n'est disponible, la demande est refusée avec un message d'erreur indiquant d'attendre ou d'augmenter la limite.
+
+### 7. Santé des processus
+
+Avant de relayer une requête, le skill vérifie que le processus stdio cible est toujours vivant (health check via `process.poll()`).
