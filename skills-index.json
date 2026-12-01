@@ -1,5 +1,5 @@
 {
-    "generated_at_utc": "2026-12-01T21:48:56.665160+00:00",
+    "generated_at_utc": "2026-12-01T22:05:24.629290+00:00",
     "skills": {
         "act-protocol-runner": {
             "name": "act-protocol-runner",
@@ -6173,6 +6173,30 @@
                 "extraction",
                 "dax",
                 "interface"
+            ]
+        },
+        "cdp-syndom-multiplexer": {
+            "name": "cdp-syndom-multiplexer",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_SYNDOM_MULTIPLEXER_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-syndom-multiplexer/SKILL.md",
+            "path": "cdp-syndom-multiplexer",
+            "description": "Decryptage multiplexe d'une page web en une seule passe CDP (DOMSnapshot + AXTree + Target.getTargets). Alimente M3-Tree, M3-Branch, M3-Synapse et les extensions Chromium.",
+            "triggers": [
+                "cdp",
+                "syndom",
+                "multiplexer",
+                "m3-tree",
+                "m3-branch",
+                "m3-synapse",
+                "dom",
+                "accessibility",
+                "chrome-extension"
             ]
         }
     }
