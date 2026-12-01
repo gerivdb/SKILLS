@@ -5421,6 +5421,14 @@
       "intent_hash": "0xCYCLIC_ERROR_DETECTOR_20261201",
       "path": "cyclic-error-detector"
     },
+    "anti_boucle_cyclique": {
+      "name": "anti_boucle_cyclique",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xANTI_BOUCLE_CYCLIQUE_20261201",
+      "path": "anti_boucle_cyclique"
+    },
     "dax-repeatability-test": {
       "name": "dax-repeatability-test",
       "type": "SKILL",
