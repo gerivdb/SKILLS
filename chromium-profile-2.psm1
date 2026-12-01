@@ -93,8 +93,9 @@ function Start-ChromiumProfile2 {
     $args = @(
         "--remote-debugging-port=$($script:PROFILE_2_CDP_PORT)",
         "--remote-debugging-address=$($script:PROFILE_2_CDP_ADDRESS)",
-        "--user-data-dir=$($script:PROFILE_2_USER_DATA_DIR)",
-        "--profile-directory=$($script:PROFILE_2_DIRECTORY)",
+        "--user-data-dir=`"$($script:PROFILE_2_USER_DATA_DIR)`"",
+        "--profile-directory=`"$($script:PROFILE_2_DIRECTORY)`"",
+        "--remote-allow-origins=*",
         "--no-first-run",
         "--no-default-browser-check"
     )
