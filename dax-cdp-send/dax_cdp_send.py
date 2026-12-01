@@ -359,7 +359,45 @@ def wait_for_reply(cdp, timeout=30):
     return t_reply, reply_text
 
 
-def send_single(cdp, input_selector, framed_message, timeout=30, inject_delay=0.5):
+def wait_for_text_stable(cdp, timeout=30, stable_seconds=3):
+    """
+    Attend que le texte du DOM se stabilise (aucun nouveau texte pendant
+    stable_seconds secondes consécutives) avant de retourner le texte complet.
+    Contrôle de fin de génération : ne lit la réponse qu'une fois le texte stabilisé.
+    """
+    last_texts = set(get_texts(cdp))
+    stable_since = None
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        time.sleep(1)
+        current_texts = set(get_texts(cdp))
+        if current_texts == last_texts:
+            if stable_since is None:
+                stable_since = time.time()
+            elif time.time() - stable_since >= stable_seconds:
+                return sorted(current_texts, key=len, reverse=True)
+        else:
+            stable_since = None
+        last_texts = current_texts
+    return sorted(last_texts, key=len, reverse=True)
+
+
+def get_reply_payload(reply_text, target_fragment, utc, hash_sha256, exit_code=0):
+    """
+    Normalise la charge utile de retour d'un claw avec métadonnées de corridor.
+    """
+    return {
+        "corridor": target_fragment,
+        "target": target_fragment,
+        "utc_second": utc,
+        "sha256": hash_sha256,
+        "exit_code": exit_code,
+        "reply": reply_text[:500] if reply_text else "",
+        "reply_length": len(reply_text) if reply_text else 0,
+    }
+
+
+def send_single(cdp, input_selector, framed_message, timeout=30, inject_delay=0.5, target_fragment=TARGET_URL_FRAGMENT):
     try:
         before = get_field(cdp, input_selector)
         injected = inject_message(cdp, framed_message, input_selector)
@@ -370,14 +408,22 @@ def send_single(cdp, input_selector, framed_message, timeout=30, inject_delay=0.
         simulate_enter(cdp, input_selector)
         t_sent = time.perf_counter()
         print("[%s] Entree simulee - message envoye (length=%d)" % (now_utc(), len(injected)))
-        t_reply, reply_text = wait_for_reply(cdp)
+
+        # Contrôle de fin de génération : attendre que le texte se stabilise
+        stable_texts = wait_for_text_stable(cdp, timeout=timeout, stable_seconds=3)
+        t_reply = time.perf_counter()
         t_total = time.perf_counter() - t_sent
-        if t_reply:
+
+        if stable_texts:
+            reply_text = stable_texts[0] if stable_texts else ""
             h = hashlib.sha256(reply_text.encode("utf-8")).hexdigest()
-            print("[%s] Reponse recue en %d ms | Hash SHA-256: %s | Horodatage UTC: %s" % (now_utc(), round((t_reply - t_sent) * 1000), h, now_utc()))
-            return True, reply_text, h
+            utc = now_utc()
+            payload = get_reply_payload(reply_text, target_fragment, utc, h, exit_code=0)
+            print("[%s] Reponse recue (texte stabilise) en %d ms | Hash SHA-256: %s | Horodatage UTC: %s" % (
+                now_utc(), round((t_reply - t_sent) * 1000), h, utc))
+            return True, payload, h
         else:
-            print("[%s] Aucune reponse detectee dans les %d s" % (now_utc(), timeout))
+            print("[%s] Aucun texte stabilise detecte dans les %d s" % (now_utc(), timeout))
             return False, None, None
     except (ConnectionResetError, ConnectionAbortedError, websocket.WebSocketConnectionClosedException) as e:
         print("[%s] Erreur de connexion CDP: %s" % (now_utc(), e))
@@ -612,25 +658,26 @@ def main():
                 loop_count += 1
                 framed = frame_message(msg)
                 print("\n--- Tour %d, Message %d/%d ---" % (loop_count, idx, len(messages)))
-                success, reply_text, h = send_single(cdp, input_selector, framed, timeout=args.no_fallback and 30 or 30, inject_delay=args.inject_delay)
-                if success and reply_text and h:
-                    analyze_orientation_primitive(reply_text, h, now_utc(), args.target)
+                success, payload, h = send_single(cdp, input_selector, framed, timeout=args.no_fallback and 30 or 30, inject_delay=args.inject_delay, target_fragment=args.target)
+                if success and payload and h:
+                    analyze_orientation_primitive(payload["reply"], h, payload["utc_second"], args.target)
                     if args.e2_bridge:
-                        cdp_bridge_translate(reply_text, args.target, source_interface=used_iface)
+                        cdp_bridge_translate(payload["reply"], args.target, source_interface=used_iface)
                     if args.e3_watchdog:
                         cdp_watchdog_monitor(cdp, input_selector, args.target)
                 results.append({
                     "index": idx,
                     "message": msg,
                     "success": success,
-                    "reply": reply_text,
+                    "reply": payload.get("reply", "") if payload else None,
                     "hash": h,
-                    "utc": now_utc(),
+                    "utc": payload.get("utc_second", now_utc()) if payload else now_utc(),
                     "tour": loop_count,
+                    "payload": payload,
                 })
 
                 # Detection de cycle: meme hash SHA-256 = reponse identique = boucle
-                if success and reply_text and h:
+                if success and payload and h:
                     if h == last_reply_hash:
                         identical_reply_count += 1
                         print("[%s] REPONSE IDENTIQUE (tour %d) - identique #%d/%d" % (
