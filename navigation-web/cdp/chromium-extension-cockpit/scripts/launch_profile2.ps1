@@ -50,7 +50,7 @@ if (Test-Path $prefsFile) {
 }
 
 # 4. Lancement détaché via WMI (échappe au Job Object Windows)
-$cmdLine = "`"$chromeExe`" --profile-directory=`"$profileDir`" --remote-debugging-port=$port --remote-allow-origins=*"
+$cmdLine = "`"$chromeExe`" --user-data-dir=`"$userData`" --profile-directory=`"$profileDir`" --remote-debugging-port=$port --remote-allow-origins=*"
 $wmi = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = $cmdLine }
 
 if ($wmi.ReturnValue -ne 0) {
