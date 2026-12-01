@@ -5360,10 +5360,58 @@
     "dax-cdp-send": {
       "name": "dax-cdp-send",
       "type": "SKILL",
+      "version": "2.0.0",
+      "status": "active",
+      "intent_hash": "0xDAX_SKILL_CDP_SEND_20261201",
+      "path": "dax-cdp-send"
+    },
+    "dom-bridge-envelope": {
+      "name": "dom-bridge-envelope",
+      "type": "SKILL",
       "version": "1.0.0",
       "status": "active",
-      "intent_hash": "0xDAX_SKILL_CDP_SEND_20261130",
-      "path": "dax-cdp-send"
+      "intent_hash": "0xDOM_BRIDGE_ENVELOPE_20261201",
+      "path": "dom-bridge-envelope"
+    },
+    "dom-bridge-adapter": {
+      "name": "dom-bridge-adapter",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xDOM_BRIDGE_ADAPTER_20261201",
+      "path": "dom-bridge-adapter"
+    },
+    "idb-sync": {
+      "name": "idb-sync",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xIDB_SYNC_20261201",
+      "path": "idb-sync"
+    },
+    "claw-x-v2": {
+      "name": "claw-x-v2",
+      "type": "SKILL",
+      "version": "2.0.0",
+      "status": "active",
+      "intent_hash": "0xCLAW_X_V2_20261201",
+      "path": "claw-x-v2"
+    },
+    "unkernel-runner": {
+      "name": "unkernel-runner",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xUNKERNEL_RUNNER_20261201",
+      "path": "unkernel-runner"
+    },
+    "cdp-preflight-guard": {
+      "name": "cdp-preflight-guard",
+      "type": "SKILL",
+      "version": "1.0.0",
+      "status": "active",
+      "intent_hash": "0xCDP_PREFLIGHT_GUARD_20261201",
+      "path": "cdp-preflight-guard"
     },
     "dax-repeatability-test": {
       "name": "dax-repeatability-test",
