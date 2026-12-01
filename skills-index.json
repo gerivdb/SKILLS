@@ -1,5 +1,5 @@
 {
-    "generated_at_utc": "2026-12-01T22:30:53.395036+00:00",
+    "generated_at_utc": "2026-12-01T23:12:42.491061+00:00",
     "skills": {
         "act-protocol-runner": {
             "name": "act-protocol-runner",
@@ -6263,6 +6263,142 @@
                 "corridor",
                 "wal-0x243",
                 "dax"
+            ]
+        },
+        "cdp-manifest-validator": {
+            "name": "cdp-manifest-validator",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_MANIFEST_VALIDATOR_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-manifest-validator/SKILL.md",
+            "path": "cdp-manifest-validator",
+            "description": "Valide un manifeste Chrome MV3 avant chargement. Detecte cles non standards, dossiers reserves, permissions manquantes.",
+            "triggers": [
+                "cdp",
+                "manifest",
+                "validator",
+                "mv3",
+                "extension",
+                "cle-non-standard",
+                "_adr",
+                "_intent_hash"
+            ]
+        },
+        "cdp-extension-cleaner": {
+            "name": "cdp-extension-cleaner",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_EXTENSION_CLEANER_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-extension-cleaner/SKILL.md",
+            "path": "cdp-extension-cleaner",
+            "description": "Nettoie un repertoire d'extension Chrome avant chargement. Supprime __pycache__, .git, node_modules, dossiers commencant par _.",
+            "triggers": [
+                "cdp",
+                "extension",
+                "cleaner",
+                "nettoyage",
+                "__pycache__",
+                "pycache",
+                "dossier-reserve"
+            ]
+        },
+        "cdp-browser-reloader": {
+            "name": "cdp-browser-reloader",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_BROWSER_RELOADER_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-browser-reloader/SKILL.md",
+            "path": "cdp-browser-reloader",
+            "description": "Relance Chromium Profil 2 avec --load-extension pour une liste d'extensions. Arret processus, purge verrous LOCK, reparation Preferences, lancement WMI.",
+            "triggers": [
+                "cdp",
+                "browser",
+                "reloader",
+                "relance",
+                "chromium",
+                "profil-2",
+                "load-extension",
+                "wmi"
+            ]
+        },
+        "cdp-gemini-message-sender": {
+            "name": "cdp-gemini-message-sender",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_GEMINI_MESSAGE_SENDER_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-gemini-message-sender/SKILL.md",
+            "path": "cdp-gemini-message-sender",
+            "description": "Envoie un message texte a une conversation Gemini via CDP. Tente SynapticBridge, postMessage, injection DOM, touche Entree.",
+            "triggers": [
+                "cdp",
+                "gemini",
+                "message",
+                "sender",
+                "envoi",
+                "message",
+                "synaptic-bridge",
+                "postmessage"
+            ]
+        },
+        "cdp-page-load-diagnostic": {
+            "name": "cdp-page-load-diagnostic",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_PAGE_LOAD_DIAGNOSTIC_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-page-load-diagnostic/SKILL.md",
+            "path": "cdp-page-load-diagnostic",
+            "description": "Diagnostique pourquoi une page CDP ne se charge pas (readyState, iframes, erreurs console, requetes reseau echec).",
+            "triggers": [
+                "cdp",
+                "page",
+                "load",
+                "diagnostic",
+                "chargement",
+                "readyState",
+                "iframe",
+                "erreur-console"
+            ]
+        },
+        "cdp-extension-load-verifier": {
+            "name": "cdp-extension-load-verifier",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_EXTENSION_LOAD_VERIFIER_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-extension-load-verifier/SKILL.md",
+            "path": "cdp-extension-load-verifier",
+            "description": "Verifie qu'une liste d'extensions est chargee et active dans le navigateur CDP. Compare version disque vs live.",
+            "triggers": [
+                "cdp",
+                "extension",
+                "load",
+                "verifier",
+                "verification",
+                "version-disque",
+                "version-live"
             ]
         }
     }
