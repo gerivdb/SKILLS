@@ -1,0 +1,153 @@
+# Tables DAX — Étude col_G Gemini (gemini-col-g-study)
+# IntentHash: 0xSKILL_GEMINI_COL_G_STUDY_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T22:45:00Z"
+skill: gemini-col-g-study
+profil: "Profil 2"
+cdp_port: 9222
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — col_g_conversations
+  # Une ligne par conversation détectée dans la barre latérale gauche (col_G)
+  # ------------------------------------------------------------------
+  col_g_conversations:
+    description: "Inventaire des conversations Gemini dans la colonne G (barre latérale gauche)"
+    primary_key: conversation_id
+    columns:
+      - name: conversation_id
+        type: TEXT
+        description: "Fragment d'URL de la conversation (après /app/)"
+        example: "bae6bd6aab4e9ecf"
+      - name: titre
+        type: TEXT
+        description: "Titre affiché de la conversation"
+        example: "Extension VS Code pour ENV2"
+      - name: lien_complet
+        type: TEXT
+        description: "Lien complet https://gemini.google.com/app/<fragment>"
+        example: "https://gemini.google.com/app/bae6bd6aab4e9ecf"
+      - name: aria_label
+        type: TEXT
+        description: "Attribut aria-label de l'élément DOM"
+        example: "Extension VS Code pour ENV2"
+      - name: css_classe
+        type: TEXT
+        description: "Classe CSS de l'élément (observée empiriquement)"
+        example: "mat-mdc-list-item gem-nav-list-item"
+      - name: role
+        type: TEXT
+        description: "Rôle ARIA de l'élément"
+        example: ""
+      - name: pos_left
+        type: INTEGER
+        description: "Position gauche en pixels (identifie la col_G)"
+        example: 0
+      - name: pos_top
+        type: INTEGER
+        description: "Position haut en pixels"
+        example: 120
+      - name: pos_width
+        type: INTEGER
+        description: "Largeur de l'élément en pixels"
+        example: 300
+      - name: pos_height
+        type: INTEGER
+        description: "Hauteur de l'élément en pixels"
+        example: 48
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement (calculé côté ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de l'extraction"
+        example: "2026-12-01T22:45:00Z"
+
+  # ------------------------------------------------------------------
+  # Table 2 — col_g_structure
+  # Métadonnées de l'extraction (une seule ligne par passe)
+  # ------------------------------------------------------------------
+  col_g_structure:
+    description: "Métadonnées de l'extraction de la colonne G"
+    primary_key: utc_extraction
+    columns:
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de l'extraction"
+        example: "2026-12-01T22:45:00Z"
+      - name: skill
+        type: TEXT
+        description: "Nom du skill ayant produit l'extraction"
+        example: "gemini-col-g-study"
+      - name: intent_hash
+        type: TEXT
+        description: "IntentHash du skill"
+        example: "0xSKILL_GEMINI_COL_G_STUDY_20261201"
+      - name: cdp_port
+        type: INTEGER
+        description: "Port CDP utilisé"
+        example: 9222
+      - name: profil
+        type: TEXT
+        description: "Profil Chromium utilisé"
+        example: "Profil 2"
+      - name: onglet_url
+        type: TEXT
+        description: "URL de l'onglet Gemini observé"
+        example: "https://gemini.google.com/app"
+      - name: total_conversations
+        type: INTEGER
+        description: "Nombre de conversations détectées dans la col_G"
+        example: 42
+      - name: hash_ensemble
+        type: TEXT
+        description: "Hash SHA-256 de l'ensemble des données extraites"
+        example: "0x..."
+      - name: col_g_threshold
+        type: REAL
+        description: "Seuil de fraction de largeur écran pour identifier la col_G"
+        example: 0.35
+
+  # ------------------------------------------------------------------
+  # Table 3 — col_g_shard_links (pour corrélation DAX avec citizens)
+  # Lie chaque conversation à un citizen/chaîne de responsabilité
+  # ------------------------------------------------------------------
+  col_g_shard_links:
+    description: "Liens entre conversations col_G et citizens/shards DAX"
+    primary_key: conversation_id
+    columns:
+      - name: conversation_id
+        type: TEXT
+        description: "Fragment d'URL de la conversation"
+        example: "bae6bd6aab4e9ecf"
+      - name: citizen_name
+        type: TEXT
+        description: "Nom du citizen VEX associé (si identifié)"
+        example: "clawer-x-daemon-cdp"
+      - name: shard_id
+        type: TEXT
+        description: "Identifiant du shard KiloCode assigné"
+        example: ""
+      - name: corridor
+        type: TEXT
+        description: "Corridor d'isolation CDP (ex: #clawx-dombridge-kilo1)"
+        example: ""
+      - name: intent_hash
+        type: TEXT
+        description: "IntentHash associé si connu"
+        example: ""
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de l'extraction"
+        example: "2026-12-01T22:45:00Z"
+
+contraintes:
+  - lecture_seule_via_cdp: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - timeout_max_secondes: 30
