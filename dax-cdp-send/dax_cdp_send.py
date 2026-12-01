@@ -397,6 +397,171 @@ def get_reply_payload(reply_text, target_fragment, utc, hash_sha256, exit_code=0
     }
 
 
+def capture_screenshot_cdp(cdp, output_path, target_fragment=TARGET_URL_FRAGMENT):
+    """
+    Claw screenshot : invoque Page.captureScreenshot via CDP sur le Profil 2
+    et enregistre l'image sous un nom horodaté UTC dans un dossier dédié sur ENV2.
+    """
+    import base64
+    from datetime import datetime, timezone
+
+    utc = datetime.now(timezone.utc).isoformat()
+    try:
+        r = cdp.send("Page.captureScreenshot", {"format": "png"})
+        data = r.get("data", "")
+        if not data:
+            return {
+                "ok": False,
+                "exit_code": 1,
+                "sha256": "",
+                "utc": utc,
+                "corridor": target_fragment,
+                "error": "aucune donnée d'image retournée par Page.captureScreenshot",
+            }
+        img_bytes = base64.b64decode(data)
+        with open(output_path, "wb") as f:
+            f.write(img_bytes)
+        h = hashlib.sha256(img_bytes).hexdigest()
+        return {
+            "ok": True,
+            "exit_code": 0,
+            "sha256": h,
+            "utc": utc,
+            "corridor": target_fragment,
+            "output_path": output_path,
+            "size_bytes": len(img_bytes),
+        }
+    except Exception as e:
+        return {
+            "ok": False,
+            "exit_code": 1,
+            "sha256": "",
+            "utc": utc,
+            "corridor": target_fragment,
+            "error": str(e),
+        }
+
+
+def replay_sequence(cdp, input_selector, steps, target_fragment=TARGET_URL_FRAGMENT, inject_delay=0.5):
+    """
+    Claw replay : lit une séquence d'entrées enregistrées, rejoue chaque étape en
+    séquence sur la cible choisie avec contrôle de fin de tour, et journalise
+    chaque étape. Retourne une liste de résultats par étape.
+    """
+    results = []
+    for i, step in enumerate(steps, 1):
+        msg = step.get("message", "")
+        pause = step.get("pause", 1.0)
+        framed = frame_message(msg)
+        print("\n--- Replay étape %d/%d : %s ---" % (i, len(steps), msg[:60]))
+        success, payload, h = send_single(
+            cdp, input_selector, framed,
+            timeout=30, inject_delay=inject_delay, target_fragment=target_fragment
+        )
+        results.append({
+            "step": i,
+            "message": msg,
+            "success": success,
+            "payload": payload,
+            "hash": h,
+        })
+        if not success:
+            print("[%s] Echec à l'étape %d, arrêt du rejeu" % (now_utc(), i))
+            break
+        time.sleep(pause)
+    return results
+
+
+def export_wal_clawx_memory(cdp, corridor=TARGET_URL_FRAGMENT, output_path=None):
+    """
+    Claw wal_export : extrait depuis clawx_memory (IndexedDB) les enregistrements
+    liés au corridor donné et les écrit au format WAL append-only horodaté UTC
+    avec hash SHA-256 par ligne.
+    """
+    import json as _json
+    from datetime import datetime, timezone
+
+    utc = datetime.now(timezone.utc).isoformat()
+    if output_path is None:
+        output_path = "wal_export_%s_%s.jsonl" % (
+            corridor.replace("/", "_"), utc.replace(":", "-").replace(".", "-")
+        )
+
+    # Lecture de clawx_memory via IndexedDB (accès en lecture seule côté fenêtre)
+    js_expr = '''
+    (() => {
+        const records = [];
+        try {
+            const db = window.clawx_memory || window.__CLAWX_MEMORY__ || [];
+            if (Array.isArray(db)) {
+                db.forEach(r => {
+                    if (!r.corridor || r.corridor === %s) {
+                        records.push(r);
+                    }
+                });
+            }
+        } catch (e) {
+            return { error: String(e) };
+        }
+        return { records: records, count: records.length };
+    })()
+    ''' % _json.dumps(corridor)
+
+    try:
+        r = cdp.send("Runtime.evaluate", {
+            "expression": js_expr,
+            "returnByValue": True,
+            "awaitPromise": True
+        })
+        result = r.get("result", {}).get("result", {}).get("value", {})
+        if "error" in result:
+            return {
+                "ok": False,
+                "exit_code": 1,
+                "sha256": "",
+                "utc": utc,
+                "corridor": corridor,
+                "error": result["error"],
+            }
+
+        records = result.get("records", [])
+        lines = []
+        for rec in records:
+            line = _json.dumps({
+                "corridor": rec.get("corridor", corridor),
+                "utc": rec.get("utc", utc),
+                "sha256": rec.get("sha256", ""),
+                "reply": rec.get("reply", ""),
+                "exit_code": rec.get("exit_code", 0),
+            }, ensure_ascii=False)
+            line_hash = hashlib.sha256(line.encode("utf-8")).hexdigest()
+            lines.append("%s | %s" % (line_hash, line))
+
+        with open(output_path, "w", encoding="utf-8") as f:
+            for ln in lines:
+                f.write(ln + "\n")
+
+        file_hash = hashlib.sha256(("\n".join(lines)).encode("utf-8")).hexdigest()
+        return {
+            "ok": True,
+            "exit_code": 0,
+            "sha256": file_hash,
+            "utc": utc,
+            "corridor": corridor,
+            "output_path": output_path,
+            "records_exported": len(records),
+        }
+    except Exception as e:
+        return {
+            "ok": False,
+            "exit_code": 1,
+            "sha256": "",
+            "utc": utc,
+            "corridor": corridor,
+            "error": str(e),
+        }
+
+
 def send_single(cdp, input_selector, framed_message, timeout=30, inject_delay=0.5, target_fragment=TARGET_URL_FRAGMENT):
     try:
         before = get_field(cdp, input_selector)
