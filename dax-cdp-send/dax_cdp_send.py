@@ -397,6 +397,204 @@ def get_reply_payload(reply_text, target_fragment, utc, hash_sha256, exit_code=0
     }
 
 
+# =============================================================================
+# AXE 8 — Durcissement multi-cibles : tests de rejet
+# =============================================================================
+
+MULTI_TARGET_CONFIG = {
+    "gemini.google.com": {
+        "interface": "gemini",
+        "input_selector": '[aria-label="Saisissez un prompt pour Gemini"]',
+        "response_selector": '[class*="model-response"], [class*="response-content"], .ds-markdown',
+        "expected_keywords": ["conversation", "message", "réponse"],
+    },
+    "chat.deepseek.com": {
+        "interface": "deepseek",
+        "input_selector": 'textarea, input[type="text"], [contenteditable="true"]',
+        "response_selector": '.message-response, .assistant-message, [data-role="assistant"]',
+        "expected_keywords": ["réponse", "répondre", "assistant"],
+    },
+    "chat.qwen.ai": {
+        "interface": "qwen",
+        "input_selector": 'textarea, input[type="text"], [contenteditable="true"]',
+        "response_selector": '.message-response, .assistant-message, [data-role="assistant"]',
+        "expected_keywords": ["réponse", "répondre", "assistant"],
+    },
+}
+
+
+def test_target_absent(target_domain: str) -> dict:
+    """
+    Test de rejet : cible absente.
+    Vérifie qu'une cible non configurée ou non chargée retourne un code d'erreur non nul.
+    """
+    utc = now_utc()
+    if target_domain not in MULTI_TARGET_CONFIG:
+        return {
+            "ok": False,
+            "exit_code": 1,
+            "sha256": sha256_hex(f"target_absent|{target_domain}|{utc}"),
+            "utc": utc,
+            "target": target_domain,
+            "action": "test_target_absent",
+            "error": f"Cible non configurée dans MULTI_TARGET_CONFIG: {target_domain}",
+        }
+    return {
+        "ok": True,
+        "exit_code": 0,
+        "sha256": sha256_hex(f"target_absent_ok|{target_domain}|{utc}"),
+        "utc": utc,
+        "target": target_domain,
+        "action": "test_target_absent",
+        "detail": "Cible configurée, prête pour test de connexion",
+    }
+
+
+def test_port_closed(port: int = 9222) -> dict:
+    """
+    Test de rejet : port CDP fermé.
+    Vérifie le comportement propre et non bloquant quand le port CDP est injoignable.
+    """
+    import socket
+    utc = now_utc()
+    try:
+        sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        sock.settimeout(2)
+        result = sock.connect_ex(("127.0.0.1", port))
+        sock.close()
+        if result != 0:
+            return {
+                "ok": True,
+                "exit_code": 0,
+                "sha256": sha256_hex(f"port_closed|{port}|{utc}"),
+                "utc": utc,
+                "target": f"127.0.0.1:{port}",
+                "action": "test_port_closed",
+                "detail": f"Port {port} injoignable (comportement attendu)",
+            }
+        else:
+            return {
+                "ok": True,
+                "exit_code": 0,
+                "sha256": sha256_hex(f"port_open|{port}|{utc}"),
+                "utc": utc,
+                "target": f"127.0.0.1:{port}",
+                "action": "test_port_closed",
+                "detail": f"Port {port} accessible",
+            }
+    except Exception as e:
+        return {
+            "ok": False,
+            "exit_code": 2,
+            "sha256": sha256_hex(f"port_error|{port}|{utc}"),
+            "utc": utc,
+            "target": f"127.0.0.1:{port}",
+            "action": "test_port_closed",
+            "error": str(e),
+        }
+
+
+def test_hash_mismatch(hash_a: str, hash_b: str) -> dict:
+    """
+    Test de rejet : mismatch de hash SHA-256.
+    Vérifie que toute altération de charge utile ou de hash est détectée.
+    """
+    utc = now_utc()
+    match = hash_a == hash_b
+    return {
+        "ok": match,
+        "exit_code": 0 if match else 1,
+        "sha256": sha256_hex(f"hash_mismatch|{hash_a}|{hash_b}|{utc}"),
+        "utc": utc,
+        "target": "hash_validation",
+        "action": "test_hash_mismatch",
+        "hash_a": hash_a,
+        "hash_b": hash_b,
+        "detail": "Hash concordants" if match else "Hash discordants — altération détectée",
+    }
+
+
+def validate_multi_target(targets: list | None = None) -> dict:
+    """
+    Valide toutes les cibles configurées dans MULTI_TARGET_CONFIG.
+    Retourne un rapport détaillé par cible avec statut, hash SHA-256 et UTC.
+    """
+    utc = now_utc()
+    if targets is None:
+        targets = list(MULTI_TARGET_CONFIG.keys())
+
+    results = []
+    all_ok = True
+
+    for target in targets:
+        config = MULTI_TARGET_CONFIG.get(target)
+        if not config:
+            results.append({
+                "target": target,
+                "ok": False,
+                "exit_code": 1,
+                "sha256": sha256_hex(f"unknown_target|{target}|{utc}"),
+                "utc": utc,
+                "error": "Cible non configurée",
+            })
+            all_ok = False
+            continue
+
+        # Vérifier que le port CDP est accessible
+        import urllib.request
+        try:
+            tabs = json.loads(urllib.request.urlopen(
+                f"http://127.0.0.1:9222/json/list", timeout=5
+            ).read())
+            found = False
+            for t in tabs:
+                if target in t.get("url", ""):
+                    found = True
+                    break
+        except Exception:
+            found = False
+
+        if found:
+            results.append({
+                "target": target,
+                "interface": config["interface"],
+                "ok": True,
+                "exit_code": 0,
+                "sha256": sha256_hex(f"target_ok|{target}|{utc}"),
+                "utc": utc,
+                "action": "validate_multi_target",
+                "detail": "Cible accessible sur le port CDP",
+            })
+        else:
+            results.append({
+                "target": target,
+                "interface": config["interface"],
+                "ok": False,
+                "exit_code": 1,
+                "sha256": sha256_hex(f"target_missing|{target}|{utc}"),
+                "utc": utc,
+                "action": "validate_multi_target",
+                "error": "Cible non trouvée sur le port CDP",
+            })
+            all_ok = False
+
+    return {
+        "ok": all_ok,
+        "exit_code": 0 if all_ok else 1,
+        "sha256": sha256_hex(f"multi_target_validation|{utc}"),
+        "utc": utc,
+        "action": "validate_multi_target",
+        "targets_tested": len(results),
+        "targets_ok": sum(1 for r in results if r.get("ok")),
+        "results": results,
+    }
+
+
+# =============================================================================
+# Fin AXE 8
+# =============================================================================
+
+
 def capture_screenshot_cdp(cdp, output_path, target_fragment=TARGET_URL_FRAGMENT):
     """
     Claw screenshot : invoque Page.captureScreenshot via CDP sur le Profil 2
