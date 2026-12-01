@@ -71,6 +71,7 @@ CDP: Target.enable
 1. `DOMSnapshot.captureSnapshot` → arbre DOM complet avec coordonnées, rôles, texte
 2. `Accessibility.getFullAXTree` → arbre d'accessibilité hiérarchique
 3. `Target.getTargets` → liste des cibles (pages, service workers, extensions)
+4. Détection des clés non standards dans les manifestes des extensions (via `cdp-manifest-validator`)
 
 ### GESTE-5 — Normalisation graphe M3
 - `tree_nodes[]` : nœuds DOM/AX avec id, rôle, texte, coordonnées, parent
@@ -94,6 +95,7 @@ hash_sha256 = sha256(json.dumps(graphe, ensure_ascii=False).encode("utf-8")).hex
 | Pas d'envoi de message | Aucune injection, aucune simulation clavier |
 | Lecture seule | Runtime.evaluate en lecture, pas de modification DOM |
 | Fragment d'URL | Lu depuis le DOM observé, jamais deviné |
+| Manifestes des extensions | Détection des clés non standards (_adr, _intent_hash) via cdp-manifest-validator |
 
 ## Tables produites
 

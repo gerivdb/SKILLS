@@ -79,7 +79,7 @@ hash_sha256 = sha256(json.dumps(elements, ensure_ascii=False).encode("utf-8")).h
 |-------|-------------|
 | Pas de boucle infinie | Une seule passe d'extraction, pas de polling en boucle, pas de re-scan répété |
 | Pas de calcul par LLM | Le hash SHA-256 est calculé par Python (hashlib), jamais demandé à Gemini |
-| Pas d'envoi de message | Aucune injection de prompt, aucune simulation de clavier Enter |
+| Pas d'envoi de message par défaut | Aucune injection de prompt, aucune simulation de clavier Enter (sauf option --send-message explicite) |
 | Lecture seule | Runtime.evaluate en mode lecture, pas de modification du DOM |
 | Critère d'arrêt | Max 1 passe d'extraction, timeout 30s, arrêt si erreur |
 | Fragment d'URL | Jamais deviné ; toujours lu depuis le DOM observé |
