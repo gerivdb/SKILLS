@@ -75,6 +75,7 @@ Pour chaque cible d'extension :
 | status | actif / inactif / erreur |
 | synaptic_bridge | true si `window.SynapticBridge` présent |
 | storage_keys | Clés de stockage locales détectées |
+| manifest_valid | 1 si le manifeste est valide (pas de clés non standards) |
 | hash_sha256 | Hash de l'enregistrement |
 
 ### GESTE-5 — Hash SHA-256 (côté ENV2)
@@ -110,6 +111,7 @@ telemetry_hash = sha256(json.dumps(telemetry, ensure_ascii=False).encode("utf-8"
 | active_extensions | INTEGER | Nombre d'extensions actives |
 | error_extensions | INTEGER | Nombre d'extensions en erreur |
 | bridge_missing_count | INTEGER | Nombre sans SynapticBridge |
+| manifest_valid_count | INTEGER | Nombre avec manifeste valide |
 | telemetry_hash | TEXT | Hash SHA-256 de l'ensemble |
 | utc_extraction | TEXT | Horodatage UTC |
 
@@ -120,6 +122,17 @@ telemetry_hash = sha256(json.dumps(telemetry, ensure_ascii=False).encode("utf-8"
 | `SKILL.md` | Cette spécification |
 | `extract_ext_telemetry.py` | Implémentation audit extensions (Python) |
 | `ext_omnibus_tables.yaml` | Schéma des tables |
+
+## Règles de sécurité (non négociables)
+
+| Règle | Application |
+|-------|-------------|
+| Lecture seule via CDP | Pas d'injection, pas de modification DOM |
+| Une seule passe | Timeout 30s, pas de boucle infinie |
+| Pas de calcul par LLM | Hash SHA-256 par Python, jamais par Gemini |
+| Pas de fetch externe | Relais 127.0.0.1:8810 uniquement |
+| Validation des manifestes | Détection des clés non standards via cdp-manifest-validator |
+| Champ manifest_valid | Indicateur de conformité du manifeste dans la télémétrie |
 
 ## Exemple d'utilisation
 
