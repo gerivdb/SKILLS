@@ -8,6 +8,8 @@ Usage : python dax_cdp_send.py "<message>" [--interface gemini] [--target <fragm
         python dax_cdp_send.py --tabs
         python dax_cdp_send.py --read-only --target <fragment>
 Lit la réponse dans le DOM, affiche hash SHA-256 + horodatage UTC.
+CORRIDOR ISOLÉ : bae6bd6aab4e9ecf#clawx-dombridge-kilo1 (Kilo v1.0.1.1)
+TARGETS SUPPORTÉS : gemini, deepseek, qwen (testé réel sur chat.qwen.ai)
 """
 import argparse
 import json
