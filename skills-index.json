@@ -1,5 +1,5 @@
 {
-    "generated_at_utc": "2026-12-01T22:05:24.629290+00:00",
+    "generated_at_utc": "2026-12-01T22:30:53.395036+00:00",
     "skills": {
         "act-protocol-runner": {
             "name": "act-protocol-runner",
@@ -6197,6 +6197,72 @@
                 "dom",
                 "accessibility",
                 "chrome-extension"
+            ]
+        },
+        "cdp-m3-branch-diff-inspector": {
+            "name": "cdp-m3-branch-diff-inspector",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_M3_BRANCH_DIFF_INSPECTOR_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-m3-branch-diff-inspector/SKILL.md",
+            "path": "cdp-m3-branch-diff-inspector",
+            "description": "Compare deux snapshots SYNDOM pour isoler nouveaux nœuds, réponses régénérées et branches parallèles (M3-Branch diff).",
+            "triggers": [
+                "cdp",
+                "m3-branch",
+                "diff",
+                "snapshot",
+                "syndom",
+                "comparaison",
+                "branche-parallele"
+            ]
+        },
+        "cdp-ext-omnibus-telemetry": {
+            "name": "cdp-ext-omnibus-telemetry",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_EXT_OMNIBUS_TELEMETRY_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-ext-omnibus-telemetry/SKILL.md",
+            "path": "cdp-ext-omnibus-telemetry",
+            "description": "Audit unifié en une seule passe CDP de toutes les extensions Chromium actives (version live/disk, SynapticBridge, stockage).",
+            "triggers": [
+                "cdp",
+                "extension",
+                "omnibus",
+                "telemetry",
+                "chromium",
+                "audit",
+                "synaptic-bridge"
+            ]
+        },
+        "cdp-m3-synapse-correlator": {
+            "name": "cdp-m3-synapse-correlator",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-01",
+            "intent_hash": "0xSKILL_CDP_M3_SYNAPSE_CORRELATOR_20261201",
+            "layer": "L4-TOOLS",
+            "source_repo": "gerivdb/SKILLS",
+            "source_path": "skills/cdp-m3-synapse-correlator/SKILL.md",
+            "path": "cdp-m3-synapse-correlator",
+            "description": "Corréle les nœuds SYNDOM aux shards, corridors et traces m3-synaptic-trace/WAL 0x243 (pont DOM↔Bus/WAL).",
+            "triggers": [
+                "cdp",
+                "m3-synapse",
+                "correlator",
+                "shard",
+                "corridor",
+                "wal-0x243",
+                "dax"
             ]
         }
     }
