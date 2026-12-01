@@ -96,8 +96,11 @@ def preflight():
 # ---------------------------------------------------------------------------
 
 def capture_snapshot(cdp):
-    """DOMSnapshot.captureSnapshot — arbre DOM brut."""
-    return cdp.send("DOMSnapshot.captureSnapshot", {})
+    """DOMSnapshot.captureSnapshot — arbre DOM brut.
+    
+    computedStyles est obligatoire même vide (sinon Chromium renvoie -32602 Invalid parameters).
+    """
+    return cdp.send("DOMSnapshot.captureSnapshot", {"computedStyles": []})
 
 
 def capture_ax_tree(cdp):
