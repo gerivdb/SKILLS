@@ -22,6 +22,7 @@ import hashlib
 import json
 import sys
 import time
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -55,6 +56,19 @@ def utc_now() -> str:
 
 def sha256(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def resolve_ws_url(cdp_id_or_prefix: str) -> Optional[str]:
+    """Résout l'URL WebSocket de debug depuis un ID CDP complet ou un préfixe."""
+    try:
+        with urllib.request.urlopen(f"{CDP_BASE}/json/list", timeout=5) as r:
+            tabs = json.loads(r.read().decode("utf-8"))
+        for t in tabs:
+            if t.get("id", "").startswith(cdp_id_or_prefix):
+                return t.get("webSocketDebuggerUrl")
+    except Exception:
+        pass
+    return None
 
 
 def load_config(path: str) -> Dict[str, Any]:
@@ -237,7 +251,10 @@ async def frame_playground(name: str, cfg: dict, cadre_text: str, out_path: Opti
         result["error"] = f"cdp_id non défini pour {name} (playground en statut planned)"
         return result
 
-    ws_url = f"{CDP_BASE}/devtools/page/{cdp_id}"
+    ws_url = resolve_ws_url(cdp_id)
+    if not ws_url:
+        result["error"] = f"Impossible de résoudre l'URL WebSocket CDP pour {name} (cdp_id={cdp_id})"
+        return result
 
     try:
         async with connect(ws_url) as ws:
