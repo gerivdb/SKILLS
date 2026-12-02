@@ -37,9 +37,21 @@ try:
 except ImportError:
     connect = None
 
+# Import WAZAA (même chemin que le daemon waaza_shard_bus_gateway.py)
+WAZAA_SRC_PATH = r"D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA\src"
+try:
+    sys.path.insert(0, WAZAA_SRC_PATH)
+    from bus.wazaabus import WazaaBusCore, WazaaMessage, MessageType  # noqa: E402
+    _WAZAA_AVAILABLE = True
+except Exception:
+    _WAZAA_AVAILABLE = False
+
 CDP_BASE = "http://127.0.0.1:9222"
 CONFIG_PATH = r"D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\llm-playground-cadre\cadre_playgrounds.yaml"
 OUTPUT_DIR = r"D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\llm-playground-cadre\preuves"
+WAZAA_STRATE = "L4-TOOLS"
+WAZAA_REPO = "SKILLS"
+WAZAA_INTENT_HASH = "0xWAZA_SHARD_GATEWAY_20261201"
 
 CDP_ID = 0
 
@@ -227,7 +239,68 @@ async def read_responses(ws, response_selector: str, before_count: int) -> List[
     return all_msgs[: max(0, len(all_msgs) - before_count)] if before_count < len(all_msgs) else all_msgs
 
 
-async def frame_playground(name: str, cfg: dict, cadre_text: str, out_path: Optional[str]) -> dict:
+async def publish_wazaa_shard_event(
+    playground: str,
+    session_id: str,
+    responses: List[dict],
+    cadre_sha256: str,
+    url: str,
+) -> dict:
+    """Publie chaque réponse sur le bus WAZAA avec un topic par playground.
+    
+    Topic : {STRATE}/{REPO}/shard.{playground}
+    Conforme au format attendu par waaza_shard_bus_gateway.py
+    """
+    if not _WAZAA_AVAILABLE:
+        return {"published": False, "reason": "WAZAA modules non disponibles"}
+
+    bus = WazaaBusCore()
+    short_id = session_id[:12] if session_id else "unknown"
+    published = []
+    errors = []
+
+    for idx, resp in enumerate(responses):
+        text = resp.get("text", "")
+        response_hash = sha256(text)
+        causal_epoch = 1  # premiere publication, epoch 1
+
+        payload = {
+            "playground": playground,
+            "session_id": session_id,
+            "short_id": short_id,
+            "status": "active",
+            "title": f"Réponse {playground} - cadre {cadre_sha256[:8]}",
+            "url": url,
+            "last_message_hash": response_hash,
+            "utc": utc_now(),
+            "causal_epoch": causal_epoch,
+            "source_topic": f"llm-playground-cadre:{playground}",
+            "response_index": idx,
+            "response_text": text,
+        }
+
+        topic_name = f"{WAZAA_STRATE}/{WAZAA_REPO}/shard.{playground}"
+        msg = WazaaMessage(
+            topic=topic_name,
+            msg_type=MessageType.ACTION,
+            payload=payload,
+            intent_hash=WAZAA_INTENT_HASH,
+        )
+        try:
+            await bus.publish(topic_name, msg)
+            published.append({
+                "topic": topic_name,
+                "response_index": idx,
+                "hash": response_hash,
+                "utc": payload["utc"],
+            })
+        except Exception as e:
+            errors.append({"response_index": idx, "error": str(e)})
+
+    return {"published": len(published), "errors": errors, "details": published}
+
+
+async def frame_playground(name: str, cfg: dict, cadre_text: str, out_path: Optional[str], publish_wazaa: bool = False) -> dict:
     result: Dict[str, Any] = {
         "playground": name,
         "utc_send": utc_now(),
@@ -308,6 +381,18 @@ async def frame_playground(name: str, cfg: dict, cadre_text: str, out_path: Opti
             result["utc_receive"] = utc_now()
             result["status"] = "ok" if responses else "sent_no_response"
 
+            # Publication WAZAA : une balise par playground
+            if publish_wazaa and responses:
+                session_id = f"{name}-{utc_now().replace(':', '-').replace('.', '-')}"
+                wazaa_result = await publish_wazaa_shard_event(
+                    playground=name,
+                    session_id=session_id,
+                    responses=responses,
+                    cadre_sha256=sha256(cadre_text),
+                    url=cfg.get("url", ""),
+                )
+                result["wazaa_publish"] = wazaa_result
+
     except Exception as e:
         result["error"] = str(e)
 
@@ -328,6 +413,7 @@ def main() -> int:
     parser.add_argument("--cadre", required=True, help="Fichier contenant le cadre avec variables")
     parser.add_argument("--out", default=None, help="Fichier de rapport JSON de sortie")
     parser.add_argument("--config", default=CONFIG_PATH, help="Fichier de configuration des playgrounds")
+    parser.add_argument("--publish-wazaa", action="store_true", help="Publier les reponses sur le bus WAZAA (balise par playground)")
     args = parser.parse_args()
 
     config = load_config(args.config)
@@ -355,7 +441,7 @@ def main() -> int:
             suffix = Path(args.out).suffix
             out = str(Path(args.out).parent / f"{stem}_{name}{suffix}") if Path(args.out).parent != Path(".") else f"{stem}_{name}{suffix}"
         print(f"[FRAME] Cadre du playground '{name}' (cdp_id={cfg.get('cdp_id')})...")
-        res = asyncio.run(frame_playground(name, cfg, cadre_text, out))
+        res = asyncio.run(frame_playground(name, cfg, cadre_text, out, publish_wazaa=args.publish_wazaa))
         results.append(res)
         print(f"[FRAME] Statut : {res['status']} | Réponses : {len(res['responses'])} | Erreur : {res['error']}")
 
