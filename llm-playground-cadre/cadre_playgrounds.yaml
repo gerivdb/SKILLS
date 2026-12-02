@@ -1,0 +1,44 @@
+playgrounds:
+  gemini:
+    name: gemini
+    cdp_id: 39138B8200C7
+    url: https://gemini.google.com/app/e2575ce82edd91aa
+    input_selector: 'div[contenteditable="true"][role="textbox"]'
+    response_selector: '[class*="message"], [class*="Message"]'
+    variables:
+      - CONTEXTE
+      - ACTION
+      - PREUVE
+      - MESSAGE
+    status: active
+
+  qwen:
+    name: qwen
+    cdp_id: 93D8F13C836D
+    url: https://chat.qwen.ai/c/22f9cac9-675e-44db-ae49-5e0a8a1cf1e4
+    input_selector: null
+    response_selector: null
+    variables:
+      - CONTEXTE
+      - ACTION
+      - PREUVE
+      - MESSAGE
+    status: planned
+    note: Sélecteurs DOM à découvrir via CDP (rule-dom-empiricism)
+
+  deepseek:
+    name: deepseek
+    cdp_id: null
+    url: null
+    input_selector: null
+    response_selector: null
+    variables:
+      - CONTEXTE
+      - ACTION
+      - PREUVE
+      - MESSAGE
+    status: planned
+    note: Onglet CDP à créer/découvrir, sélecteurs à découvrir
+
+default_playground: gemini
+output_dir: preuves
