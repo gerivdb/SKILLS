@@ -28,17 +28,17 @@ playgrounds:
 
   deepseek:
     name: deepseek
-    cdp_id: null
-    url: null
-    input_selector: null
-    response_selector: null
+    cdp_id: 39138B8200C7
+    url: https://chat.deepseek.com/
+    input_selector: 'textarea[placeholder="Message à DeepSeek"]'
+    response_selector: '[class*="message"], [class*="Message"]'
     variables:
       - CONTEXTE
       - ACTION
       - PREUVE
       - MESSAGE
-    status: planned
-    note: Onglet CDP à créer/découvrir, sélecteurs à découvrir
+    status: active
+    note: Accédé via onglet CDP Gemini (navigation Page.navigate), input découvert via CDP, réponse en attente de génération DeepSeek
 
 default_playground: gemini
 output_dir: preuves
