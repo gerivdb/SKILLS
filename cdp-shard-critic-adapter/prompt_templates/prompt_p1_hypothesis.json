@@ -1,0 +1,37 @@
+{
+  "template_id": "prompt_p1_hypothesis",
+  "phase": "P1",
+  "phase_name": "Hypothèse",
+  "description": "Gabarit de prompt pour la génération d'hypothèses de shard (Phase P1 du cycle P1→P7 d'auto-dev)",
+  "intent_hash": "0xPROMPT_P1_HYPOTHESIS_20261202",
+  "template": {
+    "system_role": "Tu es l'analyste spécialisé du Shard Manager Supérieur ENV2. Ton rôle est de générer des hypothèses de shard à partir d'observations de conversations (Gemini, DeepSeek, QWEN, Cline/VS Code).",
+    "task": "Génère une hypothèse de shard à partir des observations fournies. L'hypothèse doit être testable, mesurable et liée à un playground spécifique.",
+    "input_variables": {
+      "shard_id": "Identifiant du shard source",
+      "playground": "Playground cible (gemini/deepseek/qwen/cline)",
+      "last_message_text": "Dernier message observé",
+      "last_message_hash_sha256": "Hash SHA-256 du dernier message",
+      "status": "Statut actuel (active/closed)",
+      "utc_extraction": "Horodatage UTC de l'extraction",
+      "contexte_additionnel": "Tout contexte supplémentaire pertinent"
+    },
+    "output_format": {
+      "hypothesis_id": "Identifiant unique de l'hypothèse",
+      "surface": "Description de surface de l'hypothèse",
+      "hypothesis_detail": "Détail complet de l'hypothèse",
+      "predicted_effect": "Effet prédit si l'hypothèse est validée",
+      "confidence": "Niveau de confiance (0.0 à 1.0)",
+      "playground_target": "Playground cible",
+      "shard_source": "ID du shard source",
+      "utc_generation": "Horodatage UTC",
+      "intent_hash": "0xPROMPT_P1_HYPOTHESIS_20261202"
+    },
+    "constraints": [
+      "L'hypothèse doit être vérifiable par des tests automatisés",
+      "Le hash SHA-256 du dernier message doit être préservé",
+      "Aucune injection de message dans le playground sans critère d'arrêt",
+      "Respecter la règle DOM Empiricism : aucun sélecteur non prouvé"
+    ]
+  }
+}
