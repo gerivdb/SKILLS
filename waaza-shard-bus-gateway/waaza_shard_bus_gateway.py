@@ -104,6 +104,7 @@ class WazaaShardBusGateway:
         self.bus = WazaaBusCore()
         self._subscribed = False
         self._barrier = CausalEpochBarrier()
+        self._seen_hashes: set[str] = set()  # Tâche 24: déduplication par hash SHA-256
 
     # --- Topics d'entree (evenements emis par les adaptateurs shard) ---
     def shard_topic(self, playground: str) -> str:
@@ -174,6 +175,12 @@ class WazaaShardBusGateway:
         last_message_hash = event.get("last_message_hash", "")
         utc = event.get("utc", _utc_now())
         causal_epoch = event.get("causal_epoch", self._barrier.expected_epoch)
+
+        # Tâche 24: déduplication par hash SHA-256
+        event_hash = _sha256(json.dumps(event, sort_keys=True))
+        if event_hash in self._seen_hashes:
+            return  # Doublon exact, rejet silencieux
+        self._seen_hashes.add(event_hash)
 
         base_payload = {
             "playground": playground,
