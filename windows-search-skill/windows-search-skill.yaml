@@ -1,0 +1,30 @@
+---
+type: SKILL
+name: windows-search-skill
+version: 1.0.0
+status: draft
+date: "2026-12-02"
+intent_hash: 0xWINDOWS_SEARCH_SKILL_20261202
+---
+
+name: windows-search-skill
+version: "1.0.0"
+description: Recherche indexée de fichiers via Windows Search (service WSearch) et Advanced Query Syntax
+entrypoint: run.py
+mechanism: COM Windows Search / shell:search / AQS
+inputs:
+  - name: aqs
+    type: string
+    required: true
+    description: Requête Advanced Query Syntax (ex: kind:document gguf)
+  - name: scope
+    type: string
+    required: false
+    description: Étendue de recherche (ex: D:\DO\WEB\)
+outputs:
+  - type: list[dict]
+    description: Liste de fichiers avec chemins, taille, date, type
+constraints:
+  - lecture seule
+  - dépend du service WSearch (Running sur ENV2)
+  - fallback si service arrêté
