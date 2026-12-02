@@ -1,6 +1,6 @@
 ---
 type: INTENT
-status: proposed
+status: accepted
 date: "2026-12-02"
 intent_hash: 0xSHARD_SUPREME_AUFHEBUNG_001_20261202
 id: INTENT-SHARD-SUPREME-AUFHEBUNG-001
