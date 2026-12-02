@@ -109,7 +109,7 @@ class WazaaShardBusGateway:
     async def publish_session_open(self, data: dict) -> None:
         msg = WazaaMessage(
             topic=topic("kilo.session.open"),
-            msg_type=MessageType.SESSION,
+            msg_type=MessageType.ACTION,
             payload=data,
             intent_hash="0xWAZA_SHARD_GATEWAY_20261201",
         )
@@ -118,7 +118,7 @@ class WazaaShardBusGateway:
     async def publish_session_close(self, data: dict) -> None:
         msg = WazaaMessage(
             topic=topic("kilo.session.close"),
-            msg_type=MessageType.SESSION,
+            msg_type=MessageType.ACTION,
             payload=data,
             intent_hash="0xWAZA_SHARD_GATEWAY_20261201",
         )
@@ -127,7 +127,7 @@ class WazaaShardBusGateway:
     async def publish_context_transfer(self, data: dict) -> None:
         msg = WazaaMessage(
             topic=topic("kilo.context.transfer"),
-            msg_type=MessageType.SESSION,
+            msg_type=MessageType.ACTION,
             payload=data,
             intent_hash="0xWAZA_SHARD_GATEWAY_20261201",
         )
