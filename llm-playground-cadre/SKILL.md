@@ -81,7 +81,7 @@ Chaque exécution génère un rapport JSON contenant :
 
 ## Prévisions d'extension
 
-- DeepSeek : ajouter une entrée dans cadre_playgrounds.yaml (cdp_id à découvrir via CDP, onglet à ouvrir dans Chromium Profil 2)
+- DeepSeek : actif, accessible via onglet CDP Gemini (navigation Page.navigate), input `textarea[placeholder="Message à DeepSeek"]` découvert et validé
 - Qwen : actif, sélecteurs DOM découverts et validés
 - Autres playgrounds : même pattern, nouvelle entrée YAML
 - Multi-playground parallèle : `--playground all` séquentiel (prévoir parallélisation ultérieure)
