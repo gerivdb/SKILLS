@@ -1,0 +1,33 @@
+---
+type: SKILL
+name: everything-search-skill
+version: 1.0.0
+status: draft
+date: "2026-12-02"
+intent_hash: 0xEVERYTHING_SEARCH_SKILL_20261202
+---
+
+name: everything-search-skill
+version: "1.0.0"
+description: Recherche instantanée de fichiers par nom via l'index MFT NTFS d'Everything (voidtools)
+entrypoint: run.py
+executable: Everything.exe
+executable_paths:
+  - C:\Program Files\Everything\Everything.exe
+  - C:\Program Files (x86)\Everything\Everything.exe
+inputs:
+  - name: query
+    type: string
+    required: true
+    description: Nom de fichier ou pattern à rechercher
+  - name: path
+    type: string
+    required: false
+    description: Racine de recherche (ex: D:\DO\WEB\)
+outputs:
+  - type: list[string]
+    description: Chemins absolus des fichiers correspondants
+constraints:
+  - pas de scan récursif D:\DO\WEB\ sans utiliser ce skill
+  - lecture seule, jamais d'écriture dans C:\Program Files
+  - fallback si Everything.exe absent
