@@ -6,17 +6,20 @@ Passerelle WAZAA unifiee pour le Shard Manager Supérieur.
 Souscrit aux topics {strate}/SKILLS/shard.{playground} (evenements des 4 adaptateurs)
 et publie kilo.session.open / kilo.session.close / kilo.context.transfer sur le bus WAZAA.
 Conforme au format de topic WAZAA : {strate}/{repo}/{event}.
+Intègre la barriere d'ordre causal_epoch et le routage vers le noeud unifie (KG-L, KG-CAUSAL, DAX).
 """
 
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import json
 import sys
 import time
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Optional
+from typing import Any, Dict, Optional
 
 # Chemins absolus (Explicit Path Compliance) - identique a wazaa_env3_publisher.py
 WAZAA_BUS_PATH = r"D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA\src\bus"
@@ -34,8 +37,61 @@ def _utc_now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def _sha256(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def topic(event: str) -> str:
     return f"{STRATE}/{REPO}/{event}"
+
+
+class CausalEpochBarrier:
+    """
+    Barriere d'ordre causal_epoch pour le gateway WAZAA.
+    Garantit la sequentialite des interventions do() par epoche causale.
+    """
+
+    def __init__(self):
+        self.expected_epoch: int = 1
+        self.acquired_epochs: set[int] = set()
+        self.pending_queue: list[dict] = []
+
+    def check_and_acquire(self, causal_epoch: int) -> tuple[bool, str | None]:
+        if causal_epoch in self.acquired_epochs:
+            return False, f"Epoque {causal_epoch} deja acquiree (doublon)"
+        if causal_epoch < self.expected_epoch:
+            return False, f"Epoque {causal_epoch} inferieure a l'epoque attendue {self.expected_epoch}"
+        if causal_epoch > self.expected_epoch:
+            return False, f"Epoque {causal_epoch} future, attente de l'epoque {self.expected_epoch}"
+        self.acquired_epochs.add(causal_epoch)
+        self.expected_epoch = causal_epoch + 1
+        return True, None
+
+    def enqueue_pending(self, payload: dict, causal_epoch: int) -> None:
+        self.pending_queue.append({
+            "payload": payload,
+            "causal_epoch": causal_epoch,
+            "enqueued_at": _utc_now(),
+        })
+
+    def try_release_pending(self) -> list[dict]:
+        released = []
+        remaining = []
+        for item in self.pending_queue:
+            acquired, _ = self.check_and_acquire(item["causal_epoch"])
+            if acquired:
+                released.append(item["payload"])
+            else:
+                remaining.append(item)
+        self.pending_queue = remaining
+        return released
+
+    def get_status(self) -> Dict[str, Any]:
+        return {
+            "expected_epoch": self.expected_epoch,
+            "acquired_count": len(self.acquired_epochs),
+            "pending_count": len(self.pending_queue),
+        }
 
 
 class WazaaShardBusGateway:
@@ -47,6 +103,7 @@ class WazaaShardBusGateway:
     def __init__(self) -> None:
         self.bus = WazaaBusCore()
         self._subscribed = False
+        self._barrier = CausalEpochBarrier()
 
     # --- Topics d'entree (evenements emis par les adaptateurs shard) ---
     def shard_topic(self, playground: str) -> str:
@@ -68,41 +125,79 @@ class WazaaShardBusGateway:
         url = payload.get("url", "")
         last_message_hash = payload.get("last_message_hash_sha256", "")
         utc = payload.get("utc_extraction", _utc_now())
+        causal_epoch = payload.get("causal_epoch", self._barrier.expected_epoch)
+
+        # Barriere d'ordre causal_epoch avant tout traitement
+        acquired, reason = self._barrier.check_and_acquire(causal_epoch)
+        if not acquired:
+            self._barrier.enqueue_pending({
+                "type": "shard.event",
+                "playground": playground,
+                "session_id": session_id,
+                "status": status,
+                "causal_epoch": causal_epoch,
+                "timestamp": utc,
+                "barrier_reason": reason,
+            })
+            released = self._barrier.try_release_pending()
+            for p in released:
+                await self._process_shard_event(p)
+            return
+
+        await self._process_shard_event({
+            "type": "shard.event",
+            "playground": playground,
+            "session_id": session_id,
+            "short_id": short_id,
+            "status": status,
+            "title": title,
+            "url": url,
+            "last_message_hash": last_message_hash,
+            "utc": utc,
+            "causal_epoch": causal_epoch,
+            "source_topic": message.topic,
+        })
+
+        # Libere les evenements en attente si possible
+        released = self._barrier.try_release_pending()
+        for p in released:
+            await self._process_shard_event(p)
+
+    async def _process_shard_event(self, event: dict) -> None:
+        """Traite un evenement shard et publie sur les topics de sortie."""
+        status = event.get("status", "unknown")
+        playground = event.get("playground", "unknown")
+        session_id = event.get("session_id", "unknown")
+        short_id = event.get("short_id") or (session_id[:12] if session_id else "unknown")
+        title = event.get("title", "")
+        url = event.get("url", "")
+        last_message_hash = event.get("last_message_hash", "")
+        utc = event.get("utc", _utc_now())
+        causal_epoch = event.get("causal_epoch", self._barrier.expected_epoch)
+
+        base_payload = {
+            "playground": playground,
+            "session_id": session_id,
+            "short_id": short_id,
+            "title": title,
+            "url": url,
+            "hash": last_message_hash,
+            "utc": utc,
+            "causal_epoch": causal_epoch,
+            "source_topic": event.get("source_topic", ""),
+        }
 
         # Republie selon le statut du shard
         if status in ("open", "active"):
-            await self.publish_session_open({
-                "playground": playground,
-                "session_id": session_id,
-                "short_id": short_id,
-                "title": title,
-                "url": url,
-                "status": "open",
-                "hash": last_message_hash,
-                "utc": utc,
-                "source_topic": message.topic,
-            })
+            await self.publish_session_open({**base_payload, "status": "open"})
         elif status == "closed":
-            await self.publish_session_close({
-                "playground": playground,
-                "session_id": session_id,
-                "short_id": short_id,
-                "title": title,
-                "url": url,
-                "status": "closed",
-                "hash": last_message_hash,
-                "utc": utc,
-                "source_topic": message.topic,
-            })
+            await self.publish_session_close({**base_payload, "status": "closed"})
 
-        # Context transfer si present dans la charge utile
-        if payload.get("context_transfer"):
+        # Context transfer si present
+        if event.get("context_transfer"):
             await self.publish_context_transfer({
-                "playground": playground,
-                "session_id": session_id,
-                "short_id": short_id,
-                "context_transfer": payload["context_transfer"],
-                "utc": utc,
+                **base_payload,
+                "context_transfer": event["context_transfer"],
             })
 
     # --- Topics de sortie sur le bus unifie ---
@@ -132,6 +227,10 @@ class WazaaShardBusGateway:
             intent_hash="0xWAZA_SHARD_GATEWAY_20261201",
         )
         await self.bus.publish(topic("kilo.context.transfer"), msg)
+
+    def get_barrier_status(self) -> dict:
+        """Retourne le statut de la barriere causal_epoch."""
+        return self._barrier.get_status()
 
     async def start(self) -> None:
         """Demarre la souscription aux 4 topics shard des adaptateurs."""
