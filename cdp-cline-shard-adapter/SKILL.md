@@ -1,6 +1,6 @@
 # M3 Skill — Extractor shard Cline (IDE VS Code)
 WAL: 0x243 | F = 0.0 | H = 0.0 | Strate: ENV2 | Type: SKILL | Version: 1.0
-IntentHash: 0xCDP_CLINNE_SHARD_ADAPTER_20261201
+IntentHash: 0xCDP_CLINE_SHARD_ADAPTER_20261201
 
 ## Définition
 Primitive de compétence atomique pour extraire, en une seule passe, les métadonnées normalisées d'une session Cline (extension IDE VS Code) depuis le stockage local du workspace au format Shard Manager Supérieur du métacluster ENV2. Lecture seule : lecture de fichiers JSON sur disque, pas de CDP, pas d'injection de message.
@@ -68,4 +68,4 @@ Lire `title`, dernier `content` de `messages[]`, `workspace`.
 | Extracteur shard Cline | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-cline-shard-adapter\extract_cline_shard.py` |
 
 ## Hash de ce skill
-Horodatage: 2026-12-01T00:56:00Z | WAL: 0x243 | IntentHash: 0xCDP_CLINNE_SHARD_ADAPTER_20261201
+Horodatage: 2026-12-01T00:56:00Z | WAL: 0x243 | IntentHash: 0xCDP_CLINE_SHARD_ADAPTER_20261201
