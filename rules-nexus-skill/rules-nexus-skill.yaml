@@ -1,0 +1,37 @@
+---
+type: SKILL
+name: rules-nexus-skill
+version: "1.0.0"
+status: draft
+date: "2026-12-03"
+intent_hash: 0xRULES_NEXUS_SKILL_20261203
+layer: "L1"
+author: gerivdb
+source_repo: gerivdb/SKILLS
+source_path: L4-TOOLS/SKILLS/rules-nexus-skill
+pole_id: POLE-GOUVERNANCE-001
+owner: L1-INFRA
+citizen: "L1-INFRA"
+---
+
+name: rules-nexus-skill
+version: "1.0.0"
+description: Vérifie la cohérence entre RULES (règles d'exécution L0-CANON) et NEXUS (registre des registres, lien inter-repos L1-INFRA)
+entrypoint: run.py
+inputs:
+  - name: rules_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L0-CANON/RULES
+  - name: nexus_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L1-INFRA/NEXUS
+outputs:
+  - type: dict
+    description: Résultat de cohérence RULES ↔ NEXOS (chemins, fichiers clés, statuts, règle_bridge_schema)
+constraints:
+  - lecture seule
+  - vérifie l'existence des chemins déclarés dans known_repositories.yaml
+  - vérifie la présence de rule_bridge_schema.py dans NEXUS
+  - ne modifie aucun fichier
