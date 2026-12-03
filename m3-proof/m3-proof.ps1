@@ -23,6 +23,15 @@ param(
     [string]$RegistryPath
 )
 
+# Contrôle BDCP : vérifier l'accès au port CDP 9222 (Profil 2 local)
+# Interdit toute requête réseau directe - seul le CDP local est autorisé
+$test = Test-NetConnection -ComputerName "127.0.0.1" -Port 9222 -InformationLevel Quiet
+if (-not $test) {
+    Write-Host "BDCP BLOCKED: accès réseau direct non autorisé ou CDP 9222 inaccessible"
+    exit 1
+}
+Write-Output "[BDCP] Contrôle BDCP OK: port CDP 9222 accessible"
+
 $ErrorActionPreference = "Continue"
 $utcNow = (Get-Date).ToUniversalTime().ToString("o")
 $exitCode = 0
