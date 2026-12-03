@@ -1,0 +1,36 @@
+---
+type: SKILL
+name: rules-unifieddesign-skill
+version: "1.0.0"
+status: draft
+date: "2026-12-03"
+intent_hash: 0xRULES_UNIFIEDDESIGN_SKILL_20261203
+layer: "L0"
+author: gerivdb
+source_repo: gerivdb/SKILLS
+source_path: L4-TOOLS/SKILLS/rules-unifieddesign-skill
+pole_id: POLE-GOUVERNANCE-001
+owner: L0-CANON
+citizen: "L0-CANON"
+---
+
+name: rules-unifieddesign-skill
+version: "1.0.0"
+description: Vérifie la cohérence entre RULES (règles d'exécution L0-CANON) et unified-design (invariants architecturaux L0-CANON)
+entrypoint: run.py
+inputs:
+  - name: rules_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L0-CANON/RULES
+  - name: unified_design_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L0-CANON/unified-design
+outputs:
+  - type: dict
+    description: Résultat de cohérence RULES ↔ unified-design (chemins, fichiers clés, statuts)
+constraints:
+  - lecture seule
+  - vérifie l'existence des chemins déclarés dans known_repositories.yaml
+  - ne modifie aucun fichier

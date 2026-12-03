@@ -1,0 +1,36 @@
+---
+type: SKILL
+name: rules-repostandards-skill
+version: "1.0.0"
+status: draft
+date: "2026-12-03"
+intent_hash: 0xRULES_REPOSTANDARDS_SKILL_20261203
+layer: "L4"
+author: gerivdb
+source_repo: gerivdb/SKILLS
+source_path: L4-TOOLS/SKILLS/rules-repostandards-skill
+pole_id: POLE-GOUVERNANCE-001
+owner: L4-TOOLS
+citizen: "L4-TOOLS"
+---
+
+name: rules-repostandards-skill
+version: "1.0.0"
+description: Vérifie la cohérence entre RULES (règles d'exécution L0-CANON) et REPO-STANDARDS (standards de nommage, contrats de repo L4-TOOLS)
+entrypoint: run.py
+inputs:
+  - name: rules_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L0-CANON/RULES
+  - name: repo_standards_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L4-TOOLS/REPO-STANDARDS
+outputs:
+  - type: dict
+    description: Résultat de cohérence RULES ↔ REPO-STANDARDS (chemins, fichiers clés, statuts)
+constraints:
+  - lecture seule
+  - vérifie l'existence des chemins déclarés dans known_repositories.yaml
+  - ne modifie aucun fichier

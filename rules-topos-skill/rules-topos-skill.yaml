@@ -1,0 +1,36 @@
+---
+type: SKILL
+name: rules-topos-skill
+version: "1.0.0"
+status: draft
+date: "2026-12-03"
+intent_hash: 0xRULES_TOPOS_SKILL_20261203
+layer: "L1"
+author: gerivdb
+source_repo: gerivdb/SKILLS
+source_path: L4-TOOLS/SKILLS/rules-topos-skill
+pole_id: POLE-GOUVERNANCE-001
+owner: L1-INFRA
+citizen: "L1-INFRA"
+---
+
+name: rules-topos-skill
+version: "1.0.0"
+description: Vérifie la cohérence entre RULES (règles d'exécution L0-CANON) et TOPOS (registre des lieux d'exécution L1-INFRA)
+entrypoint: run.py
+inputs:
+  - name: rules_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L0-CANON/RULES
+  - name: topos_path
+    type: string
+    required: false
+    default: D:/DO/WEB/TOOLS/L1-INFRA/TOPOS
+outputs:
+  - type: dict
+    description: Résultat de cohérence RULES ↔ TOPOS (chemins, fichiers clés, statuts)
+constraints:
+  - lecture seule
+  - vérifie l'existence des chemins déclarés dans known_repositories.yaml
+  - ne modifie aucun fichier
