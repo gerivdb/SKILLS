@@ -1,0 +1,104 @@
+{
+  "$schema": "https://gerivdb/schemas/skill-preflight-check-contract-v1.json",
+  "intent_hash": "0xSKILL_PREFILIGHT_CONTRACT_20261204",
+  "version": "1.0.0",
+  "status": "proposed",
+  "created_utc": "2026-12-04T06:12:11Z",
+  "title": "Contrat d'interface unifié preflight skill-preflight-check.ps1",
+  "description": "Spécification JSON entrée/sortie pour skill-preflight-check.ps1. Déclare les paramètres d'entrée, les codes de sortie, le format de sortie texte et le schéma de résultat structuré.",
+  "source_skill": "skill-preflight-check",
+  "source_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skill-preflight-check\\skill-preflight-check.ps1",
+  "stratum": "L4-TOOLS",
+  "bdcp": {
+    "network_access": false,
+    "local_only": true,
+    "allowed_stores": [
+      "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db",
+      "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills-index.json"
+    ]
+  },
+  "entry": {
+    "command": "pwsh -NoProfile -ExecutionPolicy Bypass -File skill-preflight-check.ps1 -Intent <string>",
+    "mandatory_params": [
+      {
+        "name": "Intent",
+        "type": "string",
+        "description": "Description en langage naturel du besoin à couvrir par un skill existant."
+      }
+    ],
+    "optional_params": [
+      {
+        "name": "SkillsIndexPath",
+        "type": "string",
+        "default": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills-index.json",
+        "description": "Chemin vers le fichier skills-index.json (fallback)."
+      },
+      {
+        "name": "DaxDbPath",
+        "type": "string",
+        "default": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db",
+        "description": "Chemin vers la base DAX skills_database.db (source of truth canonique)."
+      }
+    ]
+  },
+  "exit_codes": {
+    "0": {
+      "label": "SKILL_TROUVE",
+      "description": "Un skill existant couvre le besoin. Afficher nom, chemin, intent_hash, score."
+    },
+    "1": {
+      "label": "SKILL_ABSENT",
+      "description": "Aucun skill existant ne couvre le besoin. Création d'un nouveau skill autorisée (R-3)."
+    },
+    "2": {
+      "label": "ERREUR",
+      "description": "Erreur technique du préflight (base introuvable, JSON invalide, etc.)."
+    }
+  },
+  "output_text": {
+    "skill_found": [
+      "[SKILL_PREFLIGHT] SKILL TROUVÉ : <name>",
+      "[SKILL_PREFLIGHT] Source   : <DAX skills_database.db | skills-index.json>",
+      "[SKILL_PREFLIGHT] Chemin   : <local_path>",
+      "[SKILL_PREFLIGHT] Status   : <status>",
+      "[SKILL_PREFLIGHT] IntentHash : <intent_hash>",
+      "[SKILL_PREFLIGHT] Description : <description>",
+      "[SKILL_PREFLIGHT] Score de correspondance : <score>",
+      "[SKILL_PREFLIGHT] Action : UTILISER ce skill tel quel (R-2 : pas de duplication, pas de réécriture)",
+      "[SKILL_PREFLIGHT] Fin — <timestamp_utc> — OK"
+    ],
+    "skill_absent": [
+      "[SKILL_PREFLIGHT] AUCUN SKILL TROUVE pour l'intent : <intent>",
+      "[SKILL_PREFLIGHT] Action : Création d'un nouveau skill requise (R-3)",
+      "[SKILL_PREFLIGHT]   → Créer skill canonique (frontmatter, intent_hash, tests, index)",
+      "[SKILL_PREFLIGHT]   → validate-skill.ps1 pour promotion",
+      "[SKILL_PREFLIGHT]   → index-skills.ps1 pour indexation",
+      "[SKILL_PREFLIGHT] Fin — <timestamp_utc> — SKILL_ABSENT"
+    ],
+    "error": [
+      "[SKILL_PREFLIGHT] ERREUR : <message>",
+      "[SKILL_PREFLIGHT] Fin — <timestamp_utc> — ERREUR"
+    ]
+  },
+  "result_schema": {
+    "type": "object",
+    "properties": {
+      "skill_found": {"type": "boolean"},
+      "skill_name": {"type": "string"},
+      "skill_path": {"type": "string"},
+      "skill_status": {"type": "string"},
+      "intent_hash": {"type": "string"},
+      "description": {"type": "string"},
+      "score": {"type": "integer"},
+      "source": {"type": "string", "enum": ["DAX skills_database.db", "skills-index.json"]},
+      "exit_code": {"type": "integer"},
+      "timestamp_utc": {"type": "string", "format": "date-time"}
+    },
+    "required": ["skill_found", "exit_code", "timestamp_utc"]
+  },
+  "proof": {
+    "hash_sha256_skill_md": "E75D2D3E463586984B9CD1129321ECACBA1D12A936B837F28A77A8C764E43CB3",
+    "timestamp_utc": "2026-12-04T06:12:11Z",
+    "note": "Contrat créé. Preuve brute : hash + UTC."
+  }
+}
