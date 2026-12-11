@@ -1,14 +1,14 @@
 # SKILLS Registry — Index Canonical
-# Generated: 2026-03-25
-# Version: 1.0.1
-# IntentHash: 0xB7C4D902_GRILL_ME_DESIGN_VALIDATION_20260325
-# Previous: 0xA3F2E891_SKILLS_REGISTRY_INIT_20260317
+# Generated: 2026-03-27
+# Version: 1.0.2
+# IntentHash: 0xC8D5E013_INTEGRATION_SKILLS_20260327
+# Previous: 0xB7C4D902_GRILL_ME_DESIGN_VALIDATION_20260325
 
 registry:
-  version: "1.0.2"
+  version: "1.0.5"
   ecosystem: "ecosystem-1"
-  last_updated: "2026-04-19"
-  total_skills: 28
+  last_updated: "2026-05-26"
+  total_skills: 29
 
 skills:
     # ========================================
@@ -715,16 +715,28 @@ external_pending:
 # ========================================
 
 metadata:
-  phi_cps_contribution: 0.046
+  phi_cps_contribution: 0.061
   governance_level: L2
   citizen: skills-registry
   lifecycle: ACTIVE
-  next_review: "2026-06-25"
+  next_review: "2026-06-27"
   changelog:
+    - version: "1.0.4"
+      date: "2026-03-28"
+      change: "S8-T1 Phase 2: Add 6 foundational stubs (embedding, web-scraper, csv-extract, rate-limiter, email-sender, semantic-search) and 1 domain stub (template-render). Add persona annotations (rgpd_note, phi_weight, audit_trail_required)."
+      intent_hash: "0xS8_BIZ_SCAN_PHASE2_20260328T0121Z"
+    - version: "1.0.3"
+      date: "2026-03-27"
+      change: "Align with official taxonomy: migrate foundational stubs to native/foundational/, add genealogy domain (BIZ-3), add domain stubs (cv-parser, audit-trail, gedcom-parser, alive-check)"
+      intent_hash: "0xTRACK_B_TAXONOMY_ALIGNMENT_20260327"
     - version: "1.0.2"
       date: "2026-04-19"
       change: "Add epic-forge skill for EPIC management"
       intent_hash: "0xEPIC_FORGE_SKILL_20260419"
+    - version: "1.0.1"
+      date: "2026-03-25"
+      change: "Add design-validation foundational skill (grill-me)"
+      intent_hash: "0xB7C4D902_GRILL_ME_DESIGN_VALIDATION_20260325"
     - version: "1.0.1"
       date: "2026-03-25"
       change: "Add design-validation foundational skill (grill-me)"
