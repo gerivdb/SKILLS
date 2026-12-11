@@ -103,6 +103,10 @@ Citizens VEX existants à réutiliser : `git-push-sentinel`, `git-repo-guardian`
 | P5 | Seules 2 branches ont un upstream : `feat/citizen-registry-v7`, `feat/m3-citizen-skills` | `git branch -vv` | PRD-MOC Git Flow |
 | P6 | **Majorité des branches non conformes à la taxonomie ALFRED** `^[a-z]+/[a-z0-9-]+-[a-z0-9-]+-\d+$` → bloquées au pré-push par Guard 6 | voir analyse ci-dessous | PRD-MOC Branch Taxonomy |
 | P7 | **Aucun design parent dans Unified-Design (L0)** pour la remédiation upstream/git-branch-lifecycle → résolu par Phase 0 bis | pas de dossier `engineering/`, pas de design `git-upstream-remediation` | Meta-Design / Vibe Think-Do-Check |
+| P8 | **4 stashs en attente** contenant du travail non poussé → risque de perte si supprimés sans audit | `git stash list` affiche 4 stashs (interception-log-wip, CLAWX-Validator, dax-skills-registration, skills-worktree-engineering) | Principe de précaution / BOOT-3bis |
+| P9 | **`interception-log.txt` en dirty state persistant** → re-modifié par le hook ECOS Test Daemon après chaque commit | `git status --short` affiche ` M interception-log.txt` après chaque commit | PRD-MOC Git Flow / zéro modification silencieuse |
+| P10 | **Aucune routine d'audit pré-push récurrente** → risque de régression (branches sans upstream, dirty state non vérifié) | Pas de skill/citizen dédié à l'audit pré-push automatisé | PRD-MOC Git Flow / design-ops-loop |
+| P11 | **Branches feature `behind` origin/main (643–1166 commits)** → divergence structurelle non résorbée, nécessite PR review individuelle | `git rev-list --count <branche>..origin/main` | PRD-MOC Git Flow / PR Lifecycle Gate |
 
 ### Détail ahead/behind par branche (vs origin/main)
 
@@ -200,6 +204,9 @@ feat/wt-closeout-attestation                  | ahead=240   behind=816   | track
 | `git-upstream-sentinel` | Citizen VEX | `unified-design/citizens/git-upstream-sentinel/citizen.yaml` | Créer |
 | `git-branch-upstream-configurer` | Skill L4 | `unified-design/skills/git-branch-upstream-configurer/SKILL.md` + `gerivdb/SKILLS/git-branch-upstream-configurer/` | Créer |
 | `git-ahead-behind-auditor` | Skill L4 | `unified-design/skills/git-ahead-behind-auditor/SKILL.md` + `gerivdb/SKILLS/git-ahead-behind-auditor/` | Créer |
+| `git-stash-auditor` | Skill L4 | `unified-design/skills/git-stash-auditor/SKILL.md` + `gerivdb/SKILLS/git-stash-auditor/` | Créer : audit des 4 stashs en attente |
+| `ecos-hook-auditor` | Skill L4 | `unified-design/skills/ecos-hook-auditor/SKILL.md` + `gerivdb/SKILLS/ecos-hook-auditor/` | Créer : auditer hook ECOS Test Daemon sur interception-log.txt |
+| `git-pre-push-routine` | Skill L4 | `unified-design/skills/git-pre-push-routine/SKILL.md` + `gerivdb/SKILLS/git-pre-push-routine/` | Créer : routine d'audit pré-push récurrente |
 
 ---
 
@@ -387,40 +394,148 @@ Toute branche affichant `ahead`/`behind` ou non conforme à la taxonomie doit ê
 
 ---
 
-## Critères de validation (Definition of Done)
+### Phase 9 — Auditer les 4 stashs en attente (principe de précaution)
+
+**Objectif** : décider du sort de chaque stash avant toute suppression. Aucun stash ne doit être dropé sans avoir vérifié qu'il ne contient pas de travail utile non poussé.
+
+```powershell
+# 1. Lister les stashs
+git stash list
+
+# 2. Pour chaque stash, inspecter le contenu
+git stash show -p stash@{0}  # interception-log-wip-before-main-sync
+git stash show -p stash@{1}  # WIP: .kilo/plans/CLAWX-Validator/*
+git stash show -p stash@{2}  # feat/dax-skills-registration
+git stash show -p stash@{3}  # feat/skills-worktree-engineering
+
+# 3. Décision par stash :
+#    - Si travail utile non poussé → créer une branche de sauvegarde : git stash branch <nom> stash@{n}
+#    - Si travail déjà poussé ou inutile → drop : git stash drop stash@{n}
+#    - En cas de doute → conserver (principe de précaution)
+
+# 4. Enregistrer chaque décision dans DAX
+python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branche> --action stash-audit --status ok --details '{"stash":"stash@{n}","decision":"KEEP|DROP|BRANCH","reason":"..."}'
+```
+
+**Compétence** : `git-stash-auditor` (à créer).
+
+---
+
+### Phase 10 — Auditer et traiter `interception-log.txt` (hook ECOS Test Daemon)
+
+**Objectif** : comprendre pourquoi ce fichier est re-modifié après chaque commit et décider de la stratégie (gitignore, correction du hook, ou acceptation du dirty state inévitable).
+
+```powershell
+# 1. Identifier l'origine de la modification
+git log --oneline -- interception-log.txt | head -5
+git diff interception-log.txt
+
+# 2. Localiser le hook ECOS responsable
+Get-ChildItem -Recurse -Filter "*ecos*" -Path "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.githooks" | Select-Object Name, FullName
+Get-ChildItem -Recurse -Filter "*ecos*" -Path "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\scripts" | Select-Object Name, FullName
+
+# 3. Décision :
+#    - Si le fichier est un artefact de test sans valeur → ajouter à .gitignore
+#    - Si le hook ECOS est défectueux → corriger le hook (skill ecos-hook-auditor)
+#    - Si le dirty state est inévitable → documenter et accepter (vérifier dirty state avant opérations sérieuses uniquement sur les autres fichiers)
+
+# 4. Enregistrer la décision dans DAX
+python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branche> --action ecos-hook-audit --status ok --details '{"file":"interception-log.txt","decision":"GITIGNORE|HOOK_FIX|ACCEPT","reason":"..."}'
+```
+
+**Compétence** : `ecos-hook-auditor` (à créer).
+
+---
+
+### Phase 11 — Traiter la divergence `behind` origin/main des branches feature
+
+**Objectif** : aucune branche feature ne doit être merger sur `main` sans PR review individuelle. Chaque branche a 67–580 commits uniques et un `behind` important.
+
+**Règle** : **jamais de rebase forcé** (D2 = PR merge). Chaque merge nécessite inspection des conflits.
+
+```powershell
+# Pour chaque branche feature (au cas par cas, pas en lot) :
+git checkout <branche>
+git fetch origin
+git merge origin/main        # PR merge : inspecter et résoudre les conflits
+# → Si conflits : résoudre un par un, committer
+# → Si propre : pousser vers origin
+git push origin <branche>
+
+# Créer une PR sur GitHub (via API directe, pas gh CLI) pour review avant merge sur main
+```
+
+**Interdiction** : merger directement sur `main` sans PR review. Chaque branche feature doit faire l'objet d'une PR distincte.
+
+**Compétence** : `git-push-orchestrator`, `git-remote-sync-manager` (maj).
+
+---
+
+### Phase 12 — Routine d'audit pré-push récurrente (prévention)
+
+**Objectif** : avant chaque session de travail, vérifier qu'aucune régression n'est survenue (branche sans upstream, dirty state, divergence non traitée).
+
+```powershell
+# 1. Vérifier dirty state (bloquant si non vide, sauf interception-log.txt accepté)
+git status --short
+
+# 2. Fetch et audit ahead/behind
+git fetch origin
+git for-each-ref --format='%(refname:short) %(upstream:trackshort)' refs/heads/
+
+# 3. Vérifier conformité taxonomie ALFRED sur toute nouvelle branche
+# 4. Vérifier qu'aucune branche locale n'a perdu son upstream
+# 5. Enregistrer l'audit dans DAX
+python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branche> --action pre-push-audit --status ok --details '{"dirty":"CLEAN|DIRTY","upstreams_ok":true,"taxonomy_ok":true}'
+```
+
+**Compétence** : `git-pre-push-routine` (à créer). À exécuter en début de chaque session.
+
+---
+
+## Critères de validation (Definition of Done) — mise à jour
 
 - [ ] Phase 0 bis terminée : designs, primitives, citizen, skills créés/maj dans unified-design et gerivdb/SKILLS ; méta-cohérence vérifiée ; ADR si requis
 - [ ] `.kilo/plans/ahead-behind-rapport.txt` et `.kilo/plans/taxonomy-audit.txt` produits (Phase 1)
 - [ ] `git branch -vv` affiche `[origin/...]` pour chaque branche ayant un équivalent remote
 - [ ] `main` a un upstream `origin/main` et `git rev-list --count main..origin/main = 0`
-- [ ] Aucune branche locale ne reste `behind` origin/main sans action planifiée
 - [ ] Toutes les branches sont conformes au pattern ALFRED `^[a-z]+/[a-z0-9-]+-[a-z0-9-]+-\d+$` (ou exemptées `main`/`dev`)
-- [ ] Les 16 branches sans équivalent remote sont poussées vers origin (sauvegarde distant effectuée)
+- [ ] Les 29 branches sont poussées vers origin (sauvegarde distant effectuée)
 - [ ] Aucune suppression définitive de branche sans push préalable sur origin (principe de précaution)
 - [ ] Chaque action git est enregistrée dans DAX `git_proofs` via `record_git_proof.py`
 - [ ] Vérification dirty state effectuée avant chaque opération sérieuse (reset, merge, push)
 - [ ] Preuve matérielle (hash SHA-256 + timestamp UTC) produite pour chaque action
+- [ ] **Phase 9** : 4 stashs audités, décision KEEP/DROP/BRANCH enregistrée dans DAX
+- [ ] **Phase 10** : interception-log.txt audité, décision GITIGNORE/HOOK_FIX/ACCEPT enregistrée dans DAX
+- [ ] **Phase 11** : aucune branche feature merger sur main sans PR review individuelle
+- [ ] **Phase 12** : routine d'audit pré-push créée et exécutable en début de session
 
 ## Décisions validées (remplace les questions ouvertes)
 
 | # | Décision | Justification |
 |---|----------|---------------|
-| D1 | Les 16 branches sans équivalent remote sont **poussées vers origin** | Principe de précaution : jamais prendre le risque de perdre des éléments pour toujours |
+| D1 | Les 29 branches sont poussées vers origin | Principe de précaution : jamais prendre le risque de perdre des éléments pour toujours |
 | D2 | Politique d'intégration = **PR merge** (jamais rebase forcé sans inspection) | On lutte contre les conflits en permanence ; le merge permet d'inspecter et résoudre les conflits de manière intraitable |
 | D3 | `main` reset hard sur origin/main **OK uniquement après sauvegarde + vérification dirty state** | ahead=0 confirmé, mais principe de précaution : sauvegarde (branche de backup) avant reset ; dirty state vérifié via `git status --short` / `git diff` |
 | D4 | Noms de branches conformes ALFRED `^[a-z]+/[a-z0-9-]+-[a-z0-9-]+-\d+$` | Conformité Guard 6 du pre-push (PRD-MOC Branch Taxonomy) |
 | D5 | Créer les designs manquants dans Unified-Design (L0) + assurer méta-cohérence | Le plan ne doit pas opérer en "Do" sans "Think" canonique ; créer `engineering/` si nécessaire |
+| D6 | Aucun stash dropé sans audit préalable | Principe de précaution : le travail non poussé dans les stashs doit être préservé ou explicitement abandonné |
+| D7 | interception-log.txt : auditer le hook ECOS avant décision | Dirty state persistant causé par le hook ECOS Test Daemon ; ne pas ignorer sans comprendre |
+| D8 | Aucune branche feature merger sur main sans PR review individuelle | Divergence structurelle (643–1166 behind) nécessite PR distincte par branche |
 
 ## Risques et atténuation
 
 | Risque | Atténuation |
 |--------|-------------|
-| Perte de commits uniques sur branches sans remote | Pousser toutes les 16 branches vers origin avant toute suppression (D1) |
+| Perte de commits uniques sur branches sans remote | Pousser toutes les branches vers origin avant toute suppression (D1) |
 | Conflits de merge sur les branches feature | Utiliser `git merge origin/main` (D2) et inspecter les conflits un par un ; tester sur copie `<branche>-test` si nécessaire |
 | `git reset --hard` sur main perdrait du travail non commit | Vérifier `ahead=0` sur main ; créer branche de backup `main-backup-<date>` avant reset (D3) ; vérifier dirty state avant toute opération sérieuse |
 | Push bloqué par Guard 6 taxonomie | Renommer les branches avant push (Phase 2) |
 | Nom propre saisi manuellement (erreur de frappe) | Copier-coller depuis `known_repositories.yaml` (zero-manual-proper-name) |
 | Opération sur repo "dirty" (uncommitted changes) | Vérifier `git status --short` et `git diff` avant reset/merge/push ; bloquer si non vide |
+| Stash supprimé par erreur avec travail utile | Auditer chaque stash avant drop (Phase 9) ; créer branche de sauvegarde si doute |
+| interception-log.txt re-modifié à chaque commit | Auditer le hook ECOS (Phase 10) ; décider GITIGNORE/HOOK_FIX/ACCEPT |
+| Régression : branche perd son upstream ou devient orpheline | Routine d'audit pré-push récurrente (Phase 12) |
 
 ## Plan de rollout
 
@@ -429,7 +544,11 @@ Toute branche affichant `ahead`/`behind` ou non conforme à la taxonomie doit ê
 3. **Exécuter Phase 2** (renommage taxonomie ALFRED)
 4. **Exécuter Phase 3** (sync main : backup, vérification dirty, reset hard ou merge)
 5. **Exécuter Phase 4** (configurer upstreams manquants)
-6. **Exécuter Phase 5** (pousser les 16 branches sans remote ; merge PR pour les branches avec remote ; suppression uniquement après sauvegarde)
+6. **Exécuter Phase 5** (pousser les branches sans remote ; merge PR pour les branches avec remote ; suppression uniquement après sauvegarde)
 7. **Exécuter Phase 6** (nettoyage branches mergeées)
 8. **Exécuter Phase 7** (preuve DAX + close-out de session)
 9. **Exécuter Phase 8** comme routine récurrente (audit pré-push + dirty state)
+10. **Exécuter Phase 9** (audit des 4 stashs : décision KEEP/DROP/BRANCH par stash)
+11. **Exécuter Phase 10** (audit interception-log.txt : décision GITIGNORE/HOOK_FIX/ACCEPT)
+12. **Exécuter Phase 11** (aucune branche feature merger sur main sans PR review individuelle)
+13. **Exécuter Phase 12** (routine d'audit pré-push récurrente en début de chaque session)
