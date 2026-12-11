@@ -1,0 +1,12 @@
+{
+  "intent_hash": "0xSANDBOX_VM_TEST_INVALID_20261210",
+  "timestamp_utc": "2026-12-11T01:24:43.881Z",
+  "actor": "sandbox-vm",
+  "step": "pre-merge-validation",
+  "exit_code": 1,
+  "duration_ms": 4.6966,
+  "output_hash": "a6cfb52b154cbe880f64f6fe8893b83ed17bbb325d72b77395186433e2473319",
+  "error_hash": "e0d81b83925e585810f2c273770f049622c0a5d4364351c81ecbf08899e4fece",
+  "proof_hash": "50cc731cf2b02c65600ef4715098e388536b7effde09523e7273d5ac815ade99",
+  "proof_json": "{\n  \"actor\": \"sandbox-vm\",\n  \"duration_ms\": 4.6966,\n  \"error_hash\": \"e0d81b83925e585810f2c273770f049622c0a5d4364351c81ecbf08899e4fece\",\n  \"exit_code\": 1,\n  \"intent_hash\": \"0xSANDBOX_VM_TEST_INVALID_20261210\",\n  \"output_hash\": \"a6cfb52b154cbe880f64f6fe8893b83ed17bbb325d72b77395186433e2473319\",\n  \"step\": \"pre-merge-validation\",\n  \"timestamp_utc\": \"2026-12-11T01:24:43.881Z\"\n}"
+}
