@@ -19,3 +19,7 @@ interception-log.txt
 
 # Rust compilation artifacts
 .kilo/plans/dax-rule-validator/target/
+
+# SQLite WAL files (temporary, regenerated on access)
+*.db-shm
+*.db-wal
