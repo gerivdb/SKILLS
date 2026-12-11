@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Contrat d'agent critic P2 — Shard Manager Supérieur ENV2",
+  "description": "Schéma JSON du contrat d'un agent critic P2 (Phase P2 du cycle P1→P7 d'auto-dev). Évalue une hypothèse de shard via diff0 + diffscope structurelle, produit un verdict endorsed/rejected avec trit_vector et entropy.",
+  "type": "object",
+  "required": [
+    "critic_id",
+    "cycle_id",
+    "phase",
+    "hypothesis_hash_sha256",
+    "repo_cible",
+    "axe",
+    "verdict",
+    "trit_vector",
+    "entropy",
+    "utc_timestamp",
+    "intent_hash"
+  ],
+  "properties": {
+    "critic_id": {
+      "type": "string",
+      "description": "Identifiant unique de l'agent critic",
+      "pattern": "^critic-[a-z0-9-]+$"
+    },
+    "cycle_id": {
+      "type": "integer",
+      "description": "Identifiant du cycle P1→P7",
+      "minimum": 1
+    },
+    "phase": {
+      "type": "string",
+      "description": "Phase du cycle P1→P7",
+      "enum": ["P1", "P2", "P3", "P4", "P5", "P6", "P7"]
+    },
+    "hypothesis_hash_sha256": {
+      "type": "string",
+      "description": "Hash SHA-256 de l'hypothèse évaluée",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "repo_cible": {
+      "type": "string",
+      "description": "Dépôt cible de l'hypothèse"
+    },
+    "axe": {
+      "type": "string",
+      "description": "Axe de recherche thématique"
+    },
+    "verdict": {
+      "type": "string",
+      "description": "Verdict du critic P2",
+      "enum": ["endorsed", "rejected"]
+    },
+    "trit_vector": {
+      "type": "array",
+      "description": "Vecteur ternaire PLIX (3 valeurs : -1, 0, 1)",
+      "items": {
+        "type": "integer",
+        "enum": [-1, 0, 1]
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "entropy": {
+      "type": "number",
+      "description": "Entropie de diffscope (0.0 à 1.0)",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "diff0_result": {
+      "type": "object",
+      "description": "Résultat du pré-critique diff0",
+      "properties": {
+        "endorsed": { "type": "boolean" },
+        "severity": { "type": "string", "enum": ["critical", "major", "minor", "info"] },
+        "comment": { "type": "string" }
+      },
+      "required": ["endorsed"]
+    },
+    "diffscope_result": {
+      "type": "object",
+      "description": "Résultat de l'analyse structurelle diffscope",
+      "properties": {
+        "structure_changed": { "type": "boolean" },
+        "files_affected": { "type": "integer", "minimum": 0 },
+        "repos_affected": { "type": "integer", "minimum": 0 },
+        "comment": { "type": "string" }
+      },
+      "required": ["structure_changed"]
+    },
+    "formal_tool_result": {
+      "type": "object",
+      "description": "Résultat du Couteau Formel (Scientific Reflection Protocol)",
+      "properties": {
+        "tool_name": { "type": "string" },
+        "passed": { "type": "boolean" },
+        "reason": { "type": "string" }
+      },
+      "required": ["tool_name", "passed"]
+    },
+    "uae_score": {
+      "type": "number",
+      "description": "Score UAE (1/sqrt(d))",
+      "minimum": 0.0
+    },
+    "plix_fingerprint": {
+      "type": "array",
+      "description": "Empreinte ternaire PLIX (5 trits)",
+      "items": {
+        "type": "integer",
+        "enum": [-1, 0, 1]
+      },
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "utc_timestamp": {
+      "type": "string",
+      "description": "Horodatage UTC ISO-8601",
+      "format": "date-time"
+    },
+    "intent_hash": {
+      "type": "string",
+      "description": "IntentHash du contrat",
+      "pattern": "^0x[A-F0-9]+$"
+    },
+    "proof_hash_sha256": {
+      "type": "string",
+      "description": "Hash SHA-256 de l'intégralité du contrat pour preuve d'intégrité",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": false,
+  "intent_hash": "0xCRITIC_P2_CONTRACT_20261202",
+  "strate": "L2-PLATFORM",
+  "type": "SKILL",
+  "version": "1.0"
+}

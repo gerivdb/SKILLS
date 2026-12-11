@@ -1,1399 +1,2177 @@
-# SKILLS Registry — Index Canonical
-# Generated: 2026-03-25
-# Version: 1.0.1
-# IntentHash: 0xB7C4D902_GRILL_ME_DESIGN_VALIDATION_20260325
-# Previous: 0xA3F2E891_SKILLS_REGISTRY_INIT_20260317
-
 registry:
-  version: "1.0.7"
-  ecosystem: "ecosystem-1"
-  last_updated: "2026-06-06"
-  total_skills: 58
-
+  name: SKILLS
+  version: 1.0.0
+  description: Skill registry for gerivdb ecosystem
+  total_skills: 105
+  last_updated: '2026-10-26T00:00:00Z'
 skills:
-    # ========================================
-    # GOVERNANCE SKILLS
-    # ========================================
-
-  - name: epic-forge
-    description: Crée, valide, et gère les EPICs selon la nomenclature NEXUS
-    type: domain
-    triggers:
-      - /epic
-      - epic create
-      - epic validate
-      - epic status
-    domain: governance
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-04-19"
-    updated: "2026-04-19"
-    phi_weight: 0.003
-    path: native/domain/epic-forge/SKILL.md
-    source: native
-    assimilation_status: N/A
-
-    # ========================================
-    # FOUNDATIONAL SKILLS
-    # ========================================
-
-  - name: product-context
-    description: Contextualisation produit et audience pour adaptation marché
-    type: foundational
-    triggers:
-      - product-context
-      - audience
-      - market-fit
-      - positionnement
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-17"
-    updated: "2026-03-17"
-    phi_weight: 0.005
-    path: native/foundational/product-context/SKILL.md
-    source: native
-    assimilation_status: N/A
-
-  - name: ecosystem-principles
-    description: Principes architecturaux ONTOLOGY, DRY, KISS, φ-CPS
-    type: foundational
-    triggers:
-      - ontology
-      - dry
-      - kiss
-      - phi-cps
-      - principles
-      - architecture
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-17"
-    updated: "2026-03-17"
-    phi_weight: 0.005
-    path: native/foundational/ecosystem-principles/SKILL.md
-    source: native
-    assimilation_status: N/A
-
-  - name: design-validation
-    description: Interview socratique relentless sur tout plan ou design jusqu'à résolution complète de chaque branche de l'arbre de décisions
-    type: foundational
-    triggers:
-      - grill-me
-      - stress-test
-      - design-review
-      - validate-plan
-      - challenge
-      - interview-design
-      - decision-tree
-      - validate-architecture
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-25"
-    updated: "2026-03-25"
-    phi_weight: 0.007
-    path: native/foundational/design-validation/SKILL.md
-    source: native
-    assimilation_status: N/A
-    consumes_from:
-      - ecosystem-principles
-    provides_to:
-      - BRAIN
-      - FLUENCE
-      - CANDIDATOR
-      - ECOYSTEM
-
-  # ========================================
-  # DOMAIN SKILLS
-  # ========================================
-
-  - name: booking
-    description: Orchestration des réservations et planification
-    type: domain
-    triggers:
-      - booking
-      - reservation
-      - scheduling
-      - calendar
-    domain: booking
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-17"
-    updated: "2026-03-17"
-    phi_weight: 0.005
-    path: native/domain/booking/SKILL.md
-    source: native
-    consumes_from:
-      - product-context
-    provides_to:
-      - GERIBOOKING
-
-  - name: recruitment
-    description: Matching candidats et analyse de profil
-    type: domain
-    triggers:
-      - recruitment
-      - candidate
-      - matching
-      - hiring
-    domain: recruitment
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-17"
-    updated: "2026-03-17"
-    phi_weight: 0.005
-    path: native/domain/recruitment/SKILL.md
-    source: native
-    consumes_from:
-      - product-context
-    provides_to:
-      - CANDIDATOR
-
-  - name: finance
-    description: Analyse financière et banking
-    type: domain
-    triggers:
-      - finance
-      - banking
-      - analysis
-      - transactions
-    domain: finance
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-17"
-    updated: "2026-03-17"
-    phi_weight: 0.005
-    path: native/domain/finance/SKILL.md
-    source: native
-    consumes_from:
-      - ecosystem-principles
-    provides_to:
-      - BANK-BUSTER
-
-  - name: content
-    description: Génération de contenu intelligent
-    type: domain
-    triggers:
-      - content
-      - generation
-      - writing
-    domain: content
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-17"
-    updated: "2026-03-17"
-    phi_weight: 0.005
-    path: native/domain/content/SKILL.md
-    source: native
-    consumes_from:
-      - product-context
-      - ecosystem-principles
-    provides_to:
-      - FLUENCE
-      - BRAIN
-
-  - name: cv-parser
-    description: Skill for parsing and extracting structured data from CV/resume documents
-    type: domain
-    triggers:
-      - cv
-      - resume
-      - parsing
-      - extraction
-      - recruitment
-    domain: recruitment
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-27"
-    updated: "2026-03-27"
-    phi_weight: 0.005
-    path: native/domain/recruitment/cv-parser/SKILL.md
-    source: native
-    provides_to:
-      - recruitment
-
-  - name: audit-trail
-    description: Skill for tracking and auditing financial transactions and operations
-    type: domain
-    triggers:
-      - audit
-      - trail
-      - tracking
-      - finance
-      - transactions
-      - compliance
-    domain: finance
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-27"
-    updated: "2026-03-27"
-    phi_weight: 0.005
-    path: native/domain/finance/audit-trail/SKILL.md
-    source: native
-    provides_to:
-      - BANK-BUSTER
-
-  - name: gedcom-parser
-    description: Skill for parsing and analyzing GEDCOM genealogy files
-    type: domain
-    triggers:
-      - gedcom
-      - genealogy
-      - family-tree
-      - parsing
-      - ancestry
-    domain: genealogy
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-27"
-    updated: "2026-03-27"
-    phi_weight: 0.005
-    rgpd_note: "Données personnelles sensibles (noms, dates de naissance, liens familiaux). Conformité RGPD requise."
-    alive_check_required: true
-    path: native/domain/genealogy/gedcom-parser/SKILL.md
-    source: native
-    provides_to:
-      - RACINES
-
-  - name: alive-check
-    description: Skill for verifying if individuals in genealogy records are still alive
-    type: domain
-    triggers:
-      - alive
-      - check
-      - verification
-      - genealogy
-      - status
-      - vital-records
-    domain: genealogy
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-27"
-    updated: "2026-03-27"
-    phi_weight: 0.005
-    rgpd_note: "Vérification de statut vital (vivant/décédé). Données sensibles soumises au RGPD."
-    alive_check_required: true
-    path: native/domain/genealogy/alive-check/SKILL.md
-    source: native
-    consumes_from:
-      - gedcom-parser
-    provides_to:
-      - RACINES
-
-  # ========================================
-  # INTEGRATION SKILLS
-  # ========================================
-
-  - name: notion-connector
-    description: Skill for connecting to Notion API and retrieving data from databases
-    type: foundational
-    triggers:
-      - notion
-      - api
-      - database
-      - data-retrieval
-      - connector
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-27"
-    updated: "2026-03-27"
-    phi_weight: 0.005
-    path: native/foundational/notion-connector/SKILL.md
-    source: native
-    assimilation_status: N/A
-    provides_to:
-      - workflow-orchestrator
-      - recruitment
-
-  - name: perplexity-sourcer
-    description: Skill for automated job sourcing using Perplexity API
-    type: foundational
-    triggers:
-      - perplexity
-      - job-sourcing
-      - search
-      - api
-      - job-listings
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-27"
-    updated: "2026-03-27"
-    phi_weight: 0.005
-    path: native/foundational/perplexity-sourcer/SKILL.md
-    source: native
-    assimilation_status: N/A
-    provides_to:
-      - workflow-orchestrator
-      - recruitment
-
-  - name: workflow-orchestrator
-    description: Skill for orchestrating daily automated workflows
-    type: foundational
-    triggers:
-      - workflow
-      - orchestration
-      - automation
-      - daily
-      - process
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-27"
-    updated: "2026-03-27"
-    phi_weight: 0.005
-    path: native/foundational/workflow-orchestrator/SKILL.md
-    source: native
-    assimilation_status: N/A
-    consumes_from:
-      - notion-connector
-      - perplexity-sourcer
-    provides_to:
-      - recruitment
-
-  - name: embedding
-    description: Skill for generating and managing vector embeddings for semantic search and similarity matching
-    type: foundational
-    triggers:
-      - embedding
-      - vector
-      - semantic
-      - similarity
-      - search
-      - representation
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-28"
-    updated: "2026-03-28"
-    phi_weight: 0.005
-    biz_domains:
-      - BIZ-FINANCE
-      - BIZ-GENEALOGY
-    path: native/foundational/embedding/SKILL.md
-    source: native
-    assimilation_status: N/A
-    provides_to:
-      - semantic-search
-      - finance
-      - genealogy
-
-  - name: web-scraper
-    description: Skill for extracting structured data from websites and web pages
-    type: foundational
-    triggers:
-      - web-scraper
-      - scraping
-      - extraction
-      - web
-      - data-collection
-      - crawling
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-28"
-    updated: "2026-03-28"
-    phi_weight: 0.005
-    biz_domains:
-      - BIZ-FINANCE
-      - BIZ-RECRUIT
-      - BIZ-MEDIA
-    path: native/foundational/web-scraper/SKILL.md
-    source: native
-    assimilation_status: N/A
-    provides_to:
-      - semantic-search
-      - recruitment
-      - content
-
-  - name: csv-extract
-    description: Skill for extracting and processing data from CSV files with advanced parsing capabilities
-    type: foundational
-    triggers:
-      - csv
-      - extract
-      - parsing
-      - data-processing
-      - spreadsheet
-      - tabular
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-28"
-    updated: "2026-03-28"
-    phi_weight: 0.005
-    biz_domains:
-      - BIZ-FINANCE
-      - BIZ-GENEALOGY
-    path: native/foundational/csv-extract/SKILL.md
-    source: native
-    assimilation_status: N/A
-    provides_to:
-      - finance
-      - genealogy
-
-  - name: rate-limiter
-    description: Skill for controlling request rates and managing API quotas with intelligent throttling
-    type: foundational
-    triggers:
-      - rate-limiter
-      - throttle
-      - quota
-      - api-limit
-      - request-control
-      - backoff
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-28"
-    updated: "2026-03-28"
-    phi_weight: 0.005
-    biz_domains:
-      - BIZ-FINANCE
-      - BIZ-BOOKING
-    path: native/foundational/rate-limiter/SKILL.md
-    source: native
-    assimilation_status: N/A
-    provides_to:
-      - finance
-      - booking
-
-  - name: email-sender
-    description: Skill for sending emails with templates, attachments, and delivery tracking
-    type: foundational
-    triggers:
-      - email
-      - send
-      - notification
-      - mail
-      - smtp
-      - delivery
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-28"
-    updated: "2026-03-28"
-    phi_weight: 0.005
-    biz_domains:
-      - BIZ-RECRUIT
-      - BIZ-BOOKING
-      - BIZ-FINANCE
-    path: native/foundational/email-sender/SKILL.md
-    source: native
-    assimilation_status: N/A
-    provides_to:
-      - recruitment
-      - booking
-      - finance
-
-  - name: semantic-search
-    description: Skill for performing semantic search using vector embeddings and natural language understanding
-    type: foundational
-    triggers:
-      - semantic-search
-      - search
-      - vector-search
-      - similarity
-      - nlp
-      - retrieval
-    domain: foundational
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-28"
-    updated: "2026-03-28"
-    phi_weight: 0.005
-    biz_domains:
-      - BIZ-RECRUIT
-      - BIZ-GENEALOGY
-      - BIZ-DEV
-    path: native/foundational/semantic-search/SKILL.md
-    source: native
-    assimilation_status: N/A
-    consumes_from:
-      - embedding
-    provides_to:
-      - recruitment
-      - genealogy
-
-  - name: template-render
-    description: Skill for rendering dynamic templates for CVs, cover letters, and recruitment documents
-    type: domain
-    triggers:
-      - template
-      - render
-      - cv
-      - cover-letter
-      - document-generation
-      - recruitment
-    domain: recruitment
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-03-28"
-    updated: "2026-03-28"
-    phi_weight: 0.005
-    biz_domains:
-      - BIZ-RECRUIT
-      - BIZ-BOOKING
-    path: native/domain/recruitment/template-render/SKILL.md
-    source: native
-    provides_to:
-      - recruitment
-
-  - name: analyse_repo
-    description: Analyse cross-repo avec scoring φ-relevance selon protocole /analyse-repo v2.0 (BRAIN-DOCS)
-    type: domain
-    triggers:
-      - analyse-repo
-      - repo-analysis
-      - phi-relevance
-      - kfe
-      - cross-repo
-      - dispatch
-    domain: kfe
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-04-01"
-    updated: "2026-04-01"
-    phi_weight: 0.010
-    phi_relevance_threshold: 0.3
-    protocol_version: "2.0.0"
-    path: native/domain/kfe/analyse_repo/SKILL.md
-    source: native
-    consumes_from:
-      - ecosystem-principles
-      - design-validation
-    provides_to:
-      - FLUENCE
-      - ECOS-CLI
-      - ECOYSTEM
-    source_repo: gerivdb/FLUENCE
-    implementation: skills/analyse_repo.py
-
-# ========================================
-# EXTERNAL SKILLS (Pending Assimilation)
-# ========================================
-
-  - name: platform-adapt
-    description: Adapte les commandes selon la plateforme (WSL/Ubuntu/Windows)
-    type: detection
-    triggers: [platform, wsl, ubuntu, deploy, adapt]
-    domain: infrastructure
-    version: "1.0.0"
-    author: gerivdb
-    status: active
-    created: "2026-04-02"
-    source: native
-    phi_weight: 0.005
-    provides_to: [ECOS-CLI, DevTools]
-
-  - name: config-validate
-    description: Valide les fichiers de config (env, yaml, json) avant utilisation
-    type: validation
-    triggers: [config, env, validate, yaml, json, gotrue]
-    domain: validation
-    version: "1.0.0"
-    author: gerivdb
-    status: active
-    created: "2026-04-02"
-    source: native
-    phi_weight: 0.005
-    provides_to: [ECOS-CLI, DevTools]
-
-  - name: token-manage
-    description: Gère le cycle de vie des tokens JWT (refresh, rotation, alertes)
-    type: lifecycle
-    triggers: [token, jwt, auth, refresh, expire]
-    domain: auth
-    version: "1.0.0"
-    author: gerivdb
-    status: active
-    created: "2026-04-02"
-    source: native
-    phi_weight: 0.005
-    provides_to: [ECOS-CLI, appflowy-mcp-server]
-
-  - name: rollback-execute
-    description: Exécute les rollbacks ordonnés après échec de déploiement
-    type: recovery
-    triggers: [rollback, recovery, revert, undo]
-    domain: resilience
-    version: "1.0.0"
-    author: gerivdb
-    status: active
-    created: "2026-04-02"
-    source: native
-    phi_weight: 0.005
-    provides_to: [ECOS-CLI]
-
-  - name: network-diagnose
-    description: Diagnostique les problèmes réseau (DNS, ports, firewall)
-    type: diagnostic
-    triggers: [network, dns, port, ping, connectivity]
-    domain: infrastructure
-    version: "1.0.0"
-    author: gerivdb
-    status: active
-    created: "2026-04-02"
-    source: native
-    phi_weight: 0.005
-    provides_to: [ECOS-CLI, DevTools]
-
-  - name: matrix-sync
-    description: Synchronise CROSS_REPO_MATRIX avec GitHub API
-    type: sync
-    triggers: [matrix, sync, github, repos, cross-repo]
-    domain: governance
-    version: "1.0.0"
-    author: gerivdb
-    status: active
-    created: "2026-04-02"
-    source: native
-    phi_weight: 0.005
-    provides_to: [ECOS-CLI, ECOYSTEM]
-
-  # ========================================
-  # GIT WORKFLOW SKILLS (2026-06-06)
-  # ========================================
-
-  - name: branch-lifecycle
-    description: "Analyzes all branches, recommends PR merge / cherry-pick / delete strategy, and executes sync/cleanup"
-    type: foundational
-    triggers:
-      - /branch-lifecycle
-      - /sync-branches
-      - analyze branches
-      - branch strategy
-      - branch cleanup
-      - branch analysis
-      - sync branches local remote
-      - cleanup merged branches
-      - delete merged branches
-      - prune branches
-    domain: git-workflow
-    version: "1.1.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.008
-    path: native/foundational/branch-lifecycle/SKILL.md
-    source: native
-    provides_to:
-      - cherry-pick-batch
-      - kiva-pr-workflow
-
-  - name: cherry-pick-batch
-    description: Cherry-picks multiple commits with conflict detection and reporting
-    type: foundational
-    triggers:
-      - /cherry-pick-batch
-      - cherry-pick multiple commits
-      - batch cherry-pick
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/cherry-pick-batch/SKILL.md
-    source: native
-    consumes_from:
-      - branch-lifecycle
-    provides_to:
-      - kiva-pr-workflow
-
-  - name: kiva-pr-workflow
-    description: Complete KIVA-CLI PR merge workflow (rollback, review, merge, WAL, citizen)
-    type: foundational
-    triggers:
-      - /kiva-pr-workflow
-      - kiva merge pr
-      - merge with kiva
-    domain: git-workflow
-    version: "1.1.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.008
-    path: native/foundational/kiva-pr-workflow/SKILL.md
-    source: native
-    consumes_from:
-      - branch-lifecycle
-      - diffscope-review
-      - create-pull-request
-      - wal-reconciler
-
-  - name: diffscope-review
-    description: Reviews a PR using diffscope (or gh fallback on Windows)
-    type: foundational
-    triggers:
-      - /diffscope-review
-      - review pr with diffscope
-      - diffscope pr
-      - automated pr review
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/diffscope-review/SKILL.md
-    source: native
-    provides_to:
-      - kiva-pr-workflow
-
-  - name: clean-pycache
-    description: Removes __pycache__ from working tree and git index, ensures .gitignore coverage
-    type: foundational
-    triggers:
-      - /clean-pycache
-      - clean pycache
-      - remove pyc files
-      - pycache cleanup
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.003
-    path: native/foundational/clean-pycache/SKILL.md
-    source: native
-
-  - name: sync-branches
-    description: Syncs local/remote branches, detects merged branches, cleans up stale refs
-    type: foundational
-    triggers:
-      - /sync-branches
-      - sync branches local remote
-      - cleanup merged branches
-      - delete merged branches
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/sync-branches/SKILL.md
-    source: native
-    consumes_from:
-      - branch-lifecycle
-
-  # ========================================
-  # GIT FLOW SKILLS v2 (2026-06-06)
-  # ========================================
-
-  - name: git-flow-manager
-    description: "Implements git-flow branching model: feature, release, hotfix, develop, main"
-    type: foundational
-    triggers:
-      - /git-flow
-      - git flow
-      - gitflow
-      - branch naming convention
-      - create feature branch
-      - create release branch
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.008
-    path: native/foundational/git-flow-manager/SKILL.md
-    source: native
-    provides_to:
-      - branch-lifecycle
-      - tag-release-manager
-
-  - name: merge-conflict-resolver
-    description: "Interactive merge conflict resolution: ours/theirs/manual/binary guidance"
-    type: foundational
-    triggers:
-      - /resolve-conflicts
-      - merge conflict
-      - resolve merge conflict
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.008
-    path: native/foundational/merge-conflict-resolver/SKILL.md
-    source: native
-    provides_to:
-      - cherry-pick-conflict-resolver
-
-  - name: rebase-workflow
-    description: "Interactive rebase, rebase vs. merge decision tree, squashing, reordering"
-    type: foundational
-    triggers:
-      - /rebase
-      - interactive rebase
-      - squash commits
-      - rebase vs merge
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.007
-    path: native/foundational/rebase-workflow/SKILL.md
-    source: native
-    provides_to:
-      - create-pull-request
-
-  - name: tag-release-manager
-    description: "Semantic versioning, git tag creation, release branch management"
-    type: foundational
-    triggers:
-      - /release
-      - create release
-      - tag release
-      - semantic version
-      - bump version
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.007
-    path: native/foundational/tag-release-manager/SKILL.md
-    source: native
-    consumes_from:
-      - changelog-generator
-
-  - name: rollback-strategy
-    description: "Guides git revert vs. git reset decisions, safe rollback procedures"
-    type: foundational
-    triggers:
-      - /rollback
-      - git revert
-      - git reset
-      - undo commit
-      - undo merge
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.007
-    path: native/foundational/rollback-strategy/SKILL.md
-    source: native
-
-  - name: git-hooks-manager
-    description: "Create, install, debug, and manage git hooks (pre-commit, pre-push, commit-msg)"
-    type: foundational
-    triggers:
-      - /hooks
-      - git hooks
-      - install hooks
-      - pre-commit hook
-      - commit-msg hook
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.006
-    path: native/foundational/git-hooks-manager/SKILL.md
-    source: native
-    provides_to:
-      - conventional-commit-validator
-
-  - name: stash-workflow
-    description: "Stash save, pop, apply, drop, branch-from-stash, partial stashes"
-    type: foundational
-    triggers:
-      - /stash
-      - git stash
-      - stash save
-      - stash pop
-      - stash branch
-      - partial stash
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/stash-workflow/SKILL.md
-    source: native
-
-  - name: conventional-commit-validator
-    description: "Enforces Conventional Commits specification with commit-msg hook"
-    type: foundational
-    triggers:
-      - /commit-msg
-      - conventional commit
-      - commit message format
-      - commit lint
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.006
-    path: native/foundational/conventional-commit-validator/SKILL.md
-    source: native
-    consumes_from:
-      - git-hooks-manager
-
-  - name: bisect-forensics
-    description: "Git bisect for regression hunting, git blame for forensic analysis"
-    type: foundational
-    triggers:
-      - /bisect
-      - git bisect
-      - find regression
-      - git blame
-      - who changed this
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/bisect-forensics/SKILL.md
-    source: native
-
-  - name: cherry-pick-conflict-resolver
-    description: "Extends cherry-pick-batch with conflict resolution (binary files, rerere)"
-    type: foundational
-    triggers:
-      - /cherry-pick-resolve
-      - cherry-pick conflict
-      - git rerere
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.006
-    path: native/foundational/cherry-pick-conflict-resolver/SKILL.md
-    source: native
-    consumes_from:
-      - cherry-pick-batch
-      - merge-conflict-resolver
-
-  - name: submodule-manager
-    description: "Git submodule lifecycle: add, update, sync, remove, fix broken refs"
-    type: foundational
-    triggers:
-      - /submodule
-      - git submodule
-      - add submodule
-      - broken submodule
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/submodule-manager/SKILL.md
-    source: native
-
-  - name: fork-sync-workflow
-    description: "Fork-based contribution workflow: sync upstream, PR from fork"
-    type: foundational
-    triggers:
-      - /fork-sync
-      - sync fork
-      - fork workflow
-      - upstream sync
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.004
-    path: native/foundational/fork-sync-workflow/SKILL.md
-    source: native
-
-  - name: worktree-manager
-    description: "Git worktree management: create, list, remove for parallel branch work"
-    type: foundational
-    triggers:
-      - /worktree
-      - git worktree
-      - create worktree
-      - parallel branches
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.003
-    path: native/foundational/worktree-manager/SKILL.md
-    source: native
-
-  - name: branch-protection-config
-    description: "Configure branch protection rules, required reviews via gh CLI"
-    type: foundational
-    triggers:
-      - /branch-protection
-      - protect branch
-      - prevent force push
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.004
-    path: native/foundational/branch-protection-config/SKILL.md
-    source: native
-    provides_to:
-      - branch-lifecycle
-
-  - name: wal-reconciler
-    description: "Validates WAL integrity against actual git state, detects orphaned entries"
-    type: foundational
-    triggers:
-      - /wal-reconcile
-      - wal integrity
-      - wal validation
-      - wal compact
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.006
-    path: native/foundational/wal-reconciler/SKILL.md
-    source: native
-    provides_to:
-      - kiva-pr-workflow
-
-  - name: network-resilient-sync
-    description: "Network-resilient git sync: pre-check reachability, retry, offline mode"
-    type: foundational
-    triggers:
-      - /sync
-      - git sync
-      - network sync
-      - offline sync
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.004
-    path: native/foundational/network-resilient-sync/SKILL.md
-    source: native
-    provides_to:
-      - branch-lifecycle
-
-  - name: cross-repo-hooks
-    description: "Cross-repo hook analysis and orchestration (merged analyzer + orchestration)"
-    type: foundational
-    triggers:
-      - /cross-repo-hooks
-      - cross-repo hooks
-      - analyze hooks
-      - deploy hooks
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/cross-repo-hooks/SKILL.md
-    source: native
-    consumes_from:
-      - git-hooks-manager
-
-  # ========================================
-  # ORPHAN BRANCH SKILLS (2026-06-06)
-  # ========================================
-
-  - name: orphan-branch-dispatcher
-    description: "Analyzes orphan/closed-PR branches and dispatches: cherry-pick, delete, or escalate"
-    type: foundational
-    triggers:
-      - /orphan-dispatch
-      - orphan branches
-      - closed pr branches
-      - dispatch orphans
-      - triage orphan branches
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.007
-    path: native/foundational/orphan-branch-dispatcher/SKILL.md
-    source: native
-    depends_on:
-      - branch-lifecycle
-    provides_to:
-      - batch-cherry-pick-executor
-
-  - name: batch-cherry-pick-executor
-    description: "Executes cherry-pick of unique commits from multiple orphan branches with dedup"
-    type: foundational
-    triggers:
-      - /batch-cherry-pick
-      - cherry-pick orphans
-      - cherry-pick multiple branches
-      - bulk cherry-pick
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.007
-    path: native/foundational/batch-cherry-pick-executor/SKILL.md
-    source: native
-    depends_on:
-      - orphan-branch-dispatcher
-      - cherry-pick-batch
-      - cherry-pick-conflict-resolver
-
-  - name: git-assainissement
-    description: "Complete git repository sanitization orchestrator (branch, stash, submodule, tags, cleanup)"
-    type: foundational
-    triggers:
-      - /assainir
-      - git cleanup
-      - sanitize git
-      - repository cleanup
-      - full git audit
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.010
-    path: native/foundational/git-assainissement/SKILL.md
-    source: native
-    depends_on:
-      - branch-lifecycle
-      - orphan-branch-dispatcher
-      - cherry-pick-batch
-      - sync-branches
-      - submodule-manager
-      - tag-release-manager
-      - stash-workflow
-      - conventional-commit-validator
-
-  # ========================================
-  # BRANCH ANALYSIS SKILLS (2026-06-06 v3)
-  # ========================================
-
-  - name: branch-content-analyzer
-    description: "Detects if branch content already in main (0 unique files = safe to delete)"
-    type: foundational
-    triggers:
-      - /analyze-branch-content
-      - branch content analysis
-      - is branch merged
-      - branch overlap
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.006
-    path: native/foundational/branch-content-analyzer/SKILL.md
-    source: native
-    provides_to:
-      - orphan-branch-dispatcher
-      - branch-merge-strategy
-
-  - name: branch-merge-strategy
-    description: "Decides optimal merge strategy: cherry-pick, squash, rebase, or delete"
-    type: foundational
-    triggers:
-      - /merge-strategy
-      - branch merge strategy
-      - how to merge branch
-      - cherry-pick or squash
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.006
-    path: native/foundational/branch-merge-strategy/SKILL.md
-    source: native
-    depends_on:
-      - branch-content-analyzer
-
-  - name: eecs-migration-handler
-    description: "Handles EECS migration branches: validates, checks conflicts, integrates"
-    type: foundational
-    triggers:
-      - /eecs-migration
-      - eecs migration
-      - eecs branch
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/eecs-migration-handler/SKILL.md
-    source: native
-    depends_on:
-      - branch-content-analyzer
-
-  - name: citizen-module-integrator
-    description: "Handles Jules citizen modules: validates structure, checks duplicates, integrates"
-    type: foundational
-    triggers:
-      - /citizen-integrate
-      - citizen module
-      - jules citizen
-    domain: git-workflow
-    version: "1.0.0"
-    author: gerivdb
-    license: MIT
-    status: active
-    created: "2026-06-06"
-    updated: "2026-06-06"
-    phi_weight: 0.005
-    path: native/foundational/citizen-module-integrator/SKILL.md
-    source: native
-    depends_on:
-      - branch-content-analyzer
-
-external_pending:
-  - name: marketingskills
-    description: Compétences marketing externalisées
-    source_repo: coreyhaines31/marketingskills
-    license: MIT
-    status: pending_assimilation
-    assimilation_target: "2026-Q2"
-    skills_count: 8
-    path: ext/marketingskills/
-    notes: Submodule en attente de configuration
-
-# ========================================
-# METADATA
-# ========================================
-
+- id: ARGUS-REMOTE-AUDITOR
+  name: ARGUS-REMOTE-AUDITOR
+  description: Skill ARGUS-REMOTE-AUDITOR
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ARGUS-REMOTE-AUDITOR/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ARGUS-REMOTE-AUDITOR
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: EPIC-DEPENDENCY-ENGINE
+  name: EPIC-DEPENDENCY-ENGINE
+  description: Skill EPIC-DEPENDENCY-ENGINE
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/EPIC-DEPENDENCY-ENGINE/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - EPIC-DEPENDENCY-ENGINE
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: admg-implementation
+  name: admg-implementation
+  description: Skill admg-implementation
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/admg-implementation/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - admg-implementation
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: argus-pipeline-runner
+  name: argus-pipeline-runner
+  description: Skill argus-pipeline-runner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/argus-pipeline-runner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - argus-pipeline-runner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: atomic-task-planner
+  name: atomic-task-planner
+  description: Skill atomic-task-planner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/atomic-task-planner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - atomic-task-planner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: batmcpext
+  name: batmcpext
+  description: Skill batmcpext
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/batmcpext/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - batmcpext
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: batverse-operators
+  name: batverse-operators
+  description: Skill batverse-operators
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/batverse-operators/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - batverse-operators
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: bdcp-mode-verification
+  name: bdcp-mode-verification
+  description: Skill bdcp-mode-verification
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/bdcp-mode-verification/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - bdcp-mode-verification
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: branch-guard
+  name: branch-guard
+  description: Skill branch-guard
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/branch-guard/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - branch-guard
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: buzz-parasitage
+  name: buzz-parasitage
+  description: Skill buzz-parasitage
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/buzz-parasitage/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - buzz-parasitage
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: capta-4d
+  name: capta-4d
+  description: Skill capta-4d
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/capta-4d/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - capta-4d
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: causal-engine
+  name: causal-engine
+  description: Skill causal-engine
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/causal-engine/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - causal-engine
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: cfmi-dashboard-generator
+  name: cfmi-dashboard-generator
+  description: Skill cfmi-dashboard-generator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/cfmi-dashboard-generator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - cfmi-dashboard-generator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: cfmi-scanner
+  name: cfmi-scanner
+  description: Skill cfmi-scanner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/cfmi-scanner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - cfmi-scanner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: coupling-matrix
+  name: coupling-matrix
+  description: Skill coupling-matrix
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/coupling-matrix/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - coupling-matrix
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: cross-repo-validator
+  name: cross-repo-validator
+  description: Skill cross-repo-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/cross-repo-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - cross-repo-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-artifact-builder
+  name: ctulu-artifact-builder
+  description: Skill ctulu-artifact-builder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-artifact-builder/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-artifact-builder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-cluster-propagator
+  name: ctulu-cluster-propagator
+  description: Skill ctulu-cluster-propagator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-cluster-propagator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-cluster-propagator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-graph-builder
+  name: ctulu-graph-builder
+  description: Skill ctulu-graph-builder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-graph-builder/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-graph-builder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-graph-delta-exporter
+  name: ctulu-graph-delta-exporter
+  description: Skill ctulu-graph-delta-exporter
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-graph-delta-exporter/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-graph-delta-exporter
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-louvain-clusterer
+  name: ctulu-louvain-clusterer
+  description: Skill ctulu-louvain-clusterer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-louvain-clusterer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-louvain-clusterer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-pagerank-runner
+  name: ctulu-pagerank-runner
+  description: Skill ctulu-pagerank-runner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-pagerank-runner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-pagerank-runner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-reposcope-extractor
+  name: ctulu-reposcope-extractor
+  description: Skill ctulu-reposcope-extractor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-reposcope-extractor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-reposcope-extractor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-reposcope-scorer
+  name: ctulu-reposcope-scorer
+  description: Skill ctulu-reposcope-scorer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-reposcope-scorer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-reposcope-scorer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: declarative-scanner-builder
+  name: declarative-scanner-builder
+  description: Skill declarative-scanner-builder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/declarative-scanner-builder/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - declarative-scanner-builder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: dependency-injection
+  name: dependency-injection
+  description: Skill dependency-injection
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/dependency-injection/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - dependency-injection
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: doc-gate
+  name: doc-gate
+  description: Skill doc-gate
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/doc-gate/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - doc-gate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: doc-status-validator
+  name: doc-status-validator
+  description: Skill doc-status-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/doc-status-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - doc-status-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: dot-cache-manager
+  name: dot-cache-manager
+  description: Skill dot-cache-manager
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/dot-cache-manager/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - dot-cache-manager
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: event-system-coherence
+  name: event-system-coherence
+  description: Skill event-system-coherence
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/event-system-coherence/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - event-system-coherence
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: fractal-engineering-validator
+  name: fractal-engineering-validator
+  description: Skill fractal-engineering-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/fractal-engineering-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - fractal-engineering-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: gap-report-lifecycle
+  name: gap-report-lifecycle
+  description: Skill gap-report-lifecycle
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/gap-report-lifecycle/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - gap-report-lifecycle
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: gap-report-parser
+  name: gap-report-parser
+  description: Skill gap-report-parser
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/gap-report-parser/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - gap-report-parser
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: gateway-audit-autonomous
+  name: gateway-audit-autonomous
+  description: Skill gateway-audit-autonomous
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/gateway-audit-autonomous/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - gateway-audit-autonomous
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: generation-engine
+  name: generation-engine
+  description: Skill generation-engine
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/generation-engine/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - generation-engine
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: git-checkpoint
+  name: git-checkpoint
+  description: Skill git-checkpoint
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-checkpoint/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-checkpoint
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: git-hook-enforcer
+  name: git-hook-enforcer
+  description: Skill git-hook-enforcer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-hook-enforcer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-hook-enforcer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: governance-architect
+  name: governance-architect
+  description: Skill governance-architect
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/governance-architect/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - governance-architect
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: halo-co-abduction
+  name: halo-co-abduction
+  description: Skill halo-co-abduction
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/halo-co-abduction/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - halo-co-abduction
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: insight-capture
+  name: insight-capture
+  description: Skill insight-capture
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/insight-capture/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - insight-capture
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: intent-generation
+  name: intent-generation
+  description: Skill intent-generation
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/intent-generation/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - intent-generation
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: intent-version-bumper
+  name: intent-version-bumper
+  description: Skill intent-version-bumper
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/intent-version-bumper/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - intent-version-bumper
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: kilocode-worktree-agent
+  name: kilocode-worktree-agent
+  description: Skill kilocode-worktree-agent
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/kilocode-worktree-agent/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - kilocode-worktree-agent
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: korx-path-manager
+  name: korx-path-manager
+  description: Skill korx-path-manager
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/korx-path-manager/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - korx-path-manager
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: lifecycle-state-machine
+  name: lifecycle-state-machine
+  description: Skill lifecycle-state-machine
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/lifecycle-state-machine/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - lifecycle-state-machine
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: llm-rate-limit-fallback
+  name: llm-rate-limit-fallback
+  description: Skill llm-rate-limit-fallback
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/llm-rate-limit-fallback/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - llm-rate-limit-fallback
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: lore-validator
+  name: lore-validator
+  description: Skill lore-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/lore-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - lore-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: matrix-runner
+  name: matrix-runner
+  description: Skill matrix-runner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/matrix-runner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - matrix-runner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: module-registry
+  name: module-registry
+  description: Skill module-registry
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/module-registry/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - module-registry
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: n243-rust-scaffold
+  name: n243-rust-scaffold
+  description: Skill n243-rust-scaffold
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/n243-rust-scaffold/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - n243-rust-scaffold
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: patch-management
+  name: patch-management
+  description: Skill patch-management
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/patch-management/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - patch-management
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: plix-graph-generator
+  name: plix-graph-generator
+  description: Skill plix-graph-generator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/plix-graph-generator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - plix-graph-generator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: plix-inspector
+  name: plix-inspector
+  description: Skill plix-inspector
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/plix-inspector/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - plix-inspector
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: powershell-writer
+  name: powershell-writer
+  description: Skill powershell-writer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/powershell-writer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - powershell-writer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: pr-review-resolver
+  name: pr-review-resolver
+  description: Skill pr-review-resolver
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pr-review-resolver/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pr-review-resolver
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: prd-generation
+  name: prd-generation
+  description: Skill prd-generation
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/prd-generation/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - prd-generation
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: pre-flight-orchestrator
+  name: pre-flight-orchestrator
+  description: Skill pre-flight-orchestrator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pre-flight-orchestrator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pre-flight-orchestrator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-coverage-batch
+  name: repo-coverage-batch
+  description: Skill repo-coverage-batch
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-coverage-batch/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-coverage-batch
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-path-resolver
+  name: repo-path-resolver
+  description: Skill repo-path-resolver
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-path-resolver/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-path-resolver
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-ref-validator
+  name: repo-ref-validator
+  description: Skill repo-ref-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-ref-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-ref-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-state-auditor
+  name: repo-state-auditor
+  description: Skill repo-state-auditor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-state-auditor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-state-auditor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-artefact
+  name: reposcope-artefact
+  description: Skill reposcope-artefact
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-artefact/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-artefact
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-compare
+  name: reposcope-compare
+  description: Skill reposcope-compare
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-compare/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-compare
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-extract
+  name: reposcope-extract
+  description: Skill reposcope-extract
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-extract/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-extract
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-propagate
+  name: reposcope-propagate
+  description: Skill reposcope-propagate
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-propagate/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-propagate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-score
+  name: reposcope-score
+  description: Skill reposcope-score
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-score/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-score
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: review-to-intent-mapper
+  name: review-to-intent-mapper
+  description: Skill review-to-intent-mapper
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/review-to-intent-mapper/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - review-to-intent-mapper
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: rss-v2-compliance
+  name: rss-v2-compliance
+  description: Skill rss-v2-compliance
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/rss-v2-compliance/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - rss-v2-compliance
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: scaffold-scanner
+  name: scaffold-scanner
+  description: Skill scaffold-scanner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/scaffold-scanner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - scaffold-scanner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: singleton-thread-safety
+  name: singleton-thread-safety
+  description: Skill singleton-thread-safety
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/singleton-thread-safety/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - singleton-thread-safety
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-trit-patcher
+  name: skill-trit-patcher
+  description: Skill skill-trit-patcher
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-trit-patcher/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-trit-patcher
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: slm-local-prompt-design
+  name: slm-local-prompt-design
+  description: Skill slm-local-prompt-design
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/slm-local-prompt-design/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - slm-local-prompt-design
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: slm-micro-executor
+  name: slm-micro-executor
+  description: Skill slm-micro-executor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/slm-micro-executor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - slm-micro-executor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: spidx-proof-reader
+  name: spidx-proof-reader
+  description: Skill spidx-proof-reader
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/spidx-proof-reader/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - spidx-proof-reader
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: structural-relations-validator
+  name: structural-relations-validator
+  description: Skill structural-relations-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/structural-relations-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - structural-relations-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: untracked-auditor
+  name: untracked-auditor
+  description: Skill untracked-auditor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/untracked-auditor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - untracked-auditor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: wazaa-buzz-bridge
+  name: wazaa-buzz-bridge
+  description: Skill wazaa-buzz-bridge
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/wazaa-buzz-bridge/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - wazaa-buzz-bridge
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: workspace-audit
+  name: workspace-audit
+  description: Skill workspace-audit
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/workspace-audit/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - workspace-audit
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: workspace-sanitizer
+  name: workspace-sanitizer
+  description: Skill workspace-sanitizer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/workspace-sanitizer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - workspace-sanitizer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: zig-python-bridge
+  name: zig-python-bridge
+  description: Skill zig-python-bridge
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/zig-python-bridge/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - zig-python-bridge
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-SKILL-BINDER
+  name: citizen-skill-binder
+  description: Skill citizen-skill-binder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-skill-binder/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-skill-binder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-WORKLOAD-DISPATCHER
+  name: citizen-workload-dispatcher
+  description: Skill citizen-workload-dispatcher
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-workload-dispatcher/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-workload-dispatcher
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-CREDENTIAL-ATTESTOR
+  name: citizen-credential-attestor
+  description: Skill citizen-credential-attestor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-credential-attestor/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-credential-attestor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-PERSONA-RECONCILER
+  name: citizen-persona-reconciler
+  description: Skill citizen-persona-reconciler
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-persona-reconciler/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-persona-reconciler
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
 metadata:
-  phi_cps_contribution: 0.189
-  governance_level: L2
-  citizen: skills-registry
-  lifecycle: ACTIVE
-  next_review: "2026-06-25"
-  changelog:
-    - version: "1.0.7"
-      date: "2026-06-06"
-      change: "Add 4 branch analysis skills: branch-content-analyzer, branch-merge-strategy, eecs-migration-handler, citizen-module-integrator. BRAIN fully sanitized: 47→0 remote branches."
-      intent_hash: "0xBRANCH_ANALYSIS_SKILLS_20260606"
-      date: "2026-04-19"
-      change: "Add epic-forge skill for EPIC management"
-      intent_hash: "0xEPIC_FORGE_SKILL_20260419"
-    - version: "1.0.1"
-      date: "2026-03-25"
-      change: "Add design-validation foundational skill (grill-me)"
-      intent_hash: "0xB7C4D902_GRILL_ME_DESIGN_VALIDATION_20260325"
-    - version: "1.0.0"
-      date: "2026-03-17"
-      change: "Initial registry — 6 skills"
-      intent_hash: "0xA3F2E891_SKILLS_REGISTRY_INIT_20260325"
+  total_skills: 89
+  valid_skills: 88
+  invalid_skills: 0
+  source: physical_scan
+  scan_timestamp: '2026-10-25T06:55:00Z'
+- id: STRATA-TOPOLOGY-NAVIGATOR
+  name: strata-topology-navigator
+  description: Navigation spatiale deterministe des depots gerivdb par strates L*
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: strata-topology-navigator/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - strata-topology-navigator
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WAL-EVENT-NOTARY
+  name: wal-event-notary
+  description: Notarise chaque transition d'état dans le journal d'audit append-only WAL/0x243.log
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: wal-event-notary/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - wal-event-notary
+  domain: observability
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: PHI-CPS-DRIFT-METER
+  name: phi-cps-drift-meter
+  description: Mesure la friction (F) et l'entropie (H) lors de l'exécution d'un Combo
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: phi-cps-drift-meter/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - phi-cps-drift-meter
+  domain: observability
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: STRATA-BOUNDARY-ENFORCER
+  name: strata-boundary-enforcer
+  description: Interdit à un skill L4 de modifier un fichier L0 sans mandat explicite d'un Citoyen habilité
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: strata-boundary-enforcer/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - strata-boundary-enforcer
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SELF-HEALING-ORCHESTRATOR
+  name: self-healing-orchestrator
+  description: Combo maître de haut niveau : détecte un freeze, révoque le bail, purge SQLite, redémarre l'UI, consigne dans le WAL
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: self-healing-orchestrator/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - self-healing-orchestrator
+  domain: resilience
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-PIPELINE-EXECUTOR
+  name: combo-pipeline-executor
+  description: Moteur d'exécution synaptique pour pipelines de skills avec passage de contexte déterministe via JSON-RPC/stdin
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-pipeline-executor/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-pipeline-executor
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-DEPENDENCY-RESOLVER
+  name: combo-dependency-resolver
+  description: Calcule le graphe de dépendances (DAG) avant l'exécution d'un Combo
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-dependency-resolver/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-dependency-resolver
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-ROLLBACK-GUARD
+  name: combo-rollback-guard
+  description: Mécanisme de transaction atomique aux Combos avec undo en cas d'échec
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-rollback-guard/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-rollback-guard
+  domain: resilience
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-RECIPE-CATALOG
+  name: combo-recipe-catalog
+  description: Registre des Combos standards de l'écosystème (ex: Combo-Incident-Triage)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-recipe-catalog/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-recipe-catalog
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-FORGE-DETERMINIST
+  name: skill-forge-determinist
+  description: Scaffolder unitaire : crée un skill L4 en 1 transaction (template SKILL.md, script CP1252 strict, REGISTRY.yaml, MANIFEST.json et jonctions NTFS)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-forge-determinist/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-forge-determinist
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-LINTER-SENTINEL
+  name: skill-linter-sentinel
+  description: Linter continu : audite l'encodage (anti-Unicode non-CP1252), teste la validité ast.parse des scripts Python et la syntaxe PowerShell
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-linter-sentinel/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-linter-sentinel
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-SYNAPSE-WEAVER
+  name: skill-synapse-weaver
+  description: Tisseur topologique : analyse les entrées/sorties de tous les skills existants pour déduire automatiquement les Combos possibles et détecter les impasses
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-synapse-weaver/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-synapse-weaver
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-PRUNER-RETIRE
+  name: skill-pruner-retire
+  description: Décommissionne proprement un skill ou un Combo obsolète (retrait sécurisé des jonctions NTFS, archivage, nettoyage des registres)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-pruner-retire/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-pruner-retire
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-AUDITOR
+  name: worktree-auditor
+  description: Audite systématiquement tous les worktrees managés d'Agent Manager (état, branche, avance/délai, orphelins, stagnants, dérivants)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-auditor/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-auditor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-CLOSEOUT
+  name: worktree-closeout
+  description: Ferme proprement un worktree managé après vérification du merge dans main (unassign, stop session, nettoyage ungrouped)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-closeout/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-lifecycle-reaper
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-WORKTREE-REALITY-CHECKER
+  name: git-worktree-reality-checker
+  description: Interdire d'affirmer qu'un worktree "n'existe pas" sur un simple appel CLI négatif. Vérifie simultanément dossier physique, déclaration Git et agent-manager.json.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-worktree-reality-checker/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-worktree-reality-checker
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: AGENT-MANAGER-UI-SEMANTIC-MAP
+  name: agent-manager-ui-semantic-map
+  description: Empêcher les hallucinations d'interprétation des boutons graphiques Kilo. Dictionnaire sémantique liant libellé UI à action Git réelle.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/agent-manager-ui-semantic-map/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - agent-manager-ui-semantic-map
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-MERGE-SAFETY-GATE
+  name: git-merge-safety-gate
+  description: Remplacer les hésitations manuelles par un test déterministe git branch --merged main avant purge de worktree.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-merge-safety-gate/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-merge-safety-gate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: PENDING-TAB-SENTINEL
+  name: pending-tab-sentinel
+  description: Détecter et neutraliser les embryons de freeze UI. Surveille tabOrder.local et élimine les clés pending:<uuid> orphelines.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pending-tab-sentinel/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pending-tab-sentinel
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: KILO-WORKTREE-OPERATOR
+  name: kilo-worktree-operator
+  description: Manipulateur headless de l'Agent Manager via CLI. 6 super-pouvoirs : purge-merged, organize-sections, sync-all, pin/unpin, spawn-clean, ghost-buster.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/kilo-worktree-operator/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - kilo-worktree-operator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-CRUSH
+  name: worktree-crush
+  description: Purge définitive d'un worktree managé ou orphelin, avec sauvegarde optionnelle de la branche
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-crush/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-crush
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-SPAWN
+  name: worktree-spawn
+  description: Instancie un nouveau worktree managé dans un projet Agent Manager, depuis une branche existante ou nouvelle
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-spawn/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-spawn
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-REVIVE
+  name: worktree-revive
+  description: Ressuscite un worktree managé orphelin ou supprimé par erreur, via git reflog
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-revive/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-revive
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-SYNC-ALL
+  name: worktree-sync-all
+  description: Effectue un fetch explicite puis un rebase sur main pour tous les worktrees managés d'un projet
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-sync-all/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-sync-all
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-GAP-DETECTOR
+  name: worktree-gap-detector
+  description: Détecte les worktrees "fuites" (idle, non mergés, orphelins) et recommande une action (closeout, crush, push, merge)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-gap-detector/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-gap-detector
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-WORKTREE-REALITY-CHECKER
+  name: git-worktree-reality-checker
+  description: Interdire d'affirmer qu'un worktree "n'existe pas" sur un simple appel CLI négatif. Vérifie simultanément dossier physique, déclaration Git et agent-manager.json.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-worktree-reality-checker/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-worktree-reality-checker
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: AGENT-MANAGER-UI-SEMANTIC-MAP
+  name: agent-manager-ui-semantic-map
+  description: Empêcher les hallucinations d'interprétation des boutons graphiques Kilo. Dictionnaire sémantique liant libellé UI à action Git réelle.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/agent-manager-ui-semantic-map/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - agent-manager-ui-semantic-map
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-MERGE-SAFETY-GATE
+  name: git-merge-safety-gate
+  description: Remplacer les hésitations manuelles par un test déterministe git branch --merged main avant purge de worktree.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-merge-safety-gate/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-merge-safety-gate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: PENDING-TAB-SENTINEL
+  name: pending-tab-sentinel
+  description: Détecter et neutraliser les embryons de freeze UI. Surveille tabOrder.local et élimine les clés pending:<uuid> orphelines.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pending-tab-sentinel/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pending-tab-sentinel
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: KILO-WORKTREE-OPERATOR
+  name: kilo-worktree-operator
+  description: Manipulateur headless de l'Agent Manager via CLI. 6 super-pouvoirs : purge-merged, organize-sections, sync-all, pin/unpin, spawn-clean, ghost-buster.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/kilo-worktree-operator/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - kilo-worktree-operator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+
+- id: skill-ecosystem-auditor
+  name: skill-ecosystem-auditor
+  description: Audite l'écosystème des skills L4 : détecte doublons, orphelins, dépendances circulaires, chemins de registre non cohérents.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-ecosystem-auditor/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-ecosystem-auditor
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-version-bumper
+  name: skill-version-bumper
+  description: Incrémente automatiquement les numéros de version V-4D dans SKILL.md et REGISTRY.yaml lors de modification d'un skill.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-version-bumper/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-version-bumper
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-dependency-healer
+  name: skill-dependency-healer
+  description: Détecte et résout les dépendances manquantes ou circulaires entre skills L4.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-dependency-healer/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-dependency-healer
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-template-evolver
+  name: skill-template-evolver
+  description: Fait évoluer le template canonique SKILL.md lorsqu'une nouvelle propriété est ajoutée à un skill existant.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-template-evolver/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-template-evolver
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-deployer
+  name: skill-deployer
+  description: Déploie un skill d'un dépôt source vers un dépôt cible (strate L* uniquement), avec sauvegarde WAL et vérification skill-linter-sentinel.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-deployer/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-deployer
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CHROMIUM-EXTENSION-COCKPIT
+  name: chromium-extension-cockpit
+  description: Pilotage et preuve matérielle d'extensions Chromium via CDP (port 9222).
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: chromium-extension-cockpit/SKILL.md
+  created: '2026-11-20'
+  updated: '2026-11-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - chromium-extension-cockpit
+  - cdp-cockpit
+  - ipa-001
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+

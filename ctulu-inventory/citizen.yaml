@@ -1,0 +1,31 @@
+name: CTULU-INVENTORY
+version: 1.0.0
+role: ctulu_repository_inventory
+description: Inventaire du repo CTULU (coquille vide, orchestrateur horizontal M3) et enregistrement dans DAX.
+stratum: L4-TOOLS
+status: active
+intent_hash: 0xSKILL_CTULU_INV_20261128
+daemons:
+  - id: ctulu-inventory-daemon
+    command: python register_ctulu_inventory.py
+    working_dir: D:/DO/WEB/TOOLS/L1-INFRA/DAX/scripts
+    auto_restart: false
+    restart_delay: 60
+    max_restarts: 3
+    health_check: python register_ctulu_inventory.py --help
+    lock_file: .kilo/locks/ctulu_inventory.lock
+    log_file: logs/ctulu_inventory.log
+    window:
+      visible: false
+      hitl_required: false
+    deployment:
+      windows:
+        method: schtasks
+        task_name: ctulu-inventory
+        auto_start: false
+semantic_clusters:
+  - ctulu
+  - inventory
+  - dax
+  - d-disk
+  - m3-orchestrator
