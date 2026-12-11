@@ -22,7 +22,10 @@ tags:
   - connector
   - integration
 phi_weight: 0.005
+<<<<<<< HEAD
 rgpd_note: "Données personnelles (noms, emails, expériences). Conformité RGPD requise pour les bases de données Notion."
+=======
+>>>>>>> origin/main
 ---
 
 # Notion Connector — API Notion et Bases de Données

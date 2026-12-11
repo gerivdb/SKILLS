@@ -1,0 +1,31 @@
+name: MCP-YAML-VALIDATOR
+version: 1.0.0
+role: mcp_config_validator
+description: Valide canoniquement les fichiers YAML de configuration MCP avant chargement par GATEWAY-MANAGER.
+stratum: L4-TOOLS
+status: active
+intent_hash: 0xSKILL_MCP_YAML_VAL_20261128
+daemons:
+  - id: mcp-yaml-validator-daemon
+    command: python validate_mcp_config.py
+    working_dir: D:/DO/WEB/TOOLS/L4-TOOLS/SKILLS/mcp-yaml-validator
+    auto_restart: false
+    restart_delay: 10
+    max_restarts: 3
+    health_check: python validate_mcp_config.py --help
+    lock_file: .kilo/locks/mcp_yaml_validator.lock
+    log_file: logs/mcp_yaml_validator.log
+    window:
+      visible: false
+      hitl_required: false
+    deployment:
+      windows:
+        method: schtasks
+        task_name: mcp-yaml-validator
+        auto_start: false
+semantic_clusters:
+  - mcp
+  - validation
+  - yaml
+  - gateway
+  - configuration

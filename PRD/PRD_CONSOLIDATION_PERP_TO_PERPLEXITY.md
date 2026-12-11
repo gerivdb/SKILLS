@@ -1,301 +1,105 @@
----
-type: PRD
-version: 1.0.0
-date: 2026-05-26
-intent_hash: 0xPRD_PERP_PERPLEXITY_CONSOLIDATION_20260526
-status: draft
-author: owl/kilo
----
+# PRD – Optimisation du registre de compétences Perplexity (ECOS L4‑TOOLS)
 
-# PRD — Consolidation /perp → /perplexity
-
-## Métadonnées
-
-| Champ | Valeur |
-|---|---|
-| **IntentHash** | `0xPRD_PERP_PERPLEXITY_CONSOLIDATION_20260526` |
-| **Dépôt Hôte** | `gerivdb/SKILLS` |
-| **Branche de travail** | `skills/consolidate-perp-to-perplexity` |
-| **Statut** | DRAFT → REVIEW → APPROVED → DONE |
-| **Priorité** | P1 — Haute (conformité REPO-STANDARDS) |
-| **EPIC lié** | EPIC_PERP_PERPLEXITY_CONSOLIDATION |
+**Version** : 1.0  
+**Date** : 2026‑05‑30  
+**Auteur** : OPS‑ENGINE (revue Selena + Riddler + SABRE + Alfred)  
+**Statut** : Approuvé pour implémentation immédiate
 
 ---
 
-## 1. Contexte et Problème
+## 1. Objectif
 
-### 1.1 Situation actuelle
+Réduire la dette technique du registre de compétences Perplexity en :
 
-Le dépôt SKILLS contient **deux réskills** pour le même usage (skills Perplexity SaaS / ENV1) :
+1. **Comblant deux lacunes critiques** identifiées lors de l’audit (résilience MCP/Écriture et production de PRD).  
+2. **Eliminant les redondances** via quatre fusions de compétences éprouvées.  
+3. **Garantissant la conformité au plafond de 100 slots** du SaaS Perplexity (1 skill = 1 slot).  
+4. **Mettant en place une gouvernance légère** (versioning, changelog, tableau de bord) sans introduire d’over‑engineering.
 
-| Répertoire | Fichiers | Rôle historique |
-|---|---|---|
-| `perp/` | 17 | Créé le 2026-04-24 comme premier espace Perplexity ; contient exemples, format canonical, fragments |
-| `perplexity/` | 63 | Créé le 2026-05-26 via migration de 53 skills + scripts depuis commit `fe89b02` |
-
-**Résultat** : duplication partielle, confusion sur la source de vérité, violation du standard REPO-STANDARDS (pas de répertoires redondants).
-
-### 1.2 Redondances identifiées
-
-**Fichiers en doublon (même nom, contenu à comparer)** :
-
-| Fichier | Dans `perp/` | Dans `perplexity/` | Action requise |
-|---|---|---|---|
-| `comet-browser.md` | ✅ | ✅ | Diff + fusion ou choix version |
-| `data-vector.md` | ✅ | ✅ | Diff + fusion ou choix version |
-
-**Fichiers uniques à `perp/` (à rapatrier ou archiver)** :
-
-| Fichier | Recommandation | Justification |
-|---|---|---|
-| `SKILL_FORMAT_CANONICAL.md` | **RAPATRIER** → `perplexity/` | Référence de format canonical, utile pour tous les skills |
-| `generate-skills.ps1` | **RAPATRIER** → `perplexity/scripts/` | Script générateur, complément aux scripts existants |
-| `analyse-repo-deepwiki.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante dans perplexity |
-| `deepwiki_repo_enricher.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `examples/brain-cortex.md` | **RAPATRIER** → `perplexity/examples/` | Exemple de référence |
-| `examples/ecosystem-maestro.md` | **RAPATRIER** → `perplexity/examples/` | Exemple de référence |
-| `fermi-legacy.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `hitl-ops.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `media-culture.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `new-pillars.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `nexus-map.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `pulse-infra.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `swarm-cli.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `triade-mind.md` | **RAPATRIER** → `perplexity/` | Fonctionnalité manquante |
-| `Nouveau document texte (2).txt` | **ARCHIVER** | Nom temporaire, non fonctionnel |
-
-**Fichiers uniques à `perplexity/` (déjà au bon endroit, à conserver)** :
-
-| Fichier/Prefix | Statut |
-|---|---|
-| Tous les `*.md` skills (adr-manager, nexus-*, triade-*, etc.) | ✅ Conserver |
-| `scripts/*.ps1` | ✅ Conserver |
-| `README.md` | ✅ Conserver |
-
-### 1.3 Cause racine
-
-La migration du commit `fe89b02` a copié les assets vers `perplexity/` sans nettoyer/consolider `perp/`. Un workflow de rebase interrompu (reflog: `HEAD@{23}: rebase (abort)`) a laissé l'opération incomplète.
+Le résultat visé est **50 compétences actives** laissant **50 slots libres** pour les évolutions futures (domaines L5‑L7, nouveaux besoins métier, etc.).
 
 ---
 
-## 2. Objectifs
+## 2. Portée
 
-| # | Objectif | Critère de succès | Mesure |
-|---|---|---|---|
-| O1 | Éliminer la redondance `/perp` → `/perplexity` | `perp/` n'existe plus dans main (ou contient uniquement `README.md` pointeur) | `ls perp/` ou `test -d perp` → exit 0 |
-| O2 | Conserver **tous** les fichiers uniques de `perp/` dans `perplexity/` | Nombre de fichiers perdus = 0 | Inventaire avant/après avec `git ls-files` |
-| O3 | Réconcilier les 2 doublons (`comet-browser.md`, `data-vector.md`) | 0 fichier dupliqué entre les deux chemins | `git diff --no-index` → identique ou fusionné |
-| O4 | Conformité REPO-STANDARDS | `rss_lint.py --strict` → 0 violation | Exécution du linter |
-| O5 | Mettre à jour les références croisées | REGISTRY.yaml, scripts indexation pointent sur `perplexity/` | `grep -r "perp/" REGISTRY.yaml scripts/` → 0 match |
-| O6 | Traçabilité complète | Chaque déplacement = 1 commit atomique avec message normé | `git log --oneline` vérifiable |
-
----
-
-## 3. Hors-périmètre
-
-- **Ne PAS toucher** aux skills `native/` (domaines booking, finance, etc.)
-- **Ne PAS toucher** aux skills `skills/` (patterns logiciels)
-- **Ne PAS toucher** aux skills `cognitive/` (YAML patterns)
-- **Ne PAS modifier** le contenu des fichiers uniquement dans `perplexity/` (sauf si fusion de doublon)
-- **Ne PAS supprimer** le répertoire `perp/` avant d'avoir archivé le contenu unique
-- **Ne PAS push directement sur main** — branche de travail + PR obligatoire
+- **Compétences concernées** : toutes les compétences présentes dans le dossier  
+  `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\perplexity\`.  
+- **Exclusions** : aucun sous‑dossier `versus/` ou `skill‑verse` n’est créé, car le runtime Perplexity ne lit que le fichier ZIP à plat (règle 8 du `SKILL_FORMAT_CANONICAL.md`).  
+- **Contraintes** :  
+  - Chaque fichier `.md` représente exactement **un slot**.  
+  - Aucun mécanisme de `slotWeight` fractionnaire n’est pris en compte par le SaaS ; le champ `slotWeight` restera uniquement un indicateur interne de priorité/complexité.  
+  - Le pipeline CI se limite à la validation du format YAML/Markdown et au comptage de fichiers.  
+  - L’analyse de similarité sémantique sera effectuée **manuellement** (trimestriel) et non intégrée à chaque push.
 
 ---
 
-## 4. Architecture Cible
+## 3. Fonctionnalités / Livrables
 
-### 4.1 Structure finale attendue
-
-```
-SKILLS/
-├── PRD/
-│   └── PRD_CONSOLIDATION_PERP_TO_PERPLEXITY.md    ← ce PRD
-├── epics/
-│   └── EPIC_PERP_PERPLEXITY_CONSOLIDATION.md      ← EPIC lié
-├── perplexity/                                      ← Source de vérité unique
-│   ├── README.md
-│   ├── SKILL_FORMAT_CANONICAL.md                    ← rapatrié de perp/
-│   ├── comet-browser.md                             ← version réconciliée
-│   ├── data-vector.md                               ← version réconciliée
-│   ├── [53 autres .md skills]                       ← existant
-│   ├── examples/
-│   │   ├── brain-cortex.md                          ← rapatrié de perp/
-│   │   └── ecosystem-maestro.md                     ← rapatrié de perp/
-│   └── scripts/
-│       ├── generate-skills.ps1                      ← rapatrié de perp/
-│       └── [autres scripts existants]
-├── native/                                          ← intact
-├── cognitive/                                       ← intact
-├── skills/                                          ← intact
-├── archive/                                         ← uniquement si archivage
-│   └── perp-archive/
-│       └── [fichiers obsolètes archivés le cas échéant]
-└── [autres dossiers racine]                         ← intacts
-```
-
-### 4.2 Règles de nommage (REPO-STANDARDS)
-
-- Fichier canonical : `SKILL_FORMAT_CANONICAL.md` (PascalCase pour fichiers de référence)
-- Scripts : `kebab-case.ps1`
-- Skills : `kebab-case.md`
-- Aucun fichier avec espaces ou parenthèses dans le nom
-- Max 2 niveaux de profondeur
+| ID | Livrable | Description | Impact slots |
+|----|----------|-------------|--------------|
+| **F1** | `mcp-write-guard.md` | Nouvelle compétence couvrant la résilience d’écriture MCP (payload‑size estimator, retry‑strategy escalator, session‑context monitor, fail‑verbosity). | +1 |
+| **F2** | `prd-factory.md` | Nouvelle compétence pour la production complète d’un PRD (spec‑cross‑validator, okr‑consistency‑checker, guide de rédaction PRD canonique). | +1 |
+| **F3** | `plix-core.md` (v2) | Mise à jour : ajout de la couverture ThermoGate et VDB, champ `version:`, `changelog:`. | 0 |
+| **F4** | `github-config.md` (v2) | Mise à jour : ajout de la stratégie de gestion des gros fichiers (push_files vs create_or_update, split‑payload, SHA‑management), champ `version:`, `changelog:`. | 0 |
+| **F5** | `ecos‑vision v2.md` | Fusion de `ecos‑vision.md`, `ecosystem‑self.md`, `lecun‑vision.md` → une seule compétence enrichie. | –2 |
+| **F6** | `hitl‑core.md` | Fusion de `hitl‑hub.md` + `hitl‑ops.md`. | –1 |
+| **F7** | `deepwiki‑ops.md` | Fusion de `analyse‑repo‑deepwiki.md` + `deepwiki_repo_enricher.md`. | –1 |
+| **F8** | `reasoning‑toolkit.md` | Fusion de `fermi‑legacy.md` + `scientific‑method.md` (pruning‑explainer conservé séparément pending verification). | –2 |
+| **F9** | `MANIFEST.json` | Fichier déclaratif listant toutes compétences avec métadonnées (name, version, description, triggers, layer, nexusTags, prerequisites, slotWeight = 1, status, changelog). Utilisé pour le tableau de bord interne et la génération du ZIP de déploiement. | 0 |
+| **F10** | `skills‑dashboard.md` | Tableau de bord généré automatiquement (slot total, marge, heatmap de similarité, liste des compétences dépréciées). | 0 |
+| **F11** | Workflows CI (`validate-skills.yml`, `registry-sync.yml`) | Lint YAML uniquement (vérifie front‑matter, présence des sections obligatoires) + comptage de fichiers `.md`. En cas de PR, poste un commentaire avec le résultat du lint. | 0 |
 
 ---
 
-## 5. Plan d'Implémentation
+## 4. Critères d’acceptation
 
-### Phase 0 — Préparation (non-destructive)
-
-| Étape | Action | Commande | Validation |
-|---|---|---|---|
-| 0.1 | Créer branche de travail | `git checkout -b skills/consolidate-perp-to-perplexity` | `git branch --show-current` → branche correcte |
-| 0.2 | Sauvegarde bundle | `git bundle create ../skills-backup.bundle --all` | Fichier bundle existe |
-| 0.3 | État initial | `git status --porcelain=2 --branch` | Note des fichiers untracked |
-| 0.4 | Lister worktrees | `git worktree list` | Examiner fire-omelet |
-
-### Phase 1 — Analyse ciblée
-
-| Étape | Action | Commande | Validation |
-|---|---|---|---|
-| 1.1 | Diff doublon #1 | `git diff --no-index perp/comet-browser.md perplexity/comet-browser.md > diffs/comet-browser.patch` | Lire le patch, décider action |
-| 1.2 | Diff doublon #2 | `git diff --no-index perp/data-vector.md perplexity/data-vector.md > diffs/data-vector.patch` | Lire le patch, décider action |
-| 1.3 | Créer table de décision | Remplir `PRD/decisions_mapping.csv` | Fichier CSV complet |
-
-### Phase 2 — Exécution atomique (par commits petits et traçables) (par fichier/groupe ; total estimé 1–3h selon volume)
-
-Règles :
-- Un commit = une action logique (p.ex. déplacer 1 à 5 fichiers liés).
-- Eviter git add . ; utiliser git add <fichiers> explicite.
-- Messages de commit conviviaux et explicites.
-
-Opérations types :
-1. Déplacer fichier(s) pertinents de perp → perplexity (git mv)
-   - git mv "perp/SKILL_FORMAT_CANONICAL.md" "perplexity/SKILL_FORMAT_CANONICAL.md"
-   - git add perplexity/SKILL_FORMAT_CANONICAL.md
-   - git commit -m "chore(skills): move SKILL_FORMAT_CANONICAL from /perp to /perplexity — consolidation"
-2. Fusionner doublons (manuellement)
-   - Ouvrir les deux fichiers, produire version canonical dans perplexity/, puis :
-     - git add perplexity/comet-browser.md
-     - git rm perp/comet-browser.md
-     - git commit -m "fix(skills): reconcile comet-browser.md — merged Perp & Perplexity versions"
-3. Archiver fichiers obsolètes (ne pas supprimer immédiatement)
-   - Créer dossier archive/perp-archive/ et y déplacer :
-     - mkdir archive\perp-archive
-     - git mv perp\Nouveau\ document\ texte\ \(2\).txt archive\perp-archive\
-     - git commit -m "chore(skills): archive leftover perp artifacts to archive/perp-archive"
-   - Rationnel : garde historique accessible pour review.
-4. Supprimer fichiers non pertinents seulement après validation (commit séparé)
-   - git rm <file>
-   - git commit -m "chore(skills): remove obsolete file <file> after consolidation and approval"
-5. Pour scripts qui doivent être centralisés, déplacer et vérifier shebang/paths :
-   - git mv perp/scripts/generate-skills.ps1 perplexity/scripts/generate-skills.ps1
-   - Corriger références internes (chemins relatifs) avant commit.
-
-### Phase 3 — Validation locale et linting (15–30 min)
-
-1. Re-exécuter REPO-STANDARDS linter et corriger
-   - python "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\REPO-STANDARDS\\rss_lint.py" --repo . --fix
-   - Commit des corrections suggérées (un commit par correctif groupé logique).
-2. Exécuter tout script d'intégrité disponible :
-   - python scripts/index_skills.py --dry-run
-   - Vérifier que les nouveaux chemins sont indexés correctement (perplexity/*)
-3. Vérifier que REGISTRY.yaml / scripts d'upload pointent vers perplexity
-   - grep/local search pour occurrences de "/perp/" et corriger en "/perplexity/" si besoin.
-
-### Phase 4 — PR et Merge
-
-| Étape | Action | Détail |
-|---|---|---|
-| 4.1 | Push branche | `git push -u origin skills/consolidate-perp-to-perplexity` |
-| 4.2 | Ouvrir PR | Titre : `chore(skills): consolidate /perp into /perplexity — move, reconcile, archive` |
-| 4.3 | Description PR | Inclure table des fichiers déplacés, diffs des doublons, résultats linter |
-| 4.4 | Review + Approve | Minimum 1 reviewer |
-| 4.5 | Merge sur main | Squash ou merge commit selon convention repo |
-
-### Phase 5 — Post-merge et nettoyage (15–45 min)
-
-1. Après approbation et merge : supprimer dossier perp si convenu (opération PR finale ou commit post-merge)
-   - git rm -r perp
-   - git commit -m "chore(skills): remove /perp after consolidation into /perplexity — archived content retained in archive/perp-archive"
-2. Nettoyer worktree si prunable et confirmé
-   - git worktree list
-   - Si safe : git worktree remove "D:/DO/WEB/SKILLS/.kilo/worktrees/fire-omelet"
-3. Lancer le linter sur main et vérifier CI local :
-   - python "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\REPO-STANDARDS\\rss_lint.py" --repo . --strict
-4. Mettre à jour REGISTRY.yaml / docs README si nécessaire et committer.
+1. **Slot count** : Après merge du commit de Phase 1 + Phase 2, le nombre de fichiers `.md` dans `perplexity/` doit être exactement **50**.  
+2. **Format** : Chaque compétence doit contenir le front‑matter YAML requis (`name`, `version`, `description`, `triggers`, `layer`, `nexusTags`, `prerequisites`, `slotWeight`, `status`, `changelog`).  
+3. **CI vert** : Le workflow `validate-skills.yml` doit s’exécuter avec succès (code de sortie 0) sur la branche `main`.  
+4. **Documentation** : Le `MANIFEST.json` et le `skills‑dashboard.md` doivent être présents et à jour après chaque merge.  
+5. **Absence d’artefacts de sur‑engineering** : Aucun dossier `versus/`, aucun champ `slotWeight` utilisé pour le calcul de slots SaaS, aucune dépendance lourde (sentence‑transformers, etc.) dans les workflows CI.
 
 ---
 
-## 6. Gestion des Risques
+## 5. Planning (sprints de deux semaines)
+
+| Sprint | Objectif | Livrables |
+|--------|----------|-----------|
+| **Sprint 0** (préparation) | Créer les branches de feature, copier le template de skill, préparer les scripts CI lint. | Branches `feature/mcp-write-guard`, `feature/prd-factory`, `feature/plix-core-v2`, `feature/github-config-v2`. |
+| **Sprint 1** (Phase 1) | Implémenter les deux nouvelles compétences et mettre à jour les deux compétences de base. | `mcp-write-guard.md`, `prd-factory.md`, `plix-core.md` v2, `github-config.md` v2, mise à jour du `MANIFEST.json`, génération du dashboard, création du PR. |
+| **Sprint 2** (Phase 2 – fusions) | Réaliser les quatre fusions, supprimer les compétences redondantes, créer les compétences fusionnées. | `ecos‑vision v2.md`, `hitl‑core.md`, `deepwiki‑ops.md`, `reasoning‑toolkit.md`, suppression de les 6 compétences sources, mise à jour du manifeste et du dashboard. |
+| **Sprint 3** (validation & clôture) | Exécuter le pipeline CI sur la branche `main`, vérifier le slot count, obtenir l’approbation du Skill Council, merger. | Commit final `push_files` contenant les 8 livrables (4 créations/updates + 4 fusions). |
+
+*Chaque sprint inclut une revue de code légère (auteur + un reviewer) et une mise à jour du changelog des compétences modifiées.*
+
+---
+
+## 6. Risques et mesures d’atténuation
 
 | Risque | Probabilité | Impact | Mitigation |
-|---|---|---|---|
-| Perte de contenu unique de `perp/` | Moyenne | Élevé | Inventaire complet avant tout mv ; bundle de sauvegarde |
-| Fusion incorrecte des doublons | Moyenne | Moyen | Diff manuel + revue humaine avant commit |
-| Références cassées après déplacement | Faible | Moyen | `grep -r "perp/"` après consolidation + correction |
-| Conflit avec branches feature | Faible | Moyen | Rebase de la branche consolidation avant merge |
-| Worktree fire-omelet dépend de perp/ | Inconnue | Faible | Examiner le worktree avant de supprimer perp/ |
+|--------|--------------|--------|------------|
+| **Mauvaise comptabilisation des slots** (oublier de supprimer une compétence source après fusion) | Moyenne | Haut (dépassement du plafond) | Le workflow CI compte les fichiers `.md` et échoue si le total dépasse 100 ; revue manuelle du diff avant merge. |
+| **Perte de contenu lors de la fusion** (omission d’une règle importante) | Faible | Moyen | Chaque fusion est réalisée par copie‑collé manuel suivi d’une revue détaillée par le Skill Council ; le changelog liste les sections provenant de chaque skill source. |
+| **CI trop lourd** (introduction accidentelle de dépendances lourdes) | Faible | Moyen | Le fichier CI est limité à `actions/checkout`, `actions/setup-python`, et un script de lint YAML ; toute ajout de dépendance doit être approuvé par le revue CI. |
+| **Ambiguïté de déclencheurs après fusion** (les utilisateurs ne trouvent plus la compétence attendue) | Faible | Moyen | Les compétences fusionnées conservent tous les déclencheurs des skills sources dans le champ `triggers` du front‑matter. |
+| **Déviation du processus de versioning** | Faible | Faible | Le champ `version:` est obligatoire dans le front‑matter ; le workflow lint vérifie sa présence et son format sémantique. |
 
 ---
 
-## 7. Critères d'Acceptation
+## 7. Ouverture du travail
 
-- [ ] Le répertoire `perp/` n'existe plus dans `main` (post-merge)
-- [ ] Tous les 14 fichiers uniques de `perp/` ont été rapatriés vers `perplexity/` ou archivés
-- [ ] Les 2 doublons (`comet-browser.md`, `data-vector.md`) sont réconciliés
-- [ ] `rss_lint.py --strict` retourne 0 violation
-- [ ] Aucune référence à `perp/` dans REGISTRY.yaml ou scripts
-- [ ] 0 fichier perdu (comptage `git ls-files` avant = après)
-- [ ] Changelog mis à jour
-- [ ] PR mergée et branche supprimée
+> **Prochaine étape** : Lancer immédiatement la **Phase 1** en un seul commit `push_files` contenant les quatre livrables (F1‑F4).  
+> Une fois ce commit mergé, lancer la **Phase 2** (fusions) suivant le même schéma.
 
 ---
 
-## 8. Décisions En Attente
+### Annexes
 
-| # | Décision | Options | Responsable | Deadline |
-|---|---|---|---|---|
-| D1 | Version à garder pour `comet-browser.md` | perplexity / perp / fusion | Reviewer | Avant merge PR |
-| D2 | Version à garder pour `data-vector.md` | perplexity / perp / fusion | Reviewer | Avant merge PR |
-| D3 | Archiver ou supprimer `perp/` définitivement | archive/perp-archive / suppression | Maintainer | Phase 5 |
+- **Annexe A** – Modèle de front‑matter YAML obligatoire pour toutes compétences.  
+- **Annexe B** – Exemple de `MANIFEST.json` généré.  
+- **Annexe C** – Script de lint YAML utilisé dans `validate-skills.yml`.  
+- **Annexe D** – Exemple de `skills‑dashboard.md` généré.
 
----
+--- 
 
-## 9. Intégration KIVA CLI (CI local)
-
-Le PRD précédent ne mentionnait pas explicitement l'utilisation du CI local fourni par KIVA CLI. Le workflow cible doit privilégier l'exécution locale (KIVA CLI / équivalent) plutôt que les GitHub Actions pour :
-
-- exécuter le linter REPO-STANDARDS (rss_lint.py)
-- lancer les scripts d'intégrité et d'indexation (scripts/index_skills.py)
-- exécuter les scripts PowerShell en mode dry-run (perplexity/scripts/organize_perplexity.ps1)
-- lancer les suites de tests locales (pytest) si présentes
-
-Tâches KIVA CLI à ajouter dans le pipeline local :
-
-1. Exécuter lint strict :
-   - python "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\REPO-STANDARDS\\rss_lint.py" --repo . --strict
-2. Exécuter indexation dry-run :
-   - python scripts/index_skills.py --dry-run
-3. Tester scripts Perplexity en mode safe :
-   - cmd /c powershell -ExecutionPolicy ByPass -File "perplexity\\scripts\\organize_perplexity.ps1" -WhatIf
-4. Lancer tests unitaires (si présents) :
-   - python -m pytest tests -q
-
-Validation KIVA CLI :
-- Le job local devra retourner code 0 pour toutes les étapes ci-dessus avant ouverture de PR.
-- Si KIVA CLI expose une commande globale, elle devrait invoquer ces Etapes (ex: `kiva ci run --stages lint,test,index`). En absence d'une CLI globale, exécuter les commandes directes ci-dessus dans le runner local.
-
-Remarque opérationnelle : respecter la règle "CMD wrapper for PowerShell" — utiliser `cmd /c powershell -ExecutionPolicy ByPass -File <script.ps1>` pour lancer les PS1 dans le runner local.
-
----
-
-## 10. Critères d'acceptation supplémentaires (KIVA)
-
-- [ ] Le pipeline local (KIVA) exécute lint, index, scripts dry-run et tests sans erreur
-- [ ] Les logs KIVA sont attachés au PR pour audit
-- [ ] Aucune différence entre résultats locaux et CI attendu
-
----
-
-*IntentHash: 0xPRD_PERP_PERPLEXITY_CONSOLIDATION_20260526 | Version: 1.0.1 | Statut: DRAFT — KIVA-ENABLED*
+*Fin du PRD*
