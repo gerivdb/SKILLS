@@ -1,0 +1,31 @@
+name: MCP-REGISTRY-SYNC
+version: 1.0.0
+role: mcp_registry_synchronizer
+description: Synchronise en temps réel le registre des serveurs MCP entre GATEWAY-MANAGER (port 9000) et la table mcp_servers de DAX.
+stratum: L4-TOOLS
+status: active
+intent_hash: 0xSKILL_MCP_REG_SYNC_20261128
+daemons:
+  - id: mcp-registry-sync-daemon
+    command: python sync_daemon.py
+    working_dir: D:/DO/WEB/TOOLS/L4-TOOLS/SKILLS/mcp-registry-sync
+    auto_restart: true
+    restart_delay: 30
+    max_restarts: 5
+    health_check: python sync_daemon.py --once
+    lock_file: .kilo/locks/mcp_registry_sync.lock
+    log_file: logs/mcp_registry_sync.log
+    window:
+      visible: false
+      hitl_required: false
+    deployment:
+      windows:
+        method: schtasks
+        task_name: mcp-registry-sync
+        auto_start: false
+semantic_clusters:
+  - mcp
+  - sync
+  - gateway
+  - dax
+  - registry

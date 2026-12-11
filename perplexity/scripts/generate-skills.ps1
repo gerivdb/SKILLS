@@ -1,100 +1,64 @@
 # ============================================================
-# generate-skills.ps1
-# Génération d'un ZIP de Skills Perplexity au format canonique
-# Repo   : gerivdb/SKILLS
-# Chemin : perp/scripts/generate-skills.ps1
-# Format : UTF-8 sans BOM, front-matter YAML strict
+# generate-skills.ps1  v3.0
+# Generate Perplexity-compliant ZIP with skill-name/SKILL.md structure
 # ============================================================
+param(
+    [string]$SourceDir = ".\perplexity\skills",
+    [string]$OutputPath = ".\perplexity\build\Skills.zip",
+    [switch]$SingleSkill = $false,
+    [string]$SingleSkillName = "nexus-core"
+)
+
 $ErrorActionPreference = "Stop"
-$tempDir = Join-Path $env:TEMP "SkillsTemp"
+$utf8NoBom = New-Object System.Text.UTF8Encoding $false
+
+# Clean output
+if (Test-Path $OutputPath) { Remove-Item $OutputPath -Force }
+
+$tempDir = Join-Path $env:TEMP "SkillsGen_$(Get-Random)"
 New-Item -ItemType Directory -Force -Path $tempDir | Out-Null
 
-# ------------------------------------------------------------
-# Fonction d'écriture d'un skill au format canonique
-# ------------------------------------------------------------
-function Write-Skill {
-    param(
-        [string]$FileName,          # ex: "mon-skill.md"
-        [string]$Name,              # ex: "mon-skill" (kebab-case strict)
-        [string]$Title,             # ex: "Mon Skill"
-        [string]$DescriptionLine1,  # ex: "Description courte du rôle."
-        [string[]]$Keywords,        # ex: @("mot1", "mot2")
-        [string]$Body               # Corps complet (Instructions, Règles, Format, Exemples)
-    )
-    $keywordsFormatted = ($Keywords | ForEach-Object { '"' + $_ + '"' }) -join ", "
-    $yaml = @"
----
-name: $Name
-description: $DescriptionLine1 Use when user mentions
-  $keywordsFormatted.
----
-
-# $Title
-
-$Body
-"@
-    $path = Join-Path $tempDir $FileName
-    $utf8NoBom = New-Object System.Text.UTF8Encoding $false
-    [System.IO.File]::WriteAllText($path, $yaml, $utf8NoBom)
-    Write-Host "  OK $FileName"
+if ($SingleSkill) {
+    $files = Get-ChildItem -Path $SourceDir -Filter "$SingleSkillName*.md" -File
+} else {
+    $files = Get-ChildItem -Path $SourceDir -Filter "*.md" | Sort-Object Name
 }
 
-# ============================================================
-# Corps des skills (here-strings @' '@)
-# Dupliquer ce bloc pour chaque skill
-# ============================================================
-$bodySkill1 = @'
-## Instructions
-
-1. **Identifier la demande** : contexte et périmètre.
-2. **Vérification préalable** : `mcp_github get_file_contents` sur `<dépôt>`.
-3. **Appliquer les tags NEXUS**.
-4. **Répondre en français**.
-
-## Règles
-
-- Règle canonique 1.
-- Ne pas inventer de commandes sans preuve.
-
-## Format
-
-- Format de sortie 1.
-
-## Exemples
-
-- "[Déclencheur typique]" → Action concrète.
-'@
-
-# ============================================================
-# Appels — un Write-Skill par skill à générer
-# ============================================================
-Write-Host "Génération des skills..."
-Write-Skill `
-    "skill-exemple.md" `
-    "skill-exemple" `
-    "Skill Exemple" `
-    "Description courte du rôle." `
-    @("mot-clé1", "mot-clé2", "mot-clé3") `
-    $bodySkill1
-
-# ============================================================
-# Vérification et compression
-# ============================================================
-$files = Get-ChildItem -Path $tempDir -Filter *.md
-Write-Host "Fichiers générés : $($files.Count)"
-if ($files.Count -eq 0) {
-    Write-Error "Aucun fichier généré. Abandon."
-    exit 1
+$processed = 0
+foreach ($f in $files) {
+    $name = $f.BaseName
+    $raw = [System.IO.File]::ReadAllBytes($f.FullName)
+    
+    # Skip BOM
+    $off = 0
+    if ($raw.Length -ge 3 -and $raw[0] -eq 0xEF -and $raw[1] -eq 0xBB -and $raw[2] -eq 0xBF) { $off = 3 }
+    $txt = [System.Text.Encoding]::UTF8.GetString($raw, $off, $raw.Length - $off)
+    
+    # Extract description
+    $desc = ""
+    if ($txt -match 'description:\s*"([^"]+)"') { $desc = $matches[1] -replace '\s+', ' ' }
+    
+    # Extract body after second ---
+    $parts = $txt -split "---", 4
+    $body = if ($parts.Count -ge 4) { $parts[3].Trim() } else { "" }
+    
+    # Remove ### subsections (Perplexity rule 5)
+    $body = ($body -split "`n" | Where-Object { $_ -notmatch '^### ' }) -join "`n"
+    
+    # Create skill folder
+    $skillDir = Join-Path $tempDir $name
+    New-Item -ItemType Directory -Force -Path $skillDir | Out-Null
+    
+    # Build clean SKILL.md
+    $out = @("---", "name: $name", "description: `"$desc`"", "---", "", $body)
+    [System.IO.File]::WriteAllText((Join-Path $skillDir "SKILL.md"), ($out -join "`r`n"), $utf8NoBom)
+    $processed++
 }
 
-# Destination : Bureau ou TEMP si inaccessible
-$desktop = [Environment]::GetFolderPath("Desktop")
-if (-not $desktop -or -not (Test-Path $desktop)) { $desktop = $env:TEMP }
-$zip = Join-Path $desktop "Skills.zip"
+# Create ZIP
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+[System.IO.Compression.ZipFile]::CreateFromDirectory($tempDir, $OutputPath, "Optimal", $false)
+Remove-Item $tempDir -Recurse -Force
 
-Compress-Archive -Path (Join-Path $tempDir '*.md') -DestinationPath $zip -Force
-Write-Host "ZIP créé : $zip"
-Write-Host "Importer ce ZIP dans Perplexity > Space > Skills."
-
-# Nettoyage
-Remove-Item -Path $tempDir -Recurse -Force
+$z = Get-Item $OutputPath
+Write-Host "Generated: $($z.Name) | $([math]::Round($z.Length/1024,1)) KB | $processed skills"

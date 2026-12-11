@@ -1,0 +1,31 @@
+name: ENV2-EXTENSION-ORCHESTRATOR
+version: 1.0.0
+role: extension_deployment_orchestrator
+description: Orchestre le déploiement, la validation MV3 et le rechargement CDP des extensions M3 sur ENV2 (Profil 2, port 9222).
+stratum: L4-TOOLS
+status: active
+intent_hash: 0xSKILL_ENV2_EXT_ORCH_20261128
+daemons:
+  - id: env2-extension-orchestrator-daemon
+    command: python cdp_reloader.py --all
+    working_dir: D:/DO/WEB/TOOLS/L4-TOOLS/SKILLS/env2-extension-orchestrator
+    auto_restart: false
+    restart_delay: 10
+    max_restarts: 3
+    health_check: python validate_manifest.py --help
+    lock_file: .kilo/locks/env2_extension_orchestrator.lock
+    log_file: logs/env2_extension_orchestrator.log
+    window:
+      visible: false
+      hitl_required: false
+    deployment:
+      windows:
+        method: schtasks
+        task_name: env2-extension-orchestrator
+        auto_start: false
+semantic_clusters:
+  - extension_orchestration
+  - cdp
+  - m3
+  - chrominum
+  - mv3
