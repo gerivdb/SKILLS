@@ -13,3 +13,9 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# Hook ECOS Test Daemon auto-log (regénéré à chaque commit — dirty state inévitable)
+interception-log.txt
+
+# Rust compilation artifacts
+.kilo/plans/dax-rule-validator/target/
