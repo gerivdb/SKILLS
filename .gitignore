@@ -24,7 +24,3 @@ __pycache__/
 *.pyo
 !channels/registry.yaml
 
-
-interception-log.txt
-
-zcf_compliance_report.json
