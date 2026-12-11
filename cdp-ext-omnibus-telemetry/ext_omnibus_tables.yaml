@@ -1,0 +1,115 @@
+# Tables DAX — Extension Omnibus Telemetry (cdp-ext-omnibus-telemetry)
+# IntentHash: 0xSKILL_CDP_EXT_OMNIBUS_TELEMETRY_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:35:00Z"
+skill: cdp-ext-omnibus-telemetry
+profil: "Profil 2"
+cdp_port: 9222
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — ext_omnibus_telemetry
+  # Une ligne par extension Chromium détectée dans une passe CDP
+  # ------------------------------------------------------------------
+  ext_omnibus_telemetry:
+    description: "Télémétrie unifiée des extensions Chromium actives (une passe CDP)"
+    primary_key: telemetry_id
+    columns:
+      - name: telemetry_id
+        type: TEXT
+        description: "Identifiant de la télémétrie (hash de l'extension)"
+        example: "ext_abc123"
+      - name: extension_id
+        type: TEXT
+        description: "ID de l'extension Chrome (chrome-extension://<id>)"
+        example: "clawx_extension_id"
+      - name: target_id
+        type: TEXT
+        description: "ID de la cible CDP associée"
+        example: "target_service_worker_42"
+      - name: type
+        type: TEXT
+        description: "Type de cible (service_worker, popup, sidepanel, content_script)"
+        example: "service_worker"
+      - name: url
+        type: TEXT
+        description: "URL de l'extension (tronquée à 300 car.)"
+        example: "chrome-extension://clawx/background.js"
+      - name: version_live
+        type: TEXT
+        description: "Version du manifest lu en live via CDP"
+        example: "1.0.0"
+      - name: version_disk
+        type: TEXT
+        description: "Version du manifest sur disque (si disponible)"
+        example: "1.0.0"
+      - name: status
+        type: TEXT
+        description: "Statut détecté : actif / inactif / erreur"
+        example: "actif"
+      - name: synaptic_bridge
+        type: INTEGER
+        description: "1 si window.SynapticBridge présent (contrat M3), 0 sinon"
+        example: 1
+      - name: storage_keys
+        type: TEXT
+        description: "Clés de stockage locales détectées (séparées par virgule)"
+        example: "wal_0x243_entries,clawx_memory,settings"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement (côté ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de l'inspection"
+        example: "2026-12-01T23:35:00Z"
+
+  # ------------------------------------------------------------------
+  # Table 2 — ext_omnibus_summary
+  # Résumé de l'audit des extensions
+  # ------------------------------------------------------------------
+  ext_omnibus_summary:
+    description: "Résumé de l'audit unifié des extensions Chromium"
+    primary_key: summary_id
+    columns:
+      - name: summary_id
+        type: TEXT
+        description: "Identifiant du résumé"
+        example: "summary_ext_20261201"
+      - name: total_extensions
+        type: INTEGER
+        description: "Nombre d'extensions détectées"
+        example: 7
+      - name: active_extensions
+        type: INTEGER
+        description: "Nombre d'extensions actives"
+        example: 5
+      - name: error_extensions
+        type: INTEGER
+        description: "Nombre d'extensions en erreur"
+        example: 1
+      - name: bridge_missing_count
+        type: INTEGER
+        description: "Nombre d'extensions sans SynapticBridge"
+        example: 2
+      - name: telemetry_hash
+        type: TEXT
+        description: "Hash SHA-256 de l'ensemble de la télémétrie"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC"
+        example: "2026-12-01T23:35:00Z"
+
+contraintes:
+  - lecture_seule_via_cdp: true
+  - une_seule_passe: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - pas_de_fetch_externe: true
+  - relais_8810_uniquement: true
+  - timeout_max_secondes: 30

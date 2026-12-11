@@ -1,0 +1,63 @@
+# Tables DAX — Page Load Diagnostic (cdp-page-load-diagnostic)
+# IntentHash: 0xSKILL_CDP_PAGE_LOAD_DIAGNOSTIC_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:30:00Z"
+skill: cdp-page-load-diagnostic
+profil: "Profil 2"
+cdp_port: 9222
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — page_load_diagnostic
+  # Rapport de diagnostic de chargement d'une page CDP
+  # ------------------------------------------------------------------
+  page_load_diagnostic:
+    description: "Rapport de diagnostic de chargement d'une page CDP"
+    primary_key: diagnostic_id
+    columns:
+      - name: diagnostic_id
+        type: TEXT
+        description: "Identifiant du diagnostic"
+        example: "diag_abc123"
+      - name: url
+        type: TEXT
+        description: "URL de la page"
+        example: "https://gemini.google.com/app/bae6bd6aab4e9ecf"
+      - name: ready_state
+        type: TEXT
+        description: "Etat de chargement : loading / interactive / complete"
+        example: "complete"
+      - name: console_errors
+        type: TEXT
+        description: "Erreurs console (separees par ;)"
+        example: ""
+      - name: failed_requests
+        type: TEXT
+        description: "Requetes reseau echec (separees par ;)"
+        example: ""
+      - name: iframes
+        type: INTEGER
+        description: "Nombre d'iframes detectees"
+        example: 4
+      - name: statut
+        type: TEXT
+        description: "Statut : ok / partial / failed"
+        example: "partial"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 du rapport (calcule cote ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC du diagnostic"
+        example: "2026-12-01T23:30:00Z"
+
+contraintes:
+  - lecture_seule_via_cdp: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - timeout_max_secondes: 30
