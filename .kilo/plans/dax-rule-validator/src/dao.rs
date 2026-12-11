@@ -51,6 +51,16 @@ pub struct Dao {
 }
 
 impl Dao {
+    pub fn conn_mut(&mut self) -> &mut Connection {
+        &mut self.conn
+    }
+
+    /// Crée un Dao sur une base SQLite en mémoire (utile pour les tests).
+    pub fn new_in_memory() -> rusqlite::Result<Self> {
+        let conn = Connection::open_in_memory()?;
+        Ok(Dao { conn })
+    }
+
     pub fn new(db_path: &Path) -> rusqlite::Result<Self> {
         let conn = Connection::open_with_flags(db_path, rusqlite::OpenFlags::SQLITE_OPEN_READ_ONLY)?;
         Ok(Dao { conn })
@@ -166,5 +176,42 @@ impl Dao {
             })
         })?.collect::<rusqlite::Result<Vec<_>>>()?;
         Ok(skills)
+    }
+}
+
+/// Représente une primitive M3
+#[derive(Debug, Clone, Serialize)]
+pub struct M3Primitive {
+    pub id: String,
+    pub name: String,
+    pub r#type: String,
+    pub description: Option<String>,
+    pub capabilities: Option<String>,
+    pub invoke_when: Option<String>,
+    pub dependencies: Option<String>,
+    pub path: Option<String>,
+    pub version: Option<String>,
+}
+
+impl Dao {
+    /// Récupère toutes les primitives M3
+    pub fn get_all_m3_primitives(&self) -> rusqlite::Result<Vec<M3Primitive>> {
+        let mut stmt = self.conn.prepare(
+            "SELECT id, name, type, description, capabilities, invoke_when, dependencies, path, version FROM m3_primitives ORDER BY id"
+        )?;
+        let primitives = stmt.query_map([], |row| {
+            Ok(M3Primitive {
+                id: row.get(0)?,
+                name: row.get(1)?,
+                r#type: row.get(2)?,
+                description: row.get(3)?,
+                capabilities: row.get(4)?,
+                invoke_when: row.get(5)?,
+                dependencies: row.get(6)?,
+                path: row.get(7)?,
+                version: row.get(8)?,
+            })
+        })?.collect::<rusqlite::Result<Vec<_>>>()?;
+        Ok(primitives)
     }
 }
