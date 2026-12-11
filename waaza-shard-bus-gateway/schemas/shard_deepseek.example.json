@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "shard_deepseek.example.json",
+  "description": "Exemple de payload WAZAA pour L4-TOOLS/SKILLS/shard.deepseek conforme au schéma shard_event.schema.json",
+  "playground": "deepseek",
+  "utc": "2026-12-02T05:45:00Z",
+  "sha256": "PLACEHOLDER_SHA256_64_CHARS",
+  "payload": {
+    "session_id": "deepseek-test-20261202",
+    "short_id": "deepseek-test-2026",
+    "status": "active",
+    "title": "Réponse deepseek - cadre test",
+    "url": "https://chat.deepseek.com/",
+    "last_message_hash": "PLACEHOLDER_LAST_MESSAGE_HASH",
+    "causal_epoch": 1,
+    "source_topic": "llm-playground-cadre:deepseek",
+    "response_index": 0,
+    "response_text": "CADRE DEEPSEEK REÇU ET COMPRIS"
+  },
+  "intent_hash": "0xM3_WAZAA_TOPIC_MANAGER_20261202"
+}

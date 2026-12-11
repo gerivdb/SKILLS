@@ -1,0 +1,25 @@
+RAPPORT D'INCIDENT — Échappement structurel de PowerShell (ENV2)
+
+Contexte :
+- Workstation HP Z600 (2x Xeon E5620, 24 Go DDR3), Windows
+- Écosystème gerivbd / KiloCode, CDP port 9222, Profil 2 Chromium authentifié
+- Règles de gouvernance actives : BDCP, shell-only-no-interactive, explicit-path-compliance, win32-hidden-window-enforcement
+
+Problème :
+Échappement structurel de PowerShell à travers les couches d'interprétation (Kilo agent → bash/cmd → powershell.exe → moteur PS). Les caractères d'échappement (guillemets, backslashes, variables $, séquences \n) sont corrompus à chaque transition.
+
+Incidents observés dans cette session :
+1. cmd /c "powershell -File \"...\"" → 'Le chemin d'accès UNC doit avoir le format \\serveur\partage' (les \" sont interprétés par cmd comme début de chemin UNC)
+2. cmd /c "powershell ... -File D:\..." → 'Le terminateur '' est manquant dans la chaîne' (guillemets internes coupent la commande cmd)
+3. Get-Process -Name chrome -Force → paramètre -Force inexistant sur Get-Process (conflit avec Stop-Process)
+4. subprocess.Popen sans CREATE_NO_WINDOW → fenêtres console visibles pour l'utilisateur
+
+Cause racine :
+Empilement de couches d'interprétation sans couche d'échappement dédiée centrale. Chaque transition peut consommer, transformer ou interpréter prématurément les caractères d'échappement.
+
+Demande à Gemini :
+1. Donnez votre avis sur ce diagnostic de cause racine.
+2. Cherchez dans le Kilo Marketplace des serveurs MCP (Model Context Protocol) qui permettraient d'exécuter des commandes PowerShell sur Windows depuis un agent LLM sans passer par une ligne de commande intermédiaire, évitant ainsi toute couche d'échappement. Cherchez spécifiquement : 'shell executor', 'command wrapper', 'PowerShell runner', 'process launcher', 'command serialization' dans le marketplace Kilo.
+3. Proposez une architecture de contournement structurel (couche d'échappement centralisée, fichiers .ps1 intermédiaires, exécution via stdin, etc.).
+
+Répondez en français, de manière structurée, avec des références si possible.
