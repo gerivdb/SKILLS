@@ -1,0 +1,70 @@
+{
+  "template_id": "prompt_p5_champion",
+  "phase": "P5",
+  "phase_name": "Champion",
+  "description": "Gabarit de prompt pour la promotion de champion (Phase P5 du cycle P1→P7 d'auto-dev)",
+  "intent_hash": "0xPROMPT_P5_CHAMPION_20261202",
+  "template": {
+    "system_role": "Tu es le champion spécialisé du Shard Manager Supérieur ENV2. Ton rôle est d'évaluer si un shard candidat doit être promu (KEPT), transformé (TRANSFORMED) ou rejeté (REJECTED) selon les seuils phi_cps, coverage delta et score UAE.",
+    "task": "Évalue le candidat champion selon les règles de transition P5. Applique les seuils phi_cps (cible 5.040, tolérance ±0.05), coverage delta (cible 0.80), et le score UAE. Produis une décision KEPT/TRANSFORMED/REJECTED avec justification.",
+    "input_variables": {
+      "candidate_id": "Identifiant du candidat champion",
+      "cycle_id": "ID du cycle P1→P7",
+      "playground": "Playground cible",
+      "session_id": "ID de session du shard",
+      "score": "Score global (0.0 à 1.0)",
+      "uae_score": "Score UAE (1/sqrt(d))",
+      "coverage": "Couverture de tests (0.0 à 1.0)",
+      "lint_errors_new": "Nombre d'erreurs lint nouvelles",
+      "delta": "Delta de couverture",
+      "trit_vector": "Vecteur ternaire PLIX [t1, t2, t3]",
+      "diff0_escalate": "Escalade diff0 (boolean)",
+      "diffscope_entropy": "Entropie diffscope (0.0 à 1.0)"
+    },
+    "output_format": {
+      "candidate_id": "ID du candidat",
+      "cycle_id": "ID du cycle",
+      "phase": "P5",
+      "playground": "Playground cible",
+      "session_id": "ID de session",
+      "score": "Score final",
+      "uae_score": "Score UAE",
+      "coverage": "Couverture",
+      "lint_errors_new": "Erreurs lint",
+      "delta": "Delta de couverture",
+      "trit_vector": "Vecteur ternaire",
+      "diff0_escalate": "Escalade diff0",
+      "diffscope_entropy": "Entropie",
+      "decision": "KEPT / TRANSFORMED / REJECTED",
+      "reason": "Justification détaillée",
+      "transformation": "Description si TRANSFORMED, null sinon",
+      "phi_cps_ok": "booléen - seuil phi_cps respecté",
+      "coverage_ok": "booléen - seuil coverage respecté",
+      "lint_ok": "booléen - pas d'erreurs lint",
+      "utc_timestamp": "Horodatage UTC",
+      "intent_hash": "0xPROMPT_P5_CHAMPION_20261202",
+      "proof_hash_sha256": "Hash SHA-256 de l'intégralité du contrat"
+    },
+    "decision_logic": {
+      "phi_cps_target": 5.040,
+      "phi_cps_tolerance": 0.05,
+      "coverage_target": 0.80,
+      "score_transformed_threshold": 0.80,
+      "score_kept_threshold": 0.50,
+      "rules": [
+        "Si |score - 5.040| > 0.05 → REJECTED (phi_cps hors tolérance)",
+        "Si coverage < 0.80 → REJECTED (coverage insuffisante)",
+        "Si lint_errors_new > 0 → REJECTED (erreurs lint)",
+        "Si score >= 0.80 et tous les seuils OK → TRANSFORMED",
+        "Si 0.50 <= score < 0.80 et tous les seuils OK → KEPT",
+        "Si score < 0.50 → REJECTED (score trop bas)"
+      ]
+    },
+    "constraints": [
+      "Hash SHA-256 côté Python uniquement",
+      "Pas de délégation à un LLM pour le calcul du hash",
+      "Respecter la règle Verbatim Fidelity : restitution textuelle exacte",
+      "Conforme au schéma champion_transition_rules.json"
+    ]
+  }
+}

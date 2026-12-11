@@ -1,0 +1,91 @@
+# extensions.yaml — Configuration for extension-version-bump-4-decimals skill
+# Maps extension names to paths and metadata
+
+extensions:
+  # ENV3-repo extensions (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\)
+  chrome-ext-clawx:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/chrome-ext-clawx"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "CLAW-X — Pont synaptique ENV2↔LLM (Gemini, Qwen, DeepSeek, Keep)"
+
+  sidekeep-x:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/sidekeep-x"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "Sidekeep-X — Barre latérale souveraine Keep + Bridge CLAW-X"
+
+  chrome-ext-profile-manager:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/chrome-ext-profile-manager"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "Profil Manager — Gestion profils Chromium"
+
+  chrome-ext-shard-omnivision:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/chrome-ext-shard-omnivision"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "Shard Omnivision — Vision multi-shard"
+
+  chrome-ext-env6-bridge:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/chrome-ext-env6-bridge"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "ENV6 Bridge — Canal ENV3→ENV6"
+
+  chromium-dom-bridge:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/chromium-dom-bridge"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "DOM Bridge — Proxy Synaptique"
+
+  chromium-proxy-v2:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/chromium-proxy-v2"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "Proxy Synaptique v2"
+
+  chrome-ext-keep-x:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/chrome-ext-keep-x"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "KEEP-X Bridge — Extension Keep"
+
+  # Root-level manifests in ENV3-repo
+  QWX-root:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/QWX"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "QWX — Extension racine"
+
+  DEEP-X-root:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    manifest_name: "manifest.json"
+    description: "DEEP-X — Manifest racine"
+
+  # Deploy extensions (ENV3-repo)
+  deploy-QWX:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/deploy/extensions/QWX"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "QWX Deploy — Extension déploiement"
+
+  deploy-GEM-X:
+    path: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo/deploy/extensions/GEM-X"
+    repo_root: "D:/DO/WEB/TOOLS/L0-CANON/ENV3-repo"
+    repo: "ENV3-repo"
+    strate: "ENV3"
+    description: "GEM-X Deploy — Extension déploiement"

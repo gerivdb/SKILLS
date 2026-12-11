@@ -1,0 +1,54 @@
+# Tables DAX — Browser Reload (cdp-browser-reloader)
+# IntentHash: 0xSKILL_CDP_BROWSER_RELOADER_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:20:00Z"
+skill: cdp-browser-reloader
+profil: "Profil 2"
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — browser_reload_log
+  # Log de rechargement de Chromium Profil 2 avec extensions
+  # ------------------------------------------------------------------
+  browser_reload_log:
+    description: "Log de rechargement de Chromium Profil 2 avec extensions chargees"
+    primary_key: reload_id
+    columns:
+      - name: reload_id
+        type: TEXT
+        description: "Identifiant du reload"
+        example: "reload_4A2B1C3D"
+      - name: pid
+        type: INTEGER
+        description: "PID du processus Chromium"
+        example: 10184
+      - name: extensions_chargees
+        type: TEXT
+        description: "Extensions chargees (separes par virgule)"
+        example: "GEM-X,DEEP-X,Sidekeep-X,CLAW-X"
+      - name: cdp_port
+        type: INTEGER
+        description: "Port CDP utilise"
+        example: 9222
+      - name: statut
+        type: TEXT
+        description: "Statut : reloaded / failed"
+        example: "reloaded"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 du rapport (calcule cote ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC du rechargement"
+        example: "2026-12-01T23:20:00Z"
+
+contraintes:
+  - utilisation_wmi_uniquement: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - timeout_max_secondes: 60
