@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "shard_qwen.example.json",
+  "description": "Exemple de payload WAZAA pour L4-TOOLS/SKILLS/shard.qwen conforme au schéma shard_event.schema.json",
+  "playground": "qwen",
+  "utc": "2026-12-02T05:45:00Z",
+  "sha256": "PLACEHOLDER_SHA256_64_CHARS",
+  "payload": {
+    "session_id": "qwen-test-20261202",
+    "short_id": "qwen-test-2026",
+    "status": "active",
+    "title": "Réponse qwen - cadre test",
+    "url": "https://chat.qwen.ai/c/22f9cac9-675e-44db-ae49-5e0a8a1cf1e4",
+    "last_message_hash": "PLACEHOLDER_LAST_MESSAGE_HASH",
+    "causal_epoch": 1,
+    "source_topic": "llm-playground-cadre:qwen",
+    "response_index": 0,
+    "response_text": "CADRE QWEN REÇU ET COMPRIS"
+  },
+  "intent_hash": "0xM3_WAZAA_TOPIC_MANAGER_20261202"
+}
