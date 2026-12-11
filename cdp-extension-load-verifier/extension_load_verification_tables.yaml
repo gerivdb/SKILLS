@@ -1,0 +1,59 @@
+# Tables DAX — Extension Load Verification (cdp-extension-load-verifier)
+# IntentHash: 0xSKILL_CDP_EXTENSION_LOAD_VERIFIER_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:35:00Z"
+skill: cdp-extension-load-verifier
+profil: "Profil 2"
+cdp_port: 9222
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — extension_load_verification
+  # Verification de chargement des extensions Chromium dans le navigateur CDP
+  # ------------------------------------------------------------------
+  extension_load_verification:
+    description: "Verification du chargement des extensions Chromium dans le navigateur CDP"
+    primary_key: verification_id
+    columns:
+      - name: verification_id
+        type: TEXT
+        description: "Identifiant de la verification"
+        example: "verif_abc123"
+      - name: extension_name
+        type: TEXT
+        description: "Nom de l'extension"
+        example: "GEM-X"
+      - name: extension_id
+        type: TEXT
+        description: "ID de l'extension Chrome"
+        example: "hbbddblddnakgfdihhcejbgmegfogoon"
+      - name: version_disque
+        type: TEXT
+        description: "Version du manifest sur disque"
+        example: "2.0.0"
+      - name: version_live
+        type: TEXT
+        description: "Version live lue via CDP"
+        example: "2.0.0"
+      - name: statut
+        type: TEXT
+        description: "Statut : charge / non_charge / erreur"
+        example: "charge"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement (calcule cote ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de la verification"
+        example: "2026-12-01T23:35:00Z"
+
+contraintes:
+  - lecture_seule_via_cdp: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - timeout_max_secondes: 30

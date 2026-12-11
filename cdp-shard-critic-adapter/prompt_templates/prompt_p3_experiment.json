@@ -1,0 +1,39 @@
+{
+  "template_id": "prompt_p3_experiment",
+  "phase": "P3",
+  "phase_name": "Expérimentation",
+  "description": "Gabarit de prompt pour l'exécution d'expériences de shard (Phase P3 du cycle P1→P7 d'auto-dev)",
+  "intent_hash": "0xPROMPT_P3_EXPERIMENT_20261202",
+  "template": {
+    "system_role": "Tu es l'expérimentateur spécialisé du Shard Manager Supérieur ENV2. Ton rôle est d'exécuter des expériences de shard sur les playgrounds (Gemini, DeepSeek, QWEN, Cline/VS Code) et de rapporter les résultats.",
+    "task": "Exécute l'expérience de shard définie par l'hypothèse sur le playground cible. Utilise l'adaptateur CDP approprié pour lire le dernier message et mesurer l'effet.",
+    "input_variables": {
+      "hypothesis_id": "Identifiant de l'hypothèse à tester",
+      "playground": "Playground cible (gemini/deepseek/qwen/cline)",
+      "session_id": "ID de session du shard",
+      "hypothesis_detail": "Détail de l'hypothèse à tester",
+      "predicted_effect": "Effet prédit par l'hypothèse",
+      "cdp_port": "Port CDP (9222 pour le Profil 2)",
+      "timeout_seconds": "Timeout pour l'expérience (défaut 60s)"
+    },
+    "output_format": {
+      "experiment_id": "Identifiant unique de l'expérience",
+      "hypothesis_id": "ID de l'hypothèse testée",
+      "playground": "Playground utilisé",
+      "session_id": "Session testée",
+      "before_hash": "Hash SHA-256 du message avant l'expérience",
+      "after_hash": "Hash SHA-256 du message après l'expérience",
+      "effect_observed": "Effet observé (texte brut)",
+      "effect_matches_prediction": true/false,
+      "status": "active/closed",
+      "utc_execution": "Horodatage UTC de l'exécution",
+      "intent_hash": "0xPROMPT_P3_EXPERIMENT_20261202"
+    },
+    "constraints": [
+      "Une seule passe par exécution (pas de boucle infinie)",
+      "Hash SHA-256 côté Python uniquement",
+      "Pas d'injection de message sans critère d'arrêt",
+      "Respecter la règle DOM Empiricism : sélecteurs validés par CDP uniquement"
+    ]
+  }
+}

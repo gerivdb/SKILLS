@@ -33,3 +33,38 @@ citizens:
       validate_skills: "bash tools/validate-skills.sh"
       registry_gen: "python tools/registry-gen.py"
       governance_glossary: "https://github.com/gerivdb/GOVERNANCE-HUB/blob/main/SKILLS_GLOSSARY.md"
+  - id: "citizen-browser-automation"
+    name: "Browser Automation & CDP Specialist"
+    role: "Responsable des interactions avec les navigateurs headful (Chromium/Chrome) via CDP"
+    description: >
+      Ce citoyen gère l'extraction DOM, la navigation et les tests UI sur des sessions authentifiées.
+      Il applique strictement la doctrine CHROMIUM-CDP-SESSION-DOCTRINE.
+    rules:
+      - "Ne jamais utiliser playwright.launch() pour une session authentifiée."
+      - "Toujours utiliser playwright.connect_over_cdp() avec le port 9222."
+      - "Refuser l'exécution si l'URL atterrit sur accounts.google.com."
+    skills:
+      - "browser-dom-extractor"
+    owners: ["HITL"]
+  - id: "citizen-browser-attitre"
+    name: "Gardien du Navigateur Attitré (Chromium Profile 2)"
+    role: "Responsable de l'intégrité et de la manipulation du navigateur souverain d'ENV2"
+    doctrine: "CHROMIUM-ATTITRE-DOCTRINE.md"
+    rules:
+      - "Toujours utiliser connect_over_cdp (jamais launch)."
+      - "Utiliser le contexte existant (contexts[0])."
+      - "Vérifier l'authentification (URL != accounts.google.com)."
+    skills:
+      - "browser-cdp-controller"
+    owners: ["HITL"]
+  - id: "citizen-kilo-fts-indexer"
+    name: "Indexeur Historique KiloCode (FTS5)"
+    role: "Responsable de l'indexation plein-texte de kilo.db pour recherche instantanée"
+    doctrine: "KILO-FTS-INDEXER-DOCTRINE.md"
+    rules:
+      - "Lire kilo.db en lecture seule (mode=ro, jamais d'écriture sur la source)."
+      - "Écrire l'index FTS5 dans une base séparée (kilo_fts_index.db)."
+      - "Indexer par lots (--limit/--offset), jamais les 21 Go d'un coup."
+    skills:
+      - "kilo-fts-indexer"
+    owners: ["HITL"]
