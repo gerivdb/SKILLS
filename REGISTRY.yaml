@@ -2,2213 +2,2176 @@ registry:
   name: SKILLS
   version: 1.0.0
   description: Skill registry for gerivdb ecosystem
-  total_skills: 102
-  last_updated: '2026-10-25T05:10:35.861536+00:00'
-  skills:
-  - id: admg-ml-benchmark
-    name: admg-ml-benchmark
-    description: Skill admg-ml-benchmark — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: admg-ml-benchmark/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - admg-ml-benchmark
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ADMG_ML_BENCHMARK_20261025
-  - id: admg-ml-debug
-    name: admg-ml-debug
-    description: Skill admg-ml-debug — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: admg-ml-debug/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - admg-ml-debug
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ADMG_ML_DEBUG_20261025
-  - id: admg-ml-doc-generator
-    name: admg-ml-doc-generator
-    description: Skill admg-ml-doc-generator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: admg-ml-doc-generator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - admg-ml-doc-generator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ADMG_ML_DOC_GENERATOR_20261025
-  - id: admg-ml-lint
-    name: admg-ml-lint
-    description: Skill admg-ml-lint — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: admg-ml-lint/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - admg-ml-lint
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ADMG_ML_LINT_20261025
-  - id: admg-ml-parser
-    name: admg-ml-parser
-    description: Skill admg-ml-parser — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: admg-ml-parser/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - admg-ml-parser
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ADMG_ML_PARSER_20261025
-  - id: admg-ml-test-generator
-    name: admg-ml-test-generator
-    description: Skill admg-ml-test-generator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: admg-ml-test-generator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - admg-ml-test-generator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ADMG_ML_TEST_GENERATOR_20261025
-  - id: agent-ipc-socket-triage
-    name: agent-ipc-socket-triage
-    description: Skill agent-ipc-socket-triage — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-ipc-socket-triage/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-ipc-socket-triage
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xSKILL_IST_20261025
-  - id: agent-lease-arbiter
-    name: agent-lease-arbiter
-    description: Skill agent-lease-arbiter — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-lease-arbiter/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-lease-arbiter
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xAGENT_LEASE_ARBITER_20261025
-  - id: agent-manager-api-server
-    name: agent-manager-api-server
-    description: Skill agent-manager-api-server — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-manager-api-server/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-manager-api-server
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xAGENT_MANAGER_API_SERVER_20260808
-  - id: agent-manager-diagnostics
-    name: agent-manager-diagnostics
-    description: Skill agent-manager-diagnostics — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-manager-diagnostics/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-manager-diagnostics
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xAGENT_MANAGER_DIAGNOSTICS_SKILL_20260809
-  - id: agent-manager-mode-router
-    name: agent-manager-mode-router
-    description: Skill agent-manager-mode-router — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-manager-mode-router/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-manager-mode-router
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xAGENT_MANAGER_MODE_ROUTER_20260808
-  - id: agent-manager-session-orchestrator
-    name: agent-manager-session-orchestrator
-    description: Skill agent-manager-session-orchestrator — importé depuis répertoire
-      physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-manager-session-orchestrator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-manager-session-orchestrator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xAGENT_MANAGER_SESSION_ORCHESTRATOR_20260808
-  - id: agent-process-forensics
-    name: agent-process-forensics
-    description: Skill agent-process-forensics — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-process-forensics/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-process-forensics
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xSKILL_APF_20261025
-  - id: agent-worktree-pruner
-    name: agent-worktree-pruner
-    description: Skill agent-worktree-pruner — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: agent-worktree-pruner/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - agent-worktree-pruner
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xAGENT_WORKTREE_PRUNER_20261025
-  - id: artifact-quality-checker
-    name: artifact-quality-checker
-    description: Skill artifact-quality-checker — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: artifact-quality-checker/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - verifier qualite artefact
-    - probes P-101 P-109
-    - artifact quality
-    - MOX validation
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xARTIFACT_QUALITY_CHECKER_20260806
-  - id: audit-repo
-    name: audit-repo
-    description: Skill audit-repo — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: audit-repo/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - audit-repo
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xAUDIT_REPO_SKILL_20260809
-  - id: branch-auditor
-    name: branch-auditor
-    description: Skill branch-auditor — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: branch-auditor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - branch-auditor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xBRANCH_AUDITOR_20260808
-  - id: branch-hygiene-auditor
-    name: branch-hygiene-auditor
-    description: Skill branch-hygiene-auditor — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: branch-hygiene-auditor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - branch-hygiene-auditor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xBRANCH_HYGIENE_AUDITOR_20260809
-  - id: branch-name-validator
-    name: branch-name-validator
-    description: Skill branch-name-validator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: branch-name-validator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - branch-name-validator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xBRANCH_NAME_VALIDATOR_20260808
-  - id: bridge-auditor
-    name: bridge-auditor
-    description: Skill bridge-auditor — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: bridge-auditor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - bridge-auditor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_BRIDGE_AUDITOR_20260808
-  - id: causal-bisimulation
-    name: causal-bisimulation
-    description: Skill causal-bisimulation — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: causal-bisimulation/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - causal-bisimulation
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CAUSAL_BISIMULATION_20261025
-  - id: causal-conflict-resolver
-    name: causal-conflict-resolver
-    description: Skill causal-conflict-resolver — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: causal-conflict-resolver/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - causal-conflict-resolver
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CAUSAL_CONFLICT_RESOLVER_20261025
-  - id: causal-edge-validator
-    name: causal-edge-validator
-    description: Skill causal-edge-validator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: causal-edge-validator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - causal-edge-validator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CAUSAL_EDGE_VALIDATOR_20261025
-  - id: causal-graph-diff
-    name: causal-graph-diff
-    description: Skill causal-graph-diff — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: causal-graph-diff/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - causal-graph-diff
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CAUSAL_GRAPH_DIFF_20261025
-  - id: certified-code-generator
-    name: certified-code-generator
-    description: Skill certified-code-generator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: certified-code-generator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - certified-code-generator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CERTIFIED_CODE_GENERATOR_20260808
-  - id: citizenship-auditor
-    name: citizenship-auditor
-    description: Skill citizenship-auditor — importé depuis répertoire physique L4-TOOLS
-    version: 1.1.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: citizenship-auditor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - citizenship-auditor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CITIZENSHIP_AUDITOR_20260814
-  - id: close-loop-detector
-    name: close-loop-detector
-    description: Skill close-loop-detector — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: close-loop-detector/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - close-loop-detector
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xCLOSE_LOOP_DETECTOR_20260730
-  - id: conditional-validation
-    name: conditional-validation
-    description: Skill conditional-validation — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: conditional-validation/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - conditional-validation
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CONDITIONAL_VALIDATION_20260808
-  - id: context-engineering
-    name: context-engineering
-    description: Skill context-engineering — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: context-engineering/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - context-engineering
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_CONTEXT_ENGINEERING_20260808
-  - id: dbc-scaffolder
-    name: dbc-scaffolder
-    description: Skill dbc-scaffolder — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: dbc-scaffolder/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - dbc-scaffolder
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_DBC_SCAFFOLDER_20260808
-  - id: delta-optimizer
-    name: delta-optimizer
-    description: Skill delta-optimizer — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: delta-optimizer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - delta-optimizer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_DELTA_OPTIMIZER_20260808
-  - id: drift-axis-scaffolder
-    name: drift-axis-scaffolder
-    description: Skill drift-axis-scaffolder — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: drift-axis-scaffolder/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - drift-axis-scaffolder
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_DRIFT_AXIS_SCAFFOLDER_20260808
-  - id: ecosystem-brain
-    name: ecosystem-brain
-    description: Skill ecosystem-brain — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: ecosystem-brain/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - ecosystem-brain
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ECOSYSTEM_BRAIN_20260807
-  - id: ecosystem-probe
-    name: ecosystem-probe
-    description: Skill ecosystem-probe — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: ecosystem-probe/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - ecosystem-probe
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ECOSYSTEM_PROBE_20260807
-  - id: forensic-runners
-    name: forensic-runners
-    description: Skill forensic-runners — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: forensic-runners/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - forensic-runners
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_FORENSIC_RUNNERS_20260810
-  - id: frontmatter-guardian
-    name: frontmatter-guardian
-    description: Skill frontmatter-guardian — importé depuis répertoire physique L4-TOOLS
-    version: 1.1.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: frontmatter-guardian/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - frontmatter-guardian
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xFRONTMATTER_GUARDIAN_HADMG_20260811
-  - id: git-lock-rescuer
-    name: git-lock-rescuer
-    description: Skill git-lock-rescuer — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: git-lock-rescuer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - git-lock-rescuer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xGIT_LOCK_RESCUER_20260810
-  - id: git-workflow-enforcer
-    name: git-workflow-enforcer
-    description: Skill git-workflow-enforcer — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: git-workflow-enforcer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - git-workflow-enforcer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xGIT_WORKFLOW_ENFORCER_20260808
-  - id: gitignore-harmonizer
-    name: gitignore-harmonizer
-    description: Skill gitignore-harmonizer — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: gitignore-harmonizer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - gitignore-harmonizer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_GITIGNORE_HARMONIZER_20260808
-  - id: hadmg-omega
-    name: hadmg-omega
-    description: Skill hadmg-omega — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: hadmg-omega/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - hadmg-omega
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_HADMG_OMEGA_20261025
-  - id: hexagonal-scaffolder
-    name: hexagonal-scaffolder
-    description: Skill hexagonal-scaffolder — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: hexagonal-scaffolder/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - hexagonal-scaffolder
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_HEXAGONAL_SCAFFOLDER_20260808
-  - id: intent-hash-branch-mapper
-    name: intent-hash-branch-mapper
-    description: Skill intent-hash-branch-mapper — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: intent-hash-branch-mapper/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - intent-hash-branch-mapper
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xINTENT_HASH_BRANCH_MAPPER_20260808
-  - id: jest-chai-migration
-    name: jest-chai-migration
-    description: Skill jest-chai-migration — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: jest-chai-migration/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - jest-chai-migration
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xJEST_CHAI_MIGRATION_20260812
-  - id: keel-meta-loop
-    name: keel-meta-loop
-    description: Skill keel-meta-loop — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: keel-meta-loop/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - keel-meta-loop
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KEEL_META_LOOP_20260808
-  - id: kg-l-builder
-    name: kg-l-builder
-    description: Skill kg-l-builder — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kg-l-builder/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kg-l-builder
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KG_L_BUILDER_20261025
-  - id: kg-l-indexer
-    name: kg-l-indexer
-    description: Skill kg-l-indexer — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kg-l-indexer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kg-l-indexer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KG_L_INDEXER_20261025
-  - id: kg-l-migrator
-    name: kg-l-migrator
-    description: Skill kg-l-migrator — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kg-l-migrator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kg-l-migrator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KG_L_MIGRATOR_20261025
-  - id: kg-l-query
-    name: kg-l-query
-    description: Skill kg-l-query — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kg-l-query/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kg-l-query
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KG_L_QUERY_20261025
-  - id: kg-l-rollback
-    name: kg-l-rollback
-    description: Skill kg-l-rollback — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kg-l-rollback/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kg-l-rollback
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KG_L_ROLLBACK_20261025
-  - id: kg-l-visualizer
-    name: kg-l-visualizer
-    description: Skill kg-l-visualizer — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kg-l-visualizer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kg-l-visualizer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KG_L_VISUALIZER_20261025
-  - id: kilo-rule-auditor
-    name: kilo-rule-auditor
-    description: Skill kilo-rule-auditor — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kilo-rule-auditor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kilo-rule-auditor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xKILO_RULE_AUDITOR_20260810
-  - id: kilo-worktree-reconciler
-    name: kilo-worktree-reconciler
-    description: Skill kilo-worktree-reconciler — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: kilo-worktree-reconciler/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kilo-worktree-reconciler
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xKILO_WORKTREE_RECONCILER_20260810
-  - id: kiva-ci-local
-    name: kiva-ci-local
-    description: Skill kiva-ci-local — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: kiva-ci-local/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - kiva-ci-local
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KIVA_CI_LOCAL_20260807
-  - id: known-repositories-updater
-    name: known-repositories-updater
-    description: Skill known-repositories-updater — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: known-repositories-updater/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - known-repositories-updater
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_KNOWN_REPOSITORIES_UPDATER_20260808
-  - id: laplace-proof-writer
-    name: laplace-proof-writer
-    description: Skill laplace-proof-writer — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: laplace-proof-writer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - laplace-proof-writer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_LAPLACE_PROOF_WRITER_20260808
-  - id: laplace-spectrum-analyzer
-    name: laplace-spectrum-analyzer
-    description: Skill laplace-spectrum-analyzer — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: laplace-spectrum-analyzer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - laplace-spectrum-analyzer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_LAPLACE_SPECTRUM_ANALYZER_20260808
-  - id: m5-production-monitor
-    name: m5-production-monitor
-    description: Skill m5-production-monitor — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: m5-production-monitor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - m5-production-monitor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_M5_PRODUCTION_MONITOR_20260808
-  - id: meta-coherence-validator
-    name: meta-coherence-validator
-    description: Skill meta-coherence-validator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: meta-coherence-validator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - meta-coherence-validator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_META_COHERENCE_VALIDATOR_20260808
-  - id: mox-plan-consultant
-    name: mox-plan-consultant
-    description: Skill mox-plan-consultant — importé depuis répertoire physique L4-TOOLS
-    version: 1.1.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: mox-plan-consultant/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - mox-plan-consultant
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_MOX_PLAN_CONSULTANT_20260814
-  - id: mox-validator
-    name: mox-validator
-    description: Skill mox-validator — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: mox-validator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - valider document MOX
-    - coherence cross-repo
-    - detecter contradictions
-    - classifier document
-    - convertir PRD vers PRD_MOC
-    - MOX validation
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xMOX_VALIDATOR_20260806
-  - id: n243-graph-builder
-    name: n243-graph-builder
-    description: Skill n243-graph-builder — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: n243-graph-builder/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - construire graphe N243
-    - ingerer repos
-    - mettre a jour index N243
-    - cross-repo graph
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xN243_GRAPH_BUILDER_20260806
-  - id: n243-query-engine
-    name: n243-query-engine
-    description: Skill n243-query-engine — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: n243-query-engine/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - requete N243
-    - TQL query
-    - cross-repo search
-    - graph query N243
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xN243_QUERY_ENGINE_20260806
-  - id: ontology-guardian
-    name: ontology-guardian
-    description: Skill ontology-guardian — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/ONTOLOGY
-    path: ontology-guardian/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - terme ontologique
-    - verifier terme
-    - bloquer terme
-    - ONTOLOGY validation
-    - concept non declare
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xONTOLOGY_GUARDIAN_20260806
-  - id: ontology-verses-validator
-    name: ontology-verses-validator
-    description: Skill ontology-verses-validator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: ontology-verses-validator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - ontology-verses-validator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_ONTOLOGY_VERSES_VALIDATOR_20260808
-  - id: operational-verification
-    name: operational-verification
-    description: Skill operational-verification — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: operational-verification/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - operational-verification
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xOPERATIONAL_VERIFICATION_20260811
-  - id: skills-pack
-    name: skills-pack
-    description: Skill perplexity — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: skills-pack/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - perplexity
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xSKILL_PERPLEXITY_20261025
-  - id: powershell-json-safe
-    name: powershell-json-safe
-    description: Skill powershell-json-safe — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: powershell-json-safe/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - powershell-json-safe
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xPOWERSHELL_JSON_SAFE_20260810
-  - id: prd-moc-generator
-    name: prd-moc-generator
-    description: Skill prd-moc-generator — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: prd-moc-generator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - prd-moc-generator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_PRD_MOC_GENERATOR_20260808
-  - id: pre-impl-inventory
-    name: pre-impl-inventory
-    description: Skill pre-impl-inventory — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: pre-impl-inventory/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - inventaire pre-implementation
-    - asset inventory
-    - pre-impl scan
-    - V21 prophetique
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xPRE_IMPL_INVENTORY_V21_20260806
-  - id: process-hygiene
-    name: process-hygiene
-    description: Skill process-hygiene — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: process-hygiene/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - process-hygiene
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xPROCESS_HYGIENE_20260809
-  - id: recall-ouroboros
-    name: recall-ouroboros
-    description: Skill recall-ouroboros — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: recall-ouroboros/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - recall-ouroboros
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_RECALL_OUROBOROS_20261025
-  - id: registry-prune
-    name: registry-prune
-    description: Skill registry-prune — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: registry-prune/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - registry-prune
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_REGISTRY_PRUNE_20260808
-  - id: registry-sync
-    name: registry-sync
-    description: Skill registry-sync — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: registry-sync/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - registry-sync
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_REGISTRY_SYNC_20260808
-  - id: repo-citizen-manager
-    name: repo-citizen-manager
-    description: Skill repo-citizen-manager — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: repo-citizen-manager/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - repo-citizen-manager
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_REPO_CITIZEN_MANAGER_20260808
-  - id: report-template
-    name: report-template
-    description: Skill report-template — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: report-template/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - report-template
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xREPORT_TEMPLATE_SKILL_20260809
-  - id: rlm-243-benchmark
-    name: rlm-243-benchmark
-    description: Skill rlm-243-benchmark — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: rlm-243-benchmark/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - rlm-243-benchmark
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_RLM_243_BENCHMARK_20260808
-  - id: self-improvement-loop
-    name: self-improvement-loop
-    description: Skill self-improvement-loop — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: self-improvement-loop/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - self-improvement-loop
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SELF_IMPROVEMENT_LOOP_20260808
-  - id: session-start-checklist
-    name: session-start-checklist
-    description: Skill session-start-checklist — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: session-start-checklist/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - session-start-checklist
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SESSION_START_CHECKLIST_20260812
-  - id: skill-auto-enroller
-    name: skill-auto-enroller
-    description: Skill skill-auto-enroller — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: skill-auto-enroller/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - skill-auto-enroller
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SKILL_AUTO_ENROLLER_20260808
-  - id: skill-scaffold
-    name: skill-scaffold
-    description: Skill skill-scaffold — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: skill-scaffold/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - skill-scaffold
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SKILL_SCAFFOLD_20260807
-  - id: skill-test-scaffolder
-    name: skill-test-scaffolder
-    description: Skill skill-test-scaffolder — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: skill-test-scaffolder/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - skill-test-scaffolder
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SKILL_TEST_SCAFFOLDER_20260808
-  - id: skills-validator
-    name: skills-validator
-    description: Skill skills-validator — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: skills-validator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - skills-validator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SKILLS_VALIDATOR_20260808
-  - id: sot-registry-guardian
-    name: sot-registry-guardian
-    description: Skill sot-registry-guardian — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: sot-registry-guardian/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - sot-registry-guardian
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SOT_REGISTRY_GUARDIAN_20260808
-  - id: spectrum-updater
-    name: spectrum-updater
-    description: Skill spectrum-updater — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: spectrum-updater/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - spectrum-updater
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SPECTRUM_UPDATER_20260808
-  - id: ssm-matrix-extractor
-    name: ssm-matrix-extractor
-    description: Skill ssm-matrix-extractor — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: ssm-matrix-extractor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - ssm-matrix-extractor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_SSM_MATRIX_EXTRACTOR_20260808
-  - id: ssot-referential-integrity
-    name: ssot-referential-integrity
-    description: Skill ssot-referential-integrity — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: ssot-referential-integrity/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - ssot-referential-integrity
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xSKILL_SRI_20261025
-  - id: stack-validation
-    name: stack-validation
-    description: Skill stack-validation — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: stack-validation/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - stack-validation
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_STACK_VALIDATION_20260808
-  - id: stash-hygiene-auditor
-    name: stash-hygiene-auditor
-    description: Skill stash-hygiene-auditor — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: stash-hygiene-auditor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - stash-hygiene-auditor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSTASH_HYGIENE_AUDITOR_20260809
-  - id: state-reducer
-    name: state-reducer
-    description: Skill state-reducer — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: state-reducer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - state-reducer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_STATE_REDUCER_20260808
-  - id: swarm-git-coordinator
-    name: swarm-git-coordinator
-    description: Skill swarm-git-coordinator — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: swarm-git-coordinator/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - swarm-git-coordinator
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSWARM_GIT_COORDINATOR_20260808
-  - id: thermal-predictor
-    name: thermal-predictor
-    description: Skill thermal-predictor — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: proposed
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: thermal-predictor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - thermal-predictor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_THERMAL_PREDICTOR_20260808
-  - id: traceability
-    name: traceability
-    description: Skill traceability — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: traceability/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - traceability
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xTRACEABILITY_SKILL_20260809
-  - id: typescript-compile-fixer
-    name: typescript-compile-fixer
-    description: Skill typescript-compile-fixer — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: typescript-compile-fixer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - typescript-compile-fixer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_TYPESCRIPT_COMPILE_FIXER_20261025
-  - id: validation-checklist
-    name: validation-checklist
-    description: Skill validation-checklist — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: validation-checklist/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - validation-checklist
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xVALIDATION_CHECKLIST_SKILL_20260809
-  - id: verify-dispatcher-cycle
-    name: verify-dispatcher-cycle
-    description: Skill verify-dispatcher-cycle — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: verify-dispatcher-cycle/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - verify-dispatcher-cycle
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_VERIFY_DISPATCHER_CYCLE_20261025
-  - id: vscode-storage-memento-inspector
-    name: vscode-storage-memento-inspector
-    description: Skill vscode-storage-memento-inspector — importé depuis répertoire
-      physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: vscode-storage-memento-inspector/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - vscode-storage-memento-inspector
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xSKILL_VSM_20261025
-  - id: vsx-packager
-    name: vsx-packager
-    description: Skill vsx-packager — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: vsx-packager/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - vsx-packager
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_VSX_PACKAGER_20261025
-  - id: wal-auto-logger
-    name: wal-auto-logger
-    description: Skill wal-auto-logger — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: wal-auto-logger/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - wal-auto-logger
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_WAL_AUTO_LOGGER_20260808
-  - id: webview-runtime-crash-analyzer
-    name: webview-runtime-crash-analyzer
-    description: Skill webview-runtime-crash-analyzer — importé depuis répertoire
-      physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: webview-runtime-crash-analyzer/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - webview-runtime-crash-analyzer
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Active
-    has_scripts: true
-    intent_hash: 0xSKILL_WCA_20261025
-  - id: worktree-hygiene-auditor
-    name: worktree-hygiene-auditor
-    description: Skill worktree-hygiene-auditor — importé depuis répertoire physique
-      L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/SKILLS
-    path: worktree-hygiene-auditor/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - worktree-hygiene-auditor
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xWORKTREE_HYGIENE_AUDITOR_20260809
-  - id: yaml-debug-forensic
-    name: yaml-debug-forensic
-    description: Skill yaml-debug-forensic — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: yaml-debug-forensic/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - yaml-debug-forensic
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_YAML_DEBUG_FORENSIC_20260808
-  - id: yaml-safe-injector
-    name: yaml-safe-injector
-    description: Skill yaml-safe-injector — importé depuis répertoire physique L4-TOOLS
-    version: 1.0.0
-    status: active
-    source: native
-    source_repo: gerivdb/GeriCode
-    path: yaml-safe-injector/SKILL.md
-    created: '2026-10-25'
-    updated: '2026-10-25'
-    author: gerivdb
-    license: MIT
-    type: general
-    triggers:
-    - yaml-safe-injector
-    domain: general
-    phi_weight: 0.005
-    assimilation_status: N/A
-    compliance: Legacy-Passive
-    has_scripts: false
-    intent_hash: 0xSKILL_YAML_SAFE_INJECTOR_20260808
+  total_skills: 105
+  last_updated: '2026-10-26T00:00:00Z'
+skills:
+- id: ARGUS-REMOTE-AUDITOR
+  name: ARGUS-REMOTE-AUDITOR
+  description: Skill ARGUS-REMOTE-AUDITOR
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ARGUS-REMOTE-AUDITOR/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ARGUS-REMOTE-AUDITOR
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: EPIC-DEPENDENCY-ENGINE
+  name: EPIC-DEPENDENCY-ENGINE
+  description: Skill EPIC-DEPENDENCY-ENGINE
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/EPIC-DEPENDENCY-ENGINE/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - EPIC-DEPENDENCY-ENGINE
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: admg-implementation
+  name: admg-implementation
+  description: Skill admg-implementation
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/admg-implementation/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - admg-implementation
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: argus-pipeline-runner
+  name: argus-pipeline-runner
+  description: Skill argus-pipeline-runner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/argus-pipeline-runner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - argus-pipeline-runner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: atomic-task-planner
+  name: atomic-task-planner
+  description: Skill atomic-task-planner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/atomic-task-planner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - atomic-task-planner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: batmcpext
+  name: batmcpext
+  description: Skill batmcpext
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/batmcpext/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - batmcpext
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: batverse-operators
+  name: batverse-operators
+  description: Skill batverse-operators
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/batverse-operators/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - batverse-operators
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: bdcp-mode-verification
+  name: bdcp-mode-verification
+  description: Skill bdcp-mode-verification
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/bdcp-mode-verification/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - bdcp-mode-verification
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: branch-guard
+  name: branch-guard
+  description: Skill branch-guard
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/branch-guard/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - branch-guard
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: buzz-parasitage
+  name: buzz-parasitage
+  description: Skill buzz-parasitage
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/buzz-parasitage/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - buzz-parasitage
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: capta-4d
+  name: capta-4d
+  description: Skill capta-4d
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/capta-4d/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - capta-4d
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: causal-engine
+  name: causal-engine
+  description: Skill causal-engine
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/causal-engine/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - causal-engine
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: cfmi-dashboard-generator
+  name: cfmi-dashboard-generator
+  description: Skill cfmi-dashboard-generator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/cfmi-dashboard-generator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - cfmi-dashboard-generator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: cfmi-scanner
+  name: cfmi-scanner
+  description: Skill cfmi-scanner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/cfmi-scanner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - cfmi-scanner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: coupling-matrix
+  name: coupling-matrix
+  description: Skill coupling-matrix
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/coupling-matrix/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - coupling-matrix
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: cross-repo-validator
+  name: cross-repo-validator
+  description: Skill cross-repo-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/cross-repo-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - cross-repo-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-artifact-builder
+  name: ctulu-artifact-builder
+  description: Skill ctulu-artifact-builder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-artifact-builder/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-artifact-builder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-cluster-propagator
+  name: ctulu-cluster-propagator
+  description: Skill ctulu-cluster-propagator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-cluster-propagator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-cluster-propagator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-graph-builder
+  name: ctulu-graph-builder
+  description: Skill ctulu-graph-builder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-graph-builder/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-graph-builder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-graph-delta-exporter
+  name: ctulu-graph-delta-exporter
+  description: Skill ctulu-graph-delta-exporter
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-graph-delta-exporter/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-graph-delta-exporter
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-louvain-clusterer
+  name: ctulu-louvain-clusterer
+  description: Skill ctulu-louvain-clusterer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-louvain-clusterer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-louvain-clusterer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-pagerank-runner
+  name: ctulu-pagerank-runner
+  description: Skill ctulu-pagerank-runner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-pagerank-runner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-pagerank-runner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-reposcope-extractor
+  name: ctulu-reposcope-extractor
+  description: Skill ctulu-reposcope-extractor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-reposcope-extractor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-reposcope-extractor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: ctulu-reposcope-scorer
+  name: ctulu-reposcope-scorer
+  description: Skill ctulu-reposcope-scorer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/ctulu-reposcope-scorer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - ctulu-reposcope-scorer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: declarative-scanner-builder
+  name: declarative-scanner-builder
+  description: Skill declarative-scanner-builder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/declarative-scanner-builder/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - declarative-scanner-builder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: dependency-injection
+  name: dependency-injection
+  description: Skill dependency-injection
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/dependency-injection/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - dependency-injection
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: doc-gate
+  name: doc-gate
+  description: Skill doc-gate
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/doc-gate/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - doc-gate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: doc-status-validator
+  name: doc-status-validator
+  description: Skill doc-status-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/doc-status-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - doc-status-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: dot-cache-manager
+  name: dot-cache-manager
+  description: Skill dot-cache-manager
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/dot-cache-manager/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - dot-cache-manager
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: event-system-coherence
+  name: event-system-coherence
+  description: Skill event-system-coherence
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/event-system-coherence/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - event-system-coherence
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: fractal-engineering-validator
+  name: fractal-engineering-validator
+  description: Skill fractal-engineering-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/fractal-engineering-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - fractal-engineering-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: gap-report-lifecycle
+  name: gap-report-lifecycle
+  description: Skill gap-report-lifecycle
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/gap-report-lifecycle/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - gap-report-lifecycle
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: gap-report-parser
+  name: gap-report-parser
+  description: Skill gap-report-parser
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/gap-report-parser/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - gap-report-parser
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: gateway-audit-autonomous
+  name: gateway-audit-autonomous
+  description: Skill gateway-audit-autonomous
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/gateway-audit-autonomous/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - gateway-audit-autonomous
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: generation-engine
+  name: generation-engine
+  description: Skill generation-engine
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/generation-engine/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - generation-engine
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: git-checkpoint
+  name: git-checkpoint
+  description: Skill git-checkpoint
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-checkpoint/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-checkpoint
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: git-hook-enforcer
+  name: git-hook-enforcer
+  description: Skill git-hook-enforcer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-hook-enforcer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-hook-enforcer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: governance-architect
+  name: governance-architect
+  description: Skill governance-architect
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/governance-architect/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - governance-architect
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: halo-co-abduction
+  name: halo-co-abduction
+  description: Skill halo-co-abduction
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/halo-co-abduction/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - halo-co-abduction
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: insight-capture
+  name: insight-capture
+  description: Skill insight-capture
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/insight-capture/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - insight-capture
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: intent-generation
+  name: intent-generation
+  description: Skill intent-generation
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/intent-generation/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - intent-generation
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: intent-version-bumper
+  name: intent-version-bumper
+  description: Skill intent-version-bumper
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/intent-version-bumper/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - intent-version-bumper
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: kilocode-worktree-agent
+  name: kilocode-worktree-agent
+  description: Skill kilocode-worktree-agent
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/kilocode-worktree-agent/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - kilocode-worktree-agent
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: korx-path-manager
+  name: korx-path-manager
+  description: Skill korx-path-manager
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/korx-path-manager/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - korx-path-manager
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: lifecycle-state-machine
+  name: lifecycle-state-machine
+  description: Skill lifecycle-state-machine
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/lifecycle-state-machine/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - lifecycle-state-machine
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: llm-rate-limit-fallback
+  name: llm-rate-limit-fallback
+  description: Skill llm-rate-limit-fallback
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/llm-rate-limit-fallback/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - llm-rate-limit-fallback
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: lore-validator
+  name: lore-validator
+  description: Skill lore-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/lore-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - lore-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: matrix-runner
+  name: matrix-runner
+  description: Skill matrix-runner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/matrix-runner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - matrix-runner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: module-registry
+  name: module-registry
+  description: Skill module-registry
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/module-registry/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - module-registry
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: n243-rust-scaffold
+  name: n243-rust-scaffold
+  description: Skill n243-rust-scaffold
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/n243-rust-scaffold/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - n243-rust-scaffold
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: patch-management
+  name: patch-management
+  description: Skill patch-management
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/patch-management/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - patch-management
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: plix-graph-generator
+  name: plix-graph-generator
+  description: Skill plix-graph-generator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/plix-graph-generator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - plix-graph-generator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: plix-inspector
+  name: plix-inspector
+  description: Skill plix-inspector
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/plix-inspector/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - plix-inspector
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: powershell-writer
+  name: powershell-writer
+  description: Skill powershell-writer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/powershell-writer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - powershell-writer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: pr-review-resolver
+  name: pr-review-resolver
+  description: Skill pr-review-resolver
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pr-review-resolver/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pr-review-resolver
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: prd-generation
+  name: prd-generation
+  description: Skill prd-generation
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/prd-generation/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - prd-generation
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: pre-flight-orchestrator
+  name: pre-flight-orchestrator
+  description: Skill pre-flight-orchestrator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pre-flight-orchestrator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pre-flight-orchestrator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-coverage-batch
+  name: repo-coverage-batch
+  description: Skill repo-coverage-batch
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-coverage-batch/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-coverage-batch
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-path-resolver
+  name: repo-path-resolver
+  description: Skill repo-path-resolver
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-path-resolver/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-path-resolver
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-ref-validator
+  name: repo-ref-validator
+  description: Skill repo-ref-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-ref-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-ref-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: repo-state-auditor
+  name: repo-state-auditor
+  description: Skill repo-state-auditor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/repo-state-auditor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - repo-state-auditor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-artefact
+  name: reposcope-artefact
+  description: Skill reposcope-artefact
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-artefact/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-artefact
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-compare
+  name: reposcope-compare
+  description: Skill reposcope-compare
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-compare/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-compare
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-extract
+  name: reposcope-extract
+  description: Skill reposcope-extract
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-extract/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-extract
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-propagate
+  name: reposcope-propagate
+  description: Skill reposcope-propagate
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-propagate/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-propagate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: reposcope-score
+  name: reposcope-score
+  description: Skill reposcope-score
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/reposcope-score/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - reposcope-score
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: review-to-intent-mapper
+  name: review-to-intent-mapper
+  description: Skill review-to-intent-mapper
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/review-to-intent-mapper/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - review-to-intent-mapper
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: rss-v2-compliance
+  name: rss-v2-compliance
+  description: Skill rss-v2-compliance
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/rss-v2-compliance/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - rss-v2-compliance
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: scaffold-scanner
+  name: scaffold-scanner
+  description: Skill scaffold-scanner
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/scaffold-scanner/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - scaffold-scanner
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: singleton-thread-safety
+  name: singleton-thread-safety
+  description: Skill singleton-thread-safety
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/singleton-thread-safety/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - singleton-thread-safety
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-trit-patcher
+  name: skill-trit-patcher
+  description: Skill skill-trit-patcher
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-trit-patcher/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-trit-patcher
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: slm-local-prompt-design
+  name: slm-local-prompt-design
+  description: Skill slm-local-prompt-design
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/slm-local-prompt-design/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - slm-local-prompt-design
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: slm-micro-executor
+  name: slm-micro-executor
+  description: Skill slm-micro-executor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/slm-micro-executor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - slm-micro-executor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: spidx-proof-reader
+  name: spidx-proof-reader
+  description: Skill spidx-proof-reader
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/spidx-proof-reader/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - spidx-proof-reader
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: structural-relations-validator
+  name: structural-relations-validator
+  description: Skill structural-relations-validator
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/structural-relations-validator/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - structural-relations-validator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: untracked-auditor
+  name: untracked-auditor
+  description: Skill untracked-auditor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/untracked-auditor/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - untracked-auditor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: wazaa-buzz-bridge
+  name: wazaa-buzz-bridge
+  description: Skill wazaa-buzz-bridge
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/wazaa-buzz-bridge/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - wazaa-buzz-bridge
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: workspace-audit
+  name: workspace-audit
+  description: Skill workspace-audit
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/workspace-audit/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - workspace-audit
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: workspace-sanitizer
+  name: workspace-sanitizer
+  description: Skill workspace-sanitizer
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/workspace-sanitizer/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - workspace-sanitizer
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: zig-python-bridge
+  name: zig-python-bridge
+  description: Skill zig-python-bridge
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/zig-python-bridge/SKILL.md
+  created: '2026-09-20'
+  updated: '2026-09-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - zig-python-bridge
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-SKILL-BINDER
+  name: citizen-skill-binder
+  description: Skill citizen-skill-binder
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-skill-binder/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-skill-binder
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-WORKLOAD-DISPATCHER
+  name: citizen-workload-dispatcher
+  description: Skill citizen-workload-dispatcher
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-workload-dispatcher/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-workload-dispatcher
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-CREDENTIAL-ATTESTOR
+  name: citizen-credential-attestor
+  description: Skill citizen-credential-attestor
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-credential-attestor/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-credential-attestor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CITIZEN-PERSONA-RECONCILER
+  name: citizen-persona-reconciler
+  description: Skill citizen-persona-reconciler
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/citizen-persona-reconciler/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - citizen-persona-reconciler
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
 metadata:
-  total_skills: 102
-  valid_skills: 102
+  total_skills: 89
+  valid_skills: 88
   invalid_skills: 0
   source: physical_scan
-  scan_timestamp: '2026-10-25T05:10:35.861536+00:00'
+  scan_timestamp: '2026-10-25T06:55:00Z'
+- id: STRATA-TOPOLOGY-NAVIGATOR
+  name: strata-topology-navigator
+  description: Navigation spatiale deterministe des depots gerivdb par strates L*
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: strata-topology-navigator/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - strata-topology-navigator
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WAL-EVENT-NOTARY
+  name: wal-event-notary
+  description: Notarise chaque transition d'état dans le journal d'audit append-only WAL/0x243.log
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: wal-event-notary/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - wal-event-notary
+  domain: observability
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: PHI-CPS-DRIFT-METER
+  name: phi-cps-drift-meter
+  description: Mesure la friction (F) et l'entropie (H) lors de l'exécution d'un Combo
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: phi-cps-drift-meter/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - phi-cps-drift-meter
+  domain: observability
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: STRATA-BOUNDARY-ENFORCER
+  name: strata-boundary-enforcer
+  description: Interdit à un skill L4 de modifier un fichier L0 sans mandat explicite d'un Citoyen habilité
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: strata-boundary-enforcer/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - strata-boundary-enforcer
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SELF-HEALING-ORCHESTRATOR
+  name: self-healing-orchestrator
+  description: Combo maître de haut niveau : détecte un freeze, révoque le bail, purge SQLite, redémarre l'UI, consigne dans le WAL
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: self-healing-orchestrator/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - self-healing-orchestrator
+  domain: resilience
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-PIPELINE-EXECUTOR
+  name: combo-pipeline-executor
+  description: Moteur d'exécution synaptique pour pipelines de skills avec passage de contexte déterministe via JSON-RPC/stdin
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-pipeline-executor/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-pipeline-executor
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-DEPENDENCY-RESOLVER
+  name: combo-dependency-resolver
+  description: Calcule le graphe de dépendances (DAG) avant l'exécution d'un Combo
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-dependency-resolver/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-dependency-resolver
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-ROLLBACK-GUARD
+  name: combo-rollback-guard
+  description: Mécanisme de transaction atomique aux Combos avec undo en cas d'échec
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-rollback-guard/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-rollback-guard
+  domain: resilience
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: COMBO-RECIPE-CATALOG
+  name: combo-recipe-catalog
+  description: Registre des Combos standards de l'écosystème (ex: Combo-Incident-Triage)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/combo-recipe-catalog/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - combo-recipe-catalog
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-FORGE-DETERMINIST
+  name: skill-forge-determinist
+  description: Scaffolder unitaire : crée un skill L4 en 1 transaction (template SKILL.md, script CP1252 strict, REGISTRY.yaml, MANIFEST.json et jonctions NTFS)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-forge-determinist/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-forge-determinist
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-LINTER-SENTINEL
+  name: skill-linter-sentinel
+  description: Linter continu : audite l'encodage (anti-Unicode non-CP1252), teste la validité ast.parse des scripts Python et la syntaxe PowerShell
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-linter-sentinel/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-linter-sentinel
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-SYNAPSE-WEAVER
+  name: skill-synapse-weaver
+  description: Tisseur topologique : analyse les entrées/sorties de tous les skills existants pour déduire automatiquement les Combos possibles et détecter les impasses
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-synapse-weaver/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-synapse-weaver
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: SKILL-PRUNER-RETIRE
+  name: skill-pruner-retire
+  description: Décommissionne proprement un skill ou un Combo obsolète (retrait sécurisé des jonctions NTFS, archivage, nettoyage des registres)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-pruner-retire/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-pruner-retire
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-AUDITOR
+  name: worktree-auditor
+  description: Audite systématiquement tous les worktrees managés d'Agent Manager (état, branche, avance/délai, orphelins, stagnants, dérivants)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-auditor/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-auditor
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-CLOSEOUT
+  name: worktree-closeout
+  description: Ferme proprement un worktree managé après vérification du merge dans main (unassign, stop session, nettoyage ungrouped)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-closeout/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-lifecycle-reaper
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-WORKTREE-REALITY-CHECKER
+  name: git-worktree-reality-checker
+  description: Interdire d'affirmer qu'un worktree "n'existe pas" sur un simple appel CLI négatif. Vérifie simultanément dossier physique, déclaration Git et agent-manager.json.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-worktree-reality-checker/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-worktree-reality-checker
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: AGENT-MANAGER-UI-SEMANTIC-MAP
+  name: agent-manager-ui-semantic-map
+  description: Empêcher les hallucinations d'interprétation des boutons graphiques Kilo. Dictionnaire sémantique liant libellé UI à action Git réelle.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/agent-manager-ui-semantic-map/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - agent-manager-ui-semantic-map
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-MERGE-SAFETY-GATE
+  name: git-merge-safety-gate
+  description: Remplacer les hésitations manuelles par un test déterministe git branch --merged main avant purge de worktree.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-merge-safety-gate/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-merge-safety-gate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: PENDING-TAB-SENTINEL
+  name: pending-tab-sentinel
+  description: Détecter et neutraliser les embryons de freeze UI. Surveille tabOrder.local et élimine les clés pending:<uuid> orphelines.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pending-tab-sentinel/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pending-tab-sentinel
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: KILO-WORKTREE-OPERATOR
+  name: kilo-worktree-operator
+  description: Manipulateur headless de l'Agent Manager via CLI. 6 super-pouvoirs : purge-merged, organize-sections, sync-all, pin/unpin, spawn-clean, ghost-buster.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/kilo-worktree-operator/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - kilo-worktree-operator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-CRUSH
+  name: worktree-crush
+  description: Purge définitive d'un worktree managé ou orphelin, avec sauvegarde optionnelle de la branche
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-crush/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-crush
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-SPAWN
+  name: worktree-spawn
+  description: Instancie un nouveau worktree managé dans un projet Agent Manager, depuis une branche existante ou nouvelle
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-spawn/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-spawn
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-REVIVE
+  name: worktree-revive
+  description: Ressuscite un worktree managé orphelin ou supprimé par erreur, via git reflog
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-revive/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-revive
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-SYNC-ALL
+  name: worktree-sync-all
+  description: Effectue un fetch explicite puis un rebase sur main pour tous les worktrees managés d'un projet
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-sync-all/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-sync-all
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: WORKTREE-GAP-DETECTOR
+  name: worktree-gap-detector
+  description: Détecte les worktrees "fuites" (idle, non mergés, orphelins) et recommande une action (closeout, crush, push, merge)
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/worktree-gap-detector/SKILL.md
+  created: '2026-10-25'
+  updated: '2026-10-25'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - worktree-gap-detector
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-WORKTREE-REALITY-CHECKER
+  name: git-worktree-reality-checker
+  description: Interdire d'affirmer qu'un worktree "n'existe pas" sur un simple appel CLI négatif. Vérifie simultanément dossier physique, déclaration Git et agent-manager.json.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-worktree-reality-checker/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-worktree-reality-checker
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: AGENT-MANAGER-UI-SEMANTIC-MAP
+  name: agent-manager-ui-semantic-map
+  description: Empêcher les hallucinations d'interprétation des boutons graphiques Kilo. Dictionnaire sémantique liant libellé UI à action Git réelle.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/agent-manager-ui-semantic-map/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - agent-manager-ui-semantic-map
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: GIT-MERGE-SAFETY-GATE
+  name: git-merge-safety-gate
+  description: Remplacer les hésitations manuelles par un test déterministe git branch --merged main avant purge de worktree.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/git-merge-safety-gate/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - git-merge-safety-gate
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: PENDING-TAB-SENTINEL
+  name: pending-tab-sentinel
+  description: Détecter et neutraliser les embryons de freeze UI. Surveille tabOrder.local et élimine les clés pending:<uuid> orphelines.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/pending-tab-sentinel/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - pending-tab-sentinel
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: KILO-WORKTREE-OPERATOR
+  name: kilo-worktree-operator
+  description: Manipulateur headless de l'Agent Manager via CLI. 6 super-pouvoirs : purge-merged, organize-sections, sync-all, pin/unpin, spawn-clean, ghost-buster.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/kilo-worktree-operator/SKILL.md
+  created: '2026-10-26'
+  updated: '2026-10-26'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - kilo-worktree-operator
+  domain: general
+  phi_weight: 0.005
+  assimilation_status: N/A
+
+- id: skill-ecosystem-auditor
+  name: skill-ecosystem-auditor
+  description: Audite l'écosystème des skills L4 : détecte doublons, orphelins, dépendances circulaires, chemins de registre non cohérents.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-ecosystem-auditor/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-ecosystem-auditor
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-version-bumper
+  name: skill-version-bumper
+  description: Incrémente automatiquement les numéros de version V-4D dans SKILL.md et REGISTRY.yaml lors de modification d'un skill.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-version-bumper/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-version-bumper
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-dependency-healer
+  name: skill-dependency-healer
+  description: Détecte et résout les dépendances manquantes ou circulaires entre skills L4.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-dependency-healer/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-dependency-healer
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-template-evolver
+  name: skill-template-evolver
+  description: Fait évoluer le template canonique SKILL.md lorsqu'une nouvelle propriété est ajoutée à un skill existant.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-template-evolver/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-template-evolver
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: skill-deployer
+  name: skill-deployer
+  description: Déploie un skill d'un dépôt source vers un dépôt cible (strate L* uniquement), avec sauvegarde WAL et vérification skill-linter-sentinel.
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: skills/skill-deployer/SKILL.md
+  created: '2026-11-09'
+  updated: '2026-11-09'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - skill-deployer
+  domain: governance
+  phi_weight: 0.005
+  assimilation_status: N/A
+- id: CHROMIUM-EXTENSION-COCKPIT
+  name: chromium-extension-cockpit
+  description: Pilotage et preuve matérielle d'extensions Chromium via CDP (port 9222).
+  version: 1.0.0
+  status: active
+  source: native
+  source_repo: gerivdb/SKILLS
+  path: chromium-extension-cockpit/SKILL.md
+  created: '2026-11-20'
+  updated: '2026-11-20'
+  author: gerivdb
+  license: MIT
+  type: domain
+  triggers:
+  - chromium-extension-cockpit
+  - cdp-cockpit
+  - ipa-001
+  domain: infrastructure
+  phi_weight: 0.005
+  assimilation_status: N/A
+
