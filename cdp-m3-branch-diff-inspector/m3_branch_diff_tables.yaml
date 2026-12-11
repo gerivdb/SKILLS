@@ -1,0 +1,112 @@
+# Tables DAX — M3-Branch Diff (cdp-m3-branch-diff-inspector)
+# IntentHash: 0xSKILL_CDP_M3_BRANCH_DIFF_INSPECTOR_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:30:00Z"
+skill: cdp-m3-branch-diff-inspector
+profil: "Profil 2"
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — m3_branch_diff
+  # Une ligne par changement détecté entre deux snapshots SYNDOM
+  # ------------------------------------------------------------------
+  m3_branch_diff:
+    description: "Diff incrémental entre deux snapshots SYNDOM d'une même conversation"
+    primary_key: diff_id
+    columns:
+      - name: diff_id
+        type: TEXT
+        description: "Identifiant du changement (hash du nœud + type)"
+        example: "added_abc123"
+      - name: fragment
+        type: TEXT
+        description: "Fragment d'URL de la conversation"
+        example: "bae6bd6aab4e9ecf"
+      - name: node_id
+        type: TEXT
+        description: "Identifiant du nœud DOM/AX concerné"
+        example: "1042"
+      - name: change_type
+        type: TEXT
+        description: "Type de changement : added / removed / modified / branch_parallel"
+        example: "modified"
+      - name: old_hash
+        type: TEXT
+        description: "Hash SHA-256 avant modification (null si added)"
+        example: "0x..."
+      - name: new_hash
+        type: TEXT
+        description: "Hash SHA-256 après modification (null si removed)"
+        example: "0x..."
+      - name: old_text
+        type: TEXT
+        description: "Texte avant (tronqué à 200 car.)"
+        example: "Texte ancien..."
+      - name: new_text
+        type: TEXT
+        description: "Texte après (tronqué à 200 car.)"
+        example: "Texte nouveau..."
+      - name: role
+        type: TEXT
+        description: "Rôle ARIA du nœud"
+        example: "link"
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de la comparaison"
+        example: "2026-12-01T23:30:00Z"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement (côté ENV2)"
+        example: "0x..."
+
+  # ------------------------------------------------------------------
+  # Table 2 — m3_branch_summary
+  # Résumé du diff par conversation
+  # ------------------------------------------------------------------
+  m3_branch_summary:
+    description: "Résumé du diff M3-Branch par conversation"
+    primary_key: summary_id
+    columns:
+      - name: summary_id
+        type: TEXT
+        description: "Identifiant du résumé"
+        example: "summary_bae6bd6aab4e9ecf"
+      - name: fragment
+        type: TEXT
+        description: "Fragment d'URL de la conversation"
+        example: "bae6bd6aab4e9ecf"
+      - name: total_new_nodes
+        type: INTEGER
+        description: "Nombre de nœuds nouveaux"
+        example: 3
+      - name: total_modified_nodes
+        type: INTEGER
+        description: "Nombre de nœuds modifiés (réponses régénérées)"
+        example: 2
+      - name: total_removed_nodes
+        type: INTEGER
+        description: "Nombre de nœuds supprimés"
+        example: 0
+      - name: total_parallel_branches
+        type: INTEGER
+        description: "Nombre de branches parallèles détectées"
+        example: 1
+      - name: diff_hash
+        type: TEXT
+        description: "Hash SHA-256 du diff complet"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC"
+        example: "2026-12-01T23:30:00Z"
+
+contraintes:
+  - lecture_seule: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - fragment_lu_depuis_snapshot_jamais_devine: true
+  - timeout_max_secondes: 30
