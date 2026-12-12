@@ -1,0 +1,52 @@
+{
+  "rules": [
+    {
+      "id": "RULE-CDP-001",
+      "description": "Toute opération CDP agentique sur le Profil 2 uniquement (port 9222)",
+      "severity": "critical",
+      "enabled": true
+    },
+    {
+      "id": "RULE-AUTH-002",
+      "description": "Interdiction d'utiliser des profils Chromium temporaires ou headless",
+      "severity": "critical",
+      "enabled": true
+    },
+    {
+      "id": "RULE-GOV-003",
+      "description": "Préfixe de commit [GOV] obligatoire pour toute modification de gouvernance",
+      "severity": "high",
+      "enabled": true
+    },
+    {
+      "id": "RULE-NOFORCE-004",
+      "description": "Interdiction de git push --force sans vérification des étapes 1-3",
+      "severity": "high",
+      "enabled": true
+    },
+    {
+      "id": "RULE-NOBINARY-005",
+      "description": "Interdiction de commiter des binaires (*.snapshot, *.pkl, *.db)",
+      "severity": "medium",
+      "enabled": true
+    },
+    {
+      "id": "RULE-SWARM-006",
+      "description": "Vérification SWARM (swarm_check.py --reserve) avant toute action sur un repo",
+      "severity": "high",
+      "enabled": true
+    },
+    {
+      "id": "RULE-NOHEADLESS-007",
+      "description": "Interdiction de --headless sauf ordre explicite écrit de l'utilisateur",
+      "severity": "critical",
+      "enabled": true
+    },
+    {
+      "id": "RULE-PATH-008",
+      "description": "Explicit Path Compliance : utiliser le chemin utilisateur tel quel",
+      "severity": "medium",
+      "enabled": true
+    }
+  ]
+}
