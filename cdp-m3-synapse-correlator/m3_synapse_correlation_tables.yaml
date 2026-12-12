@@ -1,0 +1,113 @@
+# Tables DAX — M3-Synapse Correlation (cdp-m3-synapse-correlator)
+# IntentHash: 0xSKILL_CDP_M3_SYNAPSE_CORRELATOR_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:40:00Z"
+skill: cdp-m3-synapse-correlator
+profil: "Profil 2"
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — m3_synapse_correlation
+  # Corrélation entre nœuds SYNDOM, shards, corridors et traces WAL
+  # ------------------------------------------------------------------
+  m3_synapse_correlation:
+    description: "Graphe de corrélation synaptique : DOM ↔ shard ↔ corridor ↔ trace WAL"
+    primary_key: correlation_id
+    columns:
+      - name: correlation_id
+        type: TEXT
+        description: "Identifiant de la corrélation"
+        example: "corr_1"
+      - name: target_id
+        type: TEXT
+        description: "ID de la cible CDP"
+        example: "target_42"
+      - name: fragment
+        type: TEXT
+        description: "Fragment d'URL de conversation lu depuis le DOM observé"
+        example: "bae6bd6aab4e9ecf"
+      - name: ax_node_id
+        type: TEXT
+        description: "ID du nœud d'accessibilité corrélé"
+        example: "1042"
+      - name: shard_id
+        type: TEXT
+        description: "Identifiant du shard (ex: G pour Gemini)"
+        example: "G"
+      - name: corridor
+        type: TEXT
+        description: "Corridor d'isolation CDP (ex: #clawx-dombridge-kilo1)"
+        example: "#clawx-dombridge-kilo1"
+      - name: provider
+        type: TEXT
+        description: "Provider (ex: gemini, deepseek, qwen)"
+        example: "gemini"
+      - name: extension_id
+        type: TEXT
+        description: "ID de l'extension associée (si applicable)"
+        example: "clawx_extension_id"
+      - name: trace_ref
+        type: TEXT
+        description: "Référence vers m3-synaptic-trace / WAL 0x243"
+        example: ""
+      - name: correlation_type
+        type: TEXT
+        description: "Type de corrélation (cdp_target_url, fragment_ax_node, extension_target)"
+        example: "fragment_ax_node"
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 de l'enregistrement (côté ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de la corrélation"
+        example: "2026-12-01T23:40:00Z"
+
+  # ------------------------------------------------------------------
+  # Table 2 — m3_synapse_summary
+  # Résumé des corrélations synaptiques
+  # ------------------------------------------------------------------
+  m3_synapse_summary:
+    description: "Résumé du graphe de corrélation synaptique"
+    primary_key: summary_id
+    columns:
+      - name: summary_id
+        type: TEXT
+        description: "Identifiant du résumé"
+        example: "summary_synapse_20261201"
+      - name: total_correlations
+        type: INTEGER
+        description: "Nombre de corrélations établies"
+        example: 12
+      - name: total_fragments
+        type: INTEGER
+        description: "Nombre de fragments distincts"
+        example: 3
+      - name: total_shards
+        type: INTEGER
+        description: "Nombre de shards distincts"
+        example: 1
+      - name: total_corridors
+        type: INTEGER
+        description: "Nombre de corridors distincts"
+        example: 2
+      - name: correlation_hash
+        type: TEXT
+        description: "Hash SHA-256 de l'ensemble des corrélations"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC"
+        example: "2026-12-01T23:40:00Z"
+
+contraintes:
+  - lecture_seule: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - fragment_lu_depuis_donnees_observees_jamais_devine: true
+  - respect_cdp_conversation_isolation: true
+  - timeout_max_secondes: 30

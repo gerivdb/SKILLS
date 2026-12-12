@@ -1,0 +1,62 @@
+# Tables DAX — Manifest Validation (cdp-manifest-validator)
+# IntentHash: 0xSKILL_CDP_MANIFEST_VALIDATOR_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:10:00Z"
+skill: cdp-manifest-validator
+profil: "Profil 2"
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — manifest_validation_report
+  # Rapport de validation d'un manifeste Chrome MV3
+  # ------------------------------------------------------------------
+  manifest_validation_report:
+    description: "Rapport de validation d'un manifeste Chrome MV3 avant chargement"
+    primary_key: report_id
+    columns:
+      - name: report_id
+        type: TEXT
+        description: "Identifiant du rapport"
+        example: "val_abc123"
+      - name: extension_path
+        type: TEXT
+        description: "Chemin du répertoire d'extension"
+        example: "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\GEM-X"
+      - name: manifest_valid
+        type: INTEGER
+        description: "1 si le manifeste est valide, 0 sinon"
+        example: 1
+      - name: invalid_keys
+        type: TEXT
+        description: "Clés non standards détectées (séparées par virgule)"
+        example: "_adr,_intent_hash"
+      - name: reserved_dirs
+        type: TEXT
+        description: "Dossiers réservés détectés (séparés par virgule)"
+        example: "__pycache__,.git"
+      - name: missing_required
+        type: TEXT
+        description: "Clés obligatoires manquantes (séparées par virgule)"
+        example: "manifest_version,name"
+      - name: error_count
+        type: INTEGER
+        description: "Nombre d'erreurs détectées"
+        example: 0
+      - name: hash_sha256
+        type: TEXT
+        description: "Hash SHA-256 du rapport (calculé côté ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de la validation"
+        example: "2026-12-01T23:10:00Z"
+
+contraintes:
+  - lecture_seule: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - timeout_max_secondes: 30
