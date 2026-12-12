@@ -1,0 +1,53 @@
+# Tables DAX — Gemini Message Sender (cdp-gemini-message-sender)
+# IntentHash: 0xSKILL_CDP_GEMINI_MESSAGE_SENDER_20261201
+# WAL: 0x243 | Strate: ENV2 | Type: TABLE_SCHEMA
+
+version: "1.0.0"
+utc_definition: "2026-12-01T23:25:00Z"
+skill: cdp-gemini-message-sender
+profil: "Profil 2"
+cdp_port: 9222
+
+tables:
+
+  # ------------------------------------------------------------------
+  # Table 1 — gemini_message_log
+  # Log d'envoi de message vers une conversation Gemini via CDP
+  # ------------------------------------------------------------------
+  gemini_message_log:
+    description: "Log d'envoi de message vers une conversation Gemini via CDP"
+    primary_key: message_id
+    columns:
+      - name: message_id
+        type: TEXT
+        description: "Identifiant du message"
+        example: "msg_abc123"
+      - name: fragment
+        type: TEXT
+        description: "Fragment d'URL de la conversation"
+        example: "bae6bd6aab4e9ecf"
+      - name: methode_utilisee
+        type: TEXT
+        description: "Methode : synaptic_bridge / postMessage / dom_injection / enter"
+        example: "postMessage"
+      - name: statut
+        type: TEXT
+        description: "Statut : sent / failed"
+        example: "sent"
+      - name: message_hash
+        type: TEXT
+        description: "Hash SHA-256 du message envoye (calcule cote ENV2)"
+        example: "0x..."
+      - name: utc_extraction
+        type: TEXT
+        description: "Horodatage UTC de l'envoi"
+        example: "2026-12-01T23:25:00Z"
+
+contraintes:
+  - lecture_seule_via_cdp: true
+  - pas_de_boucle_infinie: true
+  - pas_de_calcul_par_llm: true
+  - hash_calcule_cote_env2: true
+  - fragment_fourni_jamais_devine: true
+  - respect_cdp_conversation_isolation: true
+  - timeout_max_secondes: 30
