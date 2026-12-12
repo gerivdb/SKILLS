@@ -3,13 +3,13 @@
 # Rôle: Détecter et éliminer les embryons de freeze UI.
 # Surveille `tabOrder.local` dans agent-manager.json. Neutralise toute clé `pending:<uuid>`
 # sans session validée.
-# Couche CRUD — Nettoyage + Prévention.
+# Couche CRUD - Nettoyage + Prévention.
 #==============================================================================
 
 [CmdletBinding()]
 param(
-    [string]$AgentManagerJsonPath = "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\agent-manager.json",  # obligatoire
-    [switch]$ValidateSessions       # si true, vérifie que chaque pending:<uuid> correspond à une session active
+    [string]$AgentManagerJsonPath = "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\agent-manager.json",
+    [switch]$ValidateSessions
 )
 
 $ErrorActionPreference = "Continue"
@@ -20,7 +20,6 @@ if (-not (Test-Path -LiteralPath $AgentManagerJsonPath)) {
     exit 2
 }
 
-# ── Lire le JSON ──
 $jsonRaw = Get-Content -LiteralPath $AgentManagerJsonPath -Raw -ErrorAction SilentlyContinue
 if (-not $jsonRaw) {
     Write-Output "[FAIL] Impossible de lire agent-manager.json"
@@ -34,7 +33,6 @@ try {
     exit 2
 }
 
-# ── Collecter les IDs de session valides ──
 $validSessionIds = @()
 if ($json.sessions) {
     foreach ($sid in $json.sessions.PSObject.Properties.Name) {
@@ -42,7 +40,6 @@ if ($json.sessions) {
     }
 }
 
-# ── Analyser tabOrder.local ──
 $tabOrderLocal = @()
 if ($json.tabOrder -and $json.tabOrder.local) {
     $tabOrderLocal = @($json.tabOrder.local)
@@ -59,7 +56,6 @@ foreach ($entry in $tabOrderLocal) {
 
         $isValid = $false
         if ($ValidateSessions) {
-            # Vérifier si l'UUID correspond à une session active
             foreach ($sid in $validSessionIds) {
                 if ($sid -eq $uuid -or $sid -like "*$uuid*") {
                     $isValid = $true
@@ -78,10 +74,8 @@ foreach ($entry in $tabOrderLocal) {
     }
 }
 
-# ── Nettoyer agent-manager.json ──
 $cleaned = $false
 if ($neutralizedKeys.Count -gt 0) {
-    # Reconstruire tabOrder.local sans les clés neutralisées
     $newTabOrderLocal = @()
     foreach ($entry in $tabOrderLocal) {
         $isNeutralized = $false
@@ -98,12 +92,10 @@ if ($neutralizedKeys.Count -gt 0) {
     $json.tabOrder.local = $newTabOrderLocal
     $cleaned = $true
 
-    # Écrire le JSON mis à jour
     $json | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $AgentManagerJsonPath -Encoding UTF8
     Write-Output "[INFO] agent-manager.json mis à jour : $($neutralizedKeys.Count) clé(s) pending neutralisée(s)"
 }
 
-# ── Rapport ──
 $result = [PSCustomObject]@{
     Timestamp           = $timestamp
     AgentManagerJson    = $AgentManagerJsonPath

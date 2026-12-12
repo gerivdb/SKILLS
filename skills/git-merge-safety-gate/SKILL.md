@@ -10,11 +10,11 @@ source_repo: gerivdb/SKILLS
 source_path: skills/git-merge-safety-gate/SKILL.md
 ---
 
-# Skill — git-merge-safety-gate
+# Skill - git-merge-safety-gate
 
 ## Objectif
 
-Remplacer les hésitations manuelles avant suppression de branche par un test déterministe. Exécute `git branch --merged main` et, si la branche est déjà mergée, recommande l'utilisation du skill `agent-worktree-pruner`. Couche CRUD — opération Read + Décision.
+Remplacer les hésitations manuelles avant suppression de branche par un test déterministe. Exécute `git branch --merged main` et, si la branche est déjà mergée, recommande l'utilisation du skill `agent-worktree-pruner`. Couche CRUD - opération Read + Décision.
 
 ## Déclencheur
 
@@ -44,16 +44,16 @@ Jamais supprimer une branche feature sans avoir d'abord exécuté le test de fus
 
 ### 3. Recommandation conditionnelle
 
-- Si `is_merged = true` → recommander `agent-worktree-pruner` pour nettoyer le worktree physique et l'entrée agent-manager.json
-- Si `is_merged = false` → recommander de conserver la branche et d'investiguer pourquoi elle n'est pas mergée
+- Si `is_merged = true` -> recommander `agent-worktree-pruner` pour nettoyer le worktree physique et l'entrée agent-manager.json
+- Si `is_merged = false` -> recommander de conserver la branche et d'investiguer pourquoi elle n'est pas mergée
 
 ## Script d'investigation
 
-`scripts/merge_safety_gate.ps1` — voir ci-dessous.
+`scripts/merge_safety_gate.ps1` - voir ci-dessous.
 
 ## Tests
 
-- `tests/test_git_merge_safety_gate.ps1` — créer une branche mergée et une non mergée, vérifier le code de sortie.
+- `tests/test_git_merge_safety_gate.ps1` - créer une branche mergée et une non mergée, vérifier le code de sortie.
 
 ## Probes
 

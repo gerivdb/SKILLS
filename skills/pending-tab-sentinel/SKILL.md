@@ -10,11 +10,11 @@ source_repo: gerivdb/SKILLS
 source_path: skills/pending-tab-sentinel/SKILL.md
 ---
 
-# Skill — pending-tab-sentinel
+# Skill - pending-tab-sentinel
 
 ## Objectif
 
-Détecter et éliminer les embryons de freeze UI dans l'Agent Manager. Surveille la clé `tabOrder.local` de `agent-manager.json` et neutralise toute entrée `pending:<uuid>` qui n'est pas associée à une session validée. Couche CRUD — opération Nettoyage + Prévention.
+Détecter et éliminer les embryons de freeze UI dans l'Agent Manager. Surveille la clé `tabOrder.local` de `agent-manager.json` et neutralise toute entrée `pending:<uuid>` qui n'est pas associée à une session validée. Couche CRUD - opération Nettoyage + Prévention.
 
 ## Déclencheur
 
@@ -53,11 +53,11 @@ Jamais supprimer une clé `pending:` sans avoir vérifié l'absence de session a
 
 ## Script d'investigation
 
-`scripts/pending_tab_sentinel.ps1` — voir ci-dessous.
+`scripts/pending_tab_sentinel.ps1` - voir ci-dessous.
 
 ## Tests
 
-- `tests/test_pending_tab_sentinel.ps1` — créer un agent-manager.json avec clés pending valides et orphelines, vérifier le nettoyage.
+- `tests/test_pending_tab_sentinel.ps1` - créer un agent-manager.json avec clés pending valides et orphelines, vérifier le nettoyage.
 
 ## Probes
 
