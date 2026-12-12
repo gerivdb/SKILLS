@@ -244,6 +244,16 @@ Chaque interaction accompagnée de hash SHA-256 + timestamp UTC + rôle de l'ém
 These citizen skills were created during the ENV2 Memory Unified mission (P0-P7) to accelerate cross-layer synchronization between DuckDB, Mnemo, HERMES, and MIMIR.
 
 
+### Citizen Skills (ENV2 Memory Unified — P0-P7)
+
+| Skill | Description | Version | Sceau WAL |
+|-------|-------------|---------|-----------|
+| `api_inspector` | Inspection statique d'API Python (classes, méthodes, schémas DB) | 1.0.0 | `WAL-0x243-API-INSPECTOR-SELFTEST` |
+| `bridge_generator` | Génération de bridges idempotents (source → destination, hash SHA-256, checkpoint) | 1.0.0 | `WAL-0x243-BRIDGE-GENERATOR-SELFTEST` |
+
+These citizen skills were created during the ENV2 Memory Unified mission (P0-P7) to accelerate cross-layer synchronization between DuckDB, Mnemo, HERMES, and MIMIR.
+
+
 ## 🤝 Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution guidelines.

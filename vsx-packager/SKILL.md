@@ -1,9 +1,6 @@
 ---
 name: vsx-packager
 description: Automatise le packaging VSX pour GeriCode : bundle, .vscodeignore, package VSIX, vérification taille. À utiliser avant toute publication VSIX, après modifications de code, ou pour industrialiser la chaîne de validation.
-intent_hash: 0xSKILL_VSX_PACKAGER_20261204
-status: active
-stratum: L4-TOOLS
 ---
 
 # VSX Packager
