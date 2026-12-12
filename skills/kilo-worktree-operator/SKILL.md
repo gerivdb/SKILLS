@@ -10,11 +10,11 @@ source_repo: gerivdb/SKILLS
 source_path: skills/kilo-worktree-operator/SKILL.md
 ---
 
-# Skill — kilo-worktree-operator (6 super-pouvoirs)
+# Skill - kilo-worktree-operator (6 super-pouvoirs)
 
 ## Objectif
 
-Manipulateur headless de l'Agent Manager via CLI. Offre 6 commandes pour la gestion autonome des worktrees, sections, synchronisation, épinglage, instantiation et nettoyage des sessions orphelines. Couche CRUD — opérations Create, Read, Update, Delete sur l'écosystème worktree.
+Manipulateur headless de l'Agent Manager via CLI. Offre 6 commandes pour la gestion autonome des worktrees, sections, synchronisation, épinglage, instantiation et nettoyage des sessions orphelines. Couche CRUD - opérations Create, Read, Update, Delete sur l'écosystème worktree.
 
 ## Déclencheur
 
@@ -86,12 +86,12 @@ wt:ghost-buster --project <PROJECT_ID>
 
 ## Script d'investigation
 
-`scripts/wt_operator.py` — voir ci-dessous. Supporte les 6 commandes ci-dessus.
+`scripts/wt_operator.py` - voir ci-dessous. Supporte les 6 commandes ci-dessus.
 
 ## Tests
 
-- `tests/test_kilo_worktree_operator.py` — tester chaque commande sur un dépôt factice.
-- `tests/test_wt_spawn_clean_atomic.py` — vérifier l'atomicité de `wt:spawn-clean`.
+- `tests/test_kilo_worktree_operator.py` - tester chaque commande sur un dépôt factice.
+- `tests/test_wt_spawn_clean_atomic.py` - vérifier l'atomicité de `wt:spawn-clean`.
 
 ## Probes
 
