@@ -1,0 +1,24 @@
+{
+  "name": "m3-shard-dispatch-manager",
+  "version": "0.1.0",
+  "intent_hash": "0xM3_SHARD_DISPATCH_MANAGER_20261202",
+  "role": "Ordonnancer les requêtes/réponses de shard entre gemini, qwen, deepseek et le cycle P1-P7",
+  "interface": {
+    "input": {
+      "type": "shard_dispatch_req",
+      "fields": ["playground", "cycle_id", "phase", "payload_ref"]
+    },
+    "output": {
+      "type": "shard_dispatch_ack",
+      "fields": ["playground", "cycle_id", "phase", "status", "utc", "sha256"]
+    }
+  },
+  "traceability": {
+    "wazaa_topic": "L4-TOOLS/SKILLS/shard.{playground}",
+    "hash_algorithm": "sha256",
+    "timestamp_format": "utc_iso8601"
+  },
+  "rules": ["explicit-path-compliance", "filesystem-proof-over-cli-negative", "git-atomic-commit"],
+  "depot": "gerivdb/SKILLS",
+  "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\m3-shard-dispatch-manager"
+}

@@ -1,0 +1,30 @@
+CADRE DE RÉPONSE — LLM PLAYGROUND
+
+Session : {SESSION_ID}
+Date UTC : {UTC}
+Playground cible : {PLAYGROUND_NAME}
+
+CONTEXTE : {CONTEXTE}
+
+ACTION : {ACTION}
+
+PREUVE : {PREUVE}
+
+MESSAGE : {MESSAGE}
+
+FORME DE RÉPONSE ATTENDUE :
+
+1. DIAGNOSTIC : confirmer l'état actuel et identifier le problème.
+2. OPTION A — Suppression : retirer l'élément inadapté, justifier.
+3. OPTION B — Remplacement : proposer une alternative fonctionnelle.
+4. FICHIERS À MODIFIER : chemins absolus exacts.
+5. LIGNES DE CODE : extraits exacts avant et après modification.
+6. VÉRIFICATION : commande pour confirmer la résolution.
+
+RÈGLES :
+- Aucun chemin relatif, uniquement des chemins absolus.
+- Aucun caractère non-ASCII dans les scripts.
+- Aucun push (conforme BDCP).
+- Preuve matérielle : hash SHA-256 du fichier modifié.
+
+Répondez uniquement avec ce cadre rempli, pas de discussion supplémentaire.

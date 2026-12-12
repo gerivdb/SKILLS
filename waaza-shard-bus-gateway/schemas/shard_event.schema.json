@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "shard_event.schema.json",
+  "description": "Schéma JSON pour les événements WAZAA publiés sur L4-TOOLS/SKILLS/shard.gemini",
+  "type": "object",
+  "required": ["playground", "utc", "sha256", "payload"],
+  "properties": {
+    "playground": {
+      "type": "string",
+      "enum": ["gemini"]
+    },
+    "utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "session_id": { "type": "string" },
+        "short_id": { "type": "string" },
+        "status": { "type": "string" },
+        "title": { "type": "string" },
+        "url": { "type": "string" },
+        "last_message_hash": { "type": "string" },
+        "causal_epoch": { "type": "integer" },
+        "source_topic": { "type": "string" },
+        "response_index": { "type": "integer" },
+        "response_text": { "type": "string" }
+      },
+      "required": ["session_id", "status", "utc", "causal_epoch"]
+    },
+    "intent_hash": {
+      "type": "string",
+      "pattern": "^0x[A-F0-9]+$"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,13 @@
+{
+  "utc": "20261210T234228Z",
+  "action": "dax-to-registries",
+  "source": "DAX",
+  "dax_db": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db",
+  "files_written": [
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills-index.json",
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\REGISTRY.yaml",
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\MANIFEST.json"
+  ],
+  "errors": [],
+  "status": "OK"
+}
