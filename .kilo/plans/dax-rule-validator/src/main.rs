@@ -1,5 +1,6 @@
 // src/main.rs — Point d'entrée du DAX-RULE-Validator
 // Lit la base DAX SQLite, vérifie les invariants via Rhai, retourne code 0 ou 1.
+// IntentHash: 0xDAX_RULE_VALIDATOR_MAIN_20261212
 
 use std::process::exit;
 use std::path::PathBuf;
@@ -15,7 +16,7 @@ mod validator;
 #[command(author, version, about = "DAX-RULE-Validator — Validateur d'invariants pour SOT DAX (ENV2)")]
 struct Args {
     /// Chemin vers la base DAX SQLite
-    #[arg(short = 'd', long = "db", default_value = "dax_sot.db")]
+    #[arg(short = 'd', long = "db", default_value = "skills_database.db")]
     db_path: PathBuf,
 
     /// Valider un citizen spécifique (id)
@@ -67,21 +68,35 @@ fn main() {
         }
     };
 
-    // Charger les règles invariantes depuis la base DAX
-    let rules = match dao.get_all_rules() {
+    // Charger les règles Rhai depuis le répertoire
+    let rules = match rules::load_rules(&args.rules_dir) {
         Ok(r) => r,
         Err(e) => {
-            eprintln!("[DAX-RULE] ERREUR : Impossible de charger les règles depuis DAX : {}", e);
+            eprintln!("[DAX-RULE] ERREUR : Impossible de charger les règles Rhai : {}", e);
             exit(2);
         }
     };
 
     if args.verbose {
-        eprintln!("[DAX-RULE] {} règles chargées depuis DAX", rules.len());
+        eprintln!("[DAX-RULE] {} règles Rhai chargées", rules.len());
     }
 
+    // Charger la bibliothèque standard std_m3.rhai
+    let std_m3_content = match rules::load_std_m3(&args.rules_dir) {
+        Ok(content) => {
+            if args.verbose {
+                eprintln!("[DAX-RULE] Bibliothèque standard std_m3.rhai chargée");
+            }
+            Some(content)
+        }
+        Err(e) => {
+            eprintln!("[DAX-RULE] AVERTISSEMENT : std_m3.rhai non chargé : {}", e);
+            None
+        }
+    };
+
     // Exécuter la validation
-    let validator = validator::Validator::new(dao, rules);
+    let mut validator = validator::Validator::new(dao, rules, std_m3_content);
     let result = if let Some(citizen_id) = &args.citizen_id {
         validator.validate_citizen(citizen_id)
     } else if let Some(rule_id) = &args.rule_id {
