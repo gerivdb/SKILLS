@@ -84,6 +84,20 @@
             "source_path": "skills/m3-worktree-orphan-auditor/SKILL.md",
             "path": "m3-worktree-orphan-auditor"
         },
+        "skill-ops-gap-inspector": {
+            "name": "skill-ops-gap-inspector",
+            "type": "SKILL",
+            "version": "1.0.0",
+            "status": "active",
+            "date": "2026-12-04",
+            "intent_hash": "0xSKILL_OPS_GAP_INSPECTOR_20261204",
+            "layer": "L4-TOOLS",
+            "author": "gerivdb",
+            "source_repo": "gerivdb/CTULU",
+            "source_path": "ops-gap-inspector.ps1",
+            "path": "ops-gap-inspector.ps1",
+            "description": "Citizen Ops-Gap Inspector : détecte, planifie et fait combler les lacunes opérationnelles en fin de session shard KiloCode. Cycle 4 étapes : Gap Scan → Remediation Plan → Implémentation → Vérification E2E."
+        },
         "deepseek-synaptic-bridge": {
             "name": "deepseek-synaptic-bridge",
             "type": "SKILL",

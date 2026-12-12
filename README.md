@@ -1,12 +1,10 @@
-# SKILLS — Domain Registry for Ecosystem-1 Skills
+# SKILLS — Skills Registry Ecosystem-1
 
 **Version** : 2.0.0 · **Date** : 2026-12-04 · **Status** : 🟢 ACTIVE
 
 ## 🎯 Purpose
 
-This repository is the **domain registry** for all Skills in ecosystem-1. It is a **sub-registre** of [NEXUS](https://github.com/gerivdb/NEXUS), which is the canonical system registry for all Ecosystem-1 repositories.
-
-SKILLS serves as the single source of truth for:
+This repository is the **canonical registry** of all Skills in ecosystem-1. It serves as the single source of truth for:
 
 - **Native Skills**: Skills developed and maintained by gerivdb
 - **Assimilated Skills**: External skills integrated into ecosystem-1
@@ -17,13 +15,12 @@ SKILLS serves as the single source of truth for:
 
 ### Repository Type
 
-This is a **Domain Registry** (registre domaine) per the ecosystem-1 taxonomy:
+This is a **Registry Repository** (dépôt registre) per the ecosystem-1 taxonomy:
 
 | Type | Definition | Rule |
 |------|------------|------|
 | **Dépôt Fédérateur** | Orchestrates all others via submodules | `ECOYSTEM` |
-| **Registre Système** | Registre canonique de tous les repos de l'écosystème | `NEXUS` |
-| **Registre Domaine** | Registre spécialisé d'entités transversales (skills) | `SKILLS` (this repo) |
+| **Dépôt Registre** | Declarative directory of transversal entities | `SKILLS` (this repo) |
 | **Dépôt Domaine** | Implements a coherent business domain | `FLUENCE`, `BRAIN`, etc. |
 
 ### Taxonomie des Types de Skills
@@ -233,16 +230,6 @@ Registre canonique des mappings entre entités ENV3 (Keep.causal) et ENV2 (stati
 ### Preuve fraîche
 
 Chaque interaction accompagnée de hash SHA-256 + timestamp UTC + rôle de l'émetteur (règle Verbatim Fidelity)
-
-### Citizen Skills (ENV2 Memory Unified — P0-P7)
-
-| Skill | Description | Version | Sceau WAL |
-|-------|-------------|---------|-----------|
-| `api_inspector` | Inspection statique d'API Python (classes, méthodes, schémas DB) | 1.0.0 | `WAL-0x243-API-INSPECTOR-SELFTEST` |
-| `bridge_generator` | Génération de bridges idempotents (source → destination, hash SHA-256, checkpoint) | 1.0.0 | `WAL-0x243-BRIDGE-GENERATOR-SELFTEST` |
-
-These citizen skills were created during the ENV2 Memory Unified mission (P0-P7) to accelerate cross-layer synchronization between DuckDB, Mnemo, HERMES, and MIMIR.
-
 
 ### Citizen Skills (ENV2 Memory Unified — P0-P7)
 

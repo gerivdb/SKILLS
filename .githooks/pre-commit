@@ -54,11 +54,13 @@ except Exception:
   esac
 
   # T40 : secrets (fichiers texte uniquement)
-  # Exclure le hook lui-même (contient les patterns de détection)
-  if [ "$file" = ".githooks/pre-commit" ]; then
-    :
-  elif [ -f "$file" ]; then
-    secret=$(python -c "
+  # Exclure le hook lui-même et le repertoire .githooks (contiennent les patterns de détection)
+  case "$file" in
+    .githooks/*) : ;;
+    .githooks/pre-commit) : ;;
+    *)
+      if [ -f "$file" ]; then
+        secret=$(python -c "
 import re, sys
 try:
     with open('$file', 'r', encoding='utf-8', errors='ignore') as f:
@@ -72,11 +74,13 @@ except Exception:
     pass
 print('OK')
 " 2>/dev/null)
-    if [ "$secret" = "SECRET" ]; then
-      echo "PRE-COMMIT REJECT: $file (potentiel secret détecté)"
-      reject=1
-    fi
-  fi
+        if [ "$secret" = "SECRET" ]; then
+          echo "PRE-COMMIT REJECT: $file (potentiel secret détecté)"
+          reject=1
+        fi
+      fi
+    ;;
+  esac
 done
 
 # T44 : Skill/Citizen préalable — interdiction des scripts inline/processus ad hoc
