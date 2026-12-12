@@ -1,21 +1,51 @@
 #!/usr/bin/env python3
 """
 cdp_chat_gemini_read_v2.py — Lecture de la réponse assistant du chat Gemini via CDP.
-Utilise le sélecteur DOM actuel : div.markdown-main-panel.md-content.
+Lit le sélecteur CSS depuis la base de données UI cartographie (chat-playground-ui.db).
 Usage: python cdp_chat_gemini_read_v2.py [cdp_tab_id] [timeout_sec] [poll_interval_ms] [stability_polls]
 """
 
 import sys
 import json
 import hashlib
+import sqlite3
 import time
 import websocket
 import urllib.request
 from datetime import datetime, timezone
 
+DB_PATH = r"D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chat-playground-ui.db"
 CDP_PORT = 9222
 GEMINI_URL_PATTERN = "gemini.google.com"
-SELECTOR = "div.markdown-main-panel.md-content"
+
+
+def sha256(text: str) -> str:
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+def read_selector_from_db() -> dict:
+    """Lit le sélecteur CSS du message assistant Gemini depuis la base SQLite."""
+    conn = sqlite3.connect(DB_PATH)
+    cur = conn.cursor()
+    cur.execute("""
+        SELECT e.css_selector, sv.is_valid, sv.validation_method, sv.sha256_dom, sv.validated_at
+        FROM ui_elements e
+        JOIN ui_groups g ON e.group_id = g.id
+        JOIN playgrounds p ON e.playground_id = p.id
+        LEFT JOIN selectors_validation sv ON e.id = sv.element_id
+        WHERE p.name = 'gemini' AND e.label = 'Message assistant'
+    """)
+    row = cur.fetchone()
+    conn.close()
+    if not row:
+        raise RuntimeError("Sélecteur message assistant Gemini introuvable dans la base de données UI")
+    return {
+        "selector": row[0],
+        "is_valid": bool(row[1]),
+        "validation_method": row[2],
+        "sha256_dom": row[3],
+        "validated_at": row[4],
+    }
 
 
 def sha256(text: str) -> str:
@@ -66,6 +96,10 @@ def read_assistant_response(
     if tab_id is None:
         tab_id = get_gemini_tab_id()
 
+    # Read selector from DB
+    selector_info = read_selector_from_db()
+    selector = selector_info["selector"]
+
     ws_url = get_ws_url(tab_id)
     ws = websocket.create_connection(ws_url, timeout=30)
     cid_counter = [0]
@@ -82,7 +116,7 @@ def read_assistant_response(
 
         while (time.time() - start_time) < timeout_sec:
             expression = (
-                f"var els = document.querySelectorAll('{SELECTOR}');"
+                f"var els = document.querySelectorAll('{selector}');"
                 f"if(els.length === 0) {{ 'no_elements'; }}"
                 f"{{ var last = els[els.length - 1]; last.innerText.trim(); }}"
             )
@@ -135,11 +169,15 @@ def read_assistant_response(
             "ok": True,
             "skill": "cdp-chat-gemini-read-v2",
             "playground": "gemini",
-            "selector": SELECTOR,
+            "selector": selector,
             "response": last_text,
             "response_length": len(last_text),
             "sha256_response": sha256(last_text),
             "stability_polls": stable_count,
+            "selector_sha256": sha256(selector),
+            "selector_is_valid": selector_info["is_valid"],
+            "selector_validation_method": selector_info["validation_method"],
+            "selector_validated_at": selector_info["validated_at"],
             "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "cdp_tab_id": tab_id,
         }
