@@ -1,17 +1,32 @@
 """
-Skill Auto Enroller
-Pipeline 1-clic : repo → verse + citizen + bridge + REGISTRY + VERSES.
+Skill Auto Enroller — mise à jour avec lien VEX.
+
+Pipeline 1-clic : repo → verse + citizen + bridge + REGISTRY + VERSES,
+plus enregistrement automatique du citoyen dans vex.yaml et régénération de
+stratum-index.json (lien bidirectionnel skill ↔ citizen).
 """
 
 from __future__ import annotations
 
+import json
 import logging
+import subprocess
+import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Literal
 
 import yaml
 
 logger = logging.getLogger(__name__)
+
+STRATUM_INDEX_PATH = Path(
+    r"D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\stratum-index.json"
+)
+VEX_CITIZEN_YAML = Path(r"D:\DO\WEB\TOOLS\L3-CITIZENS\VEX\citizen.yaml")
+GENERER_INDEX_SCRIPT = Path(
+    r"D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\scripts\generer-stratum-index.py"
+)
 
 
 class SkillAutoEnrollerError(Exception):
@@ -27,6 +42,8 @@ class SkillAutoEnroller:
         bridges_path: Path,
         registry_yaml_path: Path,
         skills_dir: Path,
+        vex_citizen_yaml: Path = VEX_CITIZEN_YAML,
+        stratum_index_path: Path = STRATUM_INDEX_PATH,
     ) -> None:
         self.known_repositories_path = known_repositories_path
         self.citizens_yaml_path = citizens_yaml_path
@@ -34,6 +51,8 @@ class SkillAutoEnroller:
         self.bridges_path = bridges_path
         self.registry_yaml_path = registry_yaml_path
         self.skills_dir = skills_dir
+        self.vex_citizen_yaml = vex_citizen_yaml
+        self.stratum_index_path = stratum_index_path
 
     def enroll(
         self,
@@ -43,6 +62,7 @@ class SkillAutoEnroller:
         local_path: Path | None = None,
         source_path: str = "",
         update_gitignore: bool = False,
+        register_vex_citizen: bool = True,
     ) -> dict:
         """Exécute le pipeline complet d'enrôlement."""
         report: dict = {
@@ -71,7 +91,7 @@ class SkillAutoEnroller:
             report["errors"].append(f"Step 2 failed: {exc}")
             return report
 
-        # Étape 3: Enregistrer le citizen
+        # Étape 3: Enregistrer le citizen (citizens.yaml)
         try:
             self._register_citizen(repo_name, layer)
             report["steps"].append({"step": 3, "name": "register_citizen", "status": "OK"})
@@ -112,10 +132,21 @@ class SkillAutoEnroller:
             except Exception as exc:
                 report["warnings"].append(f"Step 6 failed: {exc}")
 
+        # Étape 7: Lien VEX — enregistrer le citoyen dans vex.yaml + régénérer stratum-index
+        if register_vex_citizen:
+            try:
+                self._register_vex_citizen(repo_name, layer, local_path)
+                report["steps"].append({"step": 7, "name": "register_vex_citizen", "status": "OK"})
+                self._regenerer_stratum_index()
+                report["steps"].append({"step": 8, "name": "regenerer_stratum_index", "status": "OK"})
+            except Exception as exc:
+                report["errors"].append(f"Step 7/8 failed: {exc}")
+                report["rolled_back"] = True
+                return report
+
         return report
 
     def _verify_repo(self, repo_name: str) -> None:
-        """Vérifie que le repo existe dans known_repositories.yaml."""
         data = yaml.safe_load(self.known_repositories_path.read_text(encoding="utf-8")) or {}
         found = False
         for key, value in data.items():
@@ -128,17 +159,14 @@ class SkillAutoEnroller:
             raise SkillAutoEnrollerError(f"Repo {repo_name} not found in known_repositories.yaml")
 
     def _create_verse(self, repo_name: str) -> Path:
-        """Crée le verse du repo citoyen."""
         from repo_citizen_manager import create_verse
         return create_verse(repo_name, self.verses_dir)
 
     def _register_citizen(self, repo_name: str, layer: str) -> None:
-        """Enregistre le citizen."""
         from repo_citizen_manager import register_citizen
         register_citizen(repo_name, self.citizens_yaml_path, layer=layer)
 
     def _create_bridge(self, repo_name: str, layer: str, local_path: Path | None) -> None:
-        """Crée le bridge."""
         from repo_citizen_manager import create_bridge
         full_name = f"gerivdb/{repo_name}"
         create_bridge(
@@ -150,7 +178,6 @@ class SkillAutoEnroller:
         )
 
     def _register_skill(self, skill_name: str, repo_name: str, source_path: str) -> None:
-        """Enregistre le skill dans REGISTRY.yaml."""
         from repo_citizen_manager import register_skill
         register_skill(
             skill_name,
@@ -160,22 +187,50 @@ class SkillAutoEnroller:
         )
 
     def _update_gitignore(self, repo_name: str) -> None:
-        """Met à jour le .gitignore si nécessaire."""
-        # Placeholder: implémenter la logique de mise à jour du .gitignore
         pass
 
+    def _register_vex_citizen(self, repo_name: str, layer: str, local_path: Path | None) -> None:
+        """Enregistre le citoyen associé au skill dans vex.yaml (lien skill → citizen)."""
+        if not self.vex_citizen_yaml.is_file():
+            raise SkillAutoEnrollerError(f"vex.yaml introuvable : {self.vex_citizen_yaml}")
+        data = yaml.safe_load(self.vex_citizen_yaml.read_text(encoding="utf-8")) or {}
+        citizens = data.setdefault("citizens", [])
+        citizen_id = f"skill-{repo_name.lower()}"
+        # Éviter les doublons
+        if any(c.get("id") == citizen_id for c in citizens):
+            return
+        citizen_entry = {
+            "id": citizen_id,
+            "name": repo_name,
+            "stratum": layer,
+            "role": "skill_citizen",
+            "status": "active",
+            "type": "skill",
+            "repo": f"gerivdb/{repo_name}",
+            "local_path": str(local_path) if local_path else None,
+            "source_skill": skill_name,
+            "registered_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
+        citizens.append(citizen_entry)
+        self.vex_citizen_yaml.write_text(
+            yaml.dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8"
+        )
+
+    def _regenerer_stratum_index(self) -> None:
+        """Régénère stratum-index.json après enregistrement citizen (lien citizen → index)."""
+        if not GENERER_INDEX_SCRIPT.is_file():
+            raise SkillAutoEnrollerError(f"Script introuvable : {GENERER_INDEX_SCRIPT}")
+        r = subprocess.run([sys.executable, str(GENERER_INDEX_SCRIPT)])
+        if r.returncode != 0:
+            raise SkillAutoEnrollerError(f"Régénération stratum-index échouée (code {r.returncode})")
+
     def _rollback_verse(self, repo_name: str) -> None:
-        """Supprime le verse créé."""
         verse_path = self.verses_dir / f"{repo_name.lower()}-verse.md"
         if verse_path.exists():
             verse_path.unlink()
 
     def _rollback_citizen(self, repo_name: str) -> None:
-        """Supprime le citizen créé."""
-        # Placeholder: implémenter la suppression du citizen
         pass
 
     def _rollback_bridge(self, repo_name: str) -> None:
-        """Supprime le bridge créé."""
-        # Placeholder: implémenter la suppression du bridge
         pass

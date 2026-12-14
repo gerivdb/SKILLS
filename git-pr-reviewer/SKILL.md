@@ -37,6 +37,8 @@ governance:
   adr: ADR-GOVERNANCE-GATE
   design: pr-review-resolver-design
   design: git-push-orchestrator
+  primitive: git-pr-api-primitive
+  primitive: git-dax-proof-primitive
   citizen: git-push-sentinel
   citizen: git-repo-guardian
 ---
@@ -44,7 +46,7 @@ governance:
 
 ## Description
 
-Ouvrir une Pull Request sur GitHub via l'API directe (token keyring, interdiction de `gh CLI`), inspecter les diffs, valider que les conflits sont résolus, et enregistrer la preuve DAX.
+Ouvrir une Pull Request sur GitHub via l'API directe (token keyring, interdiction de `gh CLI`), inspecter les diffs, valider que les conflits sont résolus, et enregistrer la preuve DAX. Support multi-repo (le nom du dépôt provient de `known_repositories.yaml`, pas de saisie manuelle).
 
 ## When to use
 
@@ -87,7 +89,7 @@ payload = {
     "body": "PR ouverte via API GitHub (mode BDCP, pas de gh CLI)"
 }
 resp = requests.post(
-    "https://api.github.com/repos/gerivdb/SKILLS/pulls",
+    f"https://api.github.com/repos/gerivdb/<repo>/pulls",
     headers=headers,
     json=payload
 )
@@ -97,16 +99,18 @@ pr_number = pr_data["number"]
 pr_url = pr_data["html_url"]
 ```
 
-### ÉTAPE-4 — Review PR (inspection des diffs)
+### ÉTAPE-4 — Review PR (inspection des diffs + vérification mergeable auto)
 
 ```python
 diff_resp = requests.get(
-    f"https://api.github.com/repos/gerivdb/SKILLS/pulls/{pr_number}",
+    f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}",
     headers=headers
 )
 pr_detail = diff_resp.json()
+if pr_detail.get("mergeable") is False:
+    raise SystemExit(f"PR #{pr_number} a des conflits non résolus — résolution requise avant merge")
 files_resp = requests.get(
-    f"https://api.github.com/repos/gerivdb/SKILLS/pulls/{pr_number}/files",
+    f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}/files",
     headers=headers
 )
 changed_files = files_resp.json()
@@ -116,9 +120,8 @@ changed_files = files_resp.json()
 
 ```powershell
 $ts = (Get-Date).ToUniversalTime().ToString("o")
-$hash = <SHA-256 du contenu de la PR / diff>
-python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branch_name> --action pr-create --sha256 $hash --timestamp-utc $ts --skill git-pr-reviewer --citizen git-push-sentinel --status ok --details '{"pr_number":<N>,"pr_url":"<url>"}'
-python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branch_name> --action pr-review --sha256 $hash --timestamp-utc $ts --skill git-pr-reviewer --citizen git-push-sentinel --status ok --details '{"pr_number":<N>,"review_status":"approved"}'
+python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo <repo> --branch <branch_name> --action pr-create --auto --skill git-pr-reviewer --citizen git-push-sentinel --status ok --details '{"pr_number":<N>,"pr_url":"<url>"}'
+python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo <repo> --branch <branch_name> --action pr-review --auto --skill git-pr-reviewer --citizen git-push-sentinel --status ok --details '{"pr_number":<N>,"review_status":"approved"}'
 ```
 
 ## Usage

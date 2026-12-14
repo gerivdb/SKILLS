@@ -19,11 +19,15 @@ inputs:
     description: "Nom de la branche feature sur laquelle résoudre les conflits"
   - type: target_branch
     description: "Branche cible (défaut: main)"
+  - type: strategy_file
+    description: "Fichier Y déclarant les stratégies par pattern (regex → ours/theirs/manuel)"
 outputs:
   - type: conflicts_resolved
     description: "Nombre de conflits résolus"
   - type: files_resolved
-    description: "Liste des fichiers résolus"
+    description: "Liste des fichiers résolus avec stratégie appliquée"
+  - type: manual_files
+    description: "Fichiers nécessitant une résolution manuelle (stratégie 'manuel')"
   - type: proof_dax
     description: "Enregistrement DAX git_proofs (action=merge, résolution de conflits)"
 tools:
@@ -33,19 +37,21 @@ governance:
   adr: ADR-GIT-UPSTREAM-REMEDIATION
   design: git-branch-lifecycle
   design: git-upstream-remediation
+  primitive: git-conflict-strategy-primitive
+  primitive: git-dax-proof-primitive
   citizen: git-push-sentinel
 ---
 # Skill : Git PR Conflict Resolver
 
 ## Description
 
-Assister à la résolution de conflits un par un sur une branche feature (avant push). Le processus merge `origin/main` dans la feature, liste les fichiers en conflit, et pour chaque fichier applique une stratégie (ours, theirs, ou résolution manuelle), puis commet le résultat.
+Assister à la résolution de conflits sur une branche feature (avant push). Le processus merge `origin/main` dans la feature, liste les fichiers en conflit, et applique une stratégie déclarée par pattern de fichier (ours, theirs, ou manuel). Varianten automatisée : `git-merge-conflict-resolver-auto`.
 
 ## When to use
 
 - Quand `git merge origin/main` sur une branche feature produit des conflits.
 - Avant d'ouvrir une PR, pour s'assurer que la feature est intégrable sur `main`.
-- Pour résoudre les conflits un par un, de manière traçable.
+- Pour résoudre les conflits selon des stratégies déclarées par pattern de fichier, de manière traçable.
 
 ## Process
 
@@ -75,41 +81,68 @@ $conflicts = git diff --name-only --diff-filter=U
 $conflicts | ForEach-Object { Write-Output "Conflit: $_" }
 ```
 
-### ÉTAPE-5 — Résoudre chaque conflit un par un
+### ÉTAPE-5 — Charger la stratégie déclarée par pattern de fichier
 
-Pour chaque fichier en conflit, choisir une stratégie :
+Fichier YAML de stratégies :
+```yaml
+strategies:
+  - pattern: "\.githooks/.*"
+    strategy: ours
+  - pattern: "MANIFEST\.json"
+    strategy: theirs
+  - pattern: "REGISTRY\.yaml"
+    strategy: theirs
+  - pattern: "vsx-packager/SKILL\.md"
+    strategy: ours
+  - pattern: ".*"
+    strategy: manuel
+```
 
-- **ours** : garder la version de la feature (`git checkout --ours <fichier>`)
-- **theirs** : garder la version de main (`git checkout --theirs <fichier>`)
-- **manuel** : éditer le fichier, résoudre les marqueurs de conflit, puis `git add <fichier>`
+### ÉTAPE-6 — Résoudre chaque conflit selon la stratégie déclarée
+
+Pour chaque fichier en conflit, appliquer la stratégie correspondant à son pattern :
+
+- **ours** : `git checkout --ours <fichier>` puis `git add <fichier>`
+- **theirs** : `git checkout --theirs <fichier>` puis `git add <fichier>`
+- **manuel** : lister le fichier, ne pas résoudre automatiquement (intervention humaine requise)
 
 ```powershell
 foreach ($f in $conflicts) {
-    # Exemple : stratégie ours
-    git checkout --ours $f
-    git add $f
-    Write-Output "Résolu (ours): $f"
+    $strategie = <stratégie correspondante au pattern de $f>
+    switch ($strategie) {
+        "ours" { git checkout --ours $f; git add $f; Write-Output "Résolu (ours): $f" }
+        "theirs" { git checkout --theirs $f; git add $f; Write-Output "Résolu (theirs): $f" }
+        "manuel" { Write-Output "Résolution manuelle requise: $f" }
+    }
 }
 ```
 
-### ÉTAPE-6 — Committer la résolution
+### ÉTAPE-7 — Vérifier qu'aucun conflit automatique ne reste
+
+```powershell
+$remaining = git diff --name-only --diff-filter=U
+if ($remaining) {
+    Write-Output "Conflits restants (manuel): $remaining"
+}
+```
+
+### ÉTAPE-8 — Committer la résolution
 
 ```powershell
 git commit -m "chore: résoudre les conflits de merge origin/main sur <branch_name>"
 ```
 
-### ÉTAPE-7 — Pousser la branche feature résolue
+### ÉTAPE-9 — Pousser la branche feature résolue
 
 ```powershell
 git push origin <branch_name>
 ```
 
-### ÉTAPE-8 — Enregistrer preuve DAX (merge, résolution de conflits)
+### ÉTAPE-10 — Enregistrer preuve DAX (merge, résolution de conflits)
 
 ```powershell
 $ts = (Get-Date).ToUniversalTime().ToString("o")
-$hash = <SHA-256 du commit de résolution>
-python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branch_name> --action merge --sha256 $hash --timestamp-utc $ts --skill git-pr-conflict-resolver --citizen git-push-sentinel --status ok --details '{"conflicts_resolved":<N>,"files_resolved":["<f1>","<f2>"]}'
+python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branch_name> --action merge --auto --skill git-pr-conflict-resolver --citizen git-push-sentinel --status ok --details '{"conflicts_resolved":<N>,"files_resolved":["<f1>","<f2>"],"manual_files":["<m1>"]}'
 ```
 
 ## Usage

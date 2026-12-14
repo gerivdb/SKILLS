@@ -1,9 +1,12 @@
 ---
 name: skill-auto-enroller
-description: "Pipeline 1-clic : verifie le repo, cree le verse, enregistre le citizen, cree le bridge, inscrit le skill dans REGISTRY.yaml, et optionnellement corrige le .gitignore."
-version: "1.0.0"
+description: >
+  Pipeline 1-clic : vérifie le repo, crée le verse, enregistre le citizen, crée le bridge,
+  inscrit le skill dans REGISTRY.yaml, enregistre le citoyen dans vex.yaml (lien VEX) et
+  régénère stratum-index.json (lien bidirectionnel skill ↔ citizen).
+version: "1.1.0"
 status: active
-intent_hash: 0xSKILL_SKILL_AUTO_ENROLLER_20260807
+intent_hash: 0xSKILL_SKILL_AUTO_ENROLLER_20261213
 author: gerivdb
 source_repo: gerivdb/GeriCode
 source_path: .kilo/skills/skill-auto-enroller/SKILL.md
@@ -12,6 +15,7 @@ triggers:
   - "auto enroll"
   - "new skill"
   - "register skill pipeline"
+  - "lien VEX citizen"
 tools:
   - bash
   - read
@@ -50,6 +54,8 @@ Executer les etapes 1-6 d Automated Citizenship en une seule commande.
 | 4 | Creer le bridge dans TOPOS/BRIDGES.yaml | Etape 1 |
 | 5 | Inscrire le skill dans SKILLS/REGISTRY.yaml | Etape 1 |
 | 6 | Mettre a jour .gitignore si necessaire | Etape 5 |
+| 7 | Enregistrer le citoyen dans vex.yaml (lien VEX) | Etape 5 |
+| 8 | Regenerer stratum-index.json (lien citizen -> index) | Etape 7 |
 
 ---
 
@@ -63,6 +69,7 @@ Executer les etapes 1-6 d Automated Citizenship en une seule commande.
  | `local_path` | Path | Chemin local du repo |
  | `source_path` | str | Chemin source relatif du skill |
  | `update_gitignore` | bool | Si True, corrige le .gitignore |
+ | `register_vex_citizen` | bool | Si True, enregistre le citizen dans vex.yaml et regenere stratum-index |
 
 ---
 
@@ -73,6 +80,8 @@ Executer les etapes 1-6 d Automated Citizenship en une seule commande.
  | `pipeline_report` | dict | Rapport d'execution |
  | `errors` | list | Erreurs critiques |
  | `warnings` | list | Avertissements |
+ | `vex.yaml` | file | Citoyen VEX enregistre (etape 7) |
+ | `stratum-index.json` | file | Index regenere (etape 8) |
 
 ---
 
@@ -82,6 +91,8 @@ Executer les etapes 1-6 d Automated Citizenship en une seule commande.
 2. En cas d'echec, rollback automatique des etapes precedentes
 3. Post-validation : executer probes P-801..P-907
 4. Le skill doit etre enregistre dans REGISTRY.yaml avec source_repo
+5. Lien bidirectionnel : skill → citizen (vex.yaml) et citizen → index (stratum-index.json)
+6. Pas de doublon citizen : si l'id existe deja, on ne recrée pas
 
 ---
 
@@ -136,6 +147,8 @@ print(report)
  | P-905    0 bridge orphelin                                                  |
  | P-906    0 cycle                                                           |
  | P-907    REGISTRY.yaml a source_repo pour skills externes                  |
+ | P-908    citizen enregistre dans vex.yaml sans doublon                     |
+ | P-909    stratum-index.json regenere apres enregistrement citizen          |
  +-----------------------------------------------------------------------------+
  ```
 
@@ -148,8 +161,9 @@ print(report)
  | CRITERE    DESCRIPTION                                                      |
  +-----------------------------------------------------------------------------+
  | [OK]          skill-auto-enroller fonctionne                                   |
- | [OK]          Toutes probes P-901..P-907 passent                               |
+ | [OK]          Toutes probes P-901..P-909 passent                               |
  | [OK]          Pipeline atomique avec rollback                                  |
+ | [OK]          Lien bidirectionnel skill <-> citizen <-> index                  |
  +-----------------------------------------------------------------------------+
  ```
 

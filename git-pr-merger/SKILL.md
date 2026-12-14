@@ -35,6 +35,8 @@ governance:
   adr: ADR-GOVERNANCE-GATE
   design: pr-merge-strategy
   design: git-push-orchestrator
+  primitive: git-pr-api-primitive
+  primitive: git-dax-proof-primitive
   citizen: git-push-sentinel
   citizen: git-repo-guardian
 ---
@@ -42,7 +44,7 @@ governance:
 
 ## Description
 
-Merger une Pull Request sur `main` via l'API GitHub directe (`PUT /repos/gerivdb/SKILLS/pulls/<N>/merge`), vérifier le résultat du merge, et enregistrer la preuve DAX.
+Merger une Pull Request sur `main` via l'API GitHub directe (`PUT /repos/gerivdb/<repo>/pulls/<N>/merge`), vérifier le résultat du merge, et enregistrer la preuve DAX. Extrait automatiquement le SHA de commit et retry en cas de head modifié.
 
 ## When to use
 
@@ -63,7 +65,7 @@ headers = {
     "Accept": "application/vnd.github.v3+json"
 }
 pr_resp = requests.get(
-    f"https://api.github.com/repos/gerivdb/SKILLS/pulls/{pr_number}",
+    f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}",
     headers=headers
 )
 pr = pr_resp.json()
@@ -71,21 +73,39 @@ if pr["state"] != "open":
     raise SystemExit(f"PR #{pr_number} n'est pas ouverte (état: {pr['state']})")
 if pr.get("mergeable") is False:
     raise SystemExit(f"PR #{pr_number} a des conflits non résolus")
-```
+head_sha = pr["head"]["sha"]
 
-### ÉTAPE-2 — Merger la PR via API GitHub
+### ÉTAPE-2 — Merger la PR via API GitHub (avec retry si head modifié)
 
 ```python
 merge_resp = requests.put(
-    f"https://api.github.com/repos/gerivdb/SKILLS/pulls/{pr_number}/merge",
+    f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}/merge",
     headers=headers,
     json={
         "commit_title": f"Merge pull request #{pr_number}",
         "commit_message": "Merge via API GitHub (mode BDCP)",
-        "sha": pr["head"]["sha"],
+        "sha": head_sha,
         "merge_method": "merge"
     }
 )
+# Retry si le head a été modifié entre la vérification et le merge
+if merge_resp.status_code == 409 or "head was modified" in merge_resp.text:
+    pr_resp = requests.get(
+        f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}",
+        headers=headers
+    )
+    pr = pr_resp.json()
+    head_sha = pr["head"]["sha"]
+    merge_resp = requests.put(
+        f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}/merge",
+        headers=headers,
+        json={
+            "commit_title": f"Merge pull request #{pr_number}",
+            "commit_message": "Merge via API GitHub (mode BDCP, retry head modifié)",
+            "sha": head_sha,
+            "merge_method": "merge"
+        }
+    )
 merge_resp.raise_for_status()
 merge_data = merge_resp.json()
 merge_commit_sha = merge_data["sha"]
@@ -104,8 +124,7 @@ git log --oneline main | Select-Object -First 5
 
 ```powershell
 $ts = (Get-Date).ToUniversalTime().ToString("o")
-$hash = <SHA-256 du SHA de commit de merge + diff>
-python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch main --action pr-merge --sha256 $hash --timestamp-utc $ts --skill git-pr-merger --citizen git-push-sentinel --status ok --details '{"pr_number":<N>,"merge_commit_sha":"<sha>"}'
+python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo <repo> --branch main --action pr-merge --auto --skill git-pr-merger --citizen git-push-sentinel --status ok --details '{"pr_number":<N>,"merge_commit_sha":"<sha>"}'
 ```
 
 ## Usage
