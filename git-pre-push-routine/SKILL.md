@@ -60,10 +60,10 @@ Vérifie que le dépôt est dans un état propre avant toute opération de push 
 Avant toute opération de push, merge ou rebase, exécuter le gate post-mortem de vérification du dernier sync remote :
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\scripts\post-mortem-verify-sync.ps1" -Repo "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS" -ExpectedDirty 0
+powershell -NoProfile -ExecutionPolicy Bypass -File "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\scripts\post-mortem-verify-sync.ps1" -Repo "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS" -ExpectedDirty 2
 ```
 
-Si le gate retourne `exit 1` (statut `BLOQUÉ`), arrêter la routine pré-push et classer les entrées non committées (commit Phase 8, stash, ou maintien en working tree documenté). Le push ne peut intervenir que lorsque le gate retourne `exit 0` ou que le nombre d'entrées restantes est documenté et accepté.
+Si le gate retourne `exit 1` (statut `BLOQUÉ`), arrêter la routine pré-push et classer les entrées non committées (commit Phase 8, stash, ou maintien en working tree documenté). Le push ne peut intervenir que lorsque le gate retourne `exit 0` (PASS) ou que le nombre d'entrées restantes est documenté et accepté (PASS avec 2 known keep : `cdp-manifest-auto-fixer`, `mcp-google-appscript`).
 
 ### ÉTAPE-1 — Vérification dirty state (bloquant)
 
