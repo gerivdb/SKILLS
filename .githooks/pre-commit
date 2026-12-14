@@ -138,4 +138,25 @@ for line in sys.stdin:
     fi
 fi
 
+# T47 : Garde-fou pré-mutation d'identité — invoque pre-mutation-identity-gate
+# sur tout fichier d'identité (REPO.yaml / .repo-identity.yaml) stagé.
+# Bloque le commit si un fichier d'identité est non conforme (stratum hors enum,
+# repo en dict, status en majuscules, desalignement strate/stratum, etc.).
+if command -v python >/dev/null 2>&1; then
+    while IFS= read -r idfile; do
+        [ -z "$idfile" ] && continue
+        case "$idfile" in
+            *REPO.yaml|*.repo-identity.yaml)
+                gate_out=$(python "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\native\gericode\pre-mutation-identity-gate\pre_mutation_identity_gate.py" gate "$idfile" 2>&1) || true
+                case "$gate_out" in
+                    *BLOQUE*)
+                        echo "PRE-COMMIT REJECT: $idfile (fichier d'identité non conforme)"
+                        echo "$gate_out"
+                        reject=1 ;;
+                esac
+                ;;
+        esac
+    done < <(printf '%s\n' "$staged_files")
+fi
+
 exit $reject

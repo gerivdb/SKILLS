@@ -42,6 +42,10 @@ struct Args {
     /// Activer le mode verbeux
     #[arg(short = 'v', long = "verbose")]
     verbose: bool,
+
+    /// Contexte JSON externe injecté dans le scope Rhai (ctx.extra)
+    #[arg(long = "context", default_value = "{}")]
+    context: String,
 }
 
 fn main() {
@@ -95,8 +99,18 @@ fn main() {
         }
     };
 
+    // Parser le contexte externe JSON
+    let external_context: serde_json::Value = match serde_json::from_str(&args.context) {
+        Ok(v) => v,
+        Err(e) => {
+            eprintln!("[DAX-RULE] ERREUR : Contexte JSON invalide : {}", e);
+            exit(2);
+        }
+    };
+
     // Exécuter la validation
-    let mut validator = validator::Validator::new(dao, rules, std_m3_content);
+    let mut validator =
+        validator::Validator::new(dao, rules, std_m3_content, external_context);
     let result = if let Some(citizen_id) = &args.citizen_id {
         validator.validate_citizen(citizen_id)
     } else if let Some(rule_id) = &args.rule_id {

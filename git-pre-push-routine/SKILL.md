@@ -56,6 +56,15 @@ Vérifie que le dépôt est dans un état propre avant toute opération de push 
 
 ## Process
 
+### ÉTAPE-0 — Gate post-mortem de vérification du sync (obligatoire avant toute routine pré-push)
+Avant toute opération de push, merge ou rebase, exécuter le gate post-mortem de vérification du dernier sync remote :
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\scripts\post-mortem-verify-sync.ps1" -Repo "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS" -ExpectedDirty 0
+```
+
+Si le gate retourne `exit 1` (statut `BLOQUÉ`), arrêter la routine pré-push et classer les entrées non committées (commit Phase 8, stash, ou maintien en working tree documenté). Le push ne peut intervenir que lorsque le gate retourne `exit 0` ou que le nombre d'entrées restantes est documenté et accepté.
+
 ### ÉTAPE-1 — Vérification dirty state (bloquant)
 
 ```powershell
@@ -112,7 +121,27 @@ if ($nonConformes.Count -gt 0) {
 }
 ```
 
-### ÉTAPE-5 — Enregistrement preuve DAX
+### ÉTAPE-5 — Détection proactive des hooks BRGS et correction auto avant push
+
+```powershell
+# Détecter les hooks client susceptibles de bloquer le push (BRGS, pre-push)
+$pushTest = git push --dry-run origin $(git branch --show-current) 2>&1
+if ($pushTest -match 'BRGS|hook|rejected|437|ancestry mismatch') {
+    Write-Output "Hook bloquant détecté : tentative de correction auto"
+    # Correction : réduire le périmètre si trop de fichiers, ou merger origin/main en cas d'ancestry mismatch
+    $fileCount = (git diff --cached --name-only | Measure-Object -Line).Count
+    if ($fileCount -gt 3) {
+        Write-Output "ATTENTION: Plus de 3 fichiers stagés — committer par lots de 3 max avant push"
+    }
+    if ($pushTest -match 'ancestry mismatch') {
+        Write-Output "Ancestry mismatch détecté — exécuter git fetch origin puis git merge origin/main avant push"
+    }
+} else {
+    Write-Output "OK: Aucun hook bloquant détecté avant push"
+}
+```
+
+### ÉTAPE-6 — Enregistrement preuve DAX
 
 ```powershell
 $hash = (Get-FileHash -LiteralPath ".kilo/plans/pre-push-audit-$timestamp.txt" -Algorithm SHA256).Hash

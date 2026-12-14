@@ -26,4 +26,23 @@ done
 # T45 : --force pur interdit (--force-with-lease uniquement).
 # Le hook pre-push ne reçoit pas les options de ligne de commande ; l'interdiction
 # de --force pur est appliquée par politique et par le guard pre-push wrapper (voir HOOKS.md).
+# T46 : Garde-fou pré-push d'identité — invoque pre-mutation-identity-gate
+# sur tout fichier d'identité (REPO.yaml / .repo-identity.yaml) modifié dans la plage push.
+if command -v python >/dev/null 2>&1; then
+    while IFS= read -r idfile; do
+        [ -z "$idfile" ] && continue
+        case "$idfile" in
+            *REPO.yaml|*.repo-identity.yaml)
+                gate_out=$(python "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\native\gericode\pre-mutation-identity-gate\pre_mutation_identity_gate.py" gate "$idfile" 2>&1) || true
+                case "$gate_out" in
+                    *BLOQUE*)
+                        echo "PRE-PUSH REJECT: $idfile (fichier d'identité non conforme)"
+                        echo "$gate_out"
+                        reject=1 ;;
+                esac
+                ;;
+        esac
+    done < <(git diff --name-only "$remote_sha" "$local_sha" 2>/dev/null)
+fi
+
 exit $reject

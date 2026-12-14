@@ -32,10 +32,16 @@ pub struct Validator {
     engine: Engine,
     max_operations: u64,
     std_m3_content: Option<String>,
+    external_context: serde_json::Value,
 }
 
 impl Validator {
-    pub fn new(dao: Dao, rules: Vec<(String, String)>, std_m3_content: Option<String>) -> Self {
+    pub fn new(
+        dao: Dao,
+        rules: Vec<(String, String)>,
+        std_m3_content: Option<String>,
+        external_context: serde_json::Value,
+    ) -> Self {
         let mut engine = Engine::new();
 
         // === SANDBOXING ===
@@ -73,6 +79,7 @@ impl Validator {
             engine,
             max_operations: 1000,
             std_m3_content,
+            external_context,
         }
     }
 
@@ -202,21 +209,26 @@ impl Validator {
         let mut decision_log: Vec<String> = Vec::new();
 
         // Construire le contexte JSON pour Rhai
-        let context = json!({
+        let mut context = json!({
             "citizen": {
                 "id": citizen.id,
                 "name": citizen.name,
-                "command": citizen.command,
-                "working_dir": citizen.working_dir,
+                "role": citizen.role,
+                "stratum": citizen.stratum,
                 "status": citizen.status,
-                "vex_resident": citizen.vex_resident,
-                "vex_config_json": citizen.vex_config_json,
+                "path": citizen.path,
+                "entry_point": citizen.entry_point,
+                "intent_hash": citizen.intent_hash,
+                "wal_ref": citizen.wal_ref,
+                "created": citizen.created,
+                "updated_at": citizen.updated_at,
                 "rules_ref": citizen.rules_ref
             },
             "rule": {
                 "id": rule_id,
                 "severity": "medium"
-            }
+            },
+            "extra": self.external_context
         });
 
         // Injecter le contexte JSON dans le moteur Rhai
@@ -279,24 +291,29 @@ impl Validator {
     }
 
     /// Détection de cycle dans le graphe de dépendances M3 (DFS coloriage blanc/gris-noir).
-    /// Lit les branches M3 depuis la base, construit le graphe de dépendances, et
+    /// Lit les primitives M3 depuis la base, construit le graphe de dépendances, et
     /// retourne Err(cycle_path) si un cycle est détecté, Ok(()) sinon.
     pub fn detect_m3_cycle(&self) -> Result<(), String> {
-        let branches = match self.dao.get_all_m3_branches() {
-            Ok(b) => b,
-            Err(e) => return Err(format!("Erreur lecture branches M3: {}", e)),
+        let primitives = match self.dao.get_all_m3_primitives() {
+            Ok(p) => p,
+            Err(e) => return Err(format!("Erreur lecture primitives M3: {}", e)),
         };
 
+        // Construire la map id -> liste de dépendances (IDs)
         let mut deps: std::collections::HashMap<String, Vec<String>> = std::collections::HashMap::new();
         let mut all_ids: std::collections::HashSet<String> = std::collections::HashSet::new();
-        for prim in &branches {
-            all_ids.insert(prim.branch_id.clone());
+        for prim in &primitives {
+            all_ids.insert(prim.id.clone());
             let mut list: Vec<String> = Vec::new();
-            if let Some(tree_id) = &prim.tree_id {
-                list.push(tree_id.clone());
-                all_ids.insert(tree_id.clone());
+            if let Some(deps_str) = &prim.dependencies {
+                if let Ok(arr) = serde_json::from_str::<Vec<String>>(deps_str) {
+                    for d in arr {
+                        list.push(d.clone());
+                        all_ids.insert(d);
+                    }
+                }
             }
-            deps.insert(prim.branch_id.clone(), list);
+            deps.insert(prim.id.clone(), list);
         }
 
         let mut color: std::collections::HashMap<String, u8> = std::collections::HashMap::new();
@@ -426,7 +443,7 @@ mod tests {
     fn test_m3_cycle_detection() {
         let mut dao = build_test_dao();
         let rules: Vec<(String, String)> = Vec::new();
-        let validator = Validator::new(dao, rules, None);
+        let validator = Validator::new(dao, rules, None, serde_json::json!({}));
         let result = validator.detect_m3_cycle();
         assert!(
             result.is_err(),
@@ -450,7 +467,7 @@ mod tests {
             )
             .unwrap();
         let rules: Vec<(String, String)> = Vec::new();
-        let validator = Validator::new(dao, rules, None);
+        let validator = Validator::new(dao, rules, None, serde_json::json!({}));
         let result = validator.detect_m3_cycle();
         assert!(result.is_ok(), "Graphe acyclique doit retourner Ok");
     }
