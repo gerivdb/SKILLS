@@ -143,10 +143,23 @@ Les fichiers suivants appliquent déjà partiellement cette spécification :
 
 | Fichier | Rôle | Statut |
 |---------|------|--------|
-| `scripts/post-mortem-verify-sync.ps1` | Gate de vérification sync | V1 implémenté — nécessite inspection récursive submodules |
+| `scripts/post-mortem-verify-sync.ps1` | Gate de vérification sync | V1 implémenté — inspection récursive submodules OK, verdict PASS_WITH_EXCEPTIONS à corriger |
 | `git-pre-push-routine/SKILL.md` | Routine pré-push récurrente | ÉTAPE-0 utilise `-ExpectedDirty 2` + vérification nominative |
 
-**À venir (post-spécification) :** mettre à jour `post-mortem-verify-sync.ps1` pour ajouter l'inspection récursive `git -C <submodule> status --porcelain` et remplacer le verdict « working tree propre » par `PASS_WITH_EXCEPTIONS` affichant le décompte interne.
+### 7.1. Correction requise sur `post-mortem-verify-sync.ps1`
+
+**Écart constaté à l'exécution :** le script affiche `ALERT: working tree sale` puis `STATUT: OK — repo synchronisé, working tree propre` dans la même exécution quand le dirty correspond exactement aux 2 submodules keep.
+
+**Cause :** la section `# 7. Result` ne distingue pas le cas `dirtyCount -gt 0` + `realDirtyCount -eq 0` + `keepFound.Count -gt 0` (PASS_WITH_EXCEPTIONS) du cas `dirtyCount -eq 0` (OK).
+
+**Correction attendue :**
+1. Remplacer `[POST-MORREM]` par `[POST-MORTEM]` (typo) dans toutes les lignes de sortie.
+2. Ne pas afficher `ALERT: working tree sale` quand `realDirtyCount -eq 0` et que toutes les entrées sont dans les keep nominatifs.
+3. Afficher `PASS_WITH_EXCEPTIONS ($N known keep — $X fichiers internes submodules non commités, documentés)` dans ce cas.
+4. Afficher `OK — repo synchronisé, working tree propre` uniquement quand `dirtyCount -eq 0`.
+5. Afficher `BLOQUÉ — nettoyer avant tout nouveau sync` uniquement quand `realDirtyCount -gt 0` ou divergence `ahead/behind`.
+
+**À venir (post-spécification) :** appliquer la correction ci-dessus sur `post-mortem-verify-sync.ps1` section `# 7. Result`.
 
 ---
 

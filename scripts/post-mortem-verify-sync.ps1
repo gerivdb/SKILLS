@@ -12,7 +12,7 @@ function Get-NonEmptyLines($text) {
 
 function Get-SubmoduleDirtyCount($subPath) {
     if (-not (Test-Path -LiteralPath (Join-Path $Repo $subPath))) {
-        Write-Output "[POST-MORREM] DEFER: submodule introuvable $subPath — inspection impossible"
+        Write-Output "[POST-MORTEM] DEFER: submodule introuvable $subPath — inspection impossible"
         return $null
     }
     $subRaw = git -C "$Repo/$subPath" status --porcelain 2>$null
@@ -31,7 +31,7 @@ function Get-SubmoduleStageType($subPath) {
 $ErrorActionPreference = "Stop"
 Set-Location -LiteralPath $Repo
 
-Write-Output "[POST-MORREM] Repo: $Repo"
+Write-Output "[POST-MORTEM] Repo: $Repo"
 $OutEncoding = [Console]::OutputEncoding
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($true)
 
@@ -43,11 +43,11 @@ $ahead = [int]$(git rev-list --count origin/main..HEAD 2>$null)
 $behind = [int]$(git rev-list --count HEAD..origin/main 2>$null)
 
 if ($ahead -gt 0) {
-    Write-Output "[POST-MORREM] ALERT: $ahead commits locaux en avance sur origin/main (non pushés)"
+    Write-Output "[POST-MORTEM] ALERT: $ahead commits locaux en avance sur origin/main (non pushés)"
     git log --oneline origin/main..HEAD
 }
 if ($behind -gt 0) {
-    Write-Output "[POST-MORREM] ALERT: $behind commits distants en avance sur main locale"
+    Write-Output "[POST-MORTEM] ALERT: $behind commits distants en avance sur main locale"
     git log --oneline HEAD..origin/main
 }
 
@@ -66,15 +66,15 @@ foreach ($k in $ExpectedKeep) {
     # Vérification du type gitlink (mode 160000) — anti-masquage
     $stageType = Get-SubmoduleStageType $k
     if ($stageType -ne "160000") {
-        Write-Output "[POST-MORREM] BLOCKED: $k n'est pas un gitlink submodule (type=$stageType) — angle mort détecté"
+        Write-Output "[POST-MORTEM] BLOCKED: $k n'est pas un gitlink submodule (type=$stageType) — angle mort détecté"
         exit 1
     }
 
     # Inspection récursive du contenu du submodule (Zero Blind-Spot)
     $subDirtyCount = Get-SubmoduleDirtyCount $k
     if ($subDirtyCount -eq $null) {
-        $blocked = $true
-        continue
+        Write-Output "[POST-MORTEM] STATUT: DEFER — submodule $subpath non inspectable"
+        exit 2
     }
     $keepDetails[$k] = $subDirtyCount
 }
@@ -96,21 +96,23 @@ foreach ($k in $keepDetails.Keys) {
     $internalSubmoduleDirty += $keepDetails[$k]
 }
 
-if ($dirtyCount -gt 0) {
-    Write-Output "[POST-MORREM] ALERT: working tree sale — $dirtyCount entrées non committées (attendu $ExpectedDirty)"
+# Affichage du dirty level parent uniquement si pertinent
+if ($dirtyCount -gt 0 -and $realDirtyCount -gt 0) {
+    Write-Output "[POST-MORTEM] ALERT: working tree sale — $dirtyCount entrées non committées (attendu $ExpectedDirty)"
     if ($keepFound.Count -gt 0) {
-        Write-Output "[POST-MORREM] INFO: dossiers keep détectés (submodules externes) :"
+        Write-Output "[POST-MORTEM] INFO: dossiers keep détectés (submodules externes) :"
         $keepFound | ForEach-Object { Write-Output "  $_" }
         foreach ($k in $keepDetails.Keys) {
-            Write-Output "[POST-MORREM]   $k — $($keepDetails[$k]) fichiers internes non commités"
+            Write-Output "[POST-MORTEM]   $k — $($keepDetails[$k]) fichiers internes non commités"
         }
     }
-    if ($realDirtyLines.Count -gt 0) {
-        Write-Output "[POST-MORREM] ALERT: dirty non-keep réel :"
-        $realDirtyLines | Select-Object -First 80
-    }
-    if ($dirtyCount -ne $ExpectedDirty) {
-        Write-Output "[POST-MORREM] ERREUR: nombre d'entrées non committées différent de l'attendu ($ExpectedDirty)"
+    Write-Output "[POST-MORTEM] ALERT: dirty non-keep réel :"
+    $realDirtyLines | Select-Object -First 80
+}
+elseif ($dirtyCount -gt 0 -and $realDirtyCount -eq 0 -and $keepFound.Count -gt 0) {
+    Write-Output "[POST-MORTEM] INFO: toutes les $dirtyCount entrées correspondent aux dossiers keep nominativement identifiés (baseline $ExpectedDirty)"
+    foreach ($k in $keepDetails.Keys) {
+        Write-Output "[POST-MORTEM]   $k — $($keepDetails[$k]) fichiers internes non commités"
     }
 }
 
@@ -122,7 +124,7 @@ $untrackedLines = Get-NonEmptyLines $untrackedRaw | Where-Object {
     -not $isKeep
 }
 if ($untrackedLines.Count -gt 0) {
-    Write-Output "[POST-MORREM] INFO: fichiers non trackés :"
+    Write-Output "[POST-MORTEM] INFO: fichiers non trackés :"
     $untrackedLines | Select-Object -First 50
 }
 
@@ -130,31 +132,29 @@ if ($untrackedLines.Count -gt 0) {
 $stashesRaw = git stash list 2>$null
 $stashLines = Get-NonEmptyLines $stashesRaw
 if ($stashLines.Count -gt 0) {
-    Write-Output "[POST-MORREM] WARN: stashes présents — audit requis"
+    Write-Output "[POST-MORTEM] WARN: stashes présents — audit requis"
     $stashLines
 }
 
 # 6. Hooks integrity
 $hooks = @(".githooks/pre-commit", ".githooks/pre-push")
 foreach ($h in $hooks) {
-    if (Test-PathAbs $h) { Write-Output "[POST-MORREM] OK: hook $h présent" }
-    else { Write-Output "[POST-MORREM] WARN: hook $h absent" }
+    if (Test-PathAbs $h) { Write-Output "[POST-MORTEM] OK: hook $h présent" }
+    else { Write-Output "[POST-MORTEM] WARN: hook $h absent" }
 }
 
 # 7. Result
-$blocked = $false
 if ($ahead -gt 0 -or $behind -gt 0 -or $realDirtyCount -gt 0) {
-    $blocked = $true
-    if ($dirtyCount -gt 0 -and $realDirtyCount -eq 0 -and $keepFound.Count -gt 0) {
-        $totalInternal = 0
-        foreach ($v in $keepDetails.Values) { $totalInternal += $v }
-        Write-Output "[POST-MORREM] STATUT: PASS_WITH_EXCEPTIONS ($($keepFound.Count) known keep — $totalInternal fichiers internes submodules non commités, documentés)"
-    } else {
-        Write-Output "[POST-MORREM] STATUT: BLOQUÉ — nettoyer avant tout nouveau sync"
-    }
+    Write-Output "[POST-MORTEM] STATUT: BLOQUÉ — nettoyer avant tout nouveau sync"
+    exit 1
+}
+elseif ($dirtyCount -gt 0 -and $realDirtyCount -eq 0 -and $keepFound.Count -gt 0) {
+    $totalInternal = 0
+    foreach ($v in $keepDetails.Values) { $totalInternal += $v }
+    Write-Output "[POST-MORTEM] STATUT: PASS_WITH_EXCEPTIONS ($($keepFound.Count) known keep — $totalInternal fichiers internes submodules non commités, documentés)"
+    exit 0
 }
 else {
-    Write-Output "[POST-MORREM] STATUT: OK — repo synchronisé, working tree propre"
+    Write-Output "[POST-MORTEM] STATUT: OK — repo synchronisé, working tree propre"
+    exit 0
 }
-
-if ($blocked) { exit 1 } else { exit 0 }
