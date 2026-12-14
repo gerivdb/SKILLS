@@ -17,6 +17,10 @@ Thumbs.db
 # Build artifacts
 build/
 *.zip
+.kilo/plans/dax-rule-validator/target/
+.kilo/plans/dax_sot.db
+.kilo/plans/dax_sot.db-shm
+.kilo/plans/dax_sot.db-wal
 
 # Python
 __pycache__/
