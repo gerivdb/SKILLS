@@ -1,0 +1,9 @@
+name: sot-integrity-validator
+stratum: L4-TOOLS
+version: "1.0.0"
+status: active
+type: repo
+path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\sot-integrity-validator
+remote: https://github.com/gerivdb/sot-integrity-validator.git
+archived: false
+description: Depot genere automatiquement depuis le SOT known_repositories.yaml

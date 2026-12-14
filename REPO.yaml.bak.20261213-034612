@@ -1,0 +1,9 @@
+name: SKILLS
+stratum: L4-TOOLS
+version: "1.0.0"
+status: active
+type: repo
+path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS
+remote: https://github.com/gerivdb/SKILLS.git
+archived: false
+description: Depot genere automatiquement depuis le SOT known_repositories.yaml

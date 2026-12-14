@@ -1,0 +1,11 @@
+repo: gerivdb/routine-abstraction-validator
+name: routine-abstraction-validator
+stratum: L4-TOOLS
+version: 1.0.0
+status: active
+type: repo
+path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\routine-abstraction-validator
+remote: https://github.com/gerivdb/routine-abstraction-validator.git
+archived: false
+description: Depot genere automatiquement depuis le SOT known_repositories.yaml
+strate: L4-TOOLS
