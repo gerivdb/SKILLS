@@ -10,6 +10,24 @@ function Get-NonEmptyLines($text) {
     return $lines
 }
 
+function Get-SubmoduleDirtyCount($subPath) {
+    if (-not (Test-Path -LiteralPath (Join-Path $Repo $subPath))) {
+        Write-Output "[POST-MORREM] DEFER: submodule introuvable $subPath — inspection impossible"
+        return $null
+    }
+    $subRaw = git -C "$Repo/$subPath" status --porcelain 2>$null
+    $subLines = Get-NonEmptyLines $subRaw
+    return $subLines.Count
+}
+
+function Get-SubmoduleStageType($subPath) {
+    $typeRaw = git ls-files --stage "$subPath" 2>$null
+    if (-not $typeRaw) { return $null }
+    $parts = $typeRaw.Trim().Split(" ")
+    if ($parts.Count -ge 1) { return $parts[0] }
+    return $null
+}
+
 $ErrorActionPreference = "Stop"
 Set-Location -LiteralPath $Repo
 
@@ -33,16 +51,32 @@ if ($behind -gt 0) {
     git log --oneline HEAD..origin/main
 }
 
-# 3. Working tree dirty check
+# 3. Working tree dirty check (niveau parent)
 $statusRaw = git status --porcelain 2>$null
 $statusLines = Get-NonEmptyLines $statusRaw
 $dirtyCount = $statusLines.Count
 
 # 3b. Vérification nominative des dossiers keep attendus (submodules externes)
 $keepFound = @()
+$keepDetails = @{}
 foreach ($k in $ExpectedKeep) {
     $match = $statusLines | Where-Object { $_ -match "^( M| M|\?\?)\s+$k" }
     if ($match) { $keepFound += $match }
+
+    # Vérification du type gitlink (mode 160000) — anti-masquage
+    $stageType = Get-SubmoduleStageType $k
+    if ($stageType -ne "160000") {
+        Write-Output "[POST-MORREM] BLOCKED: $k n'est pas un gitlink submodule (type=$stageType) — angle mort détecté"
+        exit 1
+    }
+
+    # Inspection récursive du contenu du submodule (Zero Blind-Spot)
+    $subDirtyCount = Get-SubmoduleDirtyCount $k
+    if ($subDirtyCount -eq $null) {
+        $blocked = $true
+        continue
+    }
+    $keepDetails[$k] = $subDirtyCount
 }
 
 # Calcul du dirty "réel" en excluant les dossiers keep nominativement identifiés
@@ -56,11 +90,20 @@ foreach ($line in $statusLines) {
 }
 $realDirtyCount = $realDirtyLines.Count
 
+# Somme du dirty interne des submodules keep
+$internalSubmoduleDirty = 0
+foreach ($k in $keepDetails.Keys) {
+    $internalSubmoduleDirty += $keepDetails[$k]
+}
+
 if ($dirtyCount -gt 0) {
     Write-Output "[POST-MORREM] ALERT: working tree sale — $dirtyCount entrées non committées (attendu $ExpectedDirty)"
     if ($keepFound.Count -gt 0) {
         Write-Output "[POST-MORREM] INFO: dossiers keep détectés (submodules externes) :"
         $keepFound | ForEach-Object { Write-Output "  $_" }
+        foreach ($k in $keepDetails.Keys) {
+            Write-Output "[POST-MORREM]   $k — $($keepDetails[$k]) fichiers internes non commités"
+        }
     }
     if ($realDirtyLines.Count -gt 0) {
         Write-Output "[POST-MORREM] ALERT: dirty non-keep réel :"
@@ -103,7 +146,9 @@ $blocked = $false
 if ($ahead -gt 0 -or $behind -gt 0 -or $realDirtyCount -gt 0) {
     $blocked = $true
     if ($dirtyCount -gt 0 -and $realDirtyCount -eq 0 -and $keepFound.Count -gt 0) {
-        Write-Output "[POST-MORREM] STATUT: PASS ($($keepFound.Count) known keep — submodules externes documentés)"
+        $totalInternal = 0
+        foreach ($v in $keepDetails.Values) { $totalInternal += $v }
+        Write-Output "[POST-MORREM] STATUT: PASS_WITH_EXCEPTIONS ($($keepFound.Count) known keep — $totalInternal fichiers internes submodules non commités, documentés)"
     } else {
         Write-Output "[POST-MORREM] STATUT: BLOQUÉ — nettoyer avant tout nouveau sync"
     }
