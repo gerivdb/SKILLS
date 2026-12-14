@@ -1,83 +1,79 @@
-# Plan — Classification des 30 entrées non committées et intégration du gate post-mortem
+# Plan — Classification des entrées non committées et intégration du gate post-mortem (version cible)
 
 ## Contexte
 Repo cible : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS` (`gerivdb/SKILLS`).
-Branche actuelle : `main`, alignée sur `origin/main` (`0 ahead`, `0 behind`).
-Working tree sale : `git status --porcelain` signale 81 entrées non committées dont 30 cibles prioritaires identifiées précédemment :
-- lot D non qualifié
-- `wal/induration.jsonl`
-- 3 fichiers `*.bak`
-- fichiers modifiés / untracked divers
+Branche : `main`, alignée sur `origin/main` (`0 ahead`, `0 behind`).
+7 commits poussés sur `origin/main` (Phases 8 à 14).
 
-Le script `scripts/post-mortem-verify-sync.ps1` a été corrigé et fonctionne : comptage exact, BOM UTF-8, statut `BLOQUÉ` si le working tree n'est pas propre.
+Working tree final : 2 entrées keep documentées :
+- `cdp-manifest-auto-fixer` (dossier contenant `auto_fix_manifests.py`, `SKILL.md`, `REPO.yaml`)
+- `mcp-google-appscript` (dossier contenant `node_modules`, `.gitignore` interne, `package.json`, etc.)
 
-Objectif du plan : classer définitivement les 30 entrées, relancer le gate, puis intégrer le gate comme obligatoire dans la routine de sync remote (`git-pre-push-routine\SKILL.md`).
+Statut Git exact à confirmer (pré-requis) via `git ls-files --stage cdp-manifest-auto-fixer mcp-google-appscript` :
+- **Cas A** : dossiers **untracked** (non dans l'index) contenant un `.git` interne.
+- **Cas B** : **gitlinks / submodules** (mode 160000 dans l'index).
 
-## Contraintes et règles à respecter
-- Aucun push direct sur `main`.
-- Aucun `--no-verify`.
-- Review/merge PR uniquement via API GitHub.
-- Pas de suppression aveugle : chaque entrée classée doit être committée, stasher, ou maintenue en working tree avec justification.
-- Explicit Path Compliance : chemins absolus, aucun chemin par défaut.
-- Preuves matérielles obligatoires : hash SHA-256 + timestamp UTC pour chaque décision de classification.
-- Script PowerShell : `powershell -NoProfile -ExecutionPolicy Bypass -File <chemin>` (pas de `pwsh -File` direct).
-- Vérifier `git remote -v` et `git branch` avant toute mutation.
+## État des commits (Phases 8-14, poussés sur origin/main)
+| Commit | Phase | Contenu |
+|--------|-------|---------|
+| `ade8428` | 8 | gate post-mortem sync + routine pré-push (ÉTAPE-0) |
+| `1bd167c` | 9 | plans, artefacts et scripts divers |
+| `68ab974` | 10 | SKILLs git-pr et native gericode |
+| `4d1625b` | 11 | dossiers natifs gericode et outils git |
+| `dbbaa6c` | 12 | entrants cdp-manifest, mcp-google-appscript, scripts .kilo |
+| `74b6072` | 13 | `.gitignore` (artefacts DAX + caches Python) |
+| `b3fcffc` | — | retrait des caches Python de l'index (ignores) |
 
-## Tâches planifiées
+## Décision sur les 2 dossiers restants (keep)
+- `cdp-manifest-auto-fixer` : keep — sous-projet autonome, ne doit pas être fusionné dans ce repo principal.
+- `mcp-google-appscript` : keep — sous-projet autonome avec `node_modules` et `.gitignore` interne, ne doit pas être fusionné.
 
-### 1. Préparation et vérification du contexte Git
-1.1. Vérifier `git remote -v` (remote attendu : `gerivdb/SKILLS`).
-1.2. Vérifier `git branch` (sur `main`).
-1.3. Vérifier `git log origin/main --oneline -5` (pas d'écrasement distant).
-1.4. Régénérer la liste complète des 81 entrées avec `git -c core.quotepath=false status --porcelain`.
-1.5. Isoler les 30 entrées prioritaires (lot D, `wal/induration.jsonl`, 3 `*.bak`, autres fichiers modifiés/untracked).
+Justification : ce sont des dépôts séparés. Les committer dans ce repo créerait un mélange incohérent. Ils restent en working tree (keep) et doivent être exclus du périmètre CI / packaging / release.
 
-### 2. Classification des 30 entrées
-Pour chacune des 30 entrées, décider l'une des actions suivantes :
-- **Commit qualifié Phase 8** : modification légitime à conserver, commit avec message conventional (`feat(...): ...`, `fix(...): ...`, `docs(...): ...`, etc.).
-- **Stash** : travail en cours à préserver temporairement sans committer sur `main`.
-- **Maintenir en working tree** : entrée non committée intentionnelle (fichier de travail temporaire, artefact non suivi accepté).
+## Mises à jour requises (résolution Cas A vs Cas B)
 
-Consigner pour chaque entrée :
-- Chemin absolu
-- Statut Git (` M` / `??`)
-- Décision (commit / stash / keep)
-- Justification
-- Hash SHA-256 du contenu avant/après décision
-- Timestamp UTC
+### Pré-requis : vérifier le statut Git exact
+Exécuter :
+```
+git ls-files --stage cdp-manifest-auto-fixer mcp-google-appscript
+```
+- Si retour vide pour les deux → **Cas A (untracked)**.
+- Si retour avec mode `160000` → **Cas B (gitlinks / submodules trackés)**.
 
-### 3. Exécution des décisions
-3.1. Commiter les entrées classées "commit" par livrable atomique (max 3 fichiers par commit, message conventional).
-3.2. Stasher les entrées classées "stash" avec message explicite.
-3.3. Maintenir les entrées classées "keep" en working tree (aucun commit).
-3.4. Vérifier `git status --short` après chaque groupe de modifications.
+### Cas A (untracked) — application
+1. Ajouter à `.gitignore` :
+   ```
+   # Submodules externes — keep en working tree, non committés dans ce repo
+   cdp-manifest-auto-fixer/
+   mcp-google-appscript/
+   ```
+2. Dans `git-pre-push-routine\SKILL.md` (ÉTAPE-0), appeler le gate avec `-ExpectedDirty 0` :
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\scripts\post-mortem-verify-sync.ps1" -Repo "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS" -ExpectedDirty 0
+   ```
 
-### 4. Relance du gate post-mortem
-4.1. Exécuter `git fetch origin`.
-4.2. Exécuter `powershell -NoProfile -ExecutionPolicy Bypass -File "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\scripts\post-mortem-verify-sync.ps1" -Repo "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS" -ExpectedDirty <nombre_restant>`.
-4.3. Confirmer : `ahead=0`, `behind=0`, working tree propre ou nombre d'entrées restantes attendu, statut final.
+### Cas B (gitlinks / submodules trackés) — application
+1. **Ne pas** ajouter à `.gitignore` (sans effet sur les gitlinks).
+2. Configurer `ignore = dirty` dans `.gitmodules` pour chacun, OU garder `-ExpectedDirty 2` dans `git-pre-push-routine\SKILL.md`.
+3. Si `-ExpectedDirty 2` est retenu, le gate doit vérifier **nominativement** les 2 dossiers (pas un simple compteur) pour éviter de masquer un autre fichier modifié.
 
-### 5. Intégration du gate dans git-pre-push-routine
-5.1. Lire `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\git-pre-push-routine\SKILL.md`.
-5.2. Ajouter l'étape obligatoire : exécution de `post-mortem-verify-sync.ps1` avant tout push remote.
-5.3. Déclarer que le gate doit retourner `exit 0` avant tout push ; sinon bloquer.
-5.4. Committer la mise à jour du SKILL.md.
+### Évolutions du gate `post-mortem-verify-sync.ps1` (valable pour les deux cas)
+- Faire évoluer le verdict de `BLOQUÉ` vers `PASS (2 known keep)` quand le dirty tree correspond exactement à la baseline attendue (noms des 2 dossiers connus).
+- Retourner `BLOQUÉ` uniquement en cas d'écart par rapport à la baseline (dossier manquant, fichier supplémentaire, nombre différent).
+- Le script accepte déjà `-ExpectedDirty` ; il doit être complété par une vérification nominative des chemins keep.
 
-### 5. Preuves et clôture
-- Journaliser chaque décision dans le plan (ou fichier de preuves associé) avec SHA-256 + timestamp UTC.
-- Rapport final : nombre d'entrées classées, commits créés, stashes créés, entrées maintenues, statut du gate.
+### Design et engineering (ancrage)
+- Ajouter une section dédiée dans `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\AGENTS.md` listant `cdp-manifest-auto-fixer` et `mcp-google-appscript` comme *submodules externes hors périmètre CI/packaging/release*.
+- Vérifier que les scripts de build/packaging et workflows `.github/workflows/` les excluent explicitement.
+- Si un suivi de version est nécessaire, les convertir en `git submodule` officiels (`git submodule add`).
 
-## Critères d'acceptation
-- Les 30 entrées prioritaires ont une décision documentée (commit / stash / keep).
-- Aucun push direct sur `main` n'a été effectué.
-- `post-mortem-verify-sync.ps1` retourne `exit 0` ou un statut bloquant documenté avec le nombre d'entrées restantes attendu.
-- `git-pre-push-routine\SKILL.md` contient l'étape obligatoire du gate post-mortem.
-- Preuves matérielles (SHA-256 + timestamp UTC) produites pour chaque classification.
-
-## Risques
-- Nombre d'entrées réel différent de 30 après nettoyage partiel : ajuster `-ExpectedDirty` dynamiquement.
-- Conflits lors du commit des fichiers `.bak` ou plans : inspecter avant commit, ne pas forcer.
-- Artefacts de build (`target/`, `__pycache__`, `.db-wal`) : décider s'ils sont exclus (gitignore) ou maintenus.
+## Critères d'acceptation (version cible)
+- Le statut Git exact des 2 dossiers est confirmé (Cas A ou Cas B).
+- Selon le cas : `.gitignore` mis à jour (Cas A) OU `.gitmodules` configuré / `-ExpectedDirty 2` avec vérification nominative (Cas B).
+- `git-pre-push-routine\SKILL.md` appelle le gate avec le bon `-ExpectedDirty` (0 ou 2).
+- Le gate retourne `PASS (2 known keep)` en situation nominale, `BLOQUÉ` en cas d'écart.
+- `main` == `origin/main` (`0 ahead`, `0 behind`).
+- `AGENTS.md` documente les 2 sous-projets comme hors périmètre CI/packaging/release.
 
 ## Plan file
 `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797284426904-post-mortem-gate-classification.md`
