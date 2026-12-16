@@ -27,7 +27,6 @@ import shutil
 import sys
 from datetime import datetime, timezone
 
-# ============ CHEMINS ============
 RULES_ROOT = r"D:\DO\WEB\TOOLS\L0-CANON\RULES"
 DAX_DB = r"D:\DO\WEB\TOOLS\L1-INFRA\DAX\data\skills_database.db"
 NEXUS_RULES = r"D:\DO\WEB\TOOLS\L1-INFRA\NEXUS\.kilo\rules"
@@ -56,7 +55,7 @@ def write_file(path, content):
     with open(path, "w", encoding="utf-8") as f:
         f.write(content)
 
-# ============ LES 7 REPOS À AJOUTER ============
+# Les 7 repos de la strate L2 à ajouter
 REPOS_L2 = [
     {
         "name": "boinc-llm-p2p",
@@ -146,7 +145,7 @@ print("IMPLÉMENTATION DU SYSTÈME MÉTAPOÉÏTIQUE - STRATE L2")
 print("=" * 70)
 print()
 
-# ============ PHASE 1 : CRÉER LES CIToyens L3 ============
+# ============ PHASE 1 : CRÉER LES CITOYENS L3 ============
 print("\n" + "=" * 70)
 print("PHASE 1 — CRÉATION DES CITOYENS L3 (7 citoyens)")
 print("=" * 70)
@@ -167,13 +166,13 @@ stratum: "{repo['stratum']}"
 source: ONTOLOGY/concepts/repos.yaml
 ---
 
-# Citoyen {repo['name']} — {repo['description']}
+# citizen-{repo['name']} — {repo['description']}
 
 ## Objet
 
 Citoyen L3 pour le repo {repo['name']} ({repo['stratum']}).
 
-## Configuration
+## Règlement
 
 | Champ | Valeur |
 |-------|--------|
@@ -226,7 +225,7 @@ for repo in REPOS_L2:
 type: citizen
 intent_hash: {repo['intent_hash']}
 name: {repo['name']}
-chemin_fichier: '{vex_path}'
+chemin_fichier: '{os.path.join(CITIZENS_ROOT, repo['name'], 'vex.yaml')}'
 statut: active
 date_creation: '{utc_now()}'
 date_modification: '{utc_now()}'
@@ -237,7 +236,7 @@ enfants: []
 """
     
     write_file(node_path, node_content)
-    nodes_created.append((repo["name"], node_path, node_id, fhash, repo["intent_hash"], vex_path))
+    nodes_created.append((repo["name"], node_path, node_id, fhash, repo["intent_hash"], os.path.join(CITIZENS_ROOT, repo["name"], "vex.yaml")))
     chk(os.path.exists(node_path), f"Nœud M3 créé : {repo['name']} ({node_id})")
     print(f"    Hash SHA-256 : {fhash[:16]}...")
 
