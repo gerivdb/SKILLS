@@ -276,6 +276,261 @@ M.6. Pousser REPO-STANDARDS sur `origin/main`
 - **Zero Manual Proper Name** : noms propres depuis `known_repositories.yaml`
 - **Règle d'honnêteté post-mortem (métapœïtique)** : aucune déclaration d'état sans preuve DAX croisée disque/base/contenu + résultat meta-verify.py
 
-## 8. Plan file
+## 8. Phase M — Traitement des entrées legacy orphelines dans DAX (nouvelle)
+
+M.1. Supprimer les 3 entrées `m3tree_nodes` sans fichier disque : `8ba01e4e`, `node-86fbb481`, `node-b4b4f497`
+M.2. Supprimer les 7 entrées `m3_branches` sans fichier disque : `M3_BRANCH_CONSOLIDATE_PERP_ABANDON_20261211T190131Z`, `branch-86fbb481`, `branch-b4b4f497`, `feat-act-protocol-v19`, `feat-harness-a1-a2-a3`, `feat-mox-integration`, `feat-slice-35-callbacks`
+M.3. Vérifier que `m3tree_nodes` = 66 et `m3_branches` = 197 après suppression (correspondant exactement aux fichiers disque)
+M.4. Enregistrer une preuve DAX (`proofs` + `git_proofs`) pour cette opération de nettoyage
+
+## 9. Stratégie de passage par strates (L0 → L4)
+
+### 9.1 Les 7 repos structurels (noyau actuel)
+
+Ces 7 repos forment le "noyau dur" déjà interconnecté avec preuves DAX, hash SHA-256, et relations M3 :
+
+| Repo | Strate | Rôle |
+|------|--------|------|
+| RULES | L0-CANON | Règles de gouvernance, anti-fausse-déclaration |
+| ONTOLOGY | L0-CANON | Concepts ontologiques (méta, métapœïtique, Aufhebung, etc.) |
+| unified-design | L0-CANON | Design system, engineering, blueprints |
+| GOVERNANCE-HUB | L0-CANON | SOT (known_repositories.yaml), ADR, constitution |
+| NEXUS | L1-INFRA | Registre des registres, PRD-MOC, intégrations |
+| TOPOS | L1-INFRA | Registre topologique, strates, topologie |
+| SKILLS | L4-TOOLS | Skills de gouvernance, scripts de vérification |
+
+### 9.2 Architecture des strates ENV2
+
+| Strate | Nom | Rôle | Repos déjà dans le noyau |
+|--------|-----|------|--------------------------|
+| **L0** | CANON / Constitution | Source of truth, constitution, règles, ontologie, design | RULES, ONTOLOGY, unified-design, GOVERNANCE-HUB |
+| **L1** | INFRA / Causality | Registres, topologie, preuves, coordination | NEXUS, TOPOS, DAX |
+| **L2** | PLATFORM / Emergence | Moteurs de causalité, auto-dev, replay loops | (à ajouter) |
+| **L3** | CITIZENS | Citoyens L3, daemons, consumers | CITIZENS, VEX |
+| **L4** | TOOLS / Composition | Skills, outils CLI, standards | SKILLS, REPO-STANDARDS, ECOS-CLI, KIVA-CLI |
+
+### 9.3 Stratégie de passage par strates (de l'intérieur vers l'extérieur)
+
+La décomposition se fait **strate par strate**, en respectant l'invariant BDCP (Behind CDP) et la règle "pas de mutation sans bail".
+
+**Phase 1 : Compléter L0** — Vérifier qu'aucun repo L0-CANON ne manque. Ajouter les repos absents un par un avec citoyen L3, nœud M3, branche M3, preuve DAX, propagation.
+
+**Phase 2 : Compléter L1** — Vérifier qu'aucun repo L1-INFRA ne manque. Ajouter un par un avec citoyen L3, nœud M3, preuve DAX, propagation.
+
+**Phase 3 : Compléter L2** — Ajouter auto-dev, LLUX et autres moteurs de causalité un par un avec citoyen L3, nœud M3, preuve DAX, propagation.
+
+**Phase 4 : Compléter L3** — Vérifier que chaque citizen L3 a un fichier YAML dans CITIZENS/ et une preuve DAX. Ajouter les citoyens manquants.
+
+**Phase 5 : Compléter L4 — Citoyens L3 manquants (17 repos)**
+
+L4-TOOLS est volumineux et peu ordonné. Les citoyens L3 manquants sont ajoutés **groupe par groupe**, chaque groupe respectant le protocole atomique ci-dessous.
+
+#### 9.5 Protocole d'ajout d'un citoyen L3 (répété pour chaque repo)
+
+Pour chaque repo L4 cible, exécuter la séquence suivante :
+
+**S1 — Créer le citoyen L3** : fichier YAML dans `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\<nom>/vex.yaml` avec `type: citizen`, `name`, `command`, `working_dir`, `auto_start: false`, `restart_policy: on-failure`, `max_restarts: 3`, `health_check`, `lock_file`, `log_file`, `intent_hash`, `repo_cible`, `description`.
+
+**S2 — Créer le nœud M3** : fichier YAML dans `D:\DO\WEB\TOOLS\L0-CANON\RULES\.kilocode\regulation\m3-tree\nodes\m3-node-<nom>.yaml` avec `node_id`, `type: citizen`, `intent_hash`, `name`, `chemin_fichier`, `statut: active`, `date_creation`, `date_modification`, `hash_sha256`, `dependances: []`, `enfants: []`, `hash_arbre`.
+
+**S3 — Créer la branche M3** : fichier YAML dans `D:\DO\WEB\TOOLS\L0-CANON\RULES\.kilocode\regulation\m3-tree\branches\m3-branch-<nom>.yaml` avec `branch_id`, `type: citizen`, `intent_hash`, `name`, `parent_node_ids: [m3-node-<nom>]`, `chemin_cible`, `date_creation`, `date_modification`, `hash_sha256`, `hash_arbre`, `statut: active`, `enfants: []`.
+
+**S4 — Enregistrer dans DAX** : entrée dans `proofs` (action: `citizen_creation` ou `m3_node_creation` ou `m3_branch_creation`) et `git_proofs` pour NEXUS et REPO-STANDARDS, avec hash SHA-256 et timestamp UTC.
+
+**S5 — Propager vers NEXUS et REPO-STANDARDS** : copie du fichier avec vérification hash SHA-256 identique sur les trois emplacements (source, NEXUS, REPO-STANDARDS).
+
+**S6 — Vérifier** : `m3-disk-vs-dax-checker.py` doit afficher 0 écart pour ce citoyen/nœud/branche.
+
+---
+
+### 9.6 Groupes de citoyens L4 à ajouter (5 groupes de 2-3 repos)
+
+Le groupe est traité de manière atomique : tous les citoyens du groupe doivent être créés, propagés et validés avant de passer au groupe suivant.
+
+#### Groupe 1 — Écosystème IA/ML (3 repos)
+
+| Repo | Chemin citoyen | Chemin nœud M3 | Chemin branche M3 |
+|------|----------------|----------------|-------------------|
+| BOX | `citizens/box/vex.yaml` | `m3-node-box` | `m3-branch-boinc-llm-p2p.yaml` |
+| BUZZ-X | `citizens/buzz-x/vex.yaml` | `m3-node-buzz-x` | `m3-branch-buzz-x.yaml` |
+| CLINE | `citizens/cline/vex.yaml` | `m3-node-cline` | `m3-branch-cline.yaml` |
+
+#### Groupe 2 — Outils de données et pipeline (3 repos)
+
+| Repo | Chemin citoyen | Chemin nœud M3 | Chemin branche M3 |
+|------|----------------|----------------|-------------------|
+| DATA-MINER | `citizens/data-miner/vex.yaml` | `m3-node-data-miner` | `m3-branch-data-miner.yaml` |
+| FLEX-wt-wazaa | `citizens/flex-wt-wazaa/vex.yaml` | `m3-node-flex-wt-wazaa` | `m3-branch-flex-wt-wazaa.yaml` |
+| Gitnote | `citizens/gitnote/vex.yaml` | `m3-node-gitnote` | `m3-branch-gitnote.yaml` |
+
+#### 9.6.3 Groupe 3 — ML et données (3 repos)
+
+| Repo | Chemin citoyen | Chemin nœud M3 | Chemin branche M3 |
+|------|----------------|----------------|-------------------|
+| ADMG-ML | `citizens/admg-ml/vex.yaml` | `m3-node-admg-ml` | `m3-branch-admg-ml.yaml` |
+| FLEX | `citizens/flex/vex.yaml` | `m3-node-flex` | `m3-branch-flex.yaml` |
+| 2025-0902-optimiser-Perplexity | `citizens/2025-0902-optimiser-Perplexity/vex.yaml` | `m3-node-2025-0902-optimiser-Perplexity` | `m3-branch-2025-0902-optimiser-Perplexity.yaml` |
+
+#### 9.6.4 Groupe 4 — Projets spécifiques (3 repos)
+
+| Repo | Chemin citoyen | Chemin nœud M3 | Chemin branche M3 |
+|------|----------------|----------------|-------------------|
+| 2025-0903-comparateur-IA-code | `citizens/2025-0903-comparateur-IA-code/vex.yaml` | `m3-node-2025-0903-comparateur-IA-code` | `m3-branch-2025-0903-comparateur-IA-code.yaml` |
+| 2025-0905-FRUSTRATION | `citizens/2025-0905-FRUSTRATION/vex.yaml` | `m3-node-2025-0905-FRUSTRATION` | `m3-branch-2025-0905-FRUSTRATION.yaml` |
+| 2025-0906-JP-PETIT | `citizens/2025-0906-JP-PETIT/vex.yaml` | `m3-node-2025-0906-JP-PETIT` | `m3-branch-2025-0906-JP-PETIT.yaml` |
+
+#### 9.6.5 Groupe 5 — Outils et utilitaires (5 repos)
+
+| Repo | Chemin citoyen | Chemin nœud M3 | Chemin branche M3 |
+|------|----------------|----------------|-------------------|
+| 2025-1103-DOC-UNV-DEV | `citizens/2025-1103-DOC-UNV-DEV/vex.yaml` | `m3-node-2025-1103-DOC-UNV-DEV` | `m3-branch-2025-1103-DOC-UNV-DEV.yaml` |
+| PULSE | `citizens/pulse/vex.yaml` | `m3-node-pulse` | `m3-branch-pulse.yaml` |
+| DAG-3 | `citizens/dag-3/vex.yaml` | `m3-node-dag-3` | `m3-branch-dag-3.yaml` |
+| BIRDY | `citizens/birdy/vex.yaml` | `m3-node-birdy` | `m3-branch-birdy.yaml` |
+| KEEP-X | `citizens/keep-x/vex.yaml` | `m3-node-keep-x` | `m3-branch-keep-x.yaml` |
+
+#### 9.6.6 Groupe 6 — Outils réseau et infrastructure (3 repos)
+
+| Repo | Chemin citoyen | Chemin nœud M3 | Chemin branche M3 |
+|------|----------------|----------------|-------------------|
+| WISPX | `citizens/wispx/vex.yaml` | `m3-node-wispx` | `m3-branch-wispx.yaml` |
+| BRAIN-CLI | `citizens/brain-cli/vex.yaml` | `m3-node-brain-cli` | `m3-branch-brain-cli.yaml` |
+| IRIS | `citizens/iris/vex.yaml` | `m3-node-iris` | `m3-branch-iris.yaml` |
+
+#### 9.6.7 Groupe 7 — Outils spéciaux (3 repos)
+
+| Repo | Chemin citoyen | Chemin nœud M3 | Chemin branche M3 |
+|------|----------------|----------------|-------------------|
+| HERMES | `citizens/hermes/vex.yaml` | `m3-node-hermes` | `m3-branch-hermes.yaml` |
+| LLUX | `citizens/llux/vex.yaml` | `m3-node-llux` | `m3-branch-llux.yaml` |
+| (à définir selon découverte) | | | |
+
+---
+
+## 10. Checklist de validation finale (mise à jour)
+
+- [ ] `m3tree_nodes` contient 56 + 7 (strate L2) + 17 (strate L4) = 73 lignes
+- [ ] `m3_branches` contient 198 + 7 (strate L2) + 17 (strate L4) = 222 lignes
+- [ ] `m3_synapses` : chaque nœud M3 a ≥ 1 synapse
+- [ ] `m3-disk-vs-dax-checker.py` : écart = 0 pour nodes et branches
+- [ ] `post-m3-operation-check.py` → confirmation tous fichiers disque ont entrée DAX
+- [ ] `validate_dax.py` → `integrity_check = ok`
+- [ ] `content-verifier.py` → 0 écart sur tout fichier géré
+- [ ] `cross-repo-hash-verifier.py` → 0 écart sur tous les fichiers propagés
+- [ ] Working tree RULES propre et poussé sur `origin/main`
+- [ ] Working tree SKILLS propre et poussé sur `origin/main`
+- [ ] Working tree unified-design propre et poussé
+- [ ] Working tree NEXUS propre et poussé
+- [ ] Working tree REPO-STANDARDS propre et poussé (dans L4-TOOLS)
+- [ ] Aucune déclaration d'état sans preuve DAX + hash SHA-256 + timestamp UTC + résultat meta-verify.py
+
+## 11. Règles de gouvernance applicables
+
+- **Explicit Path Compliance** : utiliser les chemins absolus tels que fournis
+- **Explicit Path Preflight** : vérifier le chemin avant exécution
+- **Git Atomic Commit** : max 3 fichiers par commit, message conventional
+- **Git Remote Safety** : vérifier remote, branche, historique avant push (sans `--force`)
+- **No Double Charge** : exécuter directement sans demander de confirmation
+- **Verbatim Fidelity** : citations textuelles avec hash SHA-256
+- **Zero Manual Proper Name** : noms propres depuis `known_repositories.yaml`
+- **Règle d'honnêteté post-mortem (métapœïtique)** : aucune déclaration d'état sans preuve DAX croisée disque/base/contenu + résultat meta-verify.py
+
+## 12. Plan file
+
+Ce plan est enregistré à : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797389716601-env2-operational-gaps-m3-engineering-rules-plan.md`
+
+### 9.1 Les 7 repos structurels (noyau actuel)
+Ces 7 repos forment le "noyau dur" déjà interconnecté avec preuves DAX, hash SHA-256, et relations M3 :
+
+| Repo | Strate | Rôle |
+|------|--------|------|
+| RULES | L0-CANON | Règles de gouvernance, anti-fausse-déclaration |
+| ONTOLOGY | L0-CANON | Concepts ontologiques (méta, métapœïtique, Aufhebung, etc.) |
+| unified-design | L0-CANON | Design system, engineering, blueprints |
+| GOVERNANCE-HUB | L0-CANON | SOT (known_repositories.yaml), ADR, constitution |
+| NEXUS | L1-INFRA | Registre des registres, PRD-MOC, intégrations |
+| TOPOS | L1-INFRA | Registre topologique, strates, topologie |
+| SKILLS | L4-TOOLS | Skills de gouvernance, scripts de vérification |
+
+### 9.2 Architecture des strates ENV2
+
+| Strate | Nom | Rôle | Repos déjà dans le noyau |
+|--------|-----|------|--------------------------|
+| **L0** | CANON / Constitution | Source of truth, constitution, règles, ontologie, design | RULES, ONTOLOGY, unified-design, GOVERNANCE-HUB |
+| **L1** | INFRA / Causality | Registres, topologie, preuves, coordination | NEXUS, TOPOS, DAX |
+| **L2** | PLATFORM / Emergence | Moteurs de causalité, auto-dev, replay loops | (à ajouter) |
+| **L3** | CITIZENS | Citoyens L3, daemons, consumers | CITIZENS, VEX |
+| **L4** | TOOLS / Composition | Skills, outils CLI, standards | SKILLS, REPO-STANDARDS, ECOS-CLI, KIVA-CLI |
+
+### 9.3 Stratégie de passage par strates (de l'intérieur vers l'extérieur)
+
+La décomposition se fait **strate par strate**, en respectant l'invariant BDCP (Behind CDP) et la règle "pas de mutation sans bail".
+
+**Phase 1 : Compléter L0** — Vérifier qu'aucun repo L0-CANON ne manque. Ajouter les repos absents un par un avec citoyen L3, nœud M3, branche M3, preuve DAX, propagation.
+
+**Phase 2 : Compléter L1** — Vérifier qu'aucun repo L1-INFRA ne manque. Ajouter un par un avec citoyen L3, nœud M3, preuve DAX, propagation.
+
+**Phase 3 : Compléter L2** — Ajouter auto-dev, LLUX et autres moteurs de causalité un par un avec citoyen L3, nœud M3, preuve DAX, propagation.
+
+**Phase 4 : Compléter L3** — Vérifier que chaque citizen L3 a un fichier YAML dans CITIZENS/ et une preuve DAX. Ajouter les citoyens manquants.
+
+**Phase 5 : Compléter L4** — Ajouter ECOS-CLI, KIVA-CLI et autres outils L4 un par un avec citoyen L3, nœud M3, preuve DAX, propagation.
+
+### 9.4 Invariants à chaque strate (règle d'or)
+
+À chaque ajout de repo :
+
+1. **Citoyen L3** : fichier YAML dans `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\<nom>/vex.yaml`
+2. **Nœud M3** : fichier dans `D:\DO\WEB\TOOLS\L0-CANON\RULES\.kilocode\regulation\m3-tree\nodes\<node_id>.yaml`
+3. **Branche M3** : fichier dans `D:\DO\WEB\TOOLS\L0-CANON\RULES\.kilocode\regulation\m3-tree\branches\<branch_id>.yaml`
+4. **Preuve DAX** : entrée dans `proofs` et `git_proofs` avec hash SHA-256
+5. **Propagation** : copie vers NEXUS et REPO-STANDARDS avec hash SHA-256 identique
+6. **Vérification** : `m3-disk-vs-dax-checker.py` doit afficher 0 écart
+
+### 9.5 Mécanismes de détection des écarts (métapœïtique)
+
+| Outil | Rôle |
+|-------|------|
+| `m3-disk-vs-dax-checker.py` | Détecte les fichiers sur disque sans entrée DAX et vice-versa |
+| `pre-m3-operation-check.py` | Vérifie l'état de départ avant toute opération M3 |
+| `post-m3-operation-check.py` | Vérifie l'état après opération avant tout commit |
+| `meta-verify.py` | Vérifie que tous les scripts de vérification existent et ont une preuve DAX |
+| `content-verifier.py` | Vérifie N1→N4 (existence, hash, DAX, contenu) de tous les fichiers |
+| `cross-repo-hash-verifier.py` | Vérifie hash SHA-256 identique sur source/NEXUS/REPO-STANDARDS |
+
+## 10. Checklist de validation finale (mise à jour)
+
+- [ ] `m3tree_nodes` contient 56 lignes (correspondant aux 56 fichiers disque)
+- [ ] `m3_branches` contient 198 lignes (correspondant aux 198 fichiers disque)
+- [ ] `m3_synapses` : chaque nœud M3 a ≥ 1 synapse
+- [ ] `m3-disk-vs-dax-checker.py` : écart = 0 pour nodes et branches
+- [ ] `post-m3-operation-check.py` → confirmation tous fichiers disque ont entrée DAX
+- [ ] `validate_dax.py` → `integrity_check = ok`
+- [ ] `unified-design/engineering/` contient `contracts/`, `schemas/`, `flows/`, `m3/`
+- [ ] `unified-design/rules/` contient ≥ 3 règles
+- [ ] `ADR-ENTITY-STARTUP-LIFECYCLE.md` existe dans `RULES\ADR\`
+- [ ] Les 5 ADR de backing des règles de protection existent
+- [ ] 7 compétences gates existent dans `unified-design/skills/`
+- [ ] 3 designs de blueprint créés dans `unified-design/designs/`
+- [ ] 5 skills de blueprinting créés dans `unified-design/skills/`
+- [ ] Working tree RULES propre et poussé sur `origin/main`
+- [ ] Working tree SKILLS propre et poussé sur `origin/main`
+- [ ] Working tree unified-design propre et poussé
+- [ ] Working tree NEXUS propre et poussé
+- [ ] Working tree REPO-STANDARDS propre et poussé (dans L4-TOOLS)
+- [ ] Aucune déclaration d'état sans preuve DAX + hash SHA-256 + timestamp UTC + résultat meta-verify.py
+
+## 11. Règles de gouvernance applicables
+
+- **Explicit Path Compliance** : utiliser les chemins absolus tels que fournis
+- **Explicit Path Preflight** : vérifier le chemin avant exécution
+- **Git Atomic Commit** : max 3 fichiers par commit, message conventional
+- **Git Remote Safety** : vérifier remote, branche, historique avant push (sans `--force`)
+- **No Double Charge** : exécuter directement sans demander de confirmation
+- **Verbatim Fidelity** : citations textuelles avec hash SHA-256
+- **Zero Manual Proper Name** : noms propres depuis `known_repositories.yaml`
+- **Règle d'honnêteté post-mortem (métapœïtique)** : aucune déclaration d'état sans preuve DAX croisée disque/base/contenu + résultat meta-verify.py
+
+## 12. Plan file
 
 Ce plan est enregistré à : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797389716601-env2-operational-gaps-m3-engineering-rules-plan.md`

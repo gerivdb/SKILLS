@@ -83,7 +83,7 @@ for bf in branch_files:
     if bid:
         disk_branch_ids.add(bid)
 
-print("=== M3 DISK vs DAX CROSS-CHECK (métapoétique) ===")
+print("=== M3 DISK vs DAX CROSS-CHECK (métapoéïtique) ===")
 print()
 
 # === Node checks ===

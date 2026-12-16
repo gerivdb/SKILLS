@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-pre-m3-operation-check.py — Vérification pré-opération M3 (métapoétique).
+pre-m3-operation-check.py — Vérification pré-opération M3 (métapoéïtique).
 
 Exécuter AVANT toute création/modification de fichier M3 (node ou branche).
 Vérifie que l'état actuel disque ↔ DAX est cohérent (pas d'écart pré-existing)

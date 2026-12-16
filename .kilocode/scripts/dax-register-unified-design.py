@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-dax-register-unified-design.py — Enregistrement métapoétique des fichiers
+dax-register-unified-design.py — Enregistrement métapoéïtique des fichiers
 unified-design dans DAX (proofs + git_proofs) et propagation vers NEXUS/REPO-STANDARDS.
 
 Utilise des noms de destination uniques pour éviter l'écrasement quand plusieurs
@@ -83,7 +83,7 @@ def main():
         cur.execute(
             "INSERT INTO proofs (action, entity_name, hash_sha256, timestamp_utc, exit_code, files_modified, details, targetId, skill, citizen, url_fragment) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             ("ud_file_registration", rel_path, file_hash, now, 0, rel_path,
-             "Enregistrement métapoétique d'un fichier unified-design", rel_path,
+             "Enregistrement métapoéïtique d'un fichier unified-design", rel_path,
              "rules-lifecycle", "rules-citizen", src_path)
         )
         

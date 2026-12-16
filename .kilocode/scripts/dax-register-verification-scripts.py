@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-dax-register-verification-scripts.py — Enregistrement métapoétique des scripts
+dax-register-verification-scripts.py — Enregistrement métapoéïtique des scripts
 de vérification dans DAX.
 
 Rend les vérificateurs eux-mêmes vérifiables : chaque script de vérification
@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 
 RULES_ROOT = r"D:\DO\WEB\TOOLS\L0-CANON\RULES"
 DAX_DB = r"D:\DO\WEB\TOOLS\L1-INFRA\DAX\data\skills_database.db"
-SCRIPTS_DIR = os.path.join(RULES_ROOT, ".kilocode", "scripts")
+SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 
 utc_now = lambda: datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -59,7 +59,7 @@ def register_script(conn, cur, script_path):
         cur.execute(
             "INSERT INTO proofs (action, entity_name, hash_sha256, timestamp_utc, exit_code, files_modified, details, targetId, skill, citizen, url_fragment) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             ("script_registration", script_name, file_hash, now, 0, script_path,
-             "Enregistrement métapoétique d'un script de vérification", script_name,
+             "Enregistrement métapoéïtique d'un script de vérification", script_name,
              "rules-lifecycle", "rules-citizen", script_path)
         )
         proof_id = cur.lastrowid

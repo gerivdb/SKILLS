@@ -1,0 +1,9 @@
+{
+  "agent": "kilo-test",
+  "version": "1.0.0",
+  "role": "engineer",
+  "vocation": "general",
+  "env": "ENV2",
+  "shard": "test-shard",
+  "write_policy": "read_write"
+}
