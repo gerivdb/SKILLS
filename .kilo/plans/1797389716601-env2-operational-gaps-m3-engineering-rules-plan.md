@@ -1,21 +1,21 @@
-# Plan — Vérification 100% métapoétique ENV2 (M3, engineering, designs, rules, gates, ADR, citoyens, DAX)
+# Plan — Vérification 100% métapoéïtique ENV2 (M3, engineering, designs, rules, gates, ADR, citoyens, DAX)
 
 ## Contexte
 
-Ce plan fait suite à la remédiation des 5 règles de protection, 133 citoyens L3, 56 nœuds M3 TREE, la propagation NEXUS/REPO-STANDARDS, la correction DAX (m3tree_nodes, m3_branches) et la création des routines de vérification métapoétique.
+Ce plan fait suite à la remédiation des 5 règles de protection, 133 citoyens L3, 56 nœuds M3 TREE, la propagation NEXUS/REPO-STANDARDS, la correction DAX (m3tree_nodes, m3_branches) et la création des routines de vérification métapoéïtique.
 
 **Constat d'honnêteté :** même après correction, je ne peux pas affirmer "tout est vérifié et fonctionnel à 100 %" tant que :
 1. Le contenu métier de chaque fichier créé n'a pas été relu ligne par ligne (pas seulement l'existence + frontmatter)
-2. Les scripts de vérification eux-mêmes ne sont pas enregistrés dans DAX avec leur propre hash (métapoétique : le vérificateur doit être vérifiable)
+2. Les scripts de vérification eux-mêmes ne sont pas enregistrés dans DAX avec leur propre hash (métapoéïtique : le vérificateur doit être vérifiable)
 3. La cross-repo propagation (NEXUS, REPO-STANDARDS) n'a pas été re-vérifiée hash par hash après les dernières modifications
 4. Les routines pre/post-opération n'ont pas été testées sur une opération M3 réelle en cours
 5. Les 152 citizen YAML n'ont pas été vérifiés contenu (pas seulement existence)
 
-Ce plan comble ces gaps avec une approche **métapoétique** : le système de vérification doit être capable de se vérifier lui-même, produire des preuves indépendantes, et interdire toute déclaration d'état sans preuve croisée disque ↔ base ↔ contenu.
+Ce plan comble ces gaps avec une approche **métapoéïtique** : le système de vérification doit être capable de se vérifier lui-même, produire des preuves indépendantes, et interdire toute déclaration d'état sans preuve croisée disque ↔ base ↔ contenu.
 
 ---
 
-## 1. Principe métapoétique
+## 1. Principe métapoéïtique
 
 ### Règle fondamentale : zéro confiance circulaire
 
@@ -54,7 +54,7 @@ Aucun script de vérification ne peut se faire confiance à lui-même. Toute vé
 | Gate skills | 7 dossiers + SKILL.md | Existence + frontmatter OK | Contenu SKILL.md non relu |
 | Citizens L3 | 152 fichiers `.yaml` | Existence + frontmatter OK | Contenu non relu |
 
-### 2.2 Scripts de vérification non enregistrés dans DAX (métapoétique)
+### 2.2 Scripts de vérification non enregistrés dans DAX (métapoéïtique)
 
 | Script | Chemin | État |
 |--------|--------|------|
@@ -86,9 +86,9 @@ Aucun script de vérification ne peut se faire confiance à lui-même. Toute vé
 
 ---
 
-## 3. Plan d'implémentation séquentiel (métapoétique)
+## 3. Plan d'implémentation séquentiel (métapoéïtique)
 
-### Phase 1 — Enregistrement métapoétique des scripts de vérification dans DAX
+### Phase 1 — Enregistrement métapoéïtique des scripts de vérification dans DAX
 
 1.1. Créer `dax-register-verification-scripts.py` qui lit chaque script de vérification (`.py` dans `.kilocode/scripts/`), calcule son hash SHA-256, et insère une entrée dans `proofs` (action=`script_registration`) + `git_proofs`
 1.2. Enregistrer `m3-disk-vs-dax-checker.py`, `pre-m3-operation-check.py`, `post-m3-operation-check.py`, `dax-m3-recorder.py`
@@ -123,7 +123,7 @@ Aucun script de vérification ne peut se faire confiance à lui-même. Toute vé
 4.5. Supprimer le fichier de test et son entrée DAX (nettoyage)
 4.6. Enregistrer la preuve du test dans `proofs` (action=`runtime_test_pre_post`)
 
-### Phase 5 — Auto-vérification du système de vérification (métapoétique)
+### Phase 5 — Auto-vérification du système de vérification (métapoéïtique)
 
 5.1. Créer `meta-verify.py` qui vérifie que :
    - `m3-disk-vs-dax-checker.py` existe sur disque ET a une entrée DAX
@@ -148,7 +148,7 @@ Aucun script de vérification ne peut se faire confiance à lui-même. Toute vé
 
 ## 4. Scripts à créer
 
-| Script | Chemin | Rôle métapoétique |
+| Script | Chemin | Rôle métapoéïtique |
 |--------|--------|-------------------|
 | `dax-register-verification-scripts.py` | `.kilocode/scripts/` | Enregistre les scripts de vérification dans DAX (ils deviennent vérifiables) |
 | `content-verifier.py` | `.kilocode/scripts/` | Vérifie N1→N4 de chaque fichier géré |
@@ -157,7 +157,7 @@ Aucun script de vérification ne peut se faire confiance à lui-même. Toute vé
 
 ---
 
-## 5. Pré-routines et post-routines (métapoétique, renforcées)
+## 5. Pré-routines et post-routines (métapoéïtique, renforcées)
 
 ### Pré-routine renforcée : `pre-m3-operation-check.py` (déjà créée)
 
@@ -183,7 +183,7 @@ Avant toute déclaration d'état ("tout est vérifié", "intégrité ok", "N fic
 
 ---
 
-## 6. Règle d'honnêteté post-mortem (renforcée, métapoétique)
+## 6. Règle d'honnêteté post-mortem (renforcée, métapoéïtique)
 
 ```
 INTERDICTION FORMELLE de déclarer :
@@ -203,7 +203,7 @@ TOUTE déclaration d'état doit être accompagnée :
 
 ---
 
-## 7. Checklist de validation finale 100 % (métapoétique)
+## 7. Checklist de validation finale 100 % (métapoéïtique)
 
 - [ ] `m3tree_nodes` : 56 lignes, chaque ligne a un fichier disque correspondant, hash SHA-256 concordant
 - [ ] `m3_branches` : 198 lignes, chaque ligne a un fichier disque correspondant
@@ -226,7 +226,7 @@ TOUTE déclaration d'état doit être accompagnée :
 
 ## 8. Éléments pour y parvenir
 
-| Élément | Chemin | Rôle métapoétique |
+| Élément | Chemin | Rôle métapoéïtique |
 |---------|--------|-------------------|
 | Enregistrement DAX scripts | `dax-register-verification-scripts.py` | Rend les vérificateurs eux-mêmes vérifiables |
 | Vérification contenu | `content-verifier.py` | N1→N4 sur chaque fichier |
@@ -245,7 +245,7 @@ TOUTE déclaration d'état doit être accompagnée :
 - **No Double Charge** : exécuter directement, pas de confirmation utilisateur
 - **Verbatim Fidelity** : citations textuelles avec hash SHA-256
 - **Zero Manual Proper Name** : noms propres depuis `known_repositories.yaml`
-- **Règle d'honnêteté post-mortem (métapoétique)** : aucune déclaration sans preuve DAX croisée disque/base/contenu + résultat meta-verify.py
+- **Règle d'honnêteté post-mortem (métapoéïtique)** : aucune déclaration sans preuve DAX croisée disque/base/contenu + résultat meta-verify.py
 
 ---
 

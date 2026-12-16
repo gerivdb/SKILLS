@@ -15,6 +15,7 @@ from datetime import datetime, timezone
 
 RULES_ROOT = r"D:\DO\WEB\TOOLS\L0-CANON\RULES"
 UD_ROOT = r"D:\DO\WEB\TOOLS\L0-CANON\unified-design"
+ONTOLOGY_ROOT = r"D:\DO\WEB\TOOLS\L0-CANON\ONTOLOGY"
 NEXUS_RULES = r"D:\DO\WEB\TOOLS\L1-INFRA\NEXUS\.kilo\rules"
 REPO_STD_RULES = r"D:\DO\WEB\TOOLS\REPO-STANDARDS\.kilo\rules"
 
@@ -127,6 +128,22 @@ def main():
         "skills/skill-gate-g6-symbolic-exit-test/SKILL.md",
         "skills/skill-gate-g7-watcher/SKILL.md",
     ]
+    for rel_path in ud_files:
+        src_path = os.path.join(UD_ROOT, rel_path)
+        dst_name = unique_dst_name(rel_path)
+        files.append((src_path, rel_path, dst_name))
+
+    # ONTOLOGY files
+    onto_files = [
+        "concepts/meta.md",
+        "concepts/metapoetique.md",
+        "concepts/auto-poetique.md",
+        "concepts/dax.md",
+    ]
+    for rel_path in onto_files:
+        src_path = os.path.join(ONTOLOGY_ROOT, rel_path)
+        dst_name = "ontology__" + unique_dst_name(rel_path)
+        files.append((src_path, rel_path, dst_name))
     for rel_path in ud_files:
         src_path = os.path.join(UD_ROOT, rel_path)
         dst_name = unique_dst_name(rel_path)
