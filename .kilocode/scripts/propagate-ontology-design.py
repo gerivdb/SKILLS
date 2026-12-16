@@ -28,6 +28,12 @@ ONTOLOGY_FILES = [
     "concepts/metapoetique.md",
     "concepts/auto-poetique.md",
     "concepts/dax.md",
+    "concepts/meta-concept.md",
+    "concepts/aufhebung.md",
+    "concepts/elevation-abstraction.md",
+    "concepts/audit.md",
+    "concepts/verification.md",
+    "concepts/evaluation.md",
 ]
 
 errors = []
