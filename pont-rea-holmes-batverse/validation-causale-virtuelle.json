@@ -1,0 +1,82 @@
+{
+  "pont": "REA → HOLMES → BATVERSE",
+  "intent_hash": "0xPONT_REA_HOLMES_BATVERSE_20261215",
+  "timestamp_utc": "2026-12-15T18:25:23Z",
+  "mode": "lecture_seule_simulation",
+  "verdict": "INJECTABLE",
+  "observation": "obs_final",
+  "cause": "cause_final",
+  "effet": "effet_final",
+  "phases": [
+    {
+      "phase": "REA",
+      "status": "OK",
+      "hypothesis": {
+        "observation": "obs_final",
+        "cause": "cause_final",
+        "effect": "effet_final",
+        "provenance": "rea-causal-probe",
+        "source_files": [
+          "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\citizens\\rea\\inject_rea_causal_edge.py",
+          "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\citizens\\rea\\rea_causal_probe_bridge.py"
+        ],
+        "rea_files_ok": true,
+        "read_only": true
+      },
+      "timestamp_utc": "2026-12-15T18:25:23Z"
+    },
+    {
+      "phase": "HOLMES",
+      "status": "OK",
+      "causal_chain": [
+        {
+          "from": "obs_final",
+          "to": "cause_final"
+        },
+        {
+          "from": "cause_final",
+          "to": "effet_final"
+        }
+      ],
+      "cycle_detected": false,
+      "reason": null,
+      "timestamp_utc": "2026-12-15T18:25:23Z"
+    },
+    {
+      "phase": "BATVERSE",
+      "status": "OK",
+      "impact_simule": true,
+      "batverse_present": true,
+      "dag": {
+        "n_nodes": 4,
+        "n_edges": 5,
+        "source": "fallback:native"
+      },
+      "roles": {
+        "root_causes": [
+          "REA"
+        ],
+        "amplifiers": [
+          "REA"
+        ],
+        "sinks": [
+          "effet_final"
+        ],
+        "verse_summary": {
+          "n_nodes": 4,
+          "n_edges": 5,
+          "n_root_causes": 1,
+          "n_amplifiers": 1,
+          "n_sinks": 1
+        }
+      },
+      "validation": {
+        "acyclic": true,
+        "valid": true
+      },
+      "reason": null,
+      "timestamp_utc": "2026-12-15T18:25:25Z"
+    }
+  ],
+  "hash_sha256": "7dd411ed2b7f28c17adc1e5adb58d297e4718bc35a549f1a4efe44f7c691b67c"
+}

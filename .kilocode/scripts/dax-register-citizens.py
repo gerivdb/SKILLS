@@ -53,7 +53,7 @@ def register_citizen(conn, cur, citizen_path):
         cur.execute(
             "INSERT INTO proofs (action, entity_name, hash_sha256, timestamp_utc, exit_code, files_modified, details, targetId, skill, citizen, url_fragment) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             ("citizen_registration", fname, file_hash, now, 0, fname,
-             "Enregistrement métapoétique d'un citizen L3", fname,
+             "Enregistrement métapoéïtique d'un citizen L3", fname,
              "rules-lifecycle", "rules-citizen", citizen_path)
         )
         proof_id = cur.lastrowid

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-post-m3-operation-check.py — Vérification post-opération M3 (métapoétique).
+post-m3-operation-check.py — Vérification post-opération M3 (métapoéïtique).
 
 Exécuter APRÈS toute création/modification de fichier M3 et AVANT tout commit.
 Vérifie que chaque fichier créé/modifié sur disque a une entrée DAX correspondante.

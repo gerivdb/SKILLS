@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-meta-verify.py — Auto-vérification du système de vérification (métapoétique).
+meta-verify.py — Auto-vérification du système de vérification (métapoéïtique).
 
 Vérifie que le système de vérification se vérifie lui-même :
 1. Chaque script de vérification existe sur disque
 2. Chaque script a une entrée DAX (proofs) avec hash SHA-256 correspondant
 3. Chaque script peut être exécuté (exit code 0 pour --help ou sans args)
 
-C'est le garde-fou métapoétique : le vérificateur doit être vérifiable.
+C'est le garde-fou métapoéïtique : le vérificateur doit être vérifiable.
 """
 
 import os, sqlite3, hashlib, sys, subprocess

@@ -1,0 +1,48 @@
+#!/bin/sh
+# pre-push — guards T44/T45
+# $1 = remote, $2 = url
+# Refuse si la branche locale est divergee du remote-tracking (risque d'ecrasement)
+# et interdit --force pur (politique : seul --force-with-lease est tolere, voir HOOKS.md).
+remote="$1"; url="$2"
+reject=0
+while read local_ref local_sha remote_ref remote_sha; do
+  [ -z "$local_ref" ] && continue
+  case "$local_ref" in
+    refs/heads/*) ;;
+    *) continue ;;
+  esac
+  branch=${local_ref#refs/heads/}
+  # T44 : verifier que la branche locale n'est pas derriere le remote-tracking
+  remote_tracking="refs/remotes/$remote/$branch"
+  remote_sha_local=$(git rev-parse --verify "$remote_tracking" 2>/dev/null || echo "")
+  if [ -n "$remote_sha_local" ] && [ -n "$local_sha" ] \
+     && [ "$local_sha" != "0000000000000000000000000000000000000000" ]; then
+    if ! git merge-base --is-ancestor "$remote_sha_local" "$local_sha" 2>/dev/null; then
+      echo "PRE-PUSH REJECT: $branch est divergé du remote $remote (rebase/pull d'abord avant push)"
+      reject=1
+    fi
+  fi
+done
+# T45 : --force pur interdit (--force-with-lease uniquement).
+# Le hook pre-push ne reçoit pas les options de ligne de commande ; l'interdiction
+# de --force pur est appliquée par politique et par le guard pre-push wrapper (voir HOOKS.md).
+# T46 : Garde-fou pré-push d'identité — invoque pre-mutation-identity-gate
+# sur tout fichier d'identité (REPO.yaml / .repo-identity.yaml) modifié dans la plage push.
+if command -v python >/dev/null 2>&1; then
+    while IFS= read -r idfile; do
+        [ -z "$idfile" ] && continue
+        case "$idfile" in
+            *REPO.yaml|*.repo-identity.yaml)
+                gate_out=$(python "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\native\gericode\pre-mutation-identity-gate\pre_mutation_identity_gate.py" gate "$idfile" 2>&1) || true
+                case "$gate_out" in
+                    *BLOQUE*)
+                        echo "PRE-PUSH REJECT: $idfile (fichier d'identité non conforme)"
+                        echo "$gate_out"
+                        reject=1 ;;
+                esac
+                ;;
+        esac
+    done < <(git diff --name-only "$remote_sha" "$local_sha" 2>/dev/null)
+fi
+
+exit $reject

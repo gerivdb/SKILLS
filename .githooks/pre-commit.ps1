@@ -1,26 +1,61 @@
 #!/usr/bin/env pwsh
-$errs = @()
-$pat = 'ghp_[A-Za-z0-9]{36}|gho_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16}|-----BEGIN[ A-Z]+PRIVATE KEY-----|sk-[A-Za-z0-9]{20,}|xox[bp]-[A-Za-z0-9-]+'
+# pre-commit.ps1 — généré par cross-platform-hook-doctor
+# Guards T40/T41/T42/T43 : secrets, taille >5Mo, vendor, junk OS.
+# Respecte shell-only-no-interactive + win32-hidden-window-enforcement.
+
+param()
+
+$ErrorActionPreference = "Continue"
+$reject = 0
 $staged = & git diff --cached --name-only 2>$null
+
+$secretPat = 'ghp_[A-Za-z0-9]{36}|gho_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16}|-----BEGIN[ A-Z]+PRIVATE KEY-----|sk-[A-Za-z0-9]{20,}|xox[bp]-[A-Za-z0-9-]+'
+
 foreach ($f in $staged) {
-  if ($f -match '^\.githooks/') { continue }
-  if (Test-Path $f) {
-    $m = Select-String -Path $f -Pattern $pat -EA SilentlyContinue
-    if ($m) { $errs += "SECRET in $f" }
-  }
+    if ([string]::IsNullOrWhiteSpace($f)) { continue }
+    if ($f -match '^\.githooks/') { continue }
+    if (-not (Test-Path -LiteralPath $f)) { continue }
+
+    # T40 : secrets
+    try {
+        $content = Get-Content -LiteralPath $f -Raw -ErrorAction SilentlyContinue
+        if ($content -and ($content -match $secretPat)) {
+            Write-Host "PRE-COMMIT REJECT: $f (potentiel secret détecté)"
+            $reject = 1
+        }
+    } catch {}
+
+    # T41 : fichier > 5 Mo (sauf pointeur LFS)
+    try {
+        $sz = (Get-Item -LiteralPath $f).Length
+        if ($sz -gt 5MB -and $f -notmatch '\.gitattributes$') {
+            $isLfs = $false
+            try {
+                $head = Get-Content -LiteralPath $f -Encoding Byte -TotalCount 160 -ErrorAction SilentlyContinue
+                if ($head -and ([System.Text.Encoding]::UTF8.GetString($head) -match 'version https://git-lfs')) { $isLfs = $true }
+            } catch {}
+            if (-not $isLfs) {
+                Write-Host "PRE-COMMIT REJECT: $f (> 5 Mo, utiliser Git LFS)"
+                $reject = 1
+            }
+        }
+    } catch {}
+
+    # T42 : vendor
+    if ($f -match 'node_modules/|\.venv/|__pycache__/') {
+        Write-Host "PRE-COMMIT REJECT: $f (répertoire vendor interdit)"
+        $reject = 1
+    }
+
+    # T43 : junk OS
+    $bn = Split-Path $f -Leaf
+    if ($bn -match '(\.DS_Store|Thumbs\.db|desktop\.ini)$') {
+        Write-Host "PRE-COMMIT REJECT: $f (junk OS piste)"
+        $reject = 1
+    }
 }
-foreach ($f in $staged) {
-  if ($f -match '^\.githooks/') { continue }
-  if (Test-Path $f) {
-    $sz = (Get-Item $f).Length
-    if ($sz -gt 5MB -and $f -notmatch '\.gitattributes$') { $errs += "LARGE($([math]::Round($sz/1MB,2))MB) $f" }
-  }
-}
-foreach ($f in $staged) { if ($f -notmatch '^\.githooks/' -and $f -match 'node_modules/|\.venv/|__pycache__/') { $errs += "VENDOR $f" } }
-foreach ($f in $staged) { if ($f -notmatch '^\.githooks/' -and $f -match '(\.DS_Store|Thumbs\.db|desktop\.ini)$') { $errs += "OS_JUNK $f" } }
-if ($errs.Count -gt 0) {
-  Write-Host "PRE-COMMIT REJECTED:"
-  $errs | ForEach-Object { Write-Host "  $_" }
-  exit 1
+
+if ($reject -gt 0) {
+    exit 1
 }
 exit 0
