@@ -3,20 +3,20 @@
 """
 cross-repo-hash-verifier.py — Vérification hash SHA-256 identique sur RULES/NEXUS/REPO-STANDARDS.
 
-Vérifie que chaque fichier propagé depuis RULES vers NEXUS et REPO-STANDARDS
+Vérifie que chaque fichier propagé depuis RULES et unified-design vers NEXUS et REPO-STANDARDS
 a le même hash SHA-256 sur les trois répertoires.
 
 Usage :
     python cross-repo-hash-verifier.py [--all]
-    python cross-repo-hash-verifier.py <nom_fichier> [<nom_fichier> ...]
 """
 
 import os, hashlib, sys, glob
 from datetime import datetime, timezone
 
 RULES_ROOT = r"D:\DO\WEB\TOOLS\L0-CANON\RULES"
-NEXUS_ROOT = r"D:\DO\WEB\TOOLS\L1-INFRA\NEXUS"
-REPO_STD_ROOT = r"D:\DO\WEB\TOOLS\REPO-STANDARDS"
+UD_ROOT = r"D:\DO\WEB\TOOLS\L0-CANON\unified-design"
+NEXUS_RULES = r"D:\DO\WEB\TOOLS\L1-INFRA\NEXUS\.kilo\rules"
+REPO_STD_RULES = r"D:\DO\WEB\TOOLS\REPO-STANDARDS\.kilo\rules"
 
 utc_now = lambda: datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -35,123 +35,133 @@ def chk(cond, msg):
     global oks
     if cond:
         oks += 1
-        print(f"  [PASS] {msg}")
+        print("  [PASS] " + msg)
     else:
         errors.append(msg)
-        print(f"  [FAIL] {msg}")
+        print("  [FAIL] " + msg)
 
-def verify_file(filename, subdir=""):
-    """Verify a single file across RULES/NEXUS/REPO-STANDARDS."""
-    rules_path = os.path.join(RULES_ROOT, subdir, filename)
-    # On NEXUS/REPO-STANDARDS, files are at the top level of .kilo/rules/
-    nexus_path = os.path.join(NEXUS_ROOT, ".kilo", "rules", filename)
-    repo_std_path = os.path.join(REPO_STD_ROOT, ".kilo", "rules", filename)
+def unique_dst_name(rel_path):
+    return rel_path.replace("/", "__").replace("\\", "__")
+
+def verify_file(src_path, rel_path, dst_name):
+    """Verify a single file across source/NEXUS/REPO-STANDARDS."""
+    fname = os.path.basename(rel_path)
+    print("  Vérification : " + rel_path)
     
-    fname = os.path.basename(filename)
-    print(f"\n  Vérification : {fname}")
-    
-    # Check RULES (source)
-    chk(os.path.exists(rules_path), f"Fichier source existe sur RULES : {fname}")
-    if not os.path.exists(rules_path):
-        errors.append(f"Source manquant sur RULES : {rules_path}")
+    # Source
+    chk(os.path.exists(src_path), "Fichier source existe : " + rel_path)
+    if not os.path.exists(src_path):
+        errors.append("Source manquant : " + src_path)
         return False
     
-    rules_hash = sha256_file(rules_path)
+    src_hash = sha256_file(src_path)
     
-    # Check NEXUS
-    chk(os.path.exists(nexus_path), f"Fichier existe sur NEXUS : {fname}")
-    if os.path.exists(nexus_path):
-        nexus_hash = sha256_file(nexus_path)
-        chk(rules_hash == nexus_hash, f"Hash SHA-256 identique RULES↔NEXUS : {fname} ({rules_hash[:16]}...)")
-        if rules_hash != nexus_hash:
-            errors.append(f"Hash mismatch RULES↔NEXUS : {fname}")
+    # NEXUS
+    dst_n = os.path.join(NEXUS_RULES, dst_name)
+    chk(os.path.exists(dst_n), "Fichier existe sur NEXUS : " + dst_name)
+    if os.path.exists(dst_n):
+        dst_n_hash = sha256_file(dst_n)
+        chk(src_hash == dst_n_hash, "Hash SHA-256 identique source↔NEXUS : " + rel_path)
+        if src_hash != dst_n_hash:
+            errors.append("Hash mismatch source↔NEXUS : " + rel_path)
     else:
-        errors.append(f"Fichier manquant sur NEXUS : {nexus_path}")
+        errors.append("Fichier manquant sur NEXUS : " + dst_name)
     
-    # Check REPO-STANDARDS
-    chk(os.path.exists(repo_std_path), f"Fichier existe sur REPO-STANDARDS : {fname}")
-    if os.path.exists(repo_std_path):
-        repo_std_hash = sha256_file(repo_std_path)
-        chk(rules_hash == repo_std_hash, f"Hash SHA-256 identique RULES↔REPO-STANDARDS : {fname} ({rules_hash[:16]}...)")
-        if rules_hash != repo_std_hash:
-            errors.append(f"Hash mismatch RULES↔REPO-STANDARDS : {fname}")
+    # REPO-STANDARDS
+    dst_r = os.path.join(REPO_STD_RULES, dst_name)
+    chk(os.path.exists(dst_r), "Fichier existe sur REPO-STANDARDS : " + dst_name)
+    if os.path.exists(dst_r):
+        dst_r_hash = sha256_file(dst_r)
+        chk(src_hash == dst_r_hash, "Hash SHA-256 identique source↔REPO-STANDARDS : " + rel_path)
+        if src_hash != dst_r_hash:
+            errors.append("Hash mismatch source↔REPO-STANDARDS : " + rel_path)
     else:
-        errors.append(f"Fichier manquant sur REPO-STANDARDS : {repo_std_path}")
+        errors.append("Fichier manquant sur REPO-STANDARDS : " + dst_name)
     
-    print(f"    Hash RULES   : {rules_hash[:16]}...")
-    print(f"    Hash NEXUS   : {'OK' if os.path.exists(nexus_path) and sha256_file(nexus_path) == rules_hash else 'MANQUANT/DIFFERENT'}")
-    print(f"    Hash REPO-STD: {'OK' if os.path.exists(repo_std_path) and sha256_file(repo_std_path) == rules_hash else 'MANQUANT/DIFFERENT'}")
+    print("    Hash source: " + src_hash[:16] + "...")
+    print("    Hash NEXUS:  " + ("OK " + sha256_file(dst_n)[:16] + "..." if os.path.exists(dst_n) else "MANQUANT"))
+    print("    Hash REPO-STD: " + ("OK " + sha256_file(dst_r)[:16] + "..." if os.path.exists(dst_r) else "MANQUANT"))
     
-    return len([e for e in errors if fname in e]) == 0
+    return len([e for e in errors if rel_path in e]) == 0
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python cross-repo-hash-verifier.py <nom_fichier> [<nom_fichier> ...]")
-        print("       python cross-repo-hash-verifier.py --all")
+        print("Usage: python cross-repo-hash-verifier.py [--all]")
+        sys.exit(1)
+    
+    if sys.argv[1] != "--all":
+        print("Usage: python cross-repo-hash-verifier.py --all")
         sys.exit(1)
     
     files = []
-    if sys.argv[1] == "--all":
-        # Collect all propagated files
-        rules_dir = os.path.join(RULES_ROOT, ".kilocode", "rules")
-        adr_dir = os.path.join(RULES_ROOT, "ADR")
-        nodes_dir = os.path.join(RULES_ROOT, ".kilocode", "regulation", "m3-tree", "nodes")
-        branches_dir = os.path.join(RULES_ROOT, ".kilocode", "regulation", "m3-tree", "branches")
-        
-        # Rules (.md) in .kilocode/rules/
-        for f in sorted(glob.glob(os.path.join(rules_dir, "*.md"))):
-            files.append((os.path.basename(f), ".kilocode/rules/"))
-        
-        # ADRs (.md) in ADR/
-        for f in sorted(glob.glob(os.path.join(adr_dir, "*.md"))):
-            files.append((os.path.basename(f), "ADR/"))
-        
-        # M3 nodes (.yaml) - propagated to .kilo/rules/ on NEXUS/REPO-STANDARDS
-        for f in sorted(glob.glob(os.path.join(nodes_dir, "*.yaml"))):
-            files.append((os.path.basename(f), ".kilocode/regulation/m3-tree/nodes/"))
-        
-        # M3 branches (.yaml) - propagated to .kilo/rules/ on NEXUS/REPO-STANDARDS
-        for f in sorted(glob.glob(os.path.join(branches_dir, "*.yaml"))):
-            files.append((os.path.basename(f), ".kilocode/regulation/m3-tree/branches/"))
-    else:
-        # Files specified without subdir - check in .kilo/rules/ on NEXUS/REPO-STANDARDS
-        for f in sys.argv[1:]:
-            files.append((f, ""))
     
-    if not files:
-        print("[INFO] Aucun fichier à vérifier")
-        sys.exit(0)
+    # RULES files
+    rules_dir = os.path.join(RULES_ROOT, ".kilocode", "rules")
+    adr_dir = os.path.join(RULES_ROOT, "ADR")
+    nodes_dir = os.path.join(RULES_ROOT, ".kilocode", "regulation", "m3-tree", "nodes")
+    branches_dir = os.path.join(RULES_ROOT, ".kilocode", "regulation", "m3-tree", "branches")
     
-    print(f"=== CROSS-REPO HASH VERIFICATION ===")
-    print(f"  Fichiers à vérifier : {len(files)}")
+    for f in sorted(glob.glob(os.path.join(rules_dir, "*.md"))):
+        files.append((os.path.join(rules_dir, f), os.path.basename(f), os.path.basename(f)))
+    for f in sorted(glob.glob(os.path.join(adr_dir, "*.md"))):
+        files.append((os.path.join(adr_dir, f), os.path.basename(f), os.path.basename(f)))
+    for f in sorted(glob.glob(os.path.join(nodes_dir, "*.yaml"))):
+        files.append((os.path.join(nodes_dir, f), os.path.basename(f), os.path.basename(f)))
+    for f in sorted(glob.glob(os.path.join(branches_dir, "*.yaml"))):
+        files.append((os.path.join(branches_dir, f), os.path.basename(f), os.path.basename(f)))
+    
+    # unified-design files
+    ud_files = [
+        "engineering/contracts/rea-causal-probe.yaml",
+        "engineering/flows/rules-nexus-repo-standards.yaml",
+        "engineering/m3/m3-specifications.yaml",
+        "engineering/schemas/m3-tree-schema.yaml",
+        "rules/boot-verified-rule.md",
+        "rules/rule-design-engineering-coherence.md",
+        "rules/rule-design-propagation-hash.md",
+        "skills/skill-gate-g1-checkpoint/SKILL.md",
+        "skills/skill-gate-g2-baseline/SKILL.md",
+        "skills/skill-gate-g3-explicit-gates/SKILL.md",
+        "skills/skill-gate-g4-sub-gates/SKILL.md",
+        "skills/skill-gate-g5-rollback/SKILL.md",
+        "skills/skill-gate-g6-symbolic-exit-test/SKILL.md",
+        "skills/skill-gate-g7-watcher/SKILL.md",
+    ]
+    for rel_path in ud_files:
+        src_path = os.path.join(UD_ROOT, rel_path)
+        dst_name = unique_dst_name(rel_path)
+        files.append((src_path, rel_path, dst_name))
+    
+    print("=== CROSS-REPO HASH VERIFICATION ===")
+    print("  Fichiers à vérifier : " + str(len(files)))
     print()
     
     all_ok = True
-    for fname, subdir in files:
-        if not verify_file(fname, subdir):
+    for src_path, rel_path, dst_name in files:
+        if not verify_file(src_path, rel_path, dst_name):
             all_ok = False
     
-    print(f"\n=== RÉSUMÉ ===")
-    print(f"  Fichiers vérifiés : {len(files)}")
-    print(f"  Vérifications passées : {oks}")
-    print(f"  Erreurs : {len(errors)}")
-    print(f"  Avertissements : {len(warnings)}")
+    print("\n=== RÉSUMÉ ===")
+    print("  Fichiers vérifiés : " + str(len(files)))
+    print("  Vérifications passées : " + str(oks))
+    print("  Erreurs : " + str(len(errors)))
+    print("  Avertissements : " + str(len(warnings)))
     
     if errors:
         print("\n  ERREURS :")
         for e in errors:
-            print(f"    - {e}")
+            print("    - " + e)
         sys.exit(1)
     
     if warnings:
         print("\n  AVERTISSEMENTS :")
         for w in warnings:
-            print(f"    - {w}")
+            print("    - " + w)
     
     if all_ok and len(errors) == 0:
-        print("\n✅ TOUS LES FICHIERS SONT COHÉRENTS SUR RULES/NEXUS/REPO-STANDARDS")
+        print("\n✅ TOUS LES FICHIERS SONT COHÉRENTS SUR SOURCE/NEXUS/REPO-STANDARDS")
     else:
-        print(f"\n❌ {len(errors)} ERREUR(S) DÉTECTÉE(S)")
+        print("\n❌ " + str(len(errors)) + " ERREUR(S) DÉTECTÉE(S)")
 
 if __name__ == "__main__":
     main()
