@@ -25,8 +25,8 @@ $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $skillsDir = Split-Path -Parent $scriptDir
 $skillsRoot = Split-Path -Parent $skillsDir
 $repoRoot = Split-Path -Parent $skillsRoot  # SKILLS/
-$rhaiEngine = Join-Path $repoRoot "engines\bdcp-risk-engine.py"
-$auditEngine = Join-Path $repoRoot "engines\bdcp-audit-engine.py"
+$rhaiEngine = Join-Path $repoRoot "engines/bdcp-risk-engine.py"
+$auditEngine = Join-Path $repoRoot "engines/bdcp-audit-engine.py"
 
 Write-Host "[BDCP-GUARDIAN] Branche: $Branch | Opération: $Operation" -ForegroundColor Cyan
 

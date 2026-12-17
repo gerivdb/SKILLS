@@ -12,7 +12,6 @@ Utilisé pour appliquer la politique sunset (ADR-BDCP-SUNSET-20261217.md).
 
 from __future__ import annotations
 
-import json
 import re
 import sys
 from datetime import date, datetime

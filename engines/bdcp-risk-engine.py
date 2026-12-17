@@ -3,9 +3,9 @@
 """
 bdcp-risk-engine.py — Engine de gouvernance BDCP basé sur le risque.
 
-Retourne le niveau de risque (vert/jaune/rouge) pour une opération donnée
+Détermine le niveau de risque (vert/jaune/rouge) pour une opération donnée
 sur une branche donnée. Appelé par dispatcher_gaps.py et implementer_v2.py
-avant tout clapet BDCP.
+avant toute opération de push / sync / merge vers un remote.
 
 Niveaux :
 - vert   : pré-approuvé, clapet ouvert, pas de HITL (ex: feat/*)
@@ -89,16 +89,22 @@ def is_review_light(branch: str, operation: str) -> bool:
 
 
 if __name__ == "__main__":
+    import argparse
+    import json
     import sys
 
-    if len(sys.argv) != 3:
-        print("Usage: python bdcp-risk-engine.py <branch> <operation>")
-        sys.exit(1)
+    parser = argparse.ArgumentParser(description="Engine de risque BDCP")
+    parser.add_argument("--branch", required=True, help="Branche cible")
+    parser.add_argument("--operation", default="push", help="Type d'opération")
+    parser.add_argument("--actor", default="system", help="Acteur")
+    args = parser.parse_args()
 
-    branch = sys.argv[1]
-    operation = sys.argv[2]
-    level = get_risk_level(branch, operation)
-    print(f"branch={branch} operation={operation} risk_level={level}")
-    print(f"clapet_required={is_clapet_required(branch, operation)}")
-    print(f"hotl_allowed={is_hotl_allowed(branch, operation)}")
-    print(f"review_light={is_review_light(branch, operation)}")
+    result = {
+        "branch": args.branch,
+        "operation": args.operation,
+        "risk_level": get_risk_level(args.branch, args.operation),
+        "clapet_required": is_clapet_required(args.branch, args.operation),
+        "hotl_allowed": is_hotl_allowed(args.branch, args.operation),
+        "review_light": is_review_light(args.branch, args.operation),
+    }
+    print(json.dumps(result, ensure_ascii=False, indent=2))

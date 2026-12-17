@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-bdcp-metrics-engine.py — Comptage et stockage des métriques BDCP.
+pointeur-metrics-engine.py — Comptage et stockage des métriques des pointeurs.
 
-Écrit dans L1-INFRA/DAX/bdcp-metrics/bdcp-metrics.jsonl
-Chaque entrée contient : timestamp UTC, type d'événement (ouverture_clapet, fermeture_clapet,
-push_autorise, push_refuse, override, mer...), branche, niveau de risque, durée de blocage.
+Écrit dans L1-INFRA/DAX/pointeur-metrics/pointeur-metrics.jsonl
+Chaque entrée contient : timestamp UTC, type d'événement (création_pointeur,
+validation_pointeur, refus_pointeur, override_pointeur), branche, niveau de risque,
+acteur, durée de blocage, raison.
 """
 
 from __future__ import annotations
@@ -18,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 DAX_DIR = Path(r"D:\DO\WEB\TOOLS\L1-INFRA\DAX")
-METRICS_FILE = DAX_DIR / "bdcp-metrics" / "bdcp-metrics.jsonl"
+METRICS_FILE = DAX_DIR / "pointeur-metrics" / "pointeur-metrics.jsonl"
 
 
 def _sha256(text: str) -> str:
@@ -27,14 +28,14 @@ def _sha256(text: str) -> str:
 
 def record_event(
     event_type: str,
-    branch: str,
+    target: str,
     risk_level: str,
     actor: str = "system",
     block_duration_seconds: int | None = None,
     reason: str = "",
 ) -> str:
     """
-    Enregistre un événement métrique BDCP.
+    Enregistre un événement métrique des pointeurs BDCP.
 
     Retourne le hash SHA-256 de l'entrée.
     """
@@ -42,7 +43,7 @@ def record_event(
     entry: dict[str, Any] = {
         "timestamp_utc": timestamp,
         "event_type": event_type,
-        "branch": branch,
+        "target": target,
         "risk_level": risk_level,
         "actor": actor,
         "block_duration_seconds": block_duration_seconds,
@@ -59,37 +60,38 @@ def record_event(
     return entry_hash
 
 
-def record_clapet_open(branch: str, actor: str = "system") -> str:
+def record_pointer_created(target: str, risk_level: str, actor: str = "system") -> str:
     return record_event(
-        event_type="ouverture_clapet",
-        branch=branch,
-        risk_level="rouge",
-        actor=actor,
-    )
-
-
-def record_clapet_close(branch: str, actor: str = "system") -> str:
-    return record_event(
-        event_type="fermeture_clapet",
-        branch=branch,
-        risk_level="rouge",
-        actor=actor,
-    )
-
-
-def record_push_authorized(branch: str, risk_level: str, actor: str = "system") -> str:
-    return record_event(
-        event_type="push_autorise",
-        branch=branch,
+        event_type="creation_pointeur",
+        target=target,
         risk_level=risk_level,
         actor=actor,
     )
 
 
-def record_push_refused(branch: str, risk_level: str, actor: str = "system", reason: str = "") -> str:
+def record_pointer_validated(target: str, risk_level: str, actor: str = "system") -> str:
     return record_event(
-        event_type="push_refuse",
-        branch=branch,
+        event_type="validation_pointeur",
+        target=target,
+        risk_level=risk_level,
+        actor=actor,
+    )
+
+
+def record_pointer_refused(target: str, risk_level: str, actor: str = "system", reason: str = "") -> str:
+    return record_event(
+        event_type="refus_pointeur",
+        target=target,
+        risk_level=risk_level,
+        actor=actor,
+        reason=reason,
+    )
+
+
+def record_pointer_override(target: str, risk_level: str, actor: str = "system", reason: str = "") -> str:
+    return record_event(
+        event_type="override_pointeur",
+        target=target,
         risk_level=risk_level,
         actor=actor,
         reason=reason,
@@ -99,9 +101,9 @@ def record_push_refused(branch: str, risk_level: str, actor: str = "system", rea
 if __name__ == "__main__":
     import argparse
 
-    parser = argparse.ArgumentParser(description="BDCP metrics engine")
+    parser = argparse.ArgumentParser(description="Engine de métriques des pointeurs BDCP")
     parser.add_argument("--event-type", required=True, help="Type d'événement")
-    parser.add_argument("--branch", required=True, help="Branche cible")
+    parser.add_argument("--target", required=True, help="Cible pointée")
     parser.add_argument("--risk-level", required=True, help="Niveau de risque")
     parser.add_argument("--actor", default="system", help="Acteur")
     parser.add_argument("--block-duration-seconds", type=int, default=None, help="Durée de blocage en secondes")
@@ -110,7 +112,7 @@ if __name__ == "__main__":
 
     h = record_event(
         event_type=args.event_type,
-        branch=args.branch,
+        target=args.target,
         risk_level=args.risk_level,
         actor=args.actor,
         block_duration_seconds=args.block_duration_seconds,

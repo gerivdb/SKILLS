@@ -5,7 +5,7 @@ bdcp-tier-router.py — Routage des opérations BDCP par niveau d'autorité.
 
 Route chaque opération vers le bon niveau d'autorité (N1, N2, N3) selon le citizen
 émetteur et le type d'opération, tel que défini dans
-GOVERNANCE-HUB/ADR/ADR-BDCP-TIERED-DECISIONS-20261217.md.
+GOVERNANCE-HUB/ADR/ADR-2026-12-17-009-pointeur-tiered-decisions.md.
 
 Niveaux :
 - N1 (agent autonome) : opérations feat/*, nettoyage, refactor interne — automatique
