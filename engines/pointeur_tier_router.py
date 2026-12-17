@@ -18,6 +18,7 @@ TIER1_BRANCH_PREFIXES: Final[tuple[str, ...]] = ("feat/",)
 TIER3_OPERATIONS: Final[frozenset[str]] = frozenset(
     {
         "changement_stack",
+        "change_stack",
         "fermeture_repo",
         "modification_regle_gouvernance",
         "suppression_repo",

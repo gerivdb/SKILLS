@@ -19,7 +19,7 @@ GOVERNANCE_HUB = Path(r"D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB")
 TOPOS_TOPOLOGY = Path(r"D:\DO\WEB\TOOLS\L1-INFRA\TOPOS\topology.yaml")
 
 
-def resolve_pointer(pointer: dict[str, str]) -> dict[str, Any]:
+def resolve_pointer(pointer: dict[str, Any]) -> dict[str, Any]:
     """
     Résout un pointeur vers sa cible.
 
@@ -30,6 +30,7 @@ def resolve_pointer(pointer: dict[str, str]) -> dict[str, Any]:
             - target_repo (repo contenant la cible, si externe)
             - target_path (chemin de la cible)
             - resolution_mode (static ou dynamic)
+            - branch, operation, actor (optionnel, enveloppe d'appel)
 
     Returns:
         dict avec :
@@ -38,6 +39,9 @@ def resolve_pointer(pointer: dict[str, str]) -> dict[str, Any]:
         - target_exists: bool (si le fichier cible existe)
         - error: message d'erreur (si non résolu)
     """
+    # Accepter aussi un objet enveloppe avec clé "pointer"
+    if "pointer" in pointer and isinstance(pointer.get("pointer"), dict):
+        pointer = pointer["pointer"]
     pointer_id = pointer.get("id", "inconnu")
     resolution_mode = pointer.get("resolution_mode", "static")
     target = pointer.get("target", "")

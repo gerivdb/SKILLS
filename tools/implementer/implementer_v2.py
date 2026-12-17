@@ -21,6 +21,7 @@ from typing import Any
 REPO_ROOT = Path(r"D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS")
 RISK_ENGINE = REPO_ROOT / "engines" / "bdcp-risk-engine.py"
 AUDIT_ENGINE = REPO_ROOT / "engines" / "bdcp-audit-engine.py"
+POINTER_RESOLVER = REPO_ROOT / "engines" / "pointeur-resolver.py"
 
 
 def _run_risk_engine(branch: str, operation: str) -> dict[str, Any]:
@@ -39,6 +40,33 @@ def _run_risk_engine(branch: str, operation: str) -> dict[str, Any]:
             risk_level = line.split("=", 1)[1].strip()
             break
     return {"branch": branch, "operation": operation, "risk_level": risk_level, "raw": output}
+
+
+def _resolve_pointer(branch: str, operation: str = "deploy", actor: str = "system") -> dict[str, Any]:
+    """Appelle pointeur-resolver.py pour résoudre les pointeurs liés à l'opération."""
+    result = subprocess.run(
+        [
+            sys.executable,
+            str(POINTER_RESOLVER),
+            "--branch",
+            branch,
+            "--operation",
+            operation,
+            "--actor",
+            actor,
+        ],
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        raise RuntimeError(f"pointeur-resolver.py a échoué: {result.stderr}")
+    output = result.stdout
+    pointer_resolved = False
+    for line in output.splitlines():
+        if line.startswith("resolved="):
+            pointer_resolved = line.split("=", 1)[1].strip().lower() == "true"
+            break
+    return {"pointer_resolved": pointer_resolved, "raw": output}
 
 
 def _log_audit(actor: str, operation: str, branch: str, risk_level: str, decision: str, reason: str = "") -> None:
@@ -76,6 +104,15 @@ def check_operation(branch: str, operation: str = "deploy", actor: str = "system
     - reason: str
     """
     assessment = _run_risk_engine(branch, operation)
+    pointer_resolution = _resolve_pointer(branch, operation, actor)
+
+    # Gate fail-closed : si le pointeur n'est pas résolu, bloquer l'opération
+    if not pointer_resolution["pointer_resolved"]:
+        decision = "refuse"
+        reason = f"Pointeur non résolu : {pointer_resolution.get('raw', '')[:200]}"
+        _log_audit(actor, operation, branch, assessment["risk_level"], decision, reason)
+        return {"authorized": False, "risk_level": assessment["risk_level"], "decision": decision, "reason": reason}
+
     risk_level = assessment["risk_level"]
 
     if risk_level == "vert":

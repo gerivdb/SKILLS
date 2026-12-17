@@ -81,6 +81,35 @@ def log_decision(
     )
 
 
+def audit_pointer(pointer: dict[str, Any]) -> dict[str, Any]:
+    """Valide un pointeur et retourne un résultat d'audit.
+
+    Retourne un dict avec :
+    - pointer_id: id du pointeur
+    - decision: "autorise" ou "refuse"
+    - risk_level: niveau de risque du pointeur
+    - hash: hash SHA-256 de l'entrée d'audit
+    """
+    risk_level = pointer.get("risk_level", "vert")
+    statut = pointer.get("statut", pointer.get("status", "valide"))
+    decision = "valid" if statut == "valid" else "invalid"
+    reason = f"Validation pointer {pointer.get('id', 'inconnu')}"
+    h = log_decision(
+        actor=pointer.get("acteur", "system"),
+        operation="validate_pointer",
+        target=pointer.get("target", ""),
+        risk_level=risk_level,
+        decision=decision,
+        reason=reason,
+    )
+    return {
+        "pointer_id": pointer.get("id", "inconnu"),
+        "decision": decision,
+        "risk_level": risk_level,
+        "hash": h,
+    }
+
+
 if __name__ == "__main__":
     import argparse
 

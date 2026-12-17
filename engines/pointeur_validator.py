@@ -54,6 +54,9 @@ def validate_pointer(pointer: dict[str, str]) -> dict[str, str]:
     target_path = pointer.get("target_path", "")
     status = pointer.get("status", "")
     chain = pointer.get("chain", False)
+    bijective = pointer.get("bijective", False)
+    has_parent = pointer.get("has_parent", False)
+    parent_count = pointer.get("parent_count", 0)
 
     # IS-1 : Un pointeur static doit avoir validation_mode = hash ou exists.
     if resolution_mode == "static" and validation_mode not in ("hash", "exists"):
@@ -89,6 +92,19 @@ def validate_pointer(pointer: dict[str, str]) -> dict[str, str]:
         errors.append(
             f"IS-5: Pointeur {pointer_id} avec target_repo mais sans target_path"
         )
+
+    # Bijectivité : un pointeur valide doit être bijectif.
+    if bijective is False:
+        errors.append(f"IS-6: Pointeur {pointer_id} non bijectif")
+
+    # Un pointeur bijectif doit avoir exactement un parent.
+    if bijective and "has_parent" in pointer:
+        if not has_parent:
+            errors.append(f"IS-7: Pointeur {pointer_id} bijectif sans parent")
+        if has_parent and parent_count != 1:
+            errors.append(
+                f"IS-7: Pointeur {pointer_id} bijectif avec {parent_count} parents (attendu: 1)"
+            )
 
     return {
         "pointer_id": pointer_id,

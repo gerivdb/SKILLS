@@ -14,6 +14,7 @@ from typing import Final
 # Règles opérationnelles (chemin doré, automatisé, pas de HITL sur feat/*)
 OPERATIONAL_RULES: Final[frozenset[str]] = frozenset(
     {
+        "push_feat_branch",
         "create_pointer",
         "create_branch",
         "merge_pr_tests_green",

@@ -21,6 +21,7 @@ from typing import Any
 REPO_ROOT = Path(r"D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS")
 RISK_ENGINE = REPO_ROOT / "engines" / "bdcp-risk-engine.py"
 AUDIT_ENGINE = REPO_ROOT / "engines" / "bdcp-audit-engine.py"
+POINTER_VALIDATOR = REPO_ROOT / "engines" / "pointeur-validator.py"
 
 
 def _run_risk_engine(branch: str, operation: str) -> dict[str, Any]:
@@ -40,6 +41,33 @@ def _run_risk_engine(branch: str, operation: str) -> dict[str, Any]:
             risk_level = line.split("=", 1)[1].strip()
             break
     return {"branch": branch, "operation": operation, "risk_level": risk_level, "raw": output}
+
+
+def _validate_pointer(branch: str, operation: str = "push", actor: str = "system") -> dict[str, Any]:
+    """Appelle pointeur-validator.py pour valider les pointeurs liés à l'opération."""
+    result = subprocess.run(
+        [
+            sys.executable,
+            str(POINTER_VALIDATOR),
+            "--branch",
+            branch,
+            "--operation",
+            operation,
+            "--actor",
+            actor,
+        ],
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        raise RuntimeError(f"pointeur-validator.py a échoué: {result.stderr}")
+    output = result.stdout
+    pointer_valid = False
+    for line in output.splitlines():
+        if line.startswith("valid="):
+            pointer_valid = line.split("=", 1)[1].strip().lower() == "true"
+            break
+    return {"pointer_valid": pointer_valid, "raw": output}
 
 
 def _log_audit(actor: str, operation: str, branch: str, risk_level: str, decision: str, reason: str = "") -> None:
@@ -77,7 +105,15 @@ def check_push(branch: str, operation: str = "push", actor: str = "system", over
     - reason: str
     """
     assessment = _run_risk_engine(branch, operation)
+    pointer_assessment = _validate_pointer(branch, operation, actor)
     risk_level = assessment["risk_level"]
+
+    # Gate fail-closed : si le pointeur est invalide, bloquer l'opération
+    if not pointer_assessment["pointer_valid"]:
+        decision = "refuse"
+        reason = f"Pointeur invalide : {pointer_assessment.get('raw', '')[:200]}"
+        _log_audit(actor, operation, branch, risk_level, decision, reason)
+        return {"authorized": False, "risk_level": risk_level, "decision": decision, "reason": reason}
 
     if risk_level == "vert":
         decision = "autorise"
