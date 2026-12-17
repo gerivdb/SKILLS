@@ -1,0 +1,64 @@
+{
+  "pointeur_topology": {
+    "version": "1.0.0",
+    "created_at": "2026-12-17T02:00:00Z",
+    "nodes": {
+      "pointer_ontology": {
+        "type": "concept",
+        "description": "Ontologie du pointeur - définition, schéma, gouvernance",
+        "repo": "gerivdb/GOVERNANCE-HUB",
+        "path": "ADR/ADR-2026-12-17-006-pointeur-ontologie.md"
+      },
+      "pointer_schema": {
+        "type": "schema",
+        "description": "Schéma YAML machine-lisible des pointeurs",
+        "repo": "gerivdb/GOVERNANCE-HUB",
+        "path": "schemas/pointeur.schema.yaml"
+      },
+      "pointer_validator": {
+        "type": "engine",
+        "description": "Engine de validation des pointeurs",
+        "repo": "gerivdb/SKILLS",
+        "path": "L4-TOOLS/SKILLS/engines/pointeur-validator.py"
+      },
+      "pointer_audit": {
+        "type": "engine",
+        "description": "Engine d'audit des pointeurs",
+        "repo": "gerivdb/SKILLS",
+        "path": "L4-TOOLS/SKILLS/engines/pointeur-audit-engine.py"
+      },
+      "pointer_resolver": {
+        "type": "engine",
+        "description": "Engine de résolution des pointeurs",
+        "repo": "gerivdb/SKILLS",
+        "path": "L4-TOOLS/SKILLS/engines/pointeur-resolver.py"
+      },
+      "pointer_graph": {
+        "type": "engine",
+        "description": "Engine de graphe des pointeurs",
+        "repo": "gerivdb/SKILLS",
+        "path": "L4-TOOLS/SKILLS/engines/pointeur-graph-engine.py"
+      },
+      "pointer_repair": {
+        "type": "engine",
+        "description": "Engine de réparation des pointeurs",
+        "repo": "gerivdb/SKILLS",
+        "path": "L4-TOOLS/SKILLS/engines/pointeur-repair-engine.py"
+      },
+      "pointer_metrics": {
+        "type": "engine",
+        "description": "Engine de métriques des pointeurs",
+        "repo": "gerivdb/SKILLS",
+        "path": "L4-TOOLS/SKILLS/engines/pointeur-metrics-engine.py"
+      }
+    },
+    "edges": [
+      {"from": "pointer_ontology", "to": "pointer_schema", "type": "defines"},
+      {"from": "pointer_schema", "to": "pointer_validator", "type": "validates"},
+      {"from": "pointer_validator", "to": "pointer_audit", "type": "audits"},
+      {"from": "pointer_validator", "to": "pointer_resolver", "type": "depends_on"},
+      {"from": "pointer_resolver", "to": "pointer_graph", "type": "builds"},
+      {"from": "pointer_graph", "to": "pointer_repair", "type": "feeds"}
+    ]
+  }
+}

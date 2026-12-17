@@ -24,7 +24,7 @@ $ErrorActionPreference = "Stop"
 $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $skillsDir = Split-Path -Parent $scriptDir
 $skillsRoot = Split-Path -Parent $skillsDir
-$repoRoot = Split-Path -Parent $skillsRoot  # SKILLS/
+$repoRoot = Split-Path -Parent $skillsDir  # SKILLS/
 $rhaiEngine = Join-Path $repoRoot "engines/bdcp-risk-engine.py"
 $auditEngine = Join-Path $repoRoot "engines/bdcp-audit-engine.py"
 
