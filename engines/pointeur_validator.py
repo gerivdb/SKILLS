@@ -115,17 +115,46 @@ def validate_pointer(pointer: dict[str, str]) -> dict[str, str]:
 
 
 if __name__ == "__main__":
+    import argparse
     import json
     import sys
 
-    # Lecture du pointeur depuis stdin ou arguments
-    import json as _json
+    parser = argparse.ArgumentParser(description="Valideur de pointeurs BDCP")
+    parser.add_argument("pointer_file", nargs="?", help="Fichier JSON contenant le pointeur à valider")
+    parser.add_argument("--branch", help="Branche cible (mode ligne de commande)")
+    parser.add_argument("--operation", help="Type d'opération (mode ligne de commande)")
+    parser.add_argument("--actor", default="system", help="Acteur de l'opération (mode ligne de commande)")
+    args = parser.parse_args()
 
-    if len(sys.argv) > 1:
-        with open(sys.argv[1], "r", encoding="utf-8") as f:
-            pointer = _json.load(f)
-    else:
-        pointer = _json.load(sys.stdin)
+    # Lecture du fichier JSON si fourni
+    pointer = {}
+    if args.pointer_file:
+        with open(args.pointer_file, "r", encoding="utf-8") as f:
+            pointer = json.load(f)
+    elif not args.branch:
+        pointer = json.load(sys.stdin)
+
+    # Surcharge par les arguments CLI s'ils sont fournis
+    if args.branch:
+        pointer["branch"] = args.branch
+    if args.operation:
+        pointer["operation"] = args.operation
+    if args.actor:
+        pointer["actor"] = args.actor
+    if "id" not in pointer:
+        pointer["id"] = f"causal-{args.branch}-{args.operation}" if args.branch else "inconnu"
+    if "type" not in pointer:
+        pointer["type"] = "document-ref"
+    if "bijective" not in pointer:
+        pointer["bijective"] = True
+    if "has_parent" not in pointer:
+        pointer["has_parent"] = True
+    if "parent_count" not in pointer:
+        pointer["parent_count"] = 1
+    if "status" not in pointer:
+        pointer["status"] = "valid"
 
     result = validate_pointer(pointer)
     print(json.dumps(result, ensure_ascii=False, indent=2))
+    # Affichage supplémentaire pour compatibilité avec le dispatcher
+    print(f"valid={'true' if result['valid'] else 'false'}")

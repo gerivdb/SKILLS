@@ -19,9 +19,9 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(r"D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS")
-RISK_ENGINE = REPO_ROOT / "engines" / "bdcp-risk-engine.py"
-AUDIT_ENGINE = REPO_ROOT / "engines" / "bdcp-audit-engine.py"
-POINTER_RESOLVER = REPO_ROOT / "engines" / "pointeur-resolver.py"
+RISK_ENGINE = REPO_ROOT / "engines" / "bdcp_risk_engine.py"
+AUDIT_ENGINE = REPO_ROOT / "engines" / "bdcp_audit_engine.py"
+POINTER_RESOLVER = REPO_ROOT / "engines" / "pointeur_resolver.py"
 
 
 def _run_risk_engine(branch: str, operation: str) -> dict[str, Any]:

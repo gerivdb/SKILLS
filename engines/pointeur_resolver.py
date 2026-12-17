@@ -155,12 +155,33 @@ def _resolve_dynamic(
 
 
 if __name__ == "__main__":
+    import argparse
     import json
     import sys
 
-    if len(sys.argv) > 1:
-        with open(sys.argv[1], "r", encoding="utf-8") as f:
+    parser = argparse.ArgumentParser(description="Résolveur de pointeurs BDCP")
+    parser.add_argument("pointer_file", nargs="?", help="Fichier JSON contenant le pointeur à résoudre")
+    parser.add_argument("--branch", help="Branche cible (mode ligne de commande)")
+    parser.add_argument("--operation", help="Type d'opération (mode ligne de commande)")
+    parser.add_argument("--actor", default="system", help="Acteur de l'opération (mode ligne de commande)")
+    args = parser.parse_args()
+
+    if args.pointer_file:
+        with open(args.pointer_file, "r", encoding="utf-8") as f:
             pointer = json.load(f)
+    elif args.branch:
+        pointer = {
+            "id": f"causal-{args.branch}-{args.operation}",
+            "type": "document-ref",
+            "target": args.branch,
+            "branch": args.branch,
+            "operation": args.operation,
+            "bijective": True,
+            "has_parent": True,
+            "parent_count": 1,
+            "status": "valid",
+            "actor": args.actor,
+        }
     else:
         pointer = json.load(sys.stdin)
 

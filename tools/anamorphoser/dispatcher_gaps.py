@@ -19,15 +19,21 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(r"D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS")
-RISK_ENGINE = REPO_ROOT / "engines" / "bdcp-risk-engine.py"
-AUDIT_ENGINE = REPO_ROOT / "engines" / "bdcp-audit-engine.py"
-POINTER_VALIDATOR = REPO_ROOT / "engines" / "pointeur-validator.py"
+RISK_ENGINE = REPO_ROOT / "engines" / "bdcp_risk_engine.py"
+AUDIT_ENGINE = REPO_ROOT / "engines" / "bdcp_audit_engine.py"
+POINTER_VALIDATOR = REPO_ROOT / "engines" / "pointeur_validator.py"
 
 
 def _run_risk_engine(branch: str, operation: str) -> dict[str, Any]:
     """Appelle bdcp-risk-engine.py et retourne le niveau de risque parsé."""
     result = subprocess.run(
-        [sys.executable, str(RISK_ENGINE), branch, operation],
+        [sys.executable,
+            str(RISK_ENGINE),
+            "--branch",
+            branch,
+            "--operation",
+            operation,
+        ],
         capture_output=True,
         text=True,
     )
