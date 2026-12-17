@@ -9,6 +9,8 @@ GOVERNANCE-HUB/ADR/ADR-2026-12-17-007-pointeur-schema.md :
 - Mode de résolution respecté
 - Mode de validation respecté (hash, exists, timestamp, registry)
 - Pas de chaînage implicite (sauf chain: true)
+- Bijectivité : un pointeur valide doit être bijectif avec exactement un parent
+- Aucun défaut permissif : aucun champ requis absent n'est accepté, aucune valeur par défaut permissive n'est appliquée
 """
 
 from __future__ import annotations
@@ -34,15 +36,17 @@ HIGH_RISK_OPERATIONS: Final[frozenset[str]] = frozenset(
 LOW_RISK_BRANCH_PREFIXES: Final[tuple[str, ...]] = ("feat/",)
 
 
-def validate_pointer(pointer: dict[str, str]) -> dict[str, str]:
+def validate_pointer(pointer: dict[str, str]) -> dict[str, Any]:
     """
     Valide un pointeur selon les règles définies dans le schéma.
 
     Retourne un dict avec :
-    - valid: bool
+    - valid: bool — True seulement si TOUS les champs obligatoires sont présents et valides
     - errors: liste des erreurs trouvées
     - warnings: liste des avertissements
     """
+    from typing import Any
+
     errors: list[str] = []
     warnings: list[str] = []
 
@@ -54,9 +58,9 @@ def validate_pointer(pointer: dict[str, str]) -> dict[str, str]:
     target_path = pointer.get("target_path", "")
     status = pointer.get("status", "")
     chain = pointer.get("chain", False)
-    bijective = pointer.get("bijective", False)
-    has_parent = pointer.get("has_parent", False)
-    parent_count = pointer.get("parent_count", 0)
+    bijective = pointer.get("bijective")
+    has_parent = pointer.get("has_parent")
+    parent_count = pointer.get("parent_count")
 
     # IS-1 : Un pointeur static doit avoir validation_mode = hash ou exists.
     if resolution_mode == "static" and validation_mode not in ("hash", "exists"):
@@ -93,18 +97,26 @@ def validate_pointer(pointer: dict[str, str]) -> dict[str, str]:
             f"IS-5: Pointeur {pointer_id} avec target_repo mais sans target_path"
         )
 
-    # Bijectivité : un pointeur valide doit être bijectif.
-    if bijective is False:
-        errors.append(f"IS-6: Pointeur {pointer_id} non bijectif")
+    # IS-6 : Un pointeur valide doit être bijectif (bijective = true, pas absent, pas False).
+    if bijective is not True:
+        errors.append(f"IS-6: Pointeur {pointer_id} non bijectif (bijective={bijective})")
 
-    # Un pointeur bijectif doit avoir exactement un parent.
-    if bijective and "has_parent" in pointer:
-        if not has_parent:
-            errors.append(f"IS-7: Pointeur {pointer_id} bijectif sans parent")
-        if has_parent and parent_count != 1:
+    # IS-7 : Un pointeur bijectif doit avoir exactement un parent (has_parent=True, parent_count=1).
+    if bijective is True:
+        if has_parent is not True:
+            errors.append(f"IS-7: Pointeur {pointer_id} bijectif sans has_parent=true")
+        if parent_count != 1:
             errors.append(
                 f"IS-7: Pointeur {pointer_id} bijectif avec {parent_count} parents (attendu: 1)"
             )
+
+    # IS-8 : Un pointeur doit avoir un champ target (cible) renseigné.
+    if not target_path:
+        errors.append(f"IS-8: Pointeur {pointer_id} sans champ target_path (cible) renseigné")
+
+    # IS-9 : Un pointeur doit avoir un champ type (type de pointeur) renseigné.
+    if not pointer_type:
+        errors.append(f"IS-9: Pointeur {pointer_id} sans champ type (type de pointeur) renseigné")
 
     return {
         "pointer_id": pointer_id,
@@ -121,40 +133,31 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description="Valideur de pointeurs BDCP")
     parser.add_argument("pointer_file", nargs="?", help="Fichier JSON contenant le pointeur à valider")
-    parser.add_argument("--branch", help="Branche cible (mode ligne de commande)")
-    parser.add_argument("--operation", help="Type d'opération (mode ligne de commande)")
-    parser.add_argument("--actor", default="system", help="Acteur de l'opération (mode ligne de commande)")
+    parser.add_argument("--branch", help="Branche cible (métadonnées d'enveloppe, jamais à la place du pointeur)")
+    parser.add_argument("--operation", help="Type d'opération (métadonnées d'enveloppe)")
+    parser.add_argument("--actor", default="system", help="Acteur de l'opération (métadonnées d'enveloppe)")
     args = parser.parse_args()
 
-    # Lecture du fichier JSON si fourni
-    pointer = {}
-    if args.pointer_file:
-        with open(args.pointer_file, "r", encoding="utf-8") as f:
-            pointer = json.load(f)
-    elif not args.branch:
-        pointer = json.load(sys.stdin)
+    # Lecture du pointeur réel depuis le fichier ou stdin (jamais fabriqué depuis les métadonnées CLI)
+    try:
+        if args.pointer_file:
+            with open(args.pointer_file, "r", encoding="utf-8") as f:
+                pointer = json.load(f)
+        else:
+            pointer = json.load(sys.stdin)
+    except Exception as exc:  # fichier absent, JSON illisible, stdin vide -> erreur interne
+        print(json.dumps({"error": f"lecture du pointeur impossible: {exc}"}, ensure_ascii=False), file=sys.stderr)
+        sys.exit(3)
 
-    # Surcharge par les arguments CLI s'ils sont fournis
+    # Métadonnées d'enveloppe en plus, jamais à la place des champs du pointeur
     if args.branch:
-        pointer["branch"] = args.branch
+        pointer.setdefault("branch", args.branch)
     if args.operation:
-        pointer["operation"] = args.operation
-    if args.actor:
-        pointer["actor"] = args.actor
-    if "id" not in pointer:
-        pointer["id"] = f"causal-{args.branch}-{args.operation}" if args.branch else "inconnu"
-    if "type" not in pointer:
-        pointer["type"] = "document-ref"
-    if "bijective" not in pointer:
-        pointer["bijective"] = True
-    if "has_parent" not in pointer:
-        pointer["has_parent"] = True
-    if "parent_count" not in pointer:
-        pointer["parent_count"] = 1
-    if "status" not in pointer:
-        pointer["status"] = "valid"
+        pointer.setdefault("operation", args.operation)
+    pointer.setdefault("actor", args.actor)
 
     result = validate_pointer(pointer)
-    print(json.dumps(result, ensure_ascii=False, indent=2))
-    # Affichage supplémentaire pour compatibilité avec le dispatcher
-    print(f"valid={'true' if result['valid'] else 'false'}")
+    # Sortie machine unique : un seul JSON sur stdout, rien d'autre
+    print(json.dumps(result, ensure_ascii=False))
+    # Codes de sortie : 0 accept, 2 reject, 3 (déjà géré ci-dessus) erreur interne
+    sys.exit(0 if result["valid"] else 2)
