@@ -32,6 +32,9 @@ def log_override(
     risk_level: str,
     reason: str,
     decision: str = "override",
+    payload_hash: str | None = None,
+    target: str | None = None,
+    rule_version: str | None = None,
 ) -> str:
     """
     Enregistre une entrée d'audit pour une opération BDCP override ou refusée.
@@ -47,6 +50,9 @@ def log_override(
         "risk_level": risk_level,
         "decision": decision,
         "reason": reason,
+        "payload_hash": payload_hash,
+        "target": target,
+        "rule_version": rule_version,
     }
     entry_text = json.dumps(entry, ensure_ascii=False, sort_keys=True)
     entry_hash = _sha256(entry_text)
@@ -66,6 +72,9 @@ def log_decision(
     risk_level: str,
     decision: str,
     reason: str = "",
+    payload_hash: str | None = None,
+    target: str | None = None,
+    rule_version: str | None = None,
 ) -> str:
     """
     Enregistre une entrée d'audit pour une décision BDCP (autorisé, refusé, overridé).
@@ -77,6 +86,9 @@ def log_decision(
         risk_level=risk_level,
         reason=reason,
         decision=decision,
+        payload_hash=payload_hash,
+        target=target,
+        rule_version=rule_version,
     )
 
 
@@ -90,6 +102,9 @@ if __name__ == "__main__":
     parser.add_argument("--risk-level", required=True, help="Niveau de risque (vert/jaune/rouge)")
     parser.add_argument("--decision", required=True, help="Décision (autorise/refuse/override)")
     parser.add_argument("--reason", default="", help="Raison de la décision/override")
+    parser.add_argument("--payload-hash", default="", help="Hash SHA-256 du payload (pointeur) audité")
+    parser.add_argument("--target", default="", help="Cible désignée par le pointeur")
+    parser.add_argument("--rule-version", default="", help="Version de la règle de gate appliquée")
     args = parser.parse_args()
 
     h = log_decision(
@@ -99,6 +114,9 @@ if __name__ == "__main__":
         risk_level=args.risk_level,
         decision=args.decision,
         reason=args.reason,
+        payload_hash=args.payload_hash or None,
+        target=args.target or None,
+        rule_version=args.rule_version or None,
     )
     print(f"Entrée d'audit enregistrée: hash={h}")
     print(f"Fichier: {AUDIT_FILE}")
