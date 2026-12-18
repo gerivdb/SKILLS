@@ -1,0 +1,19 @@
+{
+  "task": "T-39",
+  "titre": "Compteurs CITIZENS divergents historiques (47/98/108/188/195/261) tracer a la source datee",
+  "date_utc": "2026-12-18T10:25:00Z",
+  "compteurs": [
+    { "chiffre": "188", "source": "CITIZENS.yaml header total (derniere maj 2026-11-10T21:00:00Z)", "statut": "STALE — reel est 200", "correction": "Header modifie sur disque vers 200/112/88 (commit bloque par index.lock WEB-ROOT, voir gate)" },
+    { "chiffre": "109", "source": "CITIZENS.yaml header active (2026-11-10)", "statut": "STALE — reel est 112", "correction": "Modifie sur disque vers 112" },
+    { "chiffre": "79", "source": "CITIZENS.yaml header planned (2026-11-10)", "statut": "STALE — reel est 88", "correction": "Modifie sur disque vers 88" },
+    { "chiffre": "170", "source": "CITIZENS.yaml ligne 3 commentaire 'Total cible : 170 citizens'", "statut": "Commentaire depasse", "correction": "A — commentaire a verifier" },
+    { "chiffre": "200", "source": "Reel mesure T-3 (liste citizens = 200 entites)", "statut": "REEL", "correction": "Aucune (reference)" },
+    { "chiffre": "112", "source": "Reel mesure T-3 (actifs)", "statut": "REEL" },
+    { "chiffre": "88", "source": "Reel mesure T-3 (planifies)", "statut": "REEL" },
+    { "chiffre": "261", "source": "Cible du plan Kilo-90 (non atteinte sur disque)", "statut": "CIBLE_PLAN" },
+    { "chiffre": "47 / 98 / 108 / 195", "source": "Non localises dans L3-CITIZENS (recherche negative)", "statut": "SOURCE_INTROUVABLE", "correction": "Ecart nomme, source a retracer" }
+  ],
+  "modification_disque": "CITIZENS.yaml total:188->200, active:109->112, planned:79->88, last_updated:2026-12-18T10:20:00Z",
+  "commit_local": { "statut": "BLOQUE", "motif": "index.lock present sur D:\\DO\\WEB\\.git (repo WEB-ROOT hebergeant L3-CITIZENS). Suppression soumise a git-lock-rescuer (pas de suppression aveugle).", "reversible": true },
+  "conclusion": "Compteurs traces : 188/109/79 = header stale (corrige sur disque), 200/112/88 = reel, 261 = cible plan, 47/98/108/195 = source introuvable (ecart nomme). Commit local en attente de resolution index.lock."
+}

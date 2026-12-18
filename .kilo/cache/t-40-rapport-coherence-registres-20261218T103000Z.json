@@ -1,0 +1,22 @@
+{
+  "task": "T-40",
+  "titre": "Rapport de cohérence registres : un compteur par registre, une source, une date",
+  "date_utc": "2026-12-18T10:30:00Z",
+  "registres": [
+    { "registre": "SKILLS REGISTRY", "compteur": 665, "source": "REGISTRY.yaml (compte blocs id)", "date": "2026-12-18T05:30:00Z", "contradiction": "Aucune (665/665 conforme)" },
+    { "registre": "SKILLS MANIFEST", "compteur": 174, "source": "MANIFEST.json skillsCount", "date": "2026-12-18T05:30:00Z", "contradiction": "Ecart disque SKILL.md=849 non declares (184) — nommé" },
+    { "registre": "CITIZENS.yaml", "compteur": 200, "source": "liste citizens reelle (T-3)", "date": "2026-12-18T05:45:00Z", "contradiction": "Header etait 188/109/79 (stale), corrige sur disque vers 200/112/88" },
+    { "registre": "DAX proofs", "compteur": 3675, "source": "skills_database.db (copie)", "date": "2026-12-18T08:55:00Z", "contradiction": "Aucune (conforme ref)" },
+    { "registre": "DAX git_proofs", "compteur": 2308, "source": "skills_database.db (copie)", "date": "2026-12-18T08:55:00Z", "contradiction": "Aucune (conforme ref)" },
+    { "registre": "DAX roadmaps", "compteur": 8, "source": "skills_database.db (copie)", "date": "2026-12-18T08:55:00Z", "contradiction": "Aucune (conforme ref)" },
+    { "registre": "DAX dax_entities_unified", "compteur": 296, "source": "skills_database.db (copie)", "date": "2026-12-18T08:55:00Z", "contradiction": "GOVERNANCE-HUB=0 vs entities=16 (conflit documente T-22)" },
+    { "registre": "VEX", "compteur": 67, "source": "fichiers vex.yaml (T-34)", "date": "2026-12-18T09:50:00Z", "contradiction": "VEX 67 vs CITIZENS 200 (133 absent)" },
+    { "registre": "PRIMUS REGISTRY", "compteur": 33, "source": "REGISTRY.yaml primitives (T-36)", "date": "2026-12-18T10:05:00Z", "contradiction": "29 sans fichier .py (ecart prouve)" }
+  ],
+  "documents_contradictoires_restants": [
+    "CITIZENS.yaml ligne 3 commentaire '170 citizens' (depasse, a verifier)",
+    "Snapshot C718E3E8 entites_par_pilote DAx (GOV-HUB=0) vs entities=16 (conflit documente)",
+    "Plan cible CITIZENS 261 vs reel 200 (ecart nomme)"
+  ],
+  "conclusion": "Un compteur par registre avec source et date. Documents contradictoires restes listes (3 items). Aucune fusion silencieuse."
+}

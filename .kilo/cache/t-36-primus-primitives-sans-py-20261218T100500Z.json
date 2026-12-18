@@ -1,0 +1,20 @@
+{
+  "task": "T-36",
+  "titre": "PRIMUS : les 9 primitives declarees sans fichier .py (ecart prouve: 29 sans .py sur 33 declarees)",
+  "date_utc": "2026-12-18T10:05:00Z",
+  "repertoire_PRIMUS": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS",
+  "fichier_source": "REGISTRY.yaml (section primitives)",
+  "resultat_recherche": {
+    "primitives_declarees": 33,
+    "primitives_avec_py": 4,
+    "primitives_sans_py": 29,
+    "methode": "Deux routes : (1) chemin direct primitives/<nom>.py ; (2) recherche basename .py dans primitives/ ; (3) recherche nom contenu dans basename .py"
+  },
+  "ecart_vs_plan": { "plan_attendait": 9, "reel_trouve": 29, "ecart": "Ecart prouve : 29 primitives declarees sans fichier .py (pas 9). Aucune semantique inventee." },
+  "primitives_sans_py": [
+    "registry-loader","repo-tree-parser","json-schema-validator","frontmatter-intent-validator","intent-hash-generator","phi-calc","workflow-runner","dag-query","gitignore-audit","mcp-scope-check","tool-schema-validator","yaml-editor","normalize-distribution","extract-json","prepare-questions","build-output-schema","decode-answers","validate-system-one-request","benchmark-latency","entropy-monitor","generate-validation-report","integration-score","model-selector","service-lifecycle","meta-detector","meta-planner","meta-executor","meta-trace","S0-meta-detection"
+  ],
+  "format_existant": "compound_node_formatter.py (doc contrat : Primitive/Categorie/Spec/Responsabilite/Contrat Input-Output/Effets de bord/Dependances + fonction)",
+  "decision": "Ecart marque prouve. Aucun squelette cree (creation imposerait d inventer des semantiques input/output, interdit).",
+  "conclusion": "29 primitives declarees sans fichier .py. Ecart prouve (vs 9 attendu), aucune semantique inventee, pas de squelette cree."
+}

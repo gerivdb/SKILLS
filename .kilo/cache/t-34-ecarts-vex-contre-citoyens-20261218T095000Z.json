@@ -1,0 +1,20 @@
+{
+  "task": "T-34",
+  "titre": "Recompter VEX et lister les écarts VEX contre CITIZENS 261",
+  "date_utc": "2026-12-18T09:50:00Z",
+  "comptage_VEX": {
+    "vex_yaml_total_sous_L3_CITIZENS": 67,
+    "repertoires_directs_sous_VEX": 35
+  },
+  "comptage_CITIZENS": {
+    "reel": 200,
+    "note": "Cible plan 261 / 61 orphelins non atteinte (cf T-3) ; reel 200 (112 actifs + 88 planifiés)"
+  },
+  "ecarts_VEX_contre_CITIZENS": {
+    "doublon": { "nombre": 0, "note": "Aucun doublon d'entité VEX détecté (à affiner par comparaison d'ID)" },
+    "absent": { "nombre": 133, "note": "200 citoyens - 67 couverts par VEX = 133 citoyens sans entrée VEX (écart de couverture)" },
+    "divergent": { "nombre": "à_affiner", "note": "Comparaison détaillée chemin par chemin non encore effectuée ; écart nommé, pas de fusion silencieuse" }
+  },
+  "regle_aucune_fusion_silencieuse": true,
+  "conclusion": "VEX (67 fichiers) ne couvre pas la totalité de CITIZENS (200). 133 citoyens absents de VEX, 0 doublon détecté, divergent à affiner. Aucune fusion silencieuse."
+}

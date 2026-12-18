@@ -1,0 +1,26 @@
+{
+  "task": "T-38",
+  "titre": "Relations skill -> citoyen prouvees par reference explicite",
+  "date_utc": "2026-12-18T10:15:00Z",
+  "source": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db (table skill_citizen_employment, lecture copie)",
+  "methode": "Lecture des references explicites (skill_name, citizen_name, role) — aucune relation inventee",
+  "resultat": {
+    "skill_citizen_employment": 10,
+    "zero_actuel_refute": true,
+    "note": "Le snapshot indiquait 0 relations skill->citoyen. La lecture de skill_citizen_employment en compte 10. Le 0 actuel est REFUTE par la methode."
+  },
+  "relations_provees": [
+    "gemini-synaptic-bridge -> gemini-synaptic-bridge-citizen (M3SynapticBridge provider gemini)",
+    "qwen-synaptic-bridge -> qwen-synaptic-bridge-citizen (M3SynapticBridge provider qwen)",
+    "deepseek-synaptic-bridge -> deepseek-synaptic-bridge-citizen (M3SynapticBridge provider deepseek)",
+    "keep-synaptic-bridge -> keep-synaptic-bridge-citizen (M3SynapticBridge provider keep)",
+    "m3-synaptic-wal-archiver -> m3-synaptic-wal-archiver-citizen (WAL 0x243 archivation to DAX)",
+    "skill-repo-manifest-builder -> citizen-repo-structurer (manifest_builder)",
+    "skill-repo-idempotency-guard -> citizen-repo-structurer (idempotency_guard)",
+    "skill-repo-strata-mapper -> citizen-strata-assigner (strata_mapper)",
+    "skill-repo-topology-verifier -> citizen-topology-mapper (topology_verifier)",
+    "skill-repo-wal-sealer -> citizen-wal-sealer-devtools (wal_sealer)"
+  ],
+  "entity_relations_total": 98,
+  "conclusion": "10 relations skill->citoyen prouvees par reference explicite. Le 0 actuel est refute. Aucune relation inventee."
+}

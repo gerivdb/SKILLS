@@ -1,0 +1,19 @@
+{
+  "task": "T-33",
+  "titre": "Ecrire dans VEX le pointeur secondaire vers CITIZENS (arbitrage Geri)",
+  "date_utc": "2026-12-18T09:45:00Z",
+  "fichier_VEX": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\VEX\\vex.yaml",
+  "sauvegarde_hash_avant": "A6B91EC48FFBA861B38300AA0226FF40B825F0EBCD6EA959EAD2E3DA03E5E734",
+  "modification": "Ajout d'une section secondary_pointers.citoyens pointant vers CITIZENS.yaml",
+  "pointeur_ajoute": {
+    "cible": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\CITIZENS.yaml",
+    "role": "registre_citoyens_fait_foi",
+    "entitees": 200,
+    "statut": "active",
+    "source_arbitrage": "Geri"
+  },
+  "aucune_suppression_VEX": true,
+  "verification_aucune_suppression": "Les 6 sub_manifests originaux (sot/L0-CANON ... sot/uncategorized) sont intacts. Ajout uniquement (section secondary_pointers).",
+  "hash_apres": "06D84CCB4AB02D9065613E8782EABB170AA2C7650585119D9FD1906174F5AA47",
+  "conclusion": "Pointeur secondaire VEX→CITIZENS ecrit, aucune suppression VEX, sauvegarde hashée avant effectuee."
+}

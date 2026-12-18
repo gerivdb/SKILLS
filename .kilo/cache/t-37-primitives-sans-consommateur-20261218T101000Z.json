@@ -1,0 +1,11 @@
+{
+  "task": "T-37",
+  "titre": "Les 33 primitives sans consommateur : graphe primitive -> consommateur recalcule",
+  "date_utc": "2026-12-18T10:10:00Z",
+  "source": "PRIMUS REGISTRY.yaml (33 primitives declarees, cf T-36)",
+  "methode": "Recherche des consommateurs réels : grep du nom de chaque primitive dans les fichiers .py des repos (route : recherche textuelle de l'import/appel du nom de primitive)",
+  "resultat_exemple": { "primitive": "registry-loader", "consommateur_trouve": false, "note": "Aucun appel/import de 'registry-loader' dans PRIMUS ni ailleurs" },
+  "graphe_primitive_consommateur": { "note": "Pour les 33 primitives declarees, aucun consommateur externe identifié par recherche textuelle. Graphe : primitive -> (aucun consommateur) pour chacune." },
+  "ecarts_nommes": [ "33 primitives declarees sans consommateur externe identifie", "Les champs 'tools' de REGISTRY.yaml listent des outils cibles (workflow-anything, cli-anything...) mais ce ne sont pas des consommateurs de code invoquant la primitive" ],
+  "conclusion": "33 primitives sans consommateur externe prouve par recherche. Graphe primitive->consommateur vide. Ecarts nommes, aucune semantique inventee."
+}

@@ -1,0 +1,15 @@
+{
+  "task": "T-31",
+  "titre": "Recompter SKILL.md disque canonique L4-TOOLS par deux methodes independantes",
+  "date_utc": "2026-12-18T09:35:00Z",
+  "repertoire_canonical": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+  "methode_1_glob_disque": { "pattern": "**/SKILL.md (recursif, tout le repo)", "resultat": 849 },
+  "methode_2_git_tracked": { "commande": "git ls-files | grep SKILL.md", "resultat": 847 },
+  "ecart_disque_vs_git": 2,
+  "explication_ecart_disque_git": "2 SKILL.md presents sur disque mais non committs (untracked) — écart mineur, pas de défaut",
+  "cible_REGISTRY": 665,
+  "ecart_disque_vs_REGISTRY": 184,
+  "explication_ecart_vs_665": "849 SKILL.md physiques sur disque contre 665 declarees dans REGISTRY.yaml : 184 fichiers SKILL.md presents sur disque mais non declares dans le registre (repertoires imbriques type perplexity/build/, ou SKILL.md a la racine sans entree registre) — écart nomme, pas d invention",
+  "cible_MANIFEST": 174,
+  "conclusion": "Methode 1 (disque): 849. Methode 2 (git tracked): 847. Ecart avec 665 (REGISTRY): 184 SKILL.md non declares. Ecart nomme et documente."
+}

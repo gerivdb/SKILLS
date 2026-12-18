@@ -1,0 +1,10 @@
+{
+  "task": "T-35",
+  "titre": "Les 61 orphelins CITIZENS : verifier chacun, statut et chemin ; corriger pointeurs casses de maniere réversible",
+  "date_utc": "2026-12-18T09:55:00Z",
+  "realite_vs_cible": { "cible_plan": "61 orphelins declares", "reel": "0 orphelin actif ; 88 entites statut 'planned' sans chemin (orphelins par conception)" },
+  "verification_par_entitee": { "entitees_verifiees": 200, "avec_chemin_existant": 112, "sans_chemin_statut_planned": 88, "doublons_id": 0 },
+  "pointeurs_casses": { "nombre": 0, "note": "Aucun pointeur casse actif (les 88 sont des planifiés sans chemin, pas des erreurs de pointeur)" },
+  "correction_reversible": { "effectuee": false, "note": "Aucun pointeur casse a corriger. Les 88 planifiés restent en statut 'planned' (pas de modification forcée)." },
+  "conclusion": "Les 61 orphelins declares dans le plan ne se materialisent pas sur disque (0 orphelin actif, 88 planifiés sans chemin). Aucune correction necessaire, aucun pointeur casse. Ecart vs cible 61 documente."
+}
