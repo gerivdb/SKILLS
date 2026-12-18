@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-06-17T07:11:27Z",
-  "skillsCount": 185,
+  "generatedAt": "2026-12-18T02:58:00Z",
+  "skillsCount": 174,
   "skills": [
     {
       "name": "adr-manager",
@@ -1772,76 +1772,6 @@
       "license": "MIT"
     },
     {
-      "name": "git-worktree-reality-checker",
-      "version": "1.0.0",
-      "description": "Interdire d'affirmer qu'un worktree \"n'existe pas\" sur un simple appel CLI négatif. Vérifie simultanément dossier physique, déclaration Git et agent-manager.json. Use when user mentions 'git-worktree-reality-checker', 'double preuve worktree', 'réalité worktree'.",
-      "triggers": [
-        "git-worktree-reality-checker"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
-      "name": "agent-manager-ui-semantic-map",
-      "version": "1.0.0",
-      "description": "Empêcher les hallucinations d'interprétation des boutons graphiques Kilo. Dictionnaire sémantique liant libellé UI à action Git réelle. Use when user mentions 'agent-manager-ui-semantic-map', 'dictionnaire UI', 'bouton supprimer worktree'.",
-      "triggers": [
-        "agent-manager-ui-semantic-map"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
-      "name": "git-merge-safety-gate",
-      "version": "1.0.0",
-      "description": "Remplacer les hésitations manuelles par un test déterministe git branch --merged main avant purge de worktree. Use when user mentions 'git-merge-safety-gate', 'vérifier merge', 'branche mergée'.",
-      "triggers": [
-        "git-merge-safety-gate"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
-      "name": "pending-tab-sentinel",
-      "version": "1.0.0",
-      "description": "Détecter et neutraliser les embryons de freeze UI. Surveille tabOrder.local et élimine les clés pending:<uuid> orphelines. Use when user mentions 'pending-tab-sentinel', 'désamorcer freeze', 'pending tab'.",
-      "triggers": [
-        "pending-tab-sentinel"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
-      "name": "kilo-worktree-operator",
-      "version": "1.0.0",
-      "description": "Manipulateur headless de l'Agent Manager via CLI. 6 super-pouvoirs : purge-merged, organize-sections, sync-all, pin/unpin, spawn-clean, ghost-buster. Use when user mentions 'kilo-worktree-operator', 'wt:purge-merged', 'wt:ghost-buster', 'opérateur worktree'.",
-      "triggers": [
-        "kilo-worktree-operator"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
       "name": "windows-zombie-port-cleaner",
       "version": "1.0.0",
       "description": "Detects and releases TCP ports locked by orphaned child processes (python.exe, node.exe, uvicorn.exe) after an ASGI/WSGI server crash or IDE reload on Windows ENV2 (HP Z600). Use when user mentions 'windows-zombie-port-cleaner', 'zombie port', 'port locked', '9000 bind error'.",
@@ -2169,23 +2099,6 @@
       "license": "MIT"
     },
     {
-      "name": "strata-boundary-enforcer",
-      "version": "1.0.0",
-      "description": "Interdict illegitimate circular or downward dependencies between strata (ex: L1 depending directly on L4). Guarantees stratum integrity of the GeriCode meta-cluster. Use when user mentions 'strata-boundary-enforcer', 'strata boundary', 'layer enforcement', 'L* strata'.",
-      "triggers": [
-        "strata-boundary-enforcer",
-        "strata boundary",
-        "layer enforcement",
-        "L* strata"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
       "name": "mcp-stdio-multiplexer",
       "version": "1.0.0",
       "description": "Pools and reuses persistent stdio MCP processes without saturating the file descriptor table under Windows. Guarantees efficient stdio connection management between the gateway and MCP backends. Use when user mentions 'mcp-stdio-multiplexer', 'stdio multiplexer', 'MCP stdio', 'process pool'.",
@@ -2397,23 +2310,6 @@
       "license": "MIT"
     },
     {
-      "name": "citizen-skill-binder",
-      "version": "1.0.0",
-      "description": "Resolves Impensé 3: links default_skills of each citizen to its instantiation without loading the global catalog. Guarantees each citizen loads only its default skills. Use when user mentions 'citizen-skill-binder', 'citizen', 'default_skills', 'global catalog'.",
-      "triggers": [
-        "citizen-skill-binder",
-        "citizen",
-        "default_skills",
-        "global catalog"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
       "name": "verse-context-coordinator",
       "version": "1.0.0",
       "description": "Resolves Impensé 4: coordinates verse_context.py with lazy-load to exclude skill schemas from compaction. Guarantees verse context does not compact skill schemas. Use when user mentions 'verse-context-coordinator', 'verse context', 'lazy load', 'skill schemas'.",
@@ -2508,23 +2404,6 @@
         "auto enroll",
         "skill registration",
         "registry update"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
-      "name": "self-healing-orchestrator",
-      "version": "1.0.0",
-      "description": "Coordinates the cascade of self-healing sentinels as soon as a critical incident is intercepted. Guarantees automatic remediation across the GeriCode meta-cluster. Use when user mentions 'self-healing-orchestrator', 'self healing', 'orchestrator', 'cascade remediation'.",
-      "triggers": [
-        "self-healing-orchestrator",
-        "self healing",
-        "orchestrator",
-        "cascade remediation"
       ],
       "layer": "L4-TOOLS",
       "nexusTags": "CONFORME_NEXUS",
@@ -3042,57 +2921,7 @@
       "slotWeight": 1,
       "status": "active",
       "license": "MIT"
-    },
-    {
-      "name": "m3-notebook-workspace-registrar",
-      "version": "1.0.0",
-      "description": "Ajoute automatiquement toute nouvelle conversation NotebookLM au workspace cible configure. Elimine l'ajout manuel necessaire pour integrer une conversation dans la workspace cible. Premier relais apres m3-omni-notebook-bridge dans la chaine OMNI-INTER-NOTEBOOK-LM.",
-      "triggers": [
-        "m3-notebook-workspace-registrar",
-        "workspace registrar",
-        "notebookLM workspace",
-        "notebook workspace add"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
-      "name": "m3-notebook-workspace-registrar",
-      "version": "1.0.0",
-      "description": "Ajoute automatiquement toute nouvelle conversation NotebookLM au workspace cible configure. Elimine l'ajout manuel necessaire pour integrer une conversation dans la workspace cible. Premier relais apres m3-omni-notebook-bridge dans la chaine OMNI-INTER-NOTEBOOK-LM.",
-      "triggers": [
-        "m3-notebook-workspace-registrar",
-        "workspace registrar",
-        "notebookLM workspace",
-        "notebook workspace add"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
-    },
-    {
-      "name": "m3-casis-intercharts",
-      "version": "1.0.0",
-      "description": "Construit et maintient le graphe de dependances entre conversations NotebookLM (CASIS - Cross-Artifact Signal Intelligence System). Modele les relations entre conversations sous forme de DAG : references, suites, contradictions, approfondissements. Rend le graphe interrogeable et renderable sous forme Mermaid/DOT pour GERICODE 3.",
-      "triggers": [
-        "m3-casis-intercharts",
-        "casis intercharts",
-        "conversation graph",
-        "DAG conversation"
-      ],
-      "layer": "L4-TOOLS",
-      "nexusTags": "CONFORME_NEXUS",
-      "prerequisites": [],
-      "slotWeight": 1,
-      "status": "active",
-      "license": "MIT"
     }
-  ]
+  ],
+  "repaired_by": "Kilo phase D-9"
 }
