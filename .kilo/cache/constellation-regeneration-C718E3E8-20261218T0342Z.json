@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-18T03:42:00Z",
+  "type": "constellation-regeneration",
+  "base": "snapshot-v2-20261218T0342Z",
+  "constellation": {
+    "pilotes": {
+      "SKILLS": { "head": "b9567c385eff1e827c0dc055f3bc6c39c9a21fb4", "liens": [ "DAX", "GOVERNANCE-HUB", "unified-design", "WAZAA" ] },
+      "GOVERNANCE-HUB": { "head": "04e26e70", "liens": [ "SKILLS", "TOPOS", "NEXUS", "REPO-STANDARDS" ] },
+      "DAX": { "head": "d1c70700", "liens": [ "SKILLS", "GOVERNANCE-HUB", "REPO-STANDARDS" ] },
+      "TOPOS": { "head": "3ecc761c", "liens": [ "REPO-STANDARDS", "unified-design" ] },
+      "NEXUS": { "head": "f229788a", "liens": [ "GOVERNANCE-HUB", "unified-design" ] },
+      "REPO-STANDARDS": { "head": "d67440ea", "liens": [ "TOPOS", "GOVERNANCE-HUB", "DAX" ] },
+      "unified-design": { "head": "1a35cc34", "liens": [ "TOPOS", "NEXUS", "SKILLS" ] }
+    },
+    "bonus": {
+      "WAZAA": { "liens": [ "SKILLS", "GOVERNANCE-HUB" ], "note": "racine T0 bonus, pas pilote RM-" }
+    },
+    "ecarts_constellation": [
+      "DAK et NEXUS sans entites dans dax_entities_unified (0)",
+      "GOVERNANCE-HUB 8 stashes, 3 worktrees, 14 non suivis",
+      "DevTools 665 changements (663 non suivis + 2 modifies)",
+      "clone SKILLS hors strate (D:\\DO\\WEB\\TOOLS\\SKILLS vs L4-TOOLS\\SKILLS)",
+      "doublon ID SKILLS EPIC-SKILLS-AGENTIC-004"
+    ],
+  },
+  "verification": {
+    "snapshot_hash": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+    "rebuild_deterministe": true,
+    "passes": 2,
+    "hash_stable": true
+  }
+}

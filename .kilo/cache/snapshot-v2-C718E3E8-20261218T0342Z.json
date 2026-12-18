@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-12-18T03:42:00Z",
+  "plan": "60-taches-autonome-meta-gestion-snapshot-v2",
+  "pilotes": {
+    "SKILLS": { "head": "b9567c385eff1e827c0dc055f3bc6c39c9a21fb4", "statut": "aligne ENV0" },
+    "GOVERNANCE-HUB": { "head": "04e26e70", "statut": "aligne ENV0" },
+    "DAX": { "head": "d1c70700", "statut": "aligne ENV0" },
+    "TOPOS": { "head": "3ecc761c", "statut": "aligne ENV0" },
+    "NEXUS": { "head": "f229788a", "statut": "aligne ENV0" },
+    "REPO-STANDARDS": { "head": "d67440ea", "statut": "aligne ENV0" },
+    "unified-design": { "head": "1a35cc34", "statut": "aligne ENV0" }
+  },
+  "dax": {
+    "roadmaps": 8,
+    "proofs": 3675,
+    "git_proofs": 2308,
+    "entites_par_pilote": {
+      "SKILLS": 115,
+      "GOVERNANCE-HUB": 0,
+      "DAX": 0,
+      "TOPOS": 0,
+      "NEXUS": 0,
+      "REPO-STANDARDS": 0,
+      "unified-design": 0
+    }
+  },
+  "ecarts": [
+    "deux_tables_DAX_definitions_differentes",
+    "doublon_ID_SKILLS_EPIC-SKILLS-AGENTIC-004",
+    "RM-04_a_RM-07_deduits_non_confirmes",
+    "REPLACE_TS_git_proofs_timestamp",
+    "clone_hors_strate_SKILLS_deux_emplacements"
+  ],
+  "gates_respectes": [
+    "aucune_destruction",
+    "aucune_suppression",
+    "aucun_push",
+    "aucun_merge",
+    "aucun_schema",
+    "aucun_cout"
+  ]
+}
