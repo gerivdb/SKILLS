@@ -26,3 +26,12 @@ snapshot_pointer:
     - "DAX HEAD: d1c7070 -> 38845c0 (mise a jour entre snapshots, 2026-12-18)"
     - "CITIZENS, RULES, DevTools, PRIMUS, WEB-ROOT, WAZAA: nouveaux racines T0 (9 vs 7 pilotes)"
     - "TOPOS, NEXUS, REPO-STANDARDS, unified-design: sorties du perimetre 9 racines"
+  regenerated_T7:
+    snapshot_id: "T7-20261218T070000Z"
+    snapshot_hash_sha256: "16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C"
+    pass1_hash: "16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C"
+    pass2_hash: "16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C"
+    deterministic: true
+    snapshot_path: ".kilo/cache/snapshot-T7-pass1-20261218T070000Z.json"
+    created_utc: "2026-12-18T07:00:00Z"
+    methode: "regeneration_depuis_sources_actuelles_9_racines"
