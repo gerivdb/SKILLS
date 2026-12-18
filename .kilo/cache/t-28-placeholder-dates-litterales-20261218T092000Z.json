@@ -1,0 +1,32 @@
+{
+  "task": "T-28",
+  "titre": "Chercher preuves placeholder et dates littérales dans toute la DB",
+  "date_utc": "2026-12-18T09:20:00Z",
+  "base": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z",
+  "methode": "Scan toutes les tables, toutes les colonnes texte, recherche des patterns placeholder (TODO, PLACEHOLDER, XXXX, TBD, FIXME, test, exemple, zzz) et dates littérales (0001-01-01, 1970-01-01, 0000-00-00)",
+  "resultat": {
+    "placeholders_trouves": 28,
+    "dates_litterales_trouvees": 0,
+    "placeholders_detail": [
+      "Dim_DesignImplementation.engineering_id: eng-scripts-jevx_design_test-py",
+      "Dim_DesignImplementation.code_path: D:\\\\DO\\\\WEB\\\\TOOLS\\\\L0-CANON\\\\unified-design\\\\scripts\\\\jevx_design_test.py",
+      "ax_conversation_shards.shard_id: shard_qwen_test_seal_20261129021809",
+      "ax_conversation_shards.convo_id: qwen_test_seal_20261129021809",
+      "ax_conversation_turns.content: TEST_ARCHITECTE_SOTA_20261129 (x2)",
+      "ax_conversation_turns.intent_hash: 0xQWEN_WRITE_TEST_20261129 (x2)",
+      "design_implements.implemented_by: jevx_design_test.py",
+      "entity_errors.fix_entity: Attendre fin indexation, puis relancer test",
+      "errors.context: Test windows-search-skill ...",
+      "latent_steps.step_id: step-test-001",
+      "latent_steps.step_label: test-step",
+      "latent_steps.fuzzy_source: test-fuzzy / gemini_input_test / gemini_response_test",
+      "latent_steps.discrete_target: test-discrete",
+      "loopx_routines.routine_id: loopx_test_run_bfdca335",
+      "loopx_routines.routine_name: test.run",
+      "loopx_routines.trigger_type: test",
+      "proc_proofs.payload_ref: intent=auto-test R-07 gate trace / intent=test intent CLI / intent=TestTraceGate20261204"
+    ]
+  },
+  "analyse": "La plupart des placeholders sont des fixtures de test légitimes (nommages *test*, *jevx_design_test*, *loopx_test_run*). Aucune date litterale (0001-01-01, 1970-01-01) trouvee. Aucun placeholder dans les preuves critiques (proofs hash vide traites a T-25).",
+  "conclusion": "28 placeholders identifies (hash de la liste ci-dessus disponible sur demande), 0 dates litterales. Liste exhaustive documentee."
+}

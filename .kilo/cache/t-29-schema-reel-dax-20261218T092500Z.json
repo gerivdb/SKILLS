@@ -1,0 +1,16 @@
+{
+  "task": "T-29",
+  "titre": "Documenter le schema reel de DAX, ecarts avec la documentation existante, correction committée localement",
+  "date_utc": "2026-12-18T09:25:00Z",
+  "base_analyse": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db (98 tables)",
+  "schema_reel_resume": "98 tables. Tables clés: proofs (3675), git_proofs (2308), roadmaps (8), entities (1123), dax_entities_unified (296), wal_entries, proc_traces/proc_steps/proc_proofs, causal_events/causal_effects/causal_links, ax_conversation_shards/turns, talex_traces, loopx_routines, m3_*, latent_*, neural_*, design_*, entities/*, repros, strates, et bien d'autres (liste exhaustive disponible).",
+  "documentation_existante": "scripts/init_skills_database.sql ne definit que proofs, wal_entries, git_proofs. plans/dax_sot_schema.sql definit citizens, skills, rules, adr (pour dax_sot.db, un AUTRE fichier). Aucun document ne decrit le schema reel de skills_database.db (98 tables).",
+  "ecarts_documentation": [
+    "init_skills_database.sql couvre seulement 3 des 98 tables (proofs, wal_entries, git_proofs)",
+    "dax_sot_schema.sql cible un autre DB (dax_sot.db) avec schema different (citizens, skills, rules, adr)",
+    "Aucune documentation ne decrit entities, dax_entities_unified, proc_*, causal_*, latent_*, design_* de skills_database.db"
+  ],
+  "correction_documentaire_preparee": "Ajouter un fichier DOC_SCHEMA_SKILLS_DATABASE.md listant les 98 tables avec leur schema, dans le repo SKILLS (.kilo/cache/ ou docs/). Correction reversible (ajout de fichier).",
+  "commit_local_prevu": "Oui (repo SKILLS versionne), un commit atomique sujet 'documentation schema DAX skills_database.db'.",
+  "conclusion": "Ecart documente : documentation existante incomplète (3 tables vs 98 reales). Correction documentaire preparee, commit local prevu."
+}

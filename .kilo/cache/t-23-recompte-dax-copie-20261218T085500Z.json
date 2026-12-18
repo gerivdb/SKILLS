@@ -1,0 +1,18 @@
+{
+  "task": "T-23",
+  "titre": "Recompte proofs, git_proofs, roadmaps, entites par pilote sur la copie DAX",
+  "date_utc": "2026-12-18T08:55:00Z",
+  "base": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z",
+  "comptages": {
+    "proofs": { "recompte": 3675, "ref": 3675, "ecart": 0, "conforme": true },
+    "git_proofs": { "recompte": 2308, "ref": 2308, "ecart": 0, "conforme": true },
+    "roadmaps": { "recompte": 8, "ref": 8, "ecart": 0, "conforme": true },
+    "dax_entities_unified": { "recompte": 296, "note": "pas de ref dans le snapshot (snapshot listait uniquement entites_par_pilote des 7 pilotes)" }
+  },
+  "entites_par_pilote_source_repo_table_entities": [
+    "gerivdb/LOOPX: 664", "None: 142", "gerivdb/WAZAA: 139", "gerivdb/PRIMUS: 46", "gerivdb/CTULU: 21", "gerivdb/ENV3-repo: 17", "gerivdb/GOVERNANCE-HUB: 16", "gerivdb/SKILLS: 13", "gerivdb/unified-design: 7", "gerivdb/WEBX: 7", "gerivdb/GeriCode: 5", "gerivdb/L4-TOOLS: 4", "gerivdb/TIMX: 2", "gerivdb/KG-L: 2", "gerivdb/DAX: 2", "gerivdb/CURX: 2", "gerivdb/CAUSALITY-ENGINE: 2", "gerivdb/BUZZ-X: 2", "gerivdb/WORX: 1", "gerivdb/WISPX: 1", "gerivdb/VEX: 1", "gerivdb/TQL: 1", "gerivdb/TLM-LANG: 1", "gerivdb/TALKX: 1", "gerivdb/TALEX: 1", "gerivdb/STYX: 1", "gerivdb/STRAX: 1", "gerivdb/RULES: 1", "gerivdb/ROOTX: 1", "gerivdb/QUANTX: 1", "gerivdb/Mnemo: 1", "gerivdb/LORX: 1", "gerivdb/LLUX: 1", "gerivdb/KORX: 1", "gerivdb/KIX: 1", "gerivdb/KG-CAUSAL: 1", "gerivdb/KEEP-X: 1", "gerivdb/JEVX: 1", "gerivdb/IRIS: 1", "gerivdb/HERMES: 1", "gerivdb/GEM-X: 1", "gerivdb/DOC-UNIV-DEV: 1", "gerivdb/CUBE-A: 1", "gerivdb/BRAIN-DOCS: 1", "gerivdb/BOINC-LLM-P2P: 1", "gerivdb/ARX: 1", "gerivdb/ADMG-ML: 1", "gerivdb/CITIZENS: non_present_dans_entities", "(vide): 1"
+  ],
+  "entites_par_pilote_dax_entities_unified": [ "gerivdb/CITIZENS: 180", "gerivdb/SKILLS: 115", "gerivdb/Qwen: 1" ],
+  "comparaison_chiffres_ref": "proofs 3675 = ref 3675 (OK) ; git_proofs 2308 = ref 2308 (OK) ; roadmaps 8 = ref 8 (OK). Aucun ecart sur les trois compteurs de reference.",
+  "conclusion": "Les chiffres 3675 / 2308 / 8 du snapshot C718E3E8 sont confirmes par recompte sur la copie. Entites par pilote recensees (table entities: LOOKX domine avec 664 ; GOVERNANCE-HUB=16). DAX_ENTITIES_UNIFIED: 296 total (CITIZENS 180, SKILLS 115, Qwen 1)."
+}

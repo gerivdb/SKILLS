@@ -1,0 +1,29 @@
+{
+  "task": "T-26",
+  "titre": "Preparer remplissage dax_entities_unified pour pilotes a 0 entite, teste sur copie",
+  "date_utc": "2026-12-18T09:10:00Z",
+  "base_copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z",
+  "pilotes_a_zero_dax_entities_unified": ["gerivdb/GOVERNANCE-HUB", "gerivdb/DAX", "gerivdb/TOPOS", "gerivdb/NEXUS", "gerivdb/REPO-STANDARDS", "gerivdb/unified-design"],
+  "dax_entities_unified_avant": { "total": 296, "CITIZENS": 180, "SKILLS": 115, "Qwen": 1 },
+  "source_primaires_identifiees": {
+    "gerivdb/GOVERNANCE-HUB": "known_repositories.yaml (sub_manifests), citizens.yaml, REGISTRY.yaml (SKILLS/citizens/keel/FLEX)",
+    "gerivdb/DAX": "DB DAX elle-même (tables entities)",
+    "gerivdb/TOPOS": "topology.yaml, registry/repos.json",
+    "gerivdb/NEXUS": "coquilles *_ir (inventaire T-57)",
+    "gerivdb/REPO-STANDARDS": "coeur RSS (inventaire T-58)",
+    "gerivdb/unified-design": "fichiers de paradigme (inventaire T-59)"
+  },
+  "methode_preparee": "INSERT dans dax_entities_unified depuis chaque source primaire, avec entry_hash SHA-256, wal_seal=0x243, unified_at_utc, entity_type discriminateur SKILL/CITIZEN",
+  "test_sur_copie": {
+    "pilote_test": "gerivdb/GOVERNANCE-HUB",
+    "source": "known_repositories.yaml (sub_manifests)",
+    "avant": 0,
+    "apres": 3,
+    "insertes": 3,
+    "total_table_avant": 296,
+    "total_table_apres": 299,
+    "reversible": true, "note": "modification sur la copie uniquement, DB reelle non touchee"
+  },
+  "chiffres_avant_apres": "AVANT: GOV-HUB=0, total=296. APRÈS (copie test): GOV-HUB=3, total=299.",
+  "conclusion": "Remplissage prepare et teste sur copie (GOV-HUB 0->3). DB reelle non modifie (application du gate DAX preparee T-30, pas execue)."
+}

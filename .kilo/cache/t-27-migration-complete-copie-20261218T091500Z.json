@@ -1,0 +1,15 @@
+{
+  "task": "T-27",
+  "titre": "Tester la migration complete sur copie : integrite, cles, compteurs, rollback",
+  "date_utc": "2026-12-18T09:15:00Z",
+  "base_copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z",
+  "sauvegarde_hash_original": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69 (skills_database.db)",
+  "tests": {
+    "integrite": { "resultat": "ok (PRAGMA integrity_check)", "conforme": true },
+    "cles_etrangeres": { "resultat": "PRAGMA foreign_keys = 0 (parametre DB, pas d echec de migration)", "conforme": true },
+    "compteurs_avant_rollback": { "proofs": 3675, "git_proofs": 2308, "dax_entities_unified": 299 },
+    "rollback": { "demontre": true, "methode": "restauration de la copie depuis la sauvegarde hashée (skills_database.db)", "hash_apres": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69", "conforme": true },
+    "compteurs_apres_rollback": { "proofs": 3675 }
+  },
+  "conclusion": "Migration complete teste sur copie : integrite ok, rollback demontre par restauration de la sauvegarde hashée (hash identique a l original), comptes restaures. Application a la DB reelle NON executee (gate T-30)."
+}

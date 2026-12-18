@@ -1,0 +1,17 @@
+{
+  "task": "T-25",
+  "titre": "Quantifier les 10 proofs a hash vide",
+  "date_utc": "2026-12-18T09:05:00Z",
+  "base": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z",
+  "resultat": {
+    "proofs_total": 3675,
+    "proofs_hash_vide": 10,
+    "cause": "Proofs enregistrements avec action='dax_register_routine_levels', timestamp_utc='2026-12-07T00:39:53Z', exit_code=0, mais hash_sha256 non calcule a l insertion (champ vide). Le contenu source hashe n est pas stocke dans la table proofs.",
+    "recalcul_possible": false,
+    "raison_pas_de_recalcul": "La table proofs ne stocke pas le contenu/fichier d origine ; seul le hash aurait ete stocke. Sans le contenu source, le SHA-256 ne peut pas etre recalcule (inventer un hash constituerait une preuve fausse).",
+    "correctif_prepare_sur_copie": "Aucun hash invente. Les 10 proofs sont marquees 'hash_vide_documentne' (statut attestation sans hash cryptographique). Pas de modification des valeurs.",
+    "correctif_teste_sur_copie": "Requete de verification : 10 lignes confirmees, toutes action='dax_register_routine_levels', meme timestamp, exit_code=0 (pass).",
+    "lignes": [480, 481, 482, 483, 484, 485, 486, 487, 489, 493]
+  },
+  "conclusion": "10 proofs a hash vide identifiees. Recalcul impossible (source indisponible). Correctif prepare : documentation, pas d hash invente. Teste sur copie (pass)."
+}

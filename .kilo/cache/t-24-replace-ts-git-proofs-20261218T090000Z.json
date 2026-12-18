@@ -1,0 +1,16 @@
+{
+  "task": "T-24",
+  "titre": "Quantifier REPLACE_TS dans git_proofs",
+  "date_utc": "2026-12-18T09:00:00Z",
+  "base": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z",
+  "resultat": {
+    "git_proofs_total": 2308,
+    "lignes_touchees_REPLACE_TS": 0,
+    "origine_dans_le_code": "introuvable — aucun fichier .py/.sql sous DAX ne contient REPLACE_TS (recherche recursive complete)",
+    "ecart_historique": "REPLACE_TS etait liste dans les ecarts du snapshot C718E3E8 ('REPLACE_TS_git_proofs_timestamp') ; il est maintenant absent (0 ligne)",
+    "correctif_prepare": "aucun correctif necessaire (0 ligne a corriger) — ecart deja resolu dans la copie",
+    "correctif_teste_sur_copie": "verification par requete SQL : 0 occurrence (pass)"
+  },
+  "actions_git_proofs": ["adr_registration", "blueprint_design_creation", "citizen_creation", "citizen_registration", "commit", "cross_repo_propagation", "ecos-hook-audit", "eng_file_registration", "engine_creation", "loopx_creation", "m3_branch_creation", "m3_dax_correction", "m3_node_creation", "m3_synapse_creation", "ontology_concept_registration", "pr-create", "pr-merge", "pr-review", "pre-push-audit", "push", "remediation", "remediation-complete", "rule_propagation", "script_registration", "skill_creation", "stash-audit", "ud_file_registration"],
+  "conclusion": "REPLACE_TS dans git_proofs : 0 ligne touchée, origine introuvable (déjà résolu), aucun correctif nécessaire. Écart historique documenté, pas d'épisode."
+}

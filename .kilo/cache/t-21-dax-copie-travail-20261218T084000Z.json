@@ -1,0 +1,13 @@
+{
+  "task": "T-21",
+  "titre": "Copie de travail DB DAX, mode lecture, hash original avant/après",
+  "date_utc": "2026-12-18T08:40:00Z",
+  "original": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db",
+  "hash_original_avant": "8D0B6035A6F041A3D594B0428F52584C8412C5531E42F74A3BAD3FBE131D9C69",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z",
+  "hash_copie": "8D0B6035A6F041A3D594B0428F52584C8412C5531E42F74A3BAD3FBE131D9C69",
+  "hash_original_apres": "8D0B6035A6F041A3D594B0428F52584C8412C5531E42F74A3BAD3FBE131D9C69",
+  "original_inchange_apres_copie": true,
+  "mode_lecture": true,
+  "conclusion": "Copie de travail créée. Hash original identique avant et après (8D0B6035...). L'original n'est pas modifié par la copie."
+}

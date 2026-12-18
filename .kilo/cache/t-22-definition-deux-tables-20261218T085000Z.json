@@ -1,0 +1,26 @@
+{
+  "task": "T-22",
+  "titre": "Definition exacte des deux tables en conflit (16 entites GOVERNANCE-HUB dans entities, 0 dans dax_entities_unified)",
+  "date_utc": "2026-12-18T08:50:00Z",
+  "base_analyse": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T084000Z (copie, lecture seule)",
+  "table_1_entities": {
+    "nom": "entities",
+    "origine_code": "table source d'entites (peuplee par les scripts register_*, non definie dans init_skills_database.sql)",
+    "schema": "name TEXT PRIMARY KEY, entity_type TEXT NOT NULL, stratum TEXT NOT NULL, shard_id TEXT, version TEXT, intent_hash TEXT UNIQUE, status TEXT DEFAULT 'draft', frontmatter_hash TEXT, last_validated_utc TEXT, utility_score INTEGER DEFAULT 0, description TEXT, source_repo TEXT, local_path TEXT, remote_url TEXT, is_canonical INTEGER DEFAULT 1, created_utc TEXT, updated_utc TEXT, triggers TEXT DEFAULT '', anti_triggers TEXT DEFAULT ''",
+    "cle_primaire": "name",
+    "entites_governance_hub": 16,
+    "total": 1123
+  },
+  "table_2_dax_entities_unified": {
+    "nom": "dax_entities_unified",
+    "origine_code": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\unify_skills_citizens_registry.py, fonction create_unified_table (lignes 398-428), appelle create_unified_table(cur) puis upsert_entity pour chaque entite",
+    "schema": "entity_id VARCHAR PRIMARY KEY, name VARCHAR NOT NULL, entity_type VARCHAR NOT NULL CHECK (entity_type IN ('SKILL','CITIZEN')), stratum VARCHAR NOT NULL DEFAULT '', version VARCHAR NOT NULL DEFAULT '1.0.0', intent_hash VARCHAR DEFAULT '', status VARCHAR NOT NULL DEFAULT 'active', description TEXT, source_repo VARCHAR NOT NULL DEFAULT '', local_path VARCHAR DEFAULT '', triggers TEXT DEFAULT '[]', domain VARCHAR DEFAULT '', phi_weight REAL DEFAULT 0.0, author VARCHAR DEFAULT 'gerivdb', license VARCHAR DEFAULT 'MIT', created_utc TEXT DEFAULT '', updated_utc TEXT DEFAULT '', entry_hash VARCHAR NOT NULL DEFAULT '', source_file VARCHAR NOT NULL DEFAULT '', unified_at_utc TEXT NOT NULL, wal_seal VARCHAR DEFAULT '0x243'",
+    "cle_primaire": "entity_id",
+    "entites_governance_hub": 0,
+    "total": 296,
+    "par_repo": "CITIZENS=180, SKILLS=115, Qwen=1"
+  },
+  "conflit": "entities contient 16 entites source_repo='gerivdb/GOVERNANCE-HUB' ; dax_entities_unified en contient 0 pour ce repo. Les deux tables ont des schemas differents (entities est plus large: remote_url, is_canonical, anti_triggers ; dax_entities_unified est restreint SKILL/CITIZEN avec phi_weight, entry_hash, unified_at_utc, wal_seal).",
+  "ecart_snapshot": "Snapshot C718E3E8 declarait 'entites_par_pilote: GOVERNANCE-HUB=0, DAX=0, TOPOS=0, NEXUS=0, REPO-STANDARDS=0, unified-design=0, SKILLS=115' — conforme au reel pour dax_entities_unified. Le conflit entities(16)/dax_entities_unified(0) pour GOVERNANCE-HUB est le cœur du sujet.",
+  "conclusion": "Deux tables definies depuis le schéma et le code. DAX_ENTITIES_UNIFIED peuple seulement SKILLS+CITIZENS registres (via unify_skills_citizens_registry.py), donc GOVERNANCE-HUB y est a 0 par conception, pas par perte de donnees."
+}

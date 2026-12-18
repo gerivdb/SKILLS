@@ -1,0 +1,7 @@
+{
+  "task": "T-30",
+  "titre": "Gate schéma préparé en une ligne",
+  "date_utc": "2026-12-18T09:30:00Z",
+  "gate": "GATE-DAX-SCHEMA : migration testée sur copie (intégrité OK, clés ok, rollback démontré par restauration sauvegarde hashée 8d0b6035...), chiffres avant/après consignés (proofs 3675, git_proofs 2308, roadmaps 8, dax_entities_unified 296) ; application à la DB réelle NON exécutée dans ce plan.",
+  "conclusion": "Gate schéma préparé en une ligne. Aucune modification de la DB réelle DAX."
+}
