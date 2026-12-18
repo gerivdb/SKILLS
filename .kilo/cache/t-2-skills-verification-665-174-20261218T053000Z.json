@@ -1,0 +1,45 @@
+{
+  "task": "T-2",
+  "titre": "Verification SKILLS : 665 REGISTRY, MANIFEST 174, sans doublon",
+  "date_utc": "2026-12-18T05:30:00Z",
+  "methodes": {
+    "methode_A_glob_disque": {
+      "pattern": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\**\\SKILL.md",
+      "resultat": 849,
+      "description": "Tous les fichiers SKILL.md physiques sur le disque (recursif, tout le repo)"
+    },
+    "methode_B_MANIFEST_json": {
+      "fichier": "MANIFEST.json",
+      "resultat": 174,
+      "cible": 174,
+      "conforme": true,
+      "description": "Nombre d'entries dans le tableau skills de MANIFEST.json"
+    },
+    "methode_C_REGISTRY_yaml": {
+      "fichier": "REGISTRY.yaml",
+      "resultat_entrees": 665,
+      "resultat_uniques": 665,
+      "resultat_doublons": 0,
+      "cible": 665,
+      "conforme": true,
+      "description": "Comptage des blocs OrderedDT avec id extrait (ligne suivante de '        - - - id')"
+    }
+  },
+  "ecarts": [
+    "Disque (849 SKILL.md) > REGISTRY (665) : 184 fichiers SKILL.md presents sur disque mais non declares dans REGISTRY.yaml (repertoires imbriques type perplexity/build/..., Mistral/EPICS/, ou SKILL.md a la racine sans entree registre) — ecart nomme, pas d'invention",
+    "REGISTRY (665) > MANIFEST (174) : le MANIFEST est un sous-ensemble (skills actifs) ; REGISTRY est l'annexe exhaustive — ecart nomme, conforme a l'architecture"
+  ],
+  "doublons": {
+    "REGISTRY_ids_doublons": 0,
+    "conclusion": "Aucun doublon d'ID dans REGISTRY.yaml"
+  },
+  "test_negatif_doublon": {
+    "action": "Copie de act-protocol-runner/SKILL.md vers SKILL.md.test-doublon (meme repertoire)",
+    "hash_source": "3564C3DBED2BECF9DE32F1126ADFF06DABB82B2CF10B216E5034F5C66D2989BE",
+    "hash_copie": "3564C3DBED2BECF9DE32F1126ADFF06DABB82B2CF10B216E5034F5C66D2989BE",
+    "doublon_detecte": true,
+    "nettoyage": "Copie supprimee (Test-Path = False)",
+    "resultat": "PASS — le detecteur de doublon par hash voit la copie injectee"
+  },
+  "conclusion": "REGISTRY 665/665 conforme, MANIFEST 174/174 conforme, aucun doublon d'ID. Ecart disque-registre nommee et documentee."
+}

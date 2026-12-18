@@ -1,0 +1,30 @@
+{
+  "task": "T-5",
+  "titre": "Recuperation snapshot v2 C718E3E8 et constellation depuis Temp ; verification hash avant deplacement",
+  "date_utc": "2026-12-18T06:05:00Z",
+  "source_temp": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\",
+  "destination_cache": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\",
+  "fichiers": {
+    "snapshot": {
+      "src": "snapshot-v2-20261218T0342Z.json",
+      "dst": "snapshot-v2-C718E3E8-20261218T0342Z.json",
+      "hash_src": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+      "hash_dst": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+      "conforme": true
+    },
+    "constellation": {
+      "src": "constellation-regeneration-v2-20261218T0342Z.json",
+      "dst": "constellation-regeneration-C718E3E8-20261218T0342Z.json",
+      "hash_src": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574",
+      "hash_dst": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574",
+      "conforme": true
+    },
+    "manifest": {
+      "fichier": "snapshot-manifest-20261218T0342Z.json",
+      "hash": "45DE4FADCE95D37D8FFB2C1D0AF36829DA0CC2AD33A835672410F29C6C133C3D",
+      "contenu": "src->dst consignes, hashes verifies avant et apres copie"
+    }
+  },
+  "verification_avant_deplacement": "Hashs src Temp == hashs dst cache (identiques) pour snapshot et constellation. Copie validee.",
+  "conclusion": "Snapshot C718E3E8 et constellation recupérés depuis Temp, hashs verifies identiques avant deplacement. Deplacement deja effectue (fichiers presents dans .kilo/cache/)."
+}

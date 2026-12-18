@@ -1,0 +1,44 @@
+{
+  "task": "T-3",
+  "titre": "Verification CITIZENS : 261 entreees, 61 orphelins declares, deux routes",
+  "date_utc": "2026-12-18T05:45:00Z",
+  "fichier_source": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\CITIZENS.yaml",
+  "route1_disque": {
+    "repertoire": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\citizens\\",
+    "repertoires_trouves": 157
+  },
+  "route2_yaml": {
+    "entrees_liste": 200,
+    "actifs": 112,
+    "planifies": 88,
+    "ids_uniques": 200,
+    "doublons_id": 0
+  },
+  "header_yaml_depasse": {
+    "total_declare": 188,
+    "active_declare": 109,
+    "planifies_declares": 79,
+    "total_reel": 200,
+    "ecart_header_vs_reel": "Header (188/109/79) depasse par le reel (200/112/88) — ecart nomme, correction documentaire prevue T-39"
+  },
+  "verification_par_entree": {
+    "entites_avec_chemin_existant_route1": 112,
+    "entites_chemin_introuvable_route1": 88,
+    "detail_orphelins_declares": "Les 88 entites sans chemin existent ont le statut 'planned' (placeholders futurs) — orphelins par conception, pas d'erreur",
+    "repertoires_disque_sans_entree_yaml": 63,
+    "exemples_hors_yaml": ["2025-0902-optimiser-Perplexity", "admg-ml", "batverse", "birdy", "boinc-llm-p2p", "box", "brain-cli", "buzz-x", "cdp-session-manager", "citizen-m3branch"]
+  },
+  "deux_routes_par_entree": {
+    "methode": "Chaque entite YAML verifiee par Route 1 (chemin existe sur disque) ET Route 2 (recherche par id dans noms de repertoire disque)",
+    "resultat_global": "112 entites resolues (existent), 88 entites marquees introuvables (statut planned), 63 repertoires disque sans entite YAML"
+  },
+  "ecarts_vs_cible_plan": {
+    "cible_total": 261,
+    "cible_orphelins": 61,
+    "reel_total_yaml": 200,
+    "reel_orphelins_actifs": 0,
+    "reel_planifies_sans_chemin": 88,
+    "ecart": "Cible 261 entreees non atteinte (200 reel) ; cible 61 orphelins non atteinte (0 orphelin actif, 88 planifies sans chemin) — ecart nomme, pas d'invention de definition"
+  },
+  "conclusion": "CITIZENS.yaml : 200 entites, 0 doublon d'ID, 112 avec chemin existant, 88 planifies sans chemin (orphelins par conception). Disque : 157 repertoires, 63 sans entite YAML. Ecart vs cible 261/61 documente."
+}

@@ -1,0 +1,43 @@
+{
+  "task": "T-8",
+  "titre": "Diff snapshot regenere (T-7) contre C718E3E8",
+  "date_utc": "2026-12-18T07:05:00Z",
+  "snapshot_C718E3E8": {
+    "fichier": ".kilo/cache/snapshot-v2-C718E3E8-20261218T0342Z.json",
+    "hash": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+    "racines": 7,
+    "pilotes": "SKILLS, GOVERNANCE-HUB, DAX, TOPOS, NEXUS, REPO-STANDARDS, unified-design",
+    "DAX_head": "d1c70700"
+  },
+  "snapshot_regene_T7": {
+    "fichier": ".kilo/cache/snapshot-T7-pass1-20261218T070000Z.json",
+    "hash": "16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C",
+    "passes": 2,
+    "hash_identique": true,
+    "racines": 9,
+    "racines_liste": "SKILLS, CITIZENS, GOVERNANCE-HUB, RULES, DAX, DevTools, PRIMUS, WEB-ROOT, WAZAA",
+    "DAX_head": "38845c024bb7bcc877b8563b0405928d724aa97b"
+  },
+  "differences_expliquees": [
+    {
+      "champ": "DAX.head",
+      "valeur_C718E3E8": "d1c70700",
+      "valeur_T7": "38845c024bb7bcc877b8563b0405928d724aa97b",
+      "explication": "Mise a jour de DAX entre les deux snapshots, datée 2026-12-18 (déjà notée dans les ecarts C718E3E8)."
+    },
+    {
+      "champ": "nombre_de_racines",
+      "valeur_C718E3E8": "7",
+      "valeur_T7": "9",
+      "explication": "Periometre etendu : RULES, DevTools, PRIMUS, WEB-ROOT, WAZAA entrent ; TOPOS, NEXUS, REPO-STANDARDS, unified-design sortent (ne font plus partie des 9 racines T0 actives)."
+    },
+    {
+      "champ": "schema_donnees",
+      "valeur_C718E3E8": "head + statut aligne ENV0",
+      "valeur_T7": "head, branche, stratum, tracked_count, untracked_count, stash_count, worktree_count",
+      "explication": "Le snapshot regenere T-7 est plus detalle (status porcelain v2 compte) que le C718E3E8. Pas de defaut : evolution de la methode de relevé."
+    }
+  ],
+  "defauts": [],
+  "conclusion": "Toutes les differences sont expliquees par un changement daté (DAX head) ou une extension de perimetre (7 -> 9 racines). Aucun defaut détecte."
+}

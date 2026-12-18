@@ -1,0 +1,23 @@
+{
+  "task": "T-6",
+  "titre": "Depot snapshot et constellation hors Temp ; emplacement conforme aux conventions",
+  "date_utc": "2026-12-18T06:10:00Z",
+  "decision_tranchee_seule": "Emplacement retenu : .kilo/cache/ du repo SKILLS (strate L4-TOOLS). Convention deja en vigueur (confirme par snapshot-pointer.yaml). Pas de copie concurrente creee.",
+  "emplacement_final": {
+    "snapshot": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json",
+    "constellation": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\constellation-regeneration-C718E3E8-20261218T0342Z.json",
+    "manifest": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-manifest-20261218T0342Z.json",
+    "pointeur": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-pointer.yaml"
+  },
+  "manifeste_dated": {
+    "sources": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\snapshot-v2-20261218T0342Z.json + constellation-regeneration-v2-20261218T0342Z.json",
+    "HEAD_9_racines": "SKILLS=b9567c3, GOVERNANCE-HUB=04e26e70, DAX=d1c70700, TOPOS=3ecc761c, NEXUS=f229788a, REPO-STANDARDS=d67440ea, unified-design=1a35cc34 (snapshot C718E3E8)",
+    "hash_snapshot": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+    "hash_constellation": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574",
+    "mode_resolution": "copy_from_temp_to_cache_convention",
+    "mode_validation": "hash_verified_before_and_after_copy"
+  },
+  "pointeur_declare": "snapshot-pointer.yaml declare snapshot_id=C718E3E8, chemins, hashes, repo=gerivdb/SKILLS, stratum=L4-TOOLS, commit=cea9849, branche=main",
+  "pas_de_copie_concurrente": true,
+  "conclusion": "Snapshot et depose dans .kilo/cache/ (convention L4-TOOLS), manifeste date, pointeur declare et verifiable, aucune copie concurrente."
+}

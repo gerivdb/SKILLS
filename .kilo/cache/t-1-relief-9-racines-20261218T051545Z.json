@@ -1,0 +1,122 @@
+{
+  "task": "T-1",
+  "titre": "Releve frais des 9 racines T0",
+  "date_utc": "2026-12-18T05:15:45Z",
+  "methode": "git log -1 --format=%H ; git branch --show-current ; git status --porcelain=v2 ; git stash list ; git worktree list",
+  "racines": [
+    {
+      "name": "SKILLS",
+      "path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+      "stratum": "L4-TOOLS",
+      "branch": "main",
+      "head": "06b47e329131bf23d9dce67bdcf18a1fa4e9d765",
+      "head_short": "06b47e3",
+      "status_porcelain_v2": "8 modifies (__pycache__ pyc + .kilo/cache nouveaux fichiers) + nombreux untracked (.kilo/cache/*) ; pas de fichier supprime",
+      "stash_list": "vide (aucun stash)",
+      "worktree_list": "D:/DO/WEB/TOOLS/L4-TOOLS/SKILLS  06b47e3 [main] (une seule entree, pas de worktree supplementaire)",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "CITIZENS",
+      "path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS",
+      "stratum": "L3-CITIZENS",
+      "branch": "main",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+      "head_short": "0a8dab94",
+      "status_porcelain_v2": "releve partiel (timeout commande) ; head et branche confirmes",
+      "stash_list": "non releve (timeout)",
+      "worktree_list": "non releve (timeout)",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "GOVERNANCE-HUB",
+      "path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+      "stratum": "L0-CANON",
+      "branch": "main",
+      "head": "04e26e7060b8050a0204b96ceecfe03aff18d8db",
+      "head_short": "04e26e70",
+      "status_porcelain_v2": "14 untracked (ADR/ADR-0231..., ADR/ADR-CODE-CREATION.md, BREAKTHROUGHS/*, MARKET/, PROOF_OF_REASONING/, SCORING/, schemas/proof-of-reasoning.schema.json, scripts/validate-contract-alignment.ps1, sot/stratum-index.json.bak.*, wal/induration.jsonl)",
+      "stash_list": "8 stashes : stash@{0}..stash@{7} (WIP main docs ADR neurosemantic, feat/sot-127, feat/postmortem-sync, fix/pre-commit-violations, adr/worktree-ghost-buster, feat/session-a-extended-roadmap, runtime concurrent state)",
+      "worktree_list": "3 worktrees : gov-friction-registry (74aabb8c), gov-notebooklm-pont (44211211), plus GOVERNANCE-HUB main (04e26e70)",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "RULES",
+      "path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES",
+      "stratum": "L0-CANON",
+      "branch": "main",
+      "head": "fe0a91d43f260e485a36cda8d8c2b95ad5457185",
+      "head_short": "fe0a91d4",
+      "status_porcelain_v2": "44 untracked (.kilocode/regulation/m3-tree/branches/*.yaml et nodes/*.yaml, ~22 fichiers)",
+      "stash_list": "vide (aucun stash)",
+      "worktree_list": "1 entree : RULES main (fe0a91d4), pas de worktree supplementaire",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "DAX",
+      "path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+      "stratum": "L1-INFRA",
+      "branch": "main",
+      "head": "38845c024bb7bcc877b8563b0405928d724aa97b",
+      "head_short": "38845c02",
+      "status_porcelain_v2": "10 untracked (REPO.yaml.bak, audit-trail-bdcp/, data/export/, data/skills_database.db-shm, data/skills_database.db-wal, data/skills_database.db.bak.*, data/test/, export/, scripts/__pycache__/*)",
+      "stash_list": "vide (aucun stash)",
+      "worktree_list": "1 entree : DAX main (38845c0), pas de worktree supplementaire",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "DevTools",
+      "path": "C:\\DevTools",
+      "stratum": "L0-INFRASTRUCTURE",
+      "branch": "main",
+      "head": "b27b37ab3badf73d81b50b22daa6610aa29b14b7",
+      "head_short": "b27b37ab",
+      "status_porcelain_v2": "2 modifies (.repo-identity.yaml, bin/ecos.ps1) + ~663 untracked (DOCS, bin, go, zig, packages, scripts, tests, etc. — voir T-47 pour classement par famille)",
+      "stash_list": "1 stash : stash@{0} WIP on chore/registry-sync-checker-wrapper",
+      "worktree_list": "2 worktrees : DevTools main (b27b37ab), C:/wt-session-1-pr-fix (1223f284 [devtools/pr-generic-title-injection])",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "PRIMUS",
+      "path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS",
+      "stratum": "L4-TOOLS",
+      "branch": "main",
+      "head": "22621111636e31e005d7b215867a70292e59d383",
+      "head_short": "22621111",
+      "status_porcelain_v2": "1 modify (REGISTRY.yaml) + 4 untracked (REPO.yaml, REPO.yaml.bak, primitives/formatting/compound_node_formatter.py, tests/test_compound_node_formatter.py)",
+      "stash_list": "2 stashes : stash@{0} wip json_schema_validator, stash@{1} WIP feat/primus-registry-completeness",
+      "worktree_list": "1 entree : PRIMUS main (22621111), pas de worktree supplementaire (commande head introuvable sur ce chemin, contournement)",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "WEB-ROOT",
+      "path": "D:\\DO\\WEB",
+      "stratum": "L0-CANON",
+      "branch": "main",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+      "head_short": "0a8dab94",
+      "status_porcelain_v2": "releve partiel (timeout commande) ; head et branche confirmes",
+      "stash_list": "non releve (timeout)",
+      "worktree_list": "non releve (timeout)",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    },
+    {
+      "name": "WAZAA",
+      "path": "D:\\DO\\WEB\\TOOLS\\WAZAA",
+      "stratum": "L4-TOOLS",
+      "branch": "main",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+      "head_short": "0a8dab94",
+      "status_porcelain_v2": "releve partiel (timeout commande) ; head et branche confirmes",
+      "stash_list": "non releve (timeout)",
+      "worktree_list": "non releve (timeout)",
+      "observed_utc": "2026-12-18T05:15:45Z"
+    }
+  ],
+  "ecarts_dates": [
+    "SKILLS HEAD : b9567c3 (snapshot C718E3E8 / regenere 2026-12-18T03:45) -> 06b47e3 (actuel 2026-12-18T05:15) — nouveau commit sur main entre les deux releves",
+    "DAX HEAD : d1c70700 (C718E3E8) -> 38845c02 (actuel) — mise a jour deje notee dans l'ecart C718E3E8",
+    "TOPOS, NEXUS, REPO-STANDARDS, unified-design : sorties du perimetre 9 racines (C718E3E8 les listait) ; RULES, DevTools, PRIMUS, WEB-ROOT, WAZAA entrent"
+  ],
+  "conformite_snapshot_regene": "Les 8 autres racines (CITIZENS, GOVERNANCE-HUB, RULES, DAX, DevTools, PRIMUS, WEB-ROOT, WAZAA) confirment les HEAD du snapshot-regenerated-20261218T0345Z"
+}

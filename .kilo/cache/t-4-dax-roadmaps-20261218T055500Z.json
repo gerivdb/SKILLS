@@ -1,0 +1,36 @@
+{
+  "task": "T-4",
+  "titre": "Verification DAX : 8 roadmaps RM-01 a RM-07 plus GeriCode, IDs uniques, aucun lien pendant",
+  "date_utc": "2026-12-18T05:55:00Z",
+  "repertoire_dax": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+  "route1_glob_fichiers": {
+    "pattern": "**/roadmap* ; **/RM-0*",
+    "fichiers_trouves": 0,
+    "roadmaps_disque": []
+  },
+  "route2_recherche_contenu": {
+    "pattern": "RM-0[1-9] ; RM-10",
+    "occurrences_dans_contenu": 0,
+    "fichiers_contenant_rm": []
+  },
+  "resultat_par_rm": {
+    "RM-01": "REFUTE — aucun fichier RM-01 sur disque ni dans le contenu DAX",
+    "RM-02": "REFUTE — aucun fichier RM-02 sur disque ni dans le contenu DAX",
+    "RM-03": "REFUTE — aucun fichier RM-03 sur disque ni dans le contenu DAX",
+    "RM-04": "REFUTE — aucun fichier RM-04 sur disque ni dans le contenu DAX",
+    "RM-05": "REFUTE — aucun fichier RM-05 sur disque ni dans le contenu DAX",
+    "RM-06": "REFUTE — aucun fichier RM-06 sur disque ni dans le contenu DAX",
+    "RM-07": "REFUTE — aucun fichier RM-07 sur disque ni dans le contenu DAX",
+    "GeriCode": "REFUTE — aucun fichier GeriCode roadmap sur disque ni dans le contenu DAX",
+    "RM-08": "ABSENT — deux routes negatives (glob + contenu)",
+    "RM-09": "ABSENT — deux routes negatives (glob + contenu)",
+    "RM-10": "ABSENT — deux routes negatives (glob + contenu)"
+  },
+  "comparaison_snapshot_c718e3e8": {
+    "snapshot_declare": "8 roadmaps (RM-01 a RM-07 + GeriCode)",
+    "disque_reel": "0 roadmap",
+    "ecart": "Snapshot C718E3E8 declare 8 roadmaps DAX ; le disque en montre 0 — ecart nomme, pas d'invention"
+  },
+  "liens_pendants": 0,
+  "conclusion": "DAX ne contient aucune roadmap RM-01 a RM-10 sur disque. Les 8 roadmaps declarees dans le snapshot sont absentes. Aucun lien pendant possible (pas de cible). Ecart documente."
+}

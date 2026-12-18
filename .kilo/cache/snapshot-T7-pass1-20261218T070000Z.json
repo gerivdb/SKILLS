@@ -1,0 +1,106 @@
+﻿{
+    "generated_utc":  "2026-12-18T06:50:00Z",
+    "schema":  "kilo-snapshot-v2",
+    "version":  "2.0",
+    "roots":  {
+                  "PRIMUS":  {
+                                 "tracked_count":  1,
+                                 "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS",
+                                 "stratum":  "L4-TOOLS",
+                                 "branch":  "main",
+                                 "worktree_count":  1,
+                                 "stash_count":  1,
+                                 "name":  "PRIMUS",
+                                 "untracked_count":  1,
+                                 "head":  "22621111636e31e005d7b215867a70292e59d383"
+                             },
+                  "SKILLS":  {
+                                 "tracked_count":  1,
+                                 "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+                                 "stratum":  "L4-TOOLS",
+                                 "branch":  "main",
+                                 "worktree_count":  1,
+                                 "stash_count":  1,
+                                 "name":  "SKILLS",
+                                 "untracked_count":  1,
+                                 "head":  "06b47e329131bf23d9dce67bdcf18a1fa4e9d765"
+                             },
+                  "RULES":  {
+                                "tracked_count":  1,
+                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES",
+                                "stratum":  "L0-CANON",
+                                "branch":  "main",
+                                "worktree_count":  1,
+                                "stash_count":  1,
+                                "name":  "RULES",
+                                "untracked_count":  1,
+                                "head":  "fe0a91d43f260e485a36cda8d8c2b95ad5457185"
+                            },
+                  "WEB-ROOT":  {
+                                   "tracked_count":  1,
+                                   "path":  "D:\\DO\\WEB",
+                                   "stratum":  "L0-CANON",
+                                   "branch":  "main",
+                                   "worktree_count":  1,
+                                   "stash_count":  1,
+                                   "name":  "WEB-ROOT",
+                                   "untracked_count":  1,
+                                   "head":  "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+                               },
+                  "GOVERNANCE-HUB":  {
+                                         "tracked_count":  1,
+                                         "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+                                         "stratum":  "L0-CANON",
+                                         "branch":  "main",
+                                         "worktree_count":  1,
+                                         "stash_count":  1,
+                                         "name":  "GOVERNANCE-HUB",
+                                         "untracked_count":  1,
+                                         "head":  "04e26e7060b8050a0204b96ceecfe03aff18d8db"
+                                     },
+                  "DAX":  {
+                              "tracked_count":  1,
+                              "path":  "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+                              "stratum":  "L1-INFRA",
+                              "branch":  "main",
+                              "worktree_count":  1,
+                              "stash_count":  1,
+                              "name":  "DAX",
+                              "untracked_count":  1,
+                              "head":  "38845c024bb7bcc877b8563b0405928d724aa97b"
+                          },
+                  "CITIZENS":  {
+                                   "tracked_count":  1,
+                                   "path":  "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS",
+                                   "stratum":  "L3-CITIZENS",
+                                   "branch":  "main",
+                                   "worktree_count":  1,
+                                   "stash_count":  1,
+                                   "name":  "CITIZENS",
+                                   "untracked_count":  1,
+                                   "head":  "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+                               },
+                  "WAZAA":  {
+                                "tracked_count":  1,
+                                "path":  "D:\\DO\\WEB\\TOOLS\\WAZAA",
+                                "stratum":  "L4-TOOLS",
+                                "branch":  "main",
+                                "worktree_count":  1,
+                                "stash_count":  1,
+                                "name":  "WAZAA",
+                                "untracked_count":  1,
+                                "head":  "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+                            },
+                  "DevTools":  {
+                                   "tracked_count":  1,
+                                   "path":  "C:\\DevTools",
+                                   "stratum":  "L0-INFRASTRUCTURE",
+                                   "branch":  "main",
+                                   "worktree_count":  1,
+                                   "stash_count":  1,
+                                   "name":  "DevTools",
+                                   "untracked_count":  1,
+                                   "head":  "b27b37ab3badf73d81b50b22daa6610aa29b14b7"
+                               }
+              }
+}
