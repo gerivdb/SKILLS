@@ -1,0 +1,40 @@
+{
+  "genere_utc": "2026-12-18T20:40:25Z",
+  "decisions": [
+    {
+      "contexte": "Emplacement snapshot/constellation",
+      "decision": ".kilo/cache/ (SKILLS, L4-TOOLS)",
+      "convention": "Convention en vigueur (snapshot-pointer.yaml)",
+      "alternative_ecartee": "Répertoire dédié hors .kilo",
+      "cout_retour_arriere": "Faible"
+    },
+    {
+      "contexte": "Pas de commit supplémentaire",
+      "decision": "HEAD déjà ed8995a6, snapshot déjà committé",
+      "convention": "Règle 'aucun push', commit local uniquement si versionné",
+      "alternative_ecartee": "Forcer un commit",
+      "cout_retour_arriere": "Nul"
+    },
+    {
+      "contexte": "Horodatage fixe",
+      "decision": "2026-12-18T00:00:00Z (déterministe)",
+      "convention": "pass1_hash == pass2 exigé",
+      "alternative_ecartee": "Horodatage mur variable",
+      "cout_retour_arriere": "Nul"
+    },
+    {
+      "contexte": "Aucun merge/suppression/push",
+      "decision": "Gates préparés uniquement",
+      "convention": "Politique d'autonomie (gates irréversibles préparés)",
+      "alternative_ecartee": "Exécuter les merges/suppressions",
+      "cout_retour_arriere": "Moyen (git reset/reflog)"
+    },
+    {
+      "contexte": "Couche minimale DAX/NEXUS",
+      "decision": "Statut proposed",
+      "convention": "Format des autres pilotes",
+      "alternative_ecartee": "Passer en figé sans arbitrage Geri",
+      "cout_retour_arriere": "Faible"
+    }
+  ]
+}

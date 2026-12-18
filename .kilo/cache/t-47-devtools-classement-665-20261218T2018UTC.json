@@ -1,0 +1,294 @@
+{
+  "genere_utc": "2026-12-18T20:18:13Z",
+  "depot": "C:\\DevTools",
+  "total_changements": 665,
+  "par_famille": {
+    "source": {
+      "nombre": 307,
+      "echantillon_hashé": [
+        {
+          "chemin": "bin/ecos.ps1",
+          "hash": "44b3209519028583455c0a45eec61cc77025c5e1a6a6870b9563ed6b3cdc6ac7",
+          "code": "M"
+        },
+        {
+          "chemin": ".github/scripts/sync-claude-kilocode-baseline.sh",
+          "hash": "bca7e55e9be2eb2196d6185b21847d111ba859c1d52c4b53058fe4fa44255aaa",
+          "code": "??"
+        },
+        {
+          "chemin": "Deploy-MCPFix.ps1",
+          "hash": "ad57098e5cadae70da272894b00332eea2279bf593a7679f9459b848773a79ae",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(sans_extension)": {
+      "nombre": 185,
+      "echantillon_hashé": [
+        {
+          "chemin": ".archive/",
+          "hash": "",
+          "code": "??"
+        },
+        {
+          "chemin": ".cache/",
+          "hash": "",
+          "code": "??"
+        },
+        {
+          "chemin": ".cargo/",
+          "hash": "",
+          "code": "??"
+        }
+      ]
+    },
+    "doc": {
+      "nombre": 134,
+      "echantillon_hashé": [
+        {
+          "chemin": ".github/CLAUDE_KILOCODE_BASELINE.md",
+          "hash": "c82c8c358b3b58c30d842683ce33435c10b29ca8fd45adf2e4ef8ff21439836d",
+          "code": "??"
+        },
+        {
+          "chemin": ".github/CLAUDE_KILOCODE_PROTOCOL.md",
+          "hash": "b114b7bf07520348741b676fdcd680e6ed43e55328e024ac4707d5dc980c60ce",
+          "code": "??"
+        },
+        {
+          "chemin": ".github/PERPLEXITY_KILOCODE_BASELINE.md",
+          "hash": "c82c8c358b3b58c30d842683ce33435c10b29ca8fd45adf2e4ef8ff21439836d",
+          "code": "??"
+        }
+      ]
+    },
+    "config": {
+      "nombre": 14,
+      "echantillon_hashé": [
+        {
+          "chemin": ".repo-identity.yaml",
+          "hash": "cfc924091c848ce06e19777f47bf56e80670f906c40bf5889b79142fb26c19d0",
+          "code": "M"
+        },
+        {
+          "chemin": ".github/branch-protection-config.json",
+          "hash": "83e4fff5b8eaa8ccfe847339640b2aa9f87053fa38dd57df0e068dfd869c6175",
+          "code": "??"
+        },
+        {
+          "chemin": ".github/claude_kilocode_config.json",
+          "hash": "c900982b1284f055adffd18bb08094cf80767f7df1330ea32910c09489fd9388",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.cmd)": {
+      "nombre": 3,
+      "echantillon_hashé": [
+        {
+          "chemin": "activate-devtools.cmd",
+          "hash": "d168aa48fd923b946e16fb3c6473c78891cc549229bf3341f57925ad37172c62",
+          "code": "??"
+        },
+        {
+          "chemin": "bin/bdcp-push.cmd",
+          "hash": "72f6f9e4f73540c399ef6ae4c8e71dfceb8e072d082af1043f101656a9759899",
+          "code": "??"
+        },
+        {
+          "chemin": "bin/ecos.cmd",
+          "hash": "161fc52870c5c6cb54077e9b727cf8bffe0488a0585570816ae4bf1d22b5d6cc",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.20260629)": {
+      "nombre": 3,
+      "echantillon_hashé": [
+        {
+          "chemin": "bin/ecos-sync.ps1.bak.20260629",
+          "hash": "9cf4d4a75e72d8f639020d0a1e9c3ede5a46606f8c4fa9a5d8468f4d9d1a4362",
+          "code": "??"
+        },
+        {
+          "chemin": "scripts/ecos-sync-audit.ps1.bak.20260629",
+          "hash": "791eff9efb17ce8c81347d66e5bf0abe3960c321d162ca63467549e4f511916a",
+          "code": "??"
+        },
+        {
+          "chemin": "scripts/ecos-sync-watchdog.ps1.bak.20260629",
+          "hash": "6fbb6399812ee16b95456d11a3429abf1e51e04819d4cc1e951d5873b043ffff",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.jules)": {
+      "nombre": 2,
+      "echantillon_hashé": [
+        {
+          "chemin": ".gitignore.jules",
+          "hash": "be75d11ca8fc6a59cd6af5aec66f2694a5bb7dc7390d2d64b73c8a0bab772ba8",
+          "code": "??"
+        },
+        {
+          "chemin": "Dockerfile.jules",
+          "hash": "d82688027f2eece7dc8e29471b696889fb6f7a22959c22077d81d9496ac0bb9f",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.exe)": {
+      "nombre": 2,
+      "echantillon_hashé": [
+        {
+          "chemin": "bin/rg.exe",
+          "hash": "f162b54de2adfc72d78adb1dbada2dedda111ae0a5e2f6e9500f4f909664c5d2",
+          "code": "??"
+        },
+        {
+          "chemin": "glasp.exe",
+          "hash": "7c603320e698402679d2f52bf5a2bf4088fbb23430be18cc36d77491e5edd6e1",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.err)": {
+      "nombre": 2,
+      "echantillon_hashé": [
+        {
+          "chemin": "diff0.err",
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "code": "??"
+        },
+        {
+          "chemin": "gateway.err",
+          "hash": "48ed27bfdbefa97ddc810061286f72f3cbc9bdb76c412383d2dcf0da265ec985",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.out)": {
+      "nombre": 2,
+      "echantillon_hashé": [
+        {
+          "chemin": "diff0.out",
+          "hash": "7e2aed77638acd4f3dd64dfa7d75b36a7b9996dc213a0e2c605956952605c13f",
+          "code": "??"
+        },
+        {
+          "chemin": "gateway.out",
+          "hash": "270c351e442dd82d6a183168f8b93d871356242e265300723fa11ad10fd1bb23",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.zip)": {
+      "nombre": 2,
+      "echantillon_hashé": [
+        {
+          "chemin": "zig-0.14.0.zip",
+          "hash": "f53e5f9011ba20bbc3e0e6d0a9441b31eb227a97bac0e7d24172f1b8b27b4371",
+          "code": "??"
+        },
+        {
+          "chemin": "zig-0.15.0.zip",
+          "hash": "533a1ca5d6595793725bca7641d9461a0f00dd1732dded3e4281196f5dd21736",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.example)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": ".env.example",
+          "hash": "77cd5df578fe6a3cce4434cb11c9dd09da130498be02b75cc00e08b7b6e98deb",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.secure)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": ".gitignore.secure",
+          "hash": "44a0ccc02f66d3f38e5fb2c732810f7b063218ab65457a0ae3838714b8c4e1dc",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.20261212230728)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": ".mcp.json.bak.20261212230728",
+          "hash": "5df3f32b4e1d9d67374d6d6febb7be86d8d85e6a5d3d0354d6ec3333394f74b8",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.exporter)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": "Dockerfile.exporter",
+          "hash": "769694b356db7e5af7c45e43e8313d2b4c53597d4b0a60b6f6613f3da113480f",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.postgres)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": "Dockerfile.postgres",
+          "hash": "bad8afd884018924995831bdad4086e962d2f97272d32d4bbf2f4f2283365409",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.in)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": "MANIFEST.in",
+          "hash": "f2a892de24a48c96f6824171cd8e60e9684827937f7def52b23b66895ab6cc63",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.bat)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": "scripts/create_daemon_task.bat",
+          "hash": "1e14d84efb251864fa5645ca7f5c5891ab3f9ce9a7453bf26d2877bfb80cb350",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.jsonl)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": "scripts/proxy_audit.jsonl",
+          "hash": "3c690677ca204a43825e7dfa3712270052d78d6d0c3eee5f9a4de01106880fed",
+          "code": "??"
+        }
+      ]
+    },
+    "autre(.key)": {
+      "nombre": 1,
+      "echantillon_hashé": [
+        {
+          "chemin": "scripts/proxy_token.key",
+          "hash": "b2f4b8b15d19c7b8e9ccf63f55e9ee2afbcd57deab20e6f965bbb2d570cb7e31",
+          "code": "??"
+        }
+      ]
+    }
+  },
+  "nb_familles": 20,
+  "note": "classement par extension/dossier ; échantillon 3 fichiers par famille avec hash SHA-256"
+}

@@ -1,0 +1,28 @@
+{
+  "snapshot": {
+    "hash_destination_cache": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+    "comparaison": "OK",
+    "hash_source_temp": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+    "destination_cache": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json",
+    "attendu": "c718e3e85d49e1475080f10ed1df757bbc03366af23b8bf91b8ff45e170e4a85",
+    "source_temp": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\snapshot-v2-20261218T0342Z.json",
+    "conforme_attendu": "oui"
+  },
+  "manifeste": {
+    "comparaison": "KO",
+    "hash_destination_cache": "45DE4FADCE95D37D8FFB2C1D0AF36829DA0CC2AD33A835672410F29C6C133C3D",
+    "source_temp": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\snapshot-manifest-20261218T0342Z.json",
+    "hash_source_temp": "ABSENT",
+    "destination_cache": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-manifest-20261218T0342Z.json"
+  },
+  "genere_utc": "2026-12-18T20:09:57.0250081+01:00",
+  "constellation": {
+    "hash_destination_cache": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574",
+    "comparaison": "OK",
+    "hash_source_temp": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574",
+    "destination_cache": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\constellation-regeneration-C718E3E8-20261218T0342Z.json",
+    "attendu": "ca678aed7f23b31c37a4e395fa1905ce84d5d794f49641e47ad96427032c1574",
+    "source_temp": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\constellation-regeneration-v2-20261218T0342Z.json",
+    "conforme_attendu": "oui"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "genere_utc": "2026-12-18T22:01:30Z",
+  "tache": "T-36",
+  "objectif": "Verifier qu aucun doublon de SKILL.md na ete introduite",
+  "nb_skil_md": 846,
+  "doublons": [
+    {
+      "hash": "f370d17aaa9cf0dbd703a66f0efe9da4ca8ebbc9deb93a69e441d65ae91d987a",
+      "fichier1": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\forensic-runners\\SKILL.md",
+      "fichier2": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\native\\foundational\\forensic-runners\\SKILL.md"
+    },
+    {
+      "hash": "d03ad1cf91a3bdb22170325855c3dba53a33f0ce41638c3bb9f1a26225e53c76",
+      "fichier1": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\kilo-worktree-reconciler\\SKILL.md",
+      "fichier2": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\native\\foundational\\kilo-worktree-reconciler\\SKILL.md"
+    },
+    {
+      "hash": "8f766b95ba8581502d8cfa4f316f09a62e5f261c8127b29f306229ea47cbfc08",
+      "fichier1": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\close-loop-detector\\SKILL.md",
+      "fichier2": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\TRANSVERSE\\close-loop-detector\\SKILL.md"
+    }
+  ],
+  "aucun_doublon": false
+}

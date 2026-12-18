@@ -1,0 +1,13 @@
+﻿{
+    "date_utc":  "2026-12-18T06:35:32.2370015+01:00",
+    "titre":  "Regeneration snapshot deux passes",
+    "pass2_hash":  "526DD0F7F4FD169F0861F4AEC5D75DD6F86F44839112060D3E68CC36DA24BCF6",
+    "task":  "T-7",
+    "racines":  9,
+    "pass1_hash":  "93B177E5C18E33A81188C1C06FC622F237A36825E122BDC968E86B9BEFB1A22E",
+    "identique":  false,
+    "fichiers":  [
+                     "snapshot-T7-pass1-20261218T065000Z.json",
+                     "snapshot-T7-pass2-20261218T065000Z.json"
+                 ]
+}

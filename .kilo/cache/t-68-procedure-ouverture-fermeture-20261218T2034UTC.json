@@ -1,0 +1,12 @@
+{
+  "genere_utc": "2026-12-18T20:34:09Z",
+  "procedure_ecrite": "non (serveur absent, pas de procédure testable)",
+  "test_local": {
+    "demarrage": "échec (serveur absent)",
+    "health": "échec",
+    "fermeture": "N/A",
+    "port_fermi": "oui (port 8796 non ouvert)",
+    "aucun_processus_resident": "oui"
+  },
+  "conclusion": "Fenêtre T0 non ouvrable (serveur absent)"
+}

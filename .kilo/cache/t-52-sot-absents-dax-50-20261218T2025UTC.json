@@ -1,0 +1,1858 @@
+{
+  "genere_utc": "2026-12-18T20:25:11Z",
+  "total_entrees_sot": 185,
+  "entrees": [
+    {
+      "nom_exact": "gerivdb/VOLTX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\VOLTX",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BRAIN",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\BRAIN",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ONTOLOGY",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ONTOLOGY",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\ONTOLOGY",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/GOVERNANCE-HUB",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "C:\\DevTools\\GOVERNANCE-HUB",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RHAI",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RHAI",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RAGX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RAGX",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CUBE-A",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\CUBE-A",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BLO",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\BLO",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/FERMI-EVER",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\FERMI-EVER",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/GOST",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOST",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/unified-design",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\unified-design",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\unified-design",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/personae",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\personae",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/connard-design",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\connard-design",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/morphohdl-anamorphic-growth",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\morphohdl-anamorphic-growth",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/triadic-compound-eye",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\triadic-compound-eye",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/sonar-driven-design",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\sonar-driven-design",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ATLAS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\ATLAS",
+      "status": "dormant",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/FORGE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\FORGE",
+      "status": "dormant",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/HERMES",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\HERMES",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/MATRIX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\MATRIX",
+      "status": "dormant",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/MIMIR",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\MIMIR",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\MIMIR",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TQL",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\TQL",
+      "status": "dormant",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CONTAINER-ORCHESTRATOR",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\CONTAINER-ORCHESTRATOR",
+      "status": "dormant",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/OPENCLAW-CLI",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\OPENCLAW-CLI",
+      "status": "dormant",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TALEX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\TALEX",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/SABRE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-COMPOSITION\\SABRE",
+      "status": "dormant",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TLM-LANG",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\TLM-LANG",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BDCP-CORE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\BDCP-CORE",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/Alfred",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\Alfred",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ENV3-repo",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\ENV3-repo",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/SESSION-GATE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\SESSION-GATE",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/MAX",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\MAX",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/STRAX",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\STRAX",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RULES",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\RULES",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/SYNGREP",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\ENV3-repo\\syngrep",
+      "status": "active",
+      "source_manifest": "L0-CANON.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/NEXUS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\NEXUS",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KIVA",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\KIVA",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/GATEWAY-MANAGER",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\GATEWAY-MANAGER",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ECOS-CLI",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\ECOS-CLI",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KIVA-CLI",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\KIVA-CLI",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/LLM-CORE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\LLM-CORE",
+      "status": "dormant",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/LLM-REPO",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\LLM-REPO",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TOPOS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/UAE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\UAE",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BOINC-LLM-P2P",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\BOINC-LLM-P2P",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ARGUS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\ARGUS",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/DAX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/NUX",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\NUX",
+      "status": "active",
+      "source_manifest": "L1-INFRA.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/GeriCode",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\GeriCode",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/PLIX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\PLIX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KEEL",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\KEEL",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\KEEL",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BRAIN-CLI",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\BRAIN-CLI",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/DAG-3",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\DAG-3",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-MDU",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-MDU",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/PULSE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\PULSE",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\auto-dev",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/EMIT",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\EMIT",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BIRDY",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\BIRDY",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CURX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "C:\\DevTools\\CURX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\CURX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ROOTX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\ROOTX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-CONFIG",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-CONFIG",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-GRAPH",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-GRAPH",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-DEPLOY",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-DEPLOY",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-SECURE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-SECURE",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-INCIDENT",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-INCIDENT",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-RELEASE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-RELEASE",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-METRICS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\RLM-METRICS",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KIX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\KIX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\KIX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/MOX",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\MOX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/WEBX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\WEBX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BRAIN-DOCS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\BRAIN-DOCS",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TIMX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\TIMX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/QUANTX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\QUANTX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KEEP-X",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\KEEP-X",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/WISPX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\WISPX",
+      "status": "active",
+      "source_manifest": "L2-PLATFORM.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/VEX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\VEX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\VEX",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/LOOPX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LOOPX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LOOPX",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/FLUENCE",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\FLUENCE",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\FLUENCE",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/IRIS",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\IRIS",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\IRIS",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KRONOS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\KRONOS",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/STYX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\STYX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\STYX",
+      "status": "dormant",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/LLUX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LLUX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LLUX",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CITIZENS",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/FLUX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\FLUX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\FLUX",
+      "status": "dormant",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/LORX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LORX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LORX",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/DOC-UNIV-DEV",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\DOC-UNIV-DEV",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\DOC-UNIV-DEV",
+      "status": "active",
+      "source_manifest": "L3-CITIZENS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/SPIDX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SPIDX",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KORX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\KORX",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/OBS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\OBS",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/OBSCURA",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\OBSCURA",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BATVERSE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BATVERSE",
+      "status": "dormant",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TRIX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\TRIX",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/N243",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\N243",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/PHOTON",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PHOTON",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/PIANO",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PIANO",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/DEEP-X",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\DEEP-X",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/GEM-X",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\GEM-X",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/WAZAA",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\WAZAA",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TALKX",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\src\\wazaa_bus_citizens\\conversation_engine.py",
+      "status": "dormant",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-243",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\RLM-243",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KG-CAUSAL",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\KG-CAUSAL",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/VERSES",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\VERSES",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/INFX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\INFX",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/JEVX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\JEVX",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KG-L",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\KG-L",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\KG-L",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CAPTA-4D",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\CAPTA-4D",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CLINE",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\CLINE",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CTULU",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\CTULU",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CodeDB-E5620",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\CodeDB-E5620",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BatMCP",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BatMCP",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/SKILLS",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\SKILLS",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/REPO-STANDARDS",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\REPO-STANDARDS",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\REPO-STANDARDS",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ADMG-ML",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\ADMG-ML",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/teamlore",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\teamlore",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BUZZ-X",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BUZZ-X",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/PRIMUS",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRIMUS",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/FLEX",
+      "route1_DAX": true,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\FLEX",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\FLEX",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KALA",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\KALA",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/NODEX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\NODEX",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/Gitnote",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\Gitnote",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/LYCOS",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\LYCOS",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/opensrc",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\opensrc",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/GERI-VON-DER-BITSH",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\GERI-VON-DER-BITSH",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/HOLMES",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\HOLMES",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/TOOL-FACTORY-1",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\TOOL-FACTORY-1",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/Mnemo-SRC",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\Mnemo-SRC",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/PITCH-1",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PITCH-1",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/vscode-lm-proxy",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\vscode-lm-proxy",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/vsix-ai-orchestrator",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\vsix-ai-orchestrator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/VDB",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\VDB",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/DATA-MINER",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\DATA-MINER",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/Mnemo",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\Mnemo",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/KG-TEST",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\KG-TEST",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ecos-multi-repo-sync-sovereign",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\ecos-sync",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/UNKERNEL-X",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\UNKERNEL-X",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-bridge-gap-analyzer",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\auto-dev-bridge-gap-analyzer",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-champion-evaluator",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\auto-dev-champion-evaluator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-cycle-runner",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\auto-dev-cycle-runner",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-dead-end-recorder",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\auto-dev-dead-end-recorder",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/box-quota-manager",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\box-quota-manager",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/box-resource-allocator",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\box-resource-allocator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/box-stratum-leaser",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\box-stratum-leaser",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/cdp-manifest-auto-fixer",
+      "route1_DAX": false,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\cdp-manifest-auto-fixer",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\cdp-manifest-auto-fixer",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/cdp-open-gemini",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\cdp-open-gemini",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/chromium-embedded-extensions-registry",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\chromium-embedded-extensions-registry",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/chromium-extension-lifecycle-manager",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\chromium-extension-lifecycle-manager",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/post-mortem-analysis",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\post-mortem-analysis",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/pre-execution-import-validator",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\pre-execution-import-validator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/routine-abstraction-validator",
+      "route1_DAX": false,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\routine-abstraction-validator",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\routine-abstraction-validator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/skill.m3.chromium-profile2-verify",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skill.m3.chromium-profile2-verify",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/sot-integrity-validator",
+      "route1_DAX": false,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\sot-integrity-validator",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\sot-integrity-validator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/sot-manifest-aggregator",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\sot-manifest-aggregator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/stratx-citizen-registry",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\stratx-citizen-registry",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/stratx-resource-coordinator",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\stratx-resource-coordinator",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/tool-selection-pre-routine",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\tool-selection-pre-routine",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/topos-registry-auditor",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\topos-registry-auditor",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/unkernel-extension-lifecycle-manager",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\unkernel-extension-lifecycle-manager",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/webx-auto-governance-controller",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\webx-auto-governance-controller",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/webx-pole-web",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\webx-pole-web",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/webx-port-sentinel",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\webx-port-sentinel",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/webx-quota-auditor",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\webx-quota-auditor",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/webx-unkernel-cdp-proxy",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\webx-unkernel-cdp-proxy",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/webx-unkernel-extension-host",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\webx-unkernel-extension-host",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/webx-vex-enroller-auto",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\webx-vex-enroller-auto",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-extension-state-compressor",
+      "route1_DAX": false,
+      "route2_racines": true,
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\wisp-extension-state-compressor",
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\wisp-extension-state-compressor",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-piano-diff-delta",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\wisp-piano-diff-delta",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-q243-encoder",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\wisp-q243-encoder",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-syngrep-sealer",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\wisp-syngrep-sealer",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-x-lifecycle",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\wisp-x-lifecycle",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/DevTools",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "C:\\DevTools\\bin\\ecos_sync_detect.py",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "janus_involution",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\DAG-3\\engine\\janus.py",
+      "status": "active",
+      "source_manifest": "L4-TOOLS.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/geri-cms-2-07-36-90",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L5-ARCHIVE\\2025-0303-GERI CMS V2",
+      "status": "dormant",
+      "source_manifest": "L5-ARCHIVE.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ARX",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L5-ARCHIVE\\ARX",
+      "status": "active",
+      "source_manifest": "L5-ARCHIVE.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/GERIBOOKING",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L6-WORK\\GERIBOOKING",
+      "status": "dormant",
+      "source_manifest": "L6-WORK.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/CANDIDATOR",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L6-WORK\\CANDIDATOR",
+      "status": "dormant",
+      "source_manifest": "L6-WORK.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/LP",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L6-WORK\\LP",
+      "status": "dormant",
+      "source_manifest": "L6-WORK.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/WORX",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L6-WORK\\WORX",
+      "status": "active",
+      "source_manifest": "L6-WORK.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/ENV3",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "ENV3-CLOUD",
+      "status": "dormant",
+      "source_manifest": "exceptions.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/BOX",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BOX",
+      "status": "active",
+      "source_manifest": "exceptions.yaml"
+    },
+    {
+      "nom_exact": "ggerganov/llama.cpp",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\llama.cpp",
+      "status": "active",
+      "source_manifest": "external.yaml"
+    },
+    {
+      "nom_exact": "githubnext/localjev-upstream",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\localjev-upstream",
+      "status": "active",
+      "source_manifest": "external.yaml"
+    },
+    {
+      "nom_exact": "mohalmah/google-appscript-mcp-server",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\mcp-google-appscript",
+      "status": "active",
+      "source_manifest": "external.yaml"
+    },
+    {
+      "nom_exact": "pithings/unkernel",
+      "route1_DAX": false,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "absent de DAX et des racines",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\unkernel",
+      "status": "active",
+      "source_manifest": "external.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/diff0-fork",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\diff0-fork",
+      "status": "active",
+      "source_manifest": "forks.yaml"
+    },
+    {
+      "nom_exact": "gerivdb/REPOMIX-FORK",
+      "route1_DAX": true,
+      "route2_racines": false,
+      "route2_chemin": null,
+      "conclusion": "trouvé",
+      "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\REPOMIX-FORK",
+      "status": "active",
+      "source_manifest": "forks.yaml"
+    }
+  ],
+  "absentes_dax": 42,
+  "note": "Route 1 = DAX (table repos) ; Route 2 = os.path.exists nom dans 9 racines ; introuvable ≠ inexistant"
+}

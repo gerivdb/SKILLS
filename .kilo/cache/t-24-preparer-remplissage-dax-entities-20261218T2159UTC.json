@@ -1,0 +1,74 @@
+{
+  "genere_utc": "2026-12-18T21:59:36Z",
+  "tache": "T-24",
+  "objectif": "Preparer le remplissage de dax_entities_unified depuis table entities",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "pilotes": [
+    {
+      "pilote": "SKILLS",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "CITIZENS",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "GOVERNANCE-HUB",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "DAX",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "TOPOS",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "NEXUS",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "REPO-STANDARDS",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "unified-design",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "RULES",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "DevTools",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "PRIMUS",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "WEB-ROOT",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    },
+    {
+      "pilote": "WAZAA",
+      "avant_dax_entities_unified": 0,
+      "depuis_entities": 0
+    }
+  ],
+  "note": "Insertion en attente de validation — pas dapplication sur la DB reelle"
+}

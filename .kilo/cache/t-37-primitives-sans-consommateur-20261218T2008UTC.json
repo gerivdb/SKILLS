@@ -1,0 +1,99 @@
+{
+  "genere_utc": "2026-12-18T20:08:12Z",
+  "primitives": 10,
+  "graphe": [
+    {
+      "primitive": "__pycache__",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\audit_zcf_compliance.py",
+        "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\citizen.phantom-hunter\\citizen.phantom-hunter.py",
+        "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\connectors\\tina_connector.py",
+        "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\ax_universal_db_init.py",
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\src\\citizens\\copaw.py"
+      ],
+      "nb": 5
+    },
+    {
+      "primitive": "comparison",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\mox-validator\\mox_validator\\__init__.py",
+        "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\DOC-UNIV-DEV\\SRC\\article_ingestion.py",
+        "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\src\\topos\\__init__.py",
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\agents\\evolution\\evolution-engine.py"
+      ],
+      "nb": 4
+    },
+    {
+      "primitive": "contributions",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\cli_tools\\ecos_academic_orchestrator.py"
+      ],
+      "nb": 1
+    },
+    {
+      "primitive": "core",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-loopx-integration\\dax_loopx_integration.py",
+        "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\FLUENCE\\rss_lint.py",
+        "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\register_ctulu_core.py",
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\PRD\\artifact_layers_design.py"
+      ],
+      "nb": 4
+    },
+    {
+      "primitive": "deduction",
+      "consommateurs_reels": [],
+      "nb": 0
+    },
+    {
+      "primitive": "detectors",
+      "consommateurs_reels": [],
+      "nb": 0
+    },
+    {
+      "primitive": "formatting",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LOOPX\\report\\format.py",
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\cli_tools\\anything\\cli.py"
+      ],
+      "nb": 2
+    },
+    {
+      "primitive": "logic",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\cdp-corridor-manager\\scripts\\corridor_manager.py",
+        "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\FLUENCE\\managers\\query_router.py",
+        "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\runners\\base.py",
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\PRD\\artifact_layers_design.py"
+      ],
+      "nb": 4
+    },
+    {
+      "primitive": "parsing",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\scripts\\ecosystem_health_verify.py",
+        "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\FLUENCE\\mdd\\self_audit.py",
+        "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\SCORING\\antipattern-detector.py",
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\agents\\evolution\\pattern-detector.py"
+      ],
+      "nb": 4
+    },
+    {
+      "primitive": "validation",
+      "consommateurs_reels": [
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\plans\\enregistrer_dax_tools_registry.py",
+        "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\citizen-m3driver\\m3driver.py",
+        "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\kg_l\\scripts\\kg_l_server.py",
+        "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\register_env2_orchestrator.py",
+        "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\agents\\evolution\\evolution-engine.py"
+      ],
+      "nb": 5
+    }
+  ],
+  "sans_consommateur": [
+    "deduction",
+    "detectors"
+  ],
+  "nb_sans_consommateur": 2,
+  "note": "recherche ciblée dépôts clés profondeur 2 ; écarts nommés"
+}

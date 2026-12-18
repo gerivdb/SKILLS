@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T20:34:09Z",
+  "etat_actuel": {
+    "fichier": "non trouvé",
+    "lecture_valeur": "non"
+  },
+  "durcissement_prepare": "non (pas de fichier token trouvé)",
+  "ecart_SeSecurityPrivilege": "non nommé (pas de fichier token, pas de privilège à vérifier)"
+}

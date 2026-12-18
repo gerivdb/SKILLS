@@ -1,0 +1,72 @@
+{
+  "genere_utc": "2026-12-18T20:45:43Z",
+  "paquet_constellation_final": true,
+  "sur_snapshot_final": true,
+  "artefacts": {
+    "snapshot_final": [
+      "snapshot-final-pass1-20261218T2045UTC.json"
+    ],
+    "snapshot_T7": [
+      "snapshot-T7-pass1-20261218T2014Z.json"
+    ],
+    "snapshot_C718E3E8": [
+      "snapshot-v2-C718E3E8-20261218T0342Z.json"
+    ],
+    "constellation": [
+      "constellation-regeneration-C718E3E8-20261218T0342Z.json"
+    ],
+    "lentille_A": [
+      "lentille-A-carte-environnements.json"
+    ],
+    "lentille_B": [
+      "lentille-B-roadmap.json"
+    ],
+    "lentille_C": [
+      "lentille-C-gates-arbitrages.json"
+    ],
+    "graphe_corrèle": [
+      "t-16-graph-corrige-20261218T1951UTC.json"
+    ],
+    "preuves_ndœuds": [
+      "t-17-preuves-nœuds-20261218T1951UTC.json"
+    ],
+    "controle_lentilles": [
+      "t-19-controle-croise-lentilles-20261218T1953UTC.json"
+    ]
+  },
+  "hash_global_paquet": "585d5c8ab9dec6a497e1599f589c96d9f028b64c4dbad0e66df0be408fa21eef",
+  "triple_horodatage": {
+    "releve": "2026-12-18T19:47:51Z",
+    "snapshot": "2026-12-18T20:45:00Z",
+    "generation": "2026-12-18T20:45:43Z"
+  },
+  "controles_inter_lentilles": "écarts nommés",
+  "ecarts_nommes": [
+    {
+      "id": "liste_pilotes",
+      "valeur_A": [
+        "CITIZENS",
+        "DevTools",
+        "PRIMUS",
+        "RULES",
+        "WEB-ROOT"
+      ],
+      "valeur_B": [],
+      "valeur_C": "N/A",
+      "decision": "écart nommé (pilotes dans A pas dans B)"
+    },
+    {
+      "id": "liste_pilotes",
+      "valeur_A": [],
+      "valeur_B": [
+        "NEXUS",
+        "REPO-STANDARDS",
+        "TOPOS",
+        "unified-design"
+      ],
+      "valeur_C": "N/A",
+      "decision": "écart nommé (pilotes dans B pas dans A)"
+    }
+  ],
+  "conclusion": "Paquet constellation final régénéré sur le snapshot final ; contrôles inter-lentilles avec écarts nommés"
+}

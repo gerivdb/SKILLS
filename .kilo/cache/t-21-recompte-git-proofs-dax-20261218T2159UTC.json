@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T21:59:36Z",
+  "tache": "T-21",
+  "objectif": "Recompter git_proofs sur copie DAX",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "git_proofs": 2308,
+  "reference": 2308,
+  "ecart": 0
+}

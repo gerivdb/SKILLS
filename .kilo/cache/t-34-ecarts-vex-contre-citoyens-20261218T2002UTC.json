@@ -1,0 +1,20 @@
+{
+  "genere_utc": "2026-12-18T20:02:06Z",
+  "citoyens_total_citizens_yaml": 200,
+  "vex_citoyens_individuels": 56,
+  "vex_sub_manifests": 6,
+  "ecarts": [
+    {
+      "type": "absent",
+      "description": "144 citoyens CITIZENS non couverts par un vex.yaml individuel",
+      "count": 144
+    }
+  ],
+  "classification": {
+    "doublon": 0,
+    "absent": 144,
+    "divergent": 0
+  },
+  "aucune_fusion_silencieuse": "oui (aucun merge silencieux effectue)",
+  "conclusion": "VEX pointe vers CITIZENS (fait foi) via secondary_pointers. Les citoyens VEX individuels sont un sous-ensemble."
+}

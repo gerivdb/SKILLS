@@ -1,0 +1,81 @@
+{
+  "total_roadmaps_disque": 1,
+  "genere_utc": "2026-12-18T20:08:55.5477717+01:00",
+  "verification_attendus": [
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "RM-01",
+      "route2_chemin": null,
+      "route2": "non"
+    },
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "RM-02",
+      "route2_chemin": null,
+      "route2": "non"
+    },
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "RM-03",
+      "route2_chemin": null,
+      "route2": "non"
+    },
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "RM-04",
+      "route2_chemin": null,
+      "route2": "non"
+    },
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "RM-05",
+      "route2_chemin": null,
+      "route2": "non"
+    },
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "RM-06",
+      "route2_chemin": null,
+      "route2": "non"
+    },
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "RM-07",
+      "route2_chemin": null,
+      "route2": "non"
+    },
+    {
+      "route1_chemin": null,
+      "conclusion": "absent",
+      "route1": "non",
+      "rm": "GeriCode",
+      "route2_chemin": null,
+      "route2": "non"
+    }
+  ],
+  "racine": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+  "roadmaps_trouves_disque": [
+    {
+      "hash": "DDB844783207E0B08C25A7BBD996715E6FE05DD0E8FF4189322EEBC65036461A",
+      "fichier": "RM-DAX-001.md",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\ROADMAPS\\RM-DAX-001.md",
+      "taille": 291,
+      "id": null
+    }
+  ],
+  "ecart": "Attendu RM-01..RM-07 + GeriCode (8). Disque ne contient que RM-DAX-001."
+}

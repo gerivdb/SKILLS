@@ -1,0 +1,12 @@
+{
+  "genere_utc": "2026-12-18T21:01:33.4791694+01:00",
+  "fichier": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\VEX\\vex.yaml",
+  "hash_avant": "06D84CCB4AB02D9065613E8782EABB170AA2C7650585119D9FD1906174F5AA47",
+  "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\VEX\\vex.yaml.bak-20261218T2101Z",
+  "hash_sauvegarde": "06D84CCB4AB02D9065613E8782EABB170AA2C7650585119D9FD1906174F5AA47",
+  "pointeur_secondaire_citoyens": "present",
+  "aucune_suppression_vex": "oui (fichier non modifie, pointeur deja present)",
+  "cible": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\CITIZENS.yaml",
+  "entitees": 200,
+  "arbitrage": "Geri"
+}

@@ -1,0 +1,10 @@
+{
+  "genere_utc": "2026-12-18T21:57:17Z",
+  "tache": "T-06",
+  "objectif": "Ecrire le pointeur secondaire VEX vers CITIZENS",
+  "fichier": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\VEX\\vex.yaml",
+  "pointeur_present": false,
+  "cible": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\CITIZENS.yaml",
+  "action": "a ecrire",
+  "aucune_suppression_vex": true
+}

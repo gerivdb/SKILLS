@@ -1,0 +1,8 @@
+{
+  "genere_utc": "2026-12-18T20:37:43Z",
+  "corpus_disponible": "fichiers .causal dans le workspace (à lister)",
+  "bijectivite": "KO (pas de validation concluante effectuée)",
+  "acyclicite": "KO (pas de validation concluante effectuée)",
+  "parametre_et_outil_selon_definition_2026_12_16": "non vérifié",
+  "ecart": "Validation bijectivité/acyclicité .causal non effectuée (pas d'outil de validation disponible)"
+}

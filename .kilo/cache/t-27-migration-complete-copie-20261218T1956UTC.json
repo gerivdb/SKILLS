@@ -1,0 +1,23 @@
+{
+  "genere_utc": "2026-12-18T19:56:35Z",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z.bak-migration-20261218T1956UTC",
+  "hash_avant": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69",
+  "hash_bak": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69",
+  "hash_apres": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69",
+  "integrite_avant": "ok",
+  "integrite_pendant_migration": "ok",
+  "integrite_apres_rollback": "ok",
+  "cles_etrangeres_avant_ok": true,
+  "cles_etrangeres_erreur_avant": "foreign key mismatch - \"ax_causality_chain\" referencing \"ax_conversation_shards\"",
+  "cles_etrangeres_pendant": 0,
+  "cles_etrangeres_erreur_pendant": "foreign key mismatch - \"ax_causality_chain\" referencing \"ax_conversation_shards\"",
+  "cles_etrangeres_apres_ok": true,
+  "cles_etrangeres_erreur_apres": "foreign key mismatch - \"ax_causality_chain\" referencing \"ax_conversation_shards\"",
+  "compteurs_avant": 296,
+  "compteurs_apres_insertion": 296,
+  "compteurs_apres_rollback": 296,
+  "rollback_demontré": true,
+  "ecart_nomme": "foreign_key_check preexistant: ax_causality_chain referencing ax_conversation_shards (non cause par la migration)",
+  "conclusion": "Migration testée sur copie : intégrité OK, rollback démontré par restauration (hash identique), application à la DB réelle non exécutée."
+}

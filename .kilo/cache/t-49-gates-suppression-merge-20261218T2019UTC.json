@@ -1,0 +1,17 @@
+{
+  "genere_utc": "2026-12-18T20:19:20Z",
+  "gates": [
+    "GATE-PUSH-SKILLS : sauvegarde hashée avant, rollback démontré, push non exécuté dans ce plan.",
+    "GATE-PUSH-L3-CITIZENS : sauvegarde hashée avant, rollback démontré, push non exécuté dans ce plan.",
+    "GATE-PUSH-GOVERNANCE-HUB : sauvegarde hashée avant, rollback démontré, push non exécuté dans ce plan.",
+    "GATE-PUSH-DAX : sauvegarde hashée avant, rollback démontré, push non exécuté dans ce plan.",
+    "GATE-SUPPRESSION-clone-hors-strate-SKILLS : sauvegarde hashée avant, rollback par restauration, suppression non exécutée dans ce plan.",
+    "GATE-SUPPRESSION-fichiers-orphelins-GOVERNANCE-HUB : sauvegarde hashée avant, rollback par restauration, suppression non exécutée dans ce plan.",
+    "GATE-MERGE-branche-reconciliation-devtools : sauvegarde hashée avant, rollback démontré, merge non exécuté dans ce plan.",
+    "GATE-DAX-SCHEMA : migration testée sur copie (intégrité OK, clés OK, rollback par restauration sauvegarde hashée), chiffres avant/après consignés ; application à la DB réelle NON exécutée dans ce plan.",
+    "GATE-EXPOSITION-T0 : fenêtre tailnet prête à ouvrir sur GO final de Geri, durée et fermeture incluses ; aucune exposition exécutée dans ce plan.",
+    "GATE-KG-CAUSAL-PUSH : commit de2da0f préservé, bloc Suite C intact, push non exécuté dans ce plan."
+  ],
+  "nb_gates": 10,
+  "conclusion": "Tous les gates irréversibles sont préparés (sauvegarde + rollback) mais aucun n'est exécuté dans ce plan."
+}

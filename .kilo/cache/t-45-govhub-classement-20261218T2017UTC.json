@@ -1,0 +1,136 @@
+{
+  "genere_utc": "2026-12-18T20:17:03Z",
+  "depot": "GOVERNANCE-HUB",
+  "aucune_suppression_executee": "oui (mention explicite)",
+  "non_suivis": [
+    {
+      "fichier": "ADR/ADR-0231-bdcp-hotl-push-autonomie.md",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "ADR/ADR-CODE-CREATION.md",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "BREAKTHROUGHS/ROUTER/",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "BREAKTHROUGHS/gateway-router/router.py",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "BREAKTHROUGHS/swarm-constitution/swarm-constitution.md",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "MARKET/",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "PROOF_OF_REASONING/",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "SCORING/",
+      "decision": "garder",
+      "justification": "document de gouvernance ou preuve de recherche"
+    },
+    {
+      "fichier": "schemas/proof-of-reasoning.schema.json",
+      "decision": "garder",
+      "justification": "schema ou script de validation"
+    },
+    {
+      "fichier": "scripts/validate-contract-alignment.ps1",
+      "decision": "garder",
+      "justification": "schema ou script de validation"
+    },
+    {
+      "fichier": "sot/stratum-index.json.bak.20261213-040634",
+      "decision": "archiver en copie",
+      "justification": "sauvegarde historique .bak"
+    },
+    {
+      "fichier": "sot/stratum-index.json.bak.20261214T065000Z",
+      "decision": "archiver en copie",
+      "justification": "sauvegarde historique .bak"
+    },
+    {
+      "fichier": "sot/stratum-index.json.bak.pre-repair",
+      "decision": "archiver en copie",
+      "justification": "sauvegarde historique .bak"
+    },
+    {
+      "fichier": "wal/induration.jsonl",
+      "decision": "garder",
+      "justification": "journal WAL de gouvernance"
+    }
+  ],
+  "stashes": [
+    {
+      "stash": "stash@{0}: WIP on main: 254c7be2 docs(governance): add ADR for neurosemantic/neurosymbolic pole",
+      "decision": "garder",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    },
+    {
+      "stash": "stash@{1}: WIP on main: 254c7be2 docs(governance): add ADR for neurosemantic/neurosymbolic pole",
+      "decision": "doublon potentiel de stash@{0}",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    },
+    {
+      "stash": "stash@{2}: On feat/sot-127-alignment: modifs preexistantes non liees",
+      "decision": "garder",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    },
+    {
+      "stash": "stash@{3}: WIP on feat/postmortem-sync-verify-20261214: d1fd6f47 feat(GOVERNANCE-HUB): referencer contrat canonique post-mortem-sota L0",
+      "decision": "garder",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    },
+    {
+      "stash": "stash@{4}: WIP on fix/pre-commit-violations-govhub: b2b77032 feat(GOV): add INTENT MOC DOM discovery autopoietique",
+      "decision": "garder",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    },
+    {
+      "stash": "stash@{5}: On adr/worktree-ghost-buster: wip-other-changes",
+      "decision": "garder",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    },
+    {
+      "stash": "stash@{6}: On feat/session-a-extended-roadmap-20261013: session2-closeout-artifacts",
+      "decision": "garder",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    },
+    {
+      "stash": "stash@{7}: On main: runtime concurrent state",
+      "decision": "garder",
+      "justification": "contenu à lire (T-46) avant décision finale"
+    }
+  ],
+  "worktrees": [
+    {
+      "worktree": "D:/DO/WEB/TOOLS/L0-CANON/GOVERNANCE-HUB  04e26e70 [main]",
+      "decision": "garder",
+      "justification": "worktree actif, aucune suppression"
+    },
+    {
+      "worktree": "D:/DO/WEB/TOOLS/L0-CANON/gov-friction-registry  74aabb8c [docs/wal-macro-campagne-consolidee]",
+      "decision": "garder (worktree de branche de travail)",
+      "justification": "worktree actif, aucune suppression"
+    },
+    {
+      "worktree": "D:/DO/WEB/TOOLS/L0-CANON/gov-notebooklm-pont  44211211 [adr/notebooklm-hitl-pont]",
+      "decision": "garder (worktree de branche de travail)",
+      "justification": "worktree actif, aucune suppression"
+    }
+  ]
+}

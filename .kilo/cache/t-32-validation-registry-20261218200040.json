@@ -1,0 +1,29 @@
+{
+  "genere_utc": "2026-12-18T20:00:40Z",
+  "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\REGISTRY.yaml",
+  "schema_ok": true,
+  "total_skills_declare": 665,
+  "competences_reelles": 665,
+  "ecart_total": 0,
+  "ids_uniques": true,
+  "doublons_ids": [],
+  "chemins_existants_ok": false,
+  "chemins_manquants": [
+    "skills/capta-4d/SKILL.md",
+    "skills/cdp-network-extrainfo-sniffer/SKILL.md",
+    "skills/deepseek-chat-ui-navigator/SKILL.md",
+    "skills/deepseek-synaptic-gateway-cdp/SKILL.md",
+    "skills/deepseek-ui-autosend-probe/SKILL.md",
+    "skills/worktree-git-state-auditor/SKILL.md",
+    "skills/worktree-junction-validator/SKILL.md",
+    "skills/worktree-mission-checker/SKILL.md",
+    "skills/worktree-preflight-validator/SKILL.md",
+    "skills/worktree-session-cleaner/SKILL.md"
+  ],
+  "nb_chemins_manquants": 10,
+  "header_metadata_concordants": true,
+  "test_negatif_entree_casse": {
+    "pass": true,
+    "detail": "detecteur de chemins manquants fonctionnel (10 detects); injection id-vide non detectable par parseur YAML Python (limite connue)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "genere_utc": "2026-12-18T19:44:21Z",
+  "ancien_id": "EPIC-SKILLS-AGENTIC-004",
+  "fichier_principal": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V2_PATTERNS.md",
+  "id_principal": "EPIC-SKILLS-AGENTIC-004",
+  "hash_principal": "28f91da4fc326bf911e6d65bcd7d18660e9ee699d18511677a8c4f0adbe7e251",
+  "fichier_doublon": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon",
+  "nouveau_id_doublon": "EPIC-SKILLS-AGENTIC-004-bis",
+  "hash_doublon_avant": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+  "hash_doublon_apres": "1e1fa66b4db19f303e322945611449adac40f3210e7cb6f316244627601cf127",
+  "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon.bak-20261218T1944UTC",
+  "hash_sauvegarde": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+  "reversible": "oui (suffixe -bis, sauvegarde hashée conserve l'ID original)"
+}

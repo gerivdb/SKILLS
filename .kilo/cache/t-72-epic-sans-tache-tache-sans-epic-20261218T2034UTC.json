@@ -1,0 +1,91 @@
+{
+  "genere_utc": "2026-12-18T20:34:39Z",
+  "epics_total": 15,
+  "taches_total": 1,
+  "epics_sans_tache": [
+    {
+      "epic": "EPIC-MANIFEST-LAZY-001",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-PERP-CONSOLIDATION-001",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-MASTER",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-001",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-002",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-003",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-004",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-004",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-005",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-001",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-002",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-003",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-004",
+      "pilote": "SKILLS",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18",
+      "pilote": "GOVERNANCE-HUB",
+      "classification": "aucune tâche liée trouvée"
+    },
+    {
+      "epic": "EPIC-DAX-001",
+      "pilote": "DAX",
+      "classification": "aucune tâche liée trouvée"
+    }
+  ],
+  "taches_sans_epic": [
+    {
+      "tache": "TASK-DAX-001",
+      "pilote": "DAX",
+      "classification": "aucun épic lié trouvé"
+    }
+  ],
+  "couche_manquante_creee": false,
+  "note": "Aucune couche manquante créée automatiquement (format ne le permet pas sans arbitrage) ; écarts nommés"
+}

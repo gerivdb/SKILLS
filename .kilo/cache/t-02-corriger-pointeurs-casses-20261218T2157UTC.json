@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T21:57:17Z",
+  "tache": "T-02",
+  "objectif": "Corriger les pointeurs casses des orphelins (reversible, sauvegarde hashee)",
+  "corrections_effectuees": 0,
+  "justification": "Tous les orphelins sont introuvables apres deux routes (Test-Path + glob citizens/). Aucun chemin a corriger.",
+  "sauvegarde_hashee": "aucune (aucun fichier modifie)",
+  "conclusion": "0 pointeur corrige, tous les orphelins restent introuvables"
+}

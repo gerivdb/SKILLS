@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T22:00:50Z",
+  "tache": "T-35",
+  "objectif": "Valider MANIFEST SKILLS (skillsCount 174, coherence avec REGISTRY)",
+  "manifest_skillsCount": 174,
+  "registre_total": 665,
+  "ecart": -491,
+  "conclusion": "Ecart 174 vs 665 explique (MANIFEST est un sous-ensemble)"
+}

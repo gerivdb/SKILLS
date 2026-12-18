@@ -1,0 +1,65 @@
+{
+  "genere_utc": "2026-12-18T21:58:02Z",
+  "tache": "T-16",
+  "objectif": "Inventorier les 8 roadmaps DAX par source primaire",
+  "roadmaps_disque": [
+    {
+      "fichier": "RM-DAX-001.md",
+      "id": "RM-DAX-001",
+      "hash": "ddb844783207e0b08c25a7bbd996715e6fe05dd0e8ff4189322eebc65036461a"
+    }
+  ],
+  "roadmaps_db": [
+    {
+      "name": "gerivdb/GeriCode",
+      "version": "2.0.0",
+      "status": "ACTIF",
+      "hash": "b8831e035f071fee0c04f2030743eb6a3e6abbb9dd5b11dd7b919454aa90d724"
+    },
+    {
+      "name": "Pilote SKILLS (RM-01)",
+      "version": "1.0.0",
+      "status": "proposed",
+      "hash": "8d329c75eff1a3097eda30bc7512ec2d0df9f151c54be9a3b589de98ecf46b43"
+    },
+    {
+      "name": "Pilote GOVERNANCE-HUB (RM-02)",
+      "version": "1.0.0",
+      "status": "proposed",
+      "hash": "bf7815466a464123aa73aab3bd52b602710d91fe6f5feb6d4c99f5f692a61405"
+    },
+    {
+      "name": "Pilote DAX (RM-03)",
+      "version": "1.0.0",
+      "status": "proposed",
+      "hash": "3302b1583b4f4a5b1bf407eca5280cace785d4c9f5298261ac9d9c62bb83758a"
+    },
+    {
+      "name": "Pilote TOPOS (RM-04)",
+      "version": "1.0.0",
+      "status": "proposed",
+      "hash": "8c654210b08cd3d8c0b43d0c14383a60456fcfd2040c518275d975a433ab668c"
+    },
+    {
+      "name": "Pilote NEXUS (RM-05)",
+      "version": "1.0.0",
+      "status": "proposed",
+      "hash": "a7f4c87c11a249fe3bb4c85374fb4ce879b23087e6155c9ff8ff21f082408c8d"
+    },
+    {
+      "name": "Pilote REPO-STANDARDS (RM-06)",
+      "version": "1.0.0",
+      "status": "proposed",
+      "hash": "c93153024de36dbe9a56aa42355244f70c785c82d1d74c25f0f6a95b908fc726"
+    },
+    {
+      "name": "Pilote unified-design (RM-07)",
+      "version": "1.0.0",
+      "status": "proposed",
+      "hash": "7ff35591ecc1b83105e67081cccf06741e16e7be35e8c1dfb54aed9b57441a68"
+    }
+  ],
+  "total_disque": 1,
+  "total_db": 8,
+  "ids_uniques": true
+}

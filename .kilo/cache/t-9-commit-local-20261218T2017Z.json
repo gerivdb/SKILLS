@@ -1,0 +1,34 @@
+{
+  "genere_utc": "2026-12-18T20:17:48.5175599+01:00",
+  "sauvegardes": [
+    {
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json",
+      "hash_sauvegarde": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+      "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json.bak.20261218T2017Z",
+      "hash_original": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85"
+    },
+    {
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\constellation-regeneration-C718E3E8-20261218T0342Z.json",
+      "hash_sauvegarde": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574",
+      "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\constellation-regeneration-C718E3E8-20261218T0342Z.json.bak.20261218T2017Z",
+      "hash_original": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574"
+    },
+    {
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-manifest-20261218T0342Z.json",
+      "hash_sauvegarde": "45DE4FADCE95D37D8FFB2C1D0AF36829DA0CC2AD33A835672410F29C6C133C3D",
+      "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-manifest-20261218T0342Z.json.bak.20261218T2017Z",
+      "hash_original": "45DE4FADCE95D37D8FFB2C1D0AF36829DA0CC2AD33A835672410F29C6C133C3D"
+    }
+  ],
+  "head_apres": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+  "branche": "main",
+  "message": "feat(snapshot): depot snapshot v2 C718E3E8 + constellation + manifeste",
+  "fichiers_committes": [
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json",
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\constellation-regeneration-C718E3E8-20261218T0342Z.json",
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-manifest-20261218T0342Z.json"
+  ],
+  "head_avant": "7ab31d50c83f7f0b293d2010d6ed4d5862c8b307",
+  "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+  "commit_exitcode": 0
+}

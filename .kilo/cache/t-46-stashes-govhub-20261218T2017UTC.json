@@ -1,0 +1,77 @@
+{
+  "genere_utc": "2026-12-18T20:17:31Z",
+  "depot": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+  "nb_stashes": 8,
+  "stashes": [
+    {
+      "stash": "stash@{0}",
+      "message": "stash@{0}: WIP on main: 254c7be2 docs(governance): add ADR for neurosemantic/neurosymbolic pole",
+      "stat": "",
+      "resume_patch": "",
+      "hash_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nb_lignes_patch": 1
+    },
+    {
+      "stash": "stash@{1}",
+      "message": "stash@{1}: WIP on main: 254c7be2 docs(governance): add ADR for neurosemantic/neurosymbolic pole",
+      "stat": "SWARM.yaml | 5 +++++\n 1 file changed, 5 insertions(+)",
+      "resume_patch": "diff --git a/SWARM.yaml b/SWARM.yaml\nindex c66ac671..72d978dc 100644\n--- a/SWARM.yaml\n+++ b/SWARM.yaml\n@@ -284,6 +284,11 @@ events:\n   source_node: SKILLS\n   timestamp: '2026-12-11T06:20:34.841460+00:00'\n   type: post_merge_sync_failed\n+- details:\n+    sha: a5ad09e644c4\n+  source_node: SKILLS\n+  timestamp: '2026-12-17T00:01:11.947447+00:00'\n+  type: post_merge_sync_ok\n nodes:\n   CTULU:",
+      "hash_patch": "71911d3de7c6395f1b9d263b8b3e77296713d3215643032d71cddeed4f3d2620",
+      "nb_lignes_patch": 17
+    },
+    {
+      "stash": "stash@{2}",
+      "message": "stash@{2}: On feat/sot-127-alignment: modifs preexistantes non liees",
+      "stat": ".githooks/commit-msg                | 138 ++-------------\n .githooks/pre-commit                |  59 +++++--\n .githooks/pre-push                  | 324 +++---------------------------------\n .repo-identity.yaml                 |  63 +++----\n scripts/ontology_gate_allowlist.txt |   9 +\n 5 files changed, 130 insertions(+), 463 deletions(-)",
+      "resume_patch": "diff --git a/.githooks/commit-msg b/.githooks/commit-msg\nindex 45cfd4d6..02d7324e 100644\n--- a/.githooks/commit-msg\n+++ b/.githooks/commit-msg\n@@ -1,120 +1,18 @@\n-#!/usr/bin/env python3\n-\"\"\"EECS Commit-Msg Hook - Message Structure Enforcement\n- \n-Validates commit message format:\n-- Conventional Commits: type(scope): description\n-- IntentHash¹¹: 0xH0_CONTEXT_YYYYMMDDTHHMMZ\n-- Title length: 10-72 chars (excluding prefix)\n-\n-Usage:\n-  git config core.hooksPath .githooks",
+      "hash_patch": "67a59fe3f2e668f727adda3e3ece2a2dea7d7af123985a043a6baad085618454",
+      "nb_lignes_patch": 628
+    },
+    {
+      "stash": "stash@{3}",
+      "message": "stash@{3}: WIP on feat/postmortem-sync-verify-20261214: d1fd6f47 feat(GOVERNANCE-HUB): referencer contrat canonique post-mortem-sota L0",
+      "stat": "multi-repo-governance.yaml |  5 +++++\n repos_poles_final.txt      |  1 +\n sot/L3-CITIZENS.yaml       | 35 ++++++++++++++++++++++++++++++++++-\n sot/L4-TOOLS.yaml          |  2 +-\n 4 files changed, 41 insertions(+), 2 deletions(-)",
+      "resume_patch": "diff --git a/multi-repo-governance.yaml b/multi-repo-governance.yaml\nindex 5d6b173f..9b3d9b82 100644\n--- a/multi-repo-governance.yaml\n+++ b/multi-repo-governance.yaml\n@@ -333,6 +333,11 @@ branch_routing:\n           target: \"disque: scripts/hub_registry_check.py (100% SOT classee, evidence presente)\"\n           p99_ms: 1000\n           timeout_ms: 5000\n+        - name: \"rlm_metrics_freshness\"\n+          hub_level: \"L2\"\n+          target: \"disque: L1-INFRA/RLM-METRICS (fraicheur par mtime)\"\n+          p99_ms: 200\n+          timeout_ms: 1000\n \n # === BRANCH VALIDATION ===",
+      "hash_patch": "6b20cf8c43a043016ea816fa66377f9bac1506d03ea5e1429274d888f67c6fb0",
+      "nb_lignes_patch": 89
+    },
+    {
+      "stash": "stash@{4}",
+      "message": "stash@{4}: WIP on fix/pre-commit-violations-govhub: b2b77032 feat(GOV): add INTENT MOC DOM discovery autopoietique",
+      "stat": "PRD-MOC/PRD-MOC-000-index.md | 2 ++\n 1 file changed, 2 insertions(+)",
+      "resume_patch": "diff --git a/PRD-MOC/PRD-MOC-000-index.md b/PRD-MOC/PRD-MOC-000-index.md\nindex b9958b24..aad45215 100644\n--- a/PRD-MOC/PRD-MOC-000-index.md\n+++ b/PRD-MOC/PRD-MOC-000-index.md\n@@ -1301,3 +1301,5 @@\n | PRD-MOC-BITNET-ENV2-ROADMAP-20261202 | approved | `PRD-MOC-BITNET-ENV2-ROADMAP-20261202.md` |\n | PRD-MOC-GEN-025-recherche-rapide-env2-2026-12-02 | proposed | `PRD-MOC/general/PRD-MOC-GEN-025-recherche-rapide-env2-2026-12-02.md` |\n | PRD-MOC-GEN-026-integration-rules-repos-2026-12-03 | proposed | `PRD-MOC/general/PRD-MOC-GEN-026-integration-rules-repos-2026-12-03.md` |\n+| PRD-MOC-GEN-084-cdp-chromium-m3-memory-pole-integration-2026-12-03 | implemented | `PRD-MOC/general/PRD-MOC-GEN-084-cdp-chromium-m3-memory-pole-integration-2026-12-03.md` |\n+| PRD-MOC-GEN-085-dax-procedural-memory-admg-lean-2026-12-03 | implemented | `PRD-MOC/general/PRD-MOC-GEN-085-dax-procedural-memory-admg-lean-2026-12-03.md` |\n",
+      "hash_patch": "3b28e52ae21c3514911ba1b6882e8edbe6748a6e3f6a9a13612847acd6390c70",
+      "nb_lignes_patch": 11
+    },
+    {
+      "stash": "stash@{5}",
+      "message": "stash@{5}: On adr/worktree-ghost-buster: wip-other-changes",
+      "stat": "RUNTIME/channels/tc.issue.jsonl | 2 ++\n RUNTIME/leases.jsonl            | 5 +++++\n SWARM.yaml                      | 5 +++++\n 3 files changed, 12 insertions(+)",
+      "resume_patch": "diff --git a/RUNTIME/channels/tc.issue.jsonl b/RUNTIME/channels/tc.issue.jsonl\nindex aa072fd4..5a9d445e 100644\n--- a/RUNTIME/channels/tc.issue.jsonl\n+++ b/RUNTIME/channels/tc.issue.jsonl\n@@ -247,3 +247,5 @@\n {\"chain_id\": \"batmcp\", \"stage\": \"issue\", \"art_type\": \"synapse\", \"art_id\": \"batmcp\", \"intent_hash\": null, \"source_repo\": \"GOVERNANCE-HUB\", \"source_path\": \"config/mcp_deps.yaml\", \"status\": \"down\", \"ts\": \"2026-09-25T17:12:08.065+00:00\", \"grade\": \"D4\"}\n {\"chain_id\": \"kix\", \"stage\": \"issue\", \"art_type\": \"synapse\", \"art_id\": \"kix\", \"intent_hash\": null, \"source_repo\": \"GOVERNANCE-HUB\", \"source_path\": \"config/mcp_deps.yaml\", \"status\": \"down\", \"ts\": \"2026-09-25T17:12:10.520+00:00\", \"grade\": \"D4\"}\n {\"chain_id\": \"leases:kilo-ragx-12c398\", \"stage\": \"issue\", \"art_type\": \"lease\", \"art_id\": \"leases:kilo-ragx-12c398\", \"intent_hash\": null, \"source_repo\": \"GOVERNANCE-HUB\", \"source_path\": \"RUNTIME/leases.jsonl\", \"status\": \"released\", \"ts\": \"2026-10-11T00:24:17.911+00:00\", \"grade\": \"\"}\n+{\"chain_id\": \"catalog-2026-10-22T01:47:38\", \"stage\": \"issue\", \"art_type\": \"harness_catalog\", \"art_id\": \"catalog-2026-10-22T01:47:38\", \"intent_hash\": null, \"source_repo\": \"GOVERNANCE-HUB\", \"source_path\": \"RUNTIME/harness/catalog.json\", \"status\": \"degraded\", \"ts\": \"2026-10-22T01:48:02.343+00:00\", \"grade\": \"D3\"}\n+{\"chain_id\": \"trix-mcp\", \"stage\": \"issue\", \"art_type\": \"synapse\", \"art_id\": \"trix-mcp\", \"intent_hash\": null, \"source_repo\": \"GOVERNANCE-HUB\", \"source_path\": \"config/mcp_deps.yaml\", \"status\": \"down\", \"ts\": \"2026-10-22T03:12:06.921+00:00\", \"grade\": \"D4\"}\ndiff --git a/RUNTIME/leases.jsonl b/RUNTIME/leases.jsonl\nindex 9f0c7f69..da551f86 100644\n--- a/RUNTIME/leases.jsonl\n+++ b/RUNTIME/leases.jsonl\n@@ -53,3 +53,8 @@",
+      "hash_patch": "44fa725eb2f177d9d86a45a77b971857e868fa95162597da0b849c32b8705816",
+      "nb_lignes_patch": 40
+    },
+    {
+      "stash": "stash@{6}",
+      "message": "stash@{6}: On feat/session-a-extended-roadmap-20261013: session2-closeout-artifacts",
+      "stat": "RUNTIME/leases.jsonl    | 70 +++++++++++++++++++++++++++++++++++++++++++++++++\n RUNTIME/nexus_wal.jsonl |  7 +++++\n 2 files changed, 77 insertions(+)",
+      "resume_patch": "diff --git a/RUNTIME/leases.jsonl b/RUNTIME/leases.jsonl\nindex 9f0c7f69..f689f7f3 100644\n--- a/RUNTIME/leases.jsonl\n+++ b/RUNTIME/leases.jsonl\n@@ -53,3 +53,73 @@\n {\"ts\":\"2026-10-11T03:55:37.2816250+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-12c398\",\"repo\":\"GOVERNANCE-HUB\"}\n {\"ts\":\"2026-10-11T04:17:31.8442087+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-12c398\",\"repo\":\"GOVERNANCE-HUB\"}\n {\"ts\":\"2026-10-11T00:53:34.8610837+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-ab88df\",\"repo\":\"RAGX\"}\n+{\"ts\":\"2026-10-13T05:58:31.3276231+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-guard-track-dc5c5b\",\"repo\":\"DevTools\"}\n+{\"ts\":\"2026-10-13T07:25:26.3390060+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-dt-clean-d21690\",\"repo\":\"DevTools\"}\n+{\"ts\":\"2026-10-13T06:28:07.4237064+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-ff2727\",\"repo\":\"RAGX\"}\n+{\"ts\":\"2026-10-13T06:16:12.1853600+02:00\",\"action\":\"release\",\"session_id\":\"kilo-gov-443032\",\"repo\":\"GOVERNANCE-HUB\"}\n+{\"ts\":\"2026-10-13T06:20:17.1283759+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-t406-c60d9a\",\"repo\":\"GOVERNANCE-HUB\"}\n+{\"ts\":\"2026-10-13T06:16:37.4390195+02:00\",\"action\":\"release\",\"session_id\":\"kilo-govhub-e6-b35079\",\"repo\":\"GOVERNANCE-HUB\"}\n+{\"ts\":\"2026-10-13T06:17:25.8401651+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-t406t-6bb85e\",\"repo\":\"WAZAA\"}",
+      "hash_patch": "9fa002aa6436f29d932072dc44422dda55ceb51ba422addcf8f3247e2d0dc5fd",
+      "nb_lignes_patch": 94
+    },
+    {
+      "stash": "stash@{7}",
+      "message": "stash@{7}: On main: runtime concurrent state",
+      "stat": "RUNTIME/leases.jsonl | 1 +\n SWARM.yaml           | 5 +++++\n 2 files changed, 6 insertions(+)",
+      "resume_patch": "diff --git a/RUNTIME/leases.jsonl b/RUNTIME/leases.jsonl\nindex 9f0c7f69..b695a01b 100644\n--- a/RUNTIME/leases.jsonl\n+++ b/RUNTIME/leases.jsonl\n@@ -53,3 +53,4 @@\n {\"ts\":\"2026-10-11T03:55:37.2816250+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-12c398\",\"repo\":\"GOVERNANCE-HUB\"}\n {\"ts\":\"2026-10-11T04:17:31.8442087+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-12c398\",\"repo\":\"GOVERNANCE-HUB\"}\n {\"ts\":\"2026-10-11T00:53:34.8610837+02:00\",\"action\":\"release\",\"session_id\":\"kilo-ragx-ab88df\",\"repo\":\"RAGX\"}\n+{\"ts\":\"2026-10-12T02:26:43.3467277+02:00\",\"action\":\"release\",\"session_id\":\"kilocode\",\"repo\":\"GOVERNANCE-HUB\"}\ndiff --git a/SWARM.yaml b/SWARM.yaml\nindex 6b3b23f1..a97f5975 100644\n--- a/SWARM.yaml\n+++ b/SWARM.yaml\n@@ -224,6 +224,11 @@ events:\n   source_node: unified-design",
+      "hash_patch": "5077c18b2bf84a8900ba282a356fd8a10fbfe8c66a17f3d853158d70d4bcb7e1",
+      "nb_lignes_patch": 26
+    }
+  ],
+  "doublons_prouves": [],
+  "restoration_test": {
+    "testee": true,
+    "resultat": "échec creation worktree",
+    "detail": "Preparing worktree (checking out 'main')\nfatal: 'main' is already used by worktree at 'D:/DO/WEB/TOOLS/L0-CANON/GOVERNANCE-HUB'\n"
+  }
+}

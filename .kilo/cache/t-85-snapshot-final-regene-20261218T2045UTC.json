@@ -1,0 +1,23 @@
+{
+  "genere_utc": "2026-12-18T20:45:15Z",
+  "pass1": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-final-pass1-20261218T2045UTC.json",
+  "pass1_hash": "6a451fa7dea808be31138781d530e4f1b8b7f3c1f7c933f811b5e902515b1520",
+  "pass2": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-final-pass2-20261218T2045UTC.json",
+  "pass2_hash": "6a451fa7dea808be31138781d530e4f1b8b7f3c1f7c933f811b5e902515b1520",
+  "identiques": true,
+  "diff_vs_snapshot_T7": [
+    {
+      "champ": "racines.SKILLS.head",
+      "T7": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+      "final": "b598ad6bbe38dfe46596c3f6a6e67e03574096a6",
+      "explication": "HEAD avancé par commit local (doc/skill) pendant le plan"
+    },
+    {
+      "champ": "dax",
+      "T7": "{'roadmaps': 8, 'proofs': 3675, 'git_proofs': 2308, 'entites_par_pilote': {}}",
+      "final": "{'roadmaps': 8, 'proofs': 3675, 'git_proofs': 2308, 'entites_par_pilote': {'SKILLS': 0, 'CITIZENS': 0, 'GOVERNANCE-HUB': 0, 'RULES': 0, 'DAX': 0, 'DevTools': 0, 'PRIMUS': 0, 'WEB-ROOT': 0, 'WAZAA': 0}}",
+      "explication": "chiffres DAX recomptés"
+    }
+  ],
+  "nb_diff": 2
+}

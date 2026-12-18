@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T21:57:17Z",
+  "tache": "T-09",
+  "objectif": "Verifier qu aucune suppression n a eu lieu sur CITIZENS",
+  "head": "11f1837ee54ddd44c35284e2f87458ee9a561cae",
+  "status_lignes": 22,
+  "suppression": 0,
+  "conclusion": "Aucune suppression (HEAD inchange, aucun fichier supprime)"
+}

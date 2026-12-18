@@ -1,0 +1,76 @@
+{
+  "genere_utc": "2026-12-18T20:11:30Z",
+  "registres": [
+    {
+      "registre": "SKILLS REGISTRY",
+      "compteur": 665,
+      "source": "REGISTRY.yaml total_skills (déclaré) + comptage réel 665 (T-32)",
+      "date": "2026-12-18",
+      "contradictions": "SKILLS MANIFEST annonce 174 (écart 491 non expliqué) ; disque 846 tracked / 849 fichier (T-31) ; 10 chemins manquants (T-32)"
+    },
+    {
+      "registre": "SKILLS MANIFEST",
+      "compteur": 174,
+      "source": "MANIFEST.json skillsCount (T-2)",
+      "date": "2026-12-18",
+      "contradictions": "écart avec REGISTRY 665 (491 de moins)"
+    },
+    {
+      "registre": "CITIZENS.yaml",
+      "compteur": 200,
+      "source": "meta.total (T-3)",
+      "date": "2026-12-18",
+      "contradictions": "cible 261 non atteinte ; 96 orphelins (T-3) ; anciens compteurs 47/98/108/188/261 contradictoires (T-39)"
+    },
+    {
+      "registre": "VEX",
+      "compteur": 56,
+      "source": "fichiers vex.yaml individuels dans CITIZENS/citizens/ (T-34)",
+      "date": "2026-12-18",
+      "contradictions": "144 citoyens CITIZENS non couverts par VEX individuel (écart de couverture)"
+    },
+    {
+      "registre": "SOT (known_repositories.yaml)",
+      "compteur": 189,
+      "source": "à confirmer (T-51)",
+      "date": "2026-12-18",
+      "contradictions": "anciens compteurs annoncés 152/189/209/220+ contradictoires (T-51)"
+    },
+    {
+      "registre": "TOPOS",
+      "compteur": 62,
+      "source": "registry entries (T-55)",
+      "date": "2026-12-18",
+      "contradictions": "topology.yaml invalide en copie (T-55), doublons à traiter"
+    },
+    {
+      "registre": "NEXUS",
+      "compteur": 0,
+      "source": "aucune couche epic/roadmap/task (T-15, couche créée en proposed)",
+      "date": "2026-12-18",
+      "contradictions": "coquilles *_ir vides (T-57), statut proposed non confirmé"
+    },
+    {
+      "registre": "REPO-STANDARDS",
+      "compteur": 51,
+      "source": "dossiers (T-58)",
+      "date": "2026-12-18",
+      "contradictions": "cœur RSS à isoler, carte consommateurs à affiner"
+    },
+    {
+      "registre": "DAX",
+      "compteur": {
+        "proofs": 3675,
+        "git_proofs": 2308,
+        "roadmaps": 8,
+        "dax_entities_unified": 296,
+        "entities": 1123
+      },
+      "source": "skills_database.db (copie lecture-seule, T-22/T-23)",
+      "date": "2026-12-18",
+      "contradictions": "dax_entities_unified a 296 entités mais 0 par source_repo connue ; 10 proofs hash vide (T-25) ; 2 tables en conflit (T-22)"
+    }
+  ],
+  "nb_registres": 9,
+  "conclusion": "Chaque registre a un compteur et une source ; contradictions résiduelles listées ci-dessus."
+}

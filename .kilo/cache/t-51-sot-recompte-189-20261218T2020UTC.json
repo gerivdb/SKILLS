@@ -1,0 +1,25 @@
+{
+  "genere_utc": "2026-12-18T20:20:59Z",
+  "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\known_repositories.yaml",
+  "total_entrees": 189,
+  "par_strate": {
+    "L0-CANON": 35,
+    "L1-INFRA": 13,
+    "L2-PLATFORM": 27,
+    "L3-CITIZENS": 11,
+    "L4-TOOLS": 88,
+    "L5-ARCHIVE": 2,
+    "L6-WORK": 4,
+    "exceptions": 3,
+    "external": 4,
+    "forks": 2
+  },
+  "actifs": 0,
+  "dormants": 0,
+  "nb_sub_manifests": 10,
+  "ecart_vs_152": 37,
+  "ecart_vs_189": 0,
+  "ecart_vs_209": -20,
+  "ecart_vs_220": -31,
+  "note": "Total = somme des entry_count des sub_manifests (189). Compteurs annoncés 152/189/209/220+ à tracer à leur source (datée)."
+}

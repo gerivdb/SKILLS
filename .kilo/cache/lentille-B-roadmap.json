@@ -1,0 +1,65 @@
+{
+  "nom": "roadmap",
+  "horodatage": {
+    "releve_utc": "2026-12-18T19:47:51Z",
+    "snapshot_utc": "2026-12-18T20:14:00Z",
+    "generation_utc": "2026-12-18T19:52:36Z"
+  },
+  "totaux": {
+    "epics": 193,
+    "roadmaps": 39,
+    "taches": 26,
+    "fichiers": 258
+  },
+  "par_pilote": {
+    "SKILLS": {
+      "epics": 25,
+      "roadmaps": 11,
+      "taches": 0,
+      "fichiers": 36
+    },
+    "GOVERNANCE-HUB": {
+      "epics": 102,
+      "roadmaps": 11,
+      "taches": 0,
+      "fichiers": 113
+    },
+    "DAX": {
+      "epics": 1,
+      "roadmaps": 1,
+      "taches": 1,
+      "fichiers": 3
+    },
+    "TOPOS": {
+      "epics": 58,
+      "roadmaps": 16,
+      "taches": 0,
+      "fichiers": 74
+    },
+    "NEXUS": {
+      "epics": 0,
+      "roadmaps": 0,
+      "taches": 0,
+      "fichiers": 0
+    },
+    "REPO-STANDARDS": {
+      "epics": 0,
+      "roadmaps": 0,
+      "taches": 0,
+      "fichiers": 0
+    },
+    "WAZAA": {
+      "epics": 0,
+      "roadmaps": 0,
+      "taches": 0,
+      "fichiers": 0
+    },
+    "unified-design": {
+      "epics": 7,
+      "roadmaps": 0,
+      "taches": 25,
+      "fichiers": 32
+    }
+  },
+  "reference_constellation": "201 epics / 48 roadmaps / 36 taches (a confirmer ou infirmer)"
+}

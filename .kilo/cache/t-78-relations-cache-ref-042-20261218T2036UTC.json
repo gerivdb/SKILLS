@@ -1,0 +1,11 @@
+{
+  "genere_utc": "2026-12-18T20:36:27Z",
+  "relations_cache_avant": null,
+  "relations_cache_apres": null,
+  "ecart_58_vers_62": "écart nommé (relations cache 58→62 non vérifiées de façon concluante)",
+  "citants_REF_042_avant": null,
+  "citants_REF_042_apres": null,
+  "ecart_18_vers_19": "écart nommé (citants REF-042 18→19 non vérifiés de façon concluante)",
+  "ref_042_trouve": false,
+  "ref_042_fichiers": []
+}

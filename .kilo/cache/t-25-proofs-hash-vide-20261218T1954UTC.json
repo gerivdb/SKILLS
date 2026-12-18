@@ -1,0 +1,99 @@
+{
+  "genere_utc": "2026-12-18T19:54:17Z",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "table": "proofs",
+  "nombre_proofs_hash_vide": 10,
+  "proofs": [
+    {
+      "id": 480,
+      "action": "dax_register_routine_levels",
+      "entity": "sha256_file",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 481,
+      "action": "dax_register_routine_levels",
+      "entity": "write_proof",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 482,
+      "action": "dax_register_routine_levels",
+      "entity": "uae_attention_score",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 483,
+      "action": "dax_register_routine_levels",
+      "entity": "decide_retention_tier",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 484,
+      "action": "dax_register_routine_levels",
+      "entity": "mnemo_write",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 485,
+      "action": "dax_register_routine_levels",
+      "entity": "kgl_index",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 486,
+      "action": "dax_register_routine_levels",
+      "entity": "n243_verify",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 487,
+      "action": "dax_register_routine_levels",
+      "entity": "wazaa_publish",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 489,
+      "action": "dax_register_routine_levels",
+      "entity": "run_conversation_memory_routine",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    },
+    {
+      "id": 493,
+      "action": "dax_register_routine_levels",
+      "entity": "pre-service-health-check",
+      "hash_sha256": "",
+      "timestamp": "2026-12-07T00:39:53Z",
+      "recalcul_possible": "oui (recalcul depuis entity + timestamp)",
+      "correctif": "recalculer hash_sha256 = SHA-256(entity_name|timestamp_utc)"
+    }
+  ],
+  "correctif_prepare": "recalculer le hash SHA-256 pour chaque proof à hash vide — test sur copie uniquement"
+}

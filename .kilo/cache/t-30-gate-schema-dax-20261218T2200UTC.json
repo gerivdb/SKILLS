@@ -1,0 +1,10 @@
+{
+  "genere_utc": "2026-12-18T22:00:10Z",
+  "tache": "T-30",
+  "objectif": "Gate schema DAX prepare en une ligne",
+  "gate": "GATE-DAX-SCHEMA : migration testee sur copie (integrite OK, cles OK, rollback par restauration sauvegarde hashee), chiffres avants/apres consignes ; application a la DB reelle NON executee dans ce plan.",
+  "migration_testee": true,
+  "integrite_ok": true,
+  "rollback_demontré": true,
+  "application_db_reelle": false
+}

@@ -1,0 +1,94 @@
+{
+  "genere_utc": "2026-12-18T19:45:46Z",
+  "objectif": "Confirmer ou refuter RM-04 a RM-07 par source primaire DAX (fichier sur disque + entree DB)",
+  "criteres": "Existence confirmee uniquement si fichier sur disque ET entree DB presents",
+  "rms": {
+    "RM-04": {
+      "rm": "RM-04",
+      "route_db": {
+        "trouve": true,
+        "detail": [
+          "Pilote TOPOS (RM-04)",
+          "1.0.0",
+          "proposed",
+          "8c654210b08cd3d8c0b43d0c14383a60456fcfd2040c518275d975a433ab668c",
+          "2026-12-18T03:03:19.273937+00:00"
+        ]
+      },
+      "route_disque": {
+        "trouve": false,
+        "chemin": null,
+        "hash_sha256": null
+      },
+      "statut": "partiel_db_seulement"
+    },
+    "RM-05": {
+      "rm": "RM-05",
+      "route_db": {
+        "trouve": true,
+        "detail": [
+          "Pilote NEXUS (RM-05)",
+          "1.0.0",
+          "proposed",
+          "a7f4c87c11a249fe3bb4c85374fb4ce879b23087e6155c9ff8ff21f082408c8d",
+          "2026-12-18T03:03:19.273937+00:00"
+        ]
+      },
+      "route_disque": {
+        "trouve": false,
+        "chemin": null,
+        "hash_sha256": null
+      },
+      "statut": "partiel_db_seulement"
+    },
+    "RM-06": {
+      "rm": "RM-06",
+      "route_db": {
+        "trouve": true,
+        "detail": [
+          "Pilote REPO-STANDARDS (RM-06)",
+          "1.0.0",
+          "proposed",
+          "c93153024de36dbe9a56aa42355244f70c785c82d1d74c25f0f6a95b908fc726",
+          "2026-12-18T03:03:19.273937+00:00"
+        ]
+      },
+      "route_disque": {
+        "trouve": false,
+        "chemin": null,
+        "hash_sha256": null
+      },
+      "statut": "partiel_db_seulement"
+    },
+    "RM-07": {
+      "rm": "RM-07",
+      "route_db": {
+        "trouve": true,
+        "detail": [
+          "Pilote unified-design (RM-07)",
+          "1.0.0",
+          "proposed",
+          "7ff35591ecc1b83105e67081cccf06741e16e7be35e8c1dfb54aed9b57441a68",
+          "2026-12-18T03:03:19.273937+00:00"
+        ]
+      },
+      "route_disque": {
+        "trouve": false,
+        "chemin": null,
+        "hash_sha256": null
+      },
+      "statut": "partiel_db_seulement"
+    }
+  },
+  "roadmaps_db_total": 8,
+  "roadmaps_db_noms": [
+    "Pilote DAX (RM-03)",
+    "Pilote GOVERNANCE-HUB (RM-02)",
+    "Pilote NEXUS (RM-05)",
+    "Pilote REPO-STANDARDS (RM-06)",
+    "Pilote SKILLS (RM-01)",
+    "Pilote TOPOS (RM-04)",
+    "Pilote unified-design (RM-07)",
+    "gerivdb/GeriCode"
+  ]
+}

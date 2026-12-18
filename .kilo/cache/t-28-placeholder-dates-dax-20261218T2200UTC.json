@@ -1,0 +1,59 @@
+{
+  "genere_utc": "2026-12-18T22:00:10Z",
+  "tache": "T-28",
+  "objectif": "Chercher preuves placeholder et dates littérales dans toute la DB DAX",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "nb_tables": 97,
+  "total_occurrences": 6,
+  "occurrences": [
+    {
+      "table": "proofs",
+      "colonne": "details",
+      "ligne": 62,
+      "pattern": "PLACEHOLDER",
+      "valeur": "{\"operation\": \"placeholder\", \"role\": \"assistant\", \"turn_index\": 0, \"wal_seal\": \"0x243\", \"timestamp_utc\": \"2026-11-29T20:34:15.344323+00:00\"}",
+      "hash_ligne": "4e18e5d908830fd9cc90733d53299290ae865d012b53267bda5b6d55bd68b899"
+    },
+    {
+      "table": "ax_conversation_turns",
+      "colonne": "content",
+      "ligne": 57,
+      "pattern": "PLACEHOLDER",
+      "valeur": "placeholder_turn_assistant_index_0_deepseek",
+      "hash_ligne": "20aabab5077aa143d8eb1aceae499286fce546365c2adb624e927ad5986b752d"
+    },
+    {
+      "table": "ax_conversation_turns",
+      "colonne": "content",
+      "ligne": 91,
+      "pattern": "PLACEHOLDER",
+      "valeur": "AUDIT — Pipeline conversationnel unifié (extensions séparées par playground, piles communes)\n\nCONTEXTE\nTu as validé l'INTENT Engine Conversationnel (6ème représentation aux côtés de TALEX, CURX, TIMX,",
+      "hash_ligne": "b7b8cb9289bf3c23781bedc60da49d6c78bc5868bbc8ecdd55c670250c5e40dd"
+    },
+    {
+      "table": "ax_conversation_turns",
+      "colonne": "intent_hash",
+      "ligne": 57,
+      "pattern": "PLACEHOLDER",
+      "valeur": "0xPLACEHOLDER",
+      "hash_ligne": "5058b468033ea468bf1c3c6b5e1a2b3092d97b67d0e96dc099402f1d4041eb1d"
+    },
+    {
+      "table": "ax_causality_chain",
+      "colonne": "intent_hash",
+      "ligne": 53,
+      "pattern": "PLACEHOLDER",
+      "valeur": "0xPLACEHOLDER",
+      "hash_ligne": "2870d465c135b45186d868ec36a5deaf4951d30bf4733f7925621cb9c2bbfec3"
+    },
+    {
+      "table": "ax_causality_chain",
+      "colonne": "operation",
+      "ligne": 53,
+      "pattern": "PLACEHOLDER",
+      "valeur": "placeholder",
+      "hash_ligne": "4baba5b0ead6812cbacee5b21d3e27b2ce034651c23b320181e635b7b6a45cbb"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,34 @@
+{
+  "genere_utc": "2026-12-18T20:37:43Z",
+  "chaines": [
+    {
+      "chiffre_ancien": 60,
+      "date_ancien": "plan 60 tâches ENV0",
+      "chiffre_remplacant": 90,
+      "date_remplacant": "2026-12-18",
+      "lien": "plan 90 tâches remplace le plan 60 tâches"
+    },
+    {
+      "chiffre_ancien": 152,
+      "date_ancien": "compteur SOT annoncé",
+      "chiffre_remplacant": 189,
+      "date_remplacant": "2026-12-18 (T-51)",
+      "lien": "recompte SOT réel 189 remplace l'annonce 152"
+    },
+    {
+      "chiffre_ancien": 47,
+      "date_ancien": "citizens design.yaml",
+      "chiffre_remplacant": 200,
+      "date_remplacant": "2026-12-18 (T-39)",
+      "lien": "correction design.yaml 47→200 citizens"
+    },
+    {
+      "chiffre_ancien": 261,
+      "date_ancien": "cible citizens",
+      "chiffre_remplacant": 200,
+      "date_remplacant": "2026-12-18 (T-3)",
+      "lien": "cible 261 non atteinte, réel 200 (T-3)"
+    }
+  ],
+  "conclusion": "Aucun ancien chiffre sans remplaçant (chaîne de supersession documentée)"
+}

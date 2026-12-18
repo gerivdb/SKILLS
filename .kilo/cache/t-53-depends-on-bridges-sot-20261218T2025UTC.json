@@ -1,0 +1,1877 @@
+{
+  "genere_utc": "2026-12-18T20:25:37Z",
+  "entrees": [
+    {
+      "nom_exact": "gerivdb/VOLTX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BRAIN",
+      "depends_on": [
+        "gerivdb/WAZAA"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ONTOLOGY",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/GOVERNANCE-HUB",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RHAI",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RAGX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CUBE-A",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BLO",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/FERMI-EVER",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/GOST",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/unified-design",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/personae",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/connard-design",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/morphohdl-anamorphic-growth",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/triadic-compound-eye",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/sonar-driven-design",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ATLAS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/FORGE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/HERMES",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/MATRIX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/MIMIR",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TQL",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CONTAINER-ORCHESTRATOR",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/OPENCLAW-CLI",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TALEX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/SABRE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TLM-LANG",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BDCP-CORE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/Alfred",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ENV3-repo",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/SESSION-GATE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/MAX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/STRAX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RULES",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/SYNGREP",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L0-CANON.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/NEXUS",
+      "depends_on": [
+        "gerivdb/BRAIN",
+        "gerivdb/CTULU"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KIVA",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/GATEWAY-MANAGER",
+      "depends_on": [
+        "gerivdb/NEXUS"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ECOS-CLI",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KIVA-CLI",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/LLM-CORE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/LLM-REPO",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TOPOS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/UAE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BOINC-LLM-P2P",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ARGUS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/DAX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/NUX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L1-INFRA.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/GeriCode",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/PLIX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KEEL",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BRAIN-CLI",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/DAG-3",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-MDU",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/PULSE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/EMIT",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BIRDY",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CURX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ROOTX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-CONFIG",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-GRAPH",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-DEPLOY",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-SECURE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-INCIDENT",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-RELEASE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-METRICS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KIX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/MOX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/WEBX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BRAIN-DOCS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TIMX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/QUANTX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KEEP-X",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/WISPX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L2-PLATFORM.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/VEX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/LOOPX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/FLUENCE",
+      "depends_on": [
+        "gerivdb/CANDIDATOR",
+        "gerivdb/DATA-MINER"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/IRIS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KRONOS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/STYX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/LLUX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CITIZENS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/FLUX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/LORX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/DOC-UNIV-DEV",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L3-CITIZENS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/SPIDX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KORX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/OBS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/OBSCURA",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BATVERSE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TRIX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/N243",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/PHOTON",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/PIANO",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/DEEP-X",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/GEM-X",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/WAZAA",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TALKX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/RLM-243",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KG-CAUSAL",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/VERSES",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/INFX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/JEVX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KG-L",
+      "depends_on": [
+        "gerivdb/KG-CAUSAL"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CAPTA-4D",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CLINE",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CTULU",
+      "depends_on": [
+        "gerivdb/WAZAA"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CodeDB-E5620",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BatMCP",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/SKILLS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/REPO-STANDARDS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ADMG-ML",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/teamlore",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BUZZ-X",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/PRIMUS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/FLEX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KALA",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/NODEX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/Gitnote",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/LYCOS",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/opensrc",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/GERI-VON-DER-BITSH",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/HOLMES",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/TOOL-FACTORY-1",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/Mnemo-SRC",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/PITCH-1",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/vscode-lm-proxy",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/vsix-ai-orchestrator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/VDB",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/DATA-MINER",
+      "depends_on": [
+        "gerivdb/TOOL-FACTORY-1"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/Mnemo",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/KG-TEST",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ecos-multi-repo-sync-sovereign",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/UNKERNEL-X",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-bridge-gap-analyzer",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-champion-evaluator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-cycle-runner",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/auto-dev-dead-end-recorder",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/box-quota-manager",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/box-resource-allocator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/box-stratum-leaser",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/cdp-manifest-auto-fixer",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/cdp-open-gemini",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/chromium-embedded-extensions-registry",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/chromium-extension-lifecycle-manager",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/post-mortem-analysis",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/pre-execution-import-validator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/routine-abstraction-validator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/skill.m3.chromium-profile2-verify",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/sot-integrity-validator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/sot-manifest-aggregator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/stratx-citizen-registry",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/stratx-resource-coordinator",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/tool-selection-pre-routine",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/topos-registry-auditor",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/unkernel-extension-lifecycle-manager",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/webx-auto-governance-controller",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/webx-pole-web",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/webx-port-sentinel",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/webx-quota-auditor",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/webx-unkernel-cdp-proxy",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/webx-unkernel-extension-host",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/webx-vex-enroller-auto",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-extension-state-compressor",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-piano-diff-delta",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-q243-encoder",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-syngrep-sealer",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/wisp-x-lifecycle",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/DevTools",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "janus_involution",
+      "depends_on": [
+        "gerivdb/DAG-3"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L4-TOOLS.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/geri-cms-2-07-36-90",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L5-ARCHIVE.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ARX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L5-ARCHIVE.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/GERIBOOKING",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L6-WORK.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/CANDIDATOR",
+      "depends_on": [
+        "gerivdb/TOOL-FACTORY-1"
+      ],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L6-WORK.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/LP",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L6-WORK.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/WORX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\L6-WORK.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/ENV3",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\exceptions.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/BOX",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\exceptions.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "ggerganov/llama.cpp",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\external.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "githubnext/localjev-upstream",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\external.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "mohalmah/google-appscript-mcp-server",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\external.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "pithings/unkernel",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\external.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/diff0-fork",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\forks.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    },
+    {
+      "nom_exact": "gerivdb/REPOMIX-FORK",
+      "depends_on": [],
+      "bridges": [],
+      "preuve": {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\sot\\forks.yaml",
+        "champs": "depends_on et bridges lus directement dans le sous-manifest SOT"
+      },
+      "jamais_devine": "oui (lu directement dans le SOT)"
+    }
+  ],
+  "nb_entrees": 185,
+  "note": "depends_on et bridges lus depuis les sous-manifests SOT ; champ vide quand la preuve manque, jamais deviné"
+}

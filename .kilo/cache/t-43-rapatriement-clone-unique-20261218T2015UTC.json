@@ -1,0 +1,290 @@
+{
+  "genere_utc": "2026-12-18T20:15:50Z",
+  "zone_triage": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC",
+  "fichiers_rapatries": 35,
+  "fichiers": [
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\.kilo\\plans\\dax-rule-validator\\src\\rules\\m3_cycle_005.rhai",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\.kilo\\plans\\dax-rule-validator\\src\\rules\\m3_cycle_005.rhai",
+      "hash": "2a51b90d4c37e109a2363bc0e634fa01fe96a779574b705aede5af934eb6f433",
+      "hash_copie": "2a51b90d4c37e109a2363bc0e634fa01fe96a779574b705aede5af934eb6f433",
+      "taille": 403,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\.kilo\\plans\\dax-rule-validator\\target\\debug\\dax-rule-validator.d",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\.kilo\\plans\\dax-rule-validator\\target\\debug\\dax-rule-validator.d",
+      "hash": "732e8b9e9b5490b4e3a14ab44db02c60be59df8ed9738f5514fe3dae9454539d",
+      "hash_copie": "732e8b9e9b5490b4e3a14ab44db02c60be59df8ed9738f5514fe3dae9454539d",
+      "taille": 434,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\.kilo\\plans\\dax-rule-validator\\target\\debug\\dax-rule-validator.exe",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\.kilo\\plans\\dax-rule-validator\\target\\debug\\dax-rule-validator.exe",
+      "hash": "9261eca515c5b52027fef5c88700c524d4e5d6492d6eb43253e1d281efee33ae",
+      "hash_copie": "9261eca515c5b52027fef5c88700c524d4e5d6492d6eb43253e1d281efee33ae",
+      "taille": 10675712,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\.kilo\\plans\\dax-rule-validator\\target\\debug\\dax_rule_validator.pdb",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\.kilo\\plans\\dax-rule-validator\\target\\debug\\dax_rule_validator.pdb",
+      "hash": "cf6f42abcc6631aad64abf04b5a387f77ffcaca028f46f36ce44114b7c228dc0",
+      "hash_copie": "cf6f42abcc6631aad64abf04b5a387f77ffcaca028f46f36ce44114b7c228dc0",
+      "taille": 59314176,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-N2_SKILLS-BRIDGE-GAPS.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-N2_SKILLS-BRIDGE-GAPS.md",
+      "hash": "d91d2c29fb464496774ba7e8aed212013c0c4bc0e561c81d8c834789491c522f",
+      "hash_copie": "d91d2c29fb464496774ba7e8aed212013c0c4bc0e561c81d8c834789491c522f",
+      "taille": 491,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-N2_SKILLS-DEDUPLICATE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-N2_SKILLS-DEDUPLICATE.md",
+      "hash": "315c9d61442c7f43bd77f9d5564b7bb32899ad7e408073fda3090768c49d2c6f",
+      "hash_copie": "315c9d61442c7f43bd77f9d5564b7bb32899ad7e408073fda3090768c49d2c6f",
+      "taille": 491,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-N2_SKILLS-MODULARIZE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-N2_SKILLS-MODULARIZE.md",
+      "hash": "4706a0fe3be78ed0eb5d4f22117286b33ea8da9e68b77fcc15a579a166883c1a",
+      "hash_copie": "4706a0fe3be78ed0eb5d4f22117286b33ea8da9e68b77fcc15a579a166883c1a",
+      "taille": 486,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-N2_SKILLS-PURIFY.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-N2_SKILLS-PURIFY.md",
+      "hash": "230e1f903d7f09daefca5f38a0ced2bc75d0a8010b2f92eb47504f0d49963509",
+      "hash_copie": "230e1f903d7f09daefca5f38a0ced2bc75d0a8010b2f92eb47504f0d49963509",
+      "taille": 466,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-N2_SKILLS-REUSE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-N2_SKILLS-REUSE.md",
+      "hash": "3ba21eb204abd754330d5cb0fa9c9322ea44c082d6ae151fd0bb921ba89245f3",
+      "hash_copie": "3ba21eb204abd754330d5cb0fa9c9322ea44c082d6ae151fd0bb921ba89245f3",
+      "taille": 461,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-SKILLS-BRIDGE-GAPS.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-SKILLS-BRIDGE-GAPS.md",
+      "hash": "312cacc2a387d2a96870f6a8fb60a5164d091e5ec9b154ef467ecb8b9cbd9323",
+      "hash_copie": "312cacc2a387d2a96870f6a8fb60a5164d091e5ec9b154ef467ecb8b9cbd9323",
+      "taille": 482,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-SKILLS-DEDUPLICATE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-SKILLS-DEDUPLICATE.md",
+      "hash": "543e7a0abf257e93e5054b7b22ef72b00e4875de2bc4c56e5eb95afaec3f3df1",
+      "hash_copie": "543e7a0abf257e93e5054b7b22ef72b00e4875de2bc4c56e5eb95afaec3f3df1",
+      "taille": 482,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-SKILLS-MODULARIZE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-SKILLS-MODULARIZE.md",
+      "hash": "12a7a4f0efd288c8c3cd73b20d318f03a1e5b4ab97121699c3a10ec8fd6c1610",
+      "hash_copie": "12a7a4f0efd288c8c3cd73b20d318f03a1e5b4ab97121699c3a10ec8fd6c1610",
+      "taille": 477,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-SKILLS-PURIFY.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-SKILLS-PURIFY.md",
+      "hash": "fe4edfd65c550dd7b2de66015a5dd3f7102a9da99e5f123fc964d249ef34a66f",
+      "hash_copie": "fe4edfd65c550dd7b2de66015a5dd3f7102a9da99e5f123fc964d249ef34a66f",
+      "taille": 457,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-CBM-SKILLS-REUSE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-CBM-SKILLS-REUSE.md",
+      "hash": "1bbe84e749b7d11d5c5c806d9974525a721eec6f24a9b1987d86cab67bcc6783",
+      "hash_copie": "1bbe84e749b7d11d5c5c806d9974525a721eec6f24a9b1987d86cab67bcc6783",
+      "taille": 452,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC-MANIFEST-LAZY-001.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC-MANIFEST-LAZY-001.md",
+      "hash": "1756e210c923874ce8dcbc849d36ec6a0d954c094bca08de293ef7cb34ff9e6a",
+      "hash_copie": "1756e210c923874ce8dcbc849d36ec6a0d954c094bca08de293ef7cb34ff9e6a",
+      "taille": 1796,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_CONSOLIDATION_PERP_TO_PERPLEXITY.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_CONSOLIDATION_PERP_TO_PERPLEXITY.md",
+      "hash": "cac0fc9c1756de1e9fb5cd3d863de5bcec707270bf6597ea30ab279b66c9985e",
+      "hash_copie": "cac0fc9c1756de1e9fb5cd3d863de5bcec707270bf6597ea30ab279b66c9985e",
+      "taille": 9127,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_PERP_PERPLEXITY_CONSOLIDATION.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_PERP_PERPLEXITY_CONSOLIDATION.md",
+      "hash": "fcb34c6eec88b1256d6f9c3fce872c29cd47c2282d81d51d6727ed4327619f19",
+      "hash_copie": "fcb34c6eec88b1256d6f9c3fce872c29cd47c2282d81d51d6727ed4327619f19",
+      "taille": 4667,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_PILIER_CURIOSITE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_PILIER_CURIOSITE.md",
+      "hash": "e7019dc27025552f6a87a35ba5aeaba2428618db5c96568de61905293d9aeb21",
+      "hash_copie": "e7019dc27025552f6a87a35ba5aeaba2428618db5c96568de61905293d9aeb21",
+      "taille": 1402,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_MASTER.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_AGENTIC_MASTER.md",
+      "hash": "1a60e2eff5a7fb1145ae67a5881fb3be7efe119da956a69d1f4bf8e40b7000ef",
+      "hash_copie": "1a60e2eff5a7fb1145ae67a5881fb3be7efe119da956a69d1f4bf8e40b7000ef",
+      "taille": 7773,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P1_CREATE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_AGENTIC_P1_CREATE.md",
+      "hash": "ae7527175552f5ce5ae8bc4f5c0d66f3162840b82c7ed7233a243b46dbd95e38",
+      "hash_copie": "ae7527175552f5ce5ae8bc4f5c0d66f3162840b82c7ed7233a243b46dbd95e38",
+      "taille": 4697,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P2_MANIFEST_CI.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_AGENTIC_P2_MANIFEST_CI.md",
+      "hash": "cd9f0ef8cf9b56d0a04f31cc2b09e4c8102bc14fbe16e06b048926105e17e2c4",
+      "hash_copie": "cd9f0ef8cf9b56d0a04f31cc2b09e4c8102bc14fbe16e06b048926105e17e2c4",
+      "taille": 3854,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P3_TESTS.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_AGENTIC_P3_TESTS.md",
+      "hash": "28d214ddfd38abc426f664ceb2470d9ae7748ae8dc4ee1a435641b752547d243",
+      "hash_copie": "28d214ddfd38abc426f664ceb2470d9ae7748ae8dc4ee1a435641b752547d243",
+      "taille": 6116,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md",
+      "hash": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+      "hash_copie": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+      "taille": 3978,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V2_PATTERNS.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V2_PATTERNS.md",
+      "hash": "28f91da4fc326bf911e6d65bcd7d18660e9ee699d18511677a8c4f0adbe7e251",
+      "hash_copie": "28f91da4fc326bf911e6d65bcd7d18660e9ee699d18511677a8c4f0adbe7e251",
+      "taille": 4246,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P5_V2_REVIEW.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_AGENTIC_P5_V2_REVIEW.md",
+      "hash": "9892df96e0211c90081532d7c52ead15509b44beabb95270d00e2d7f7381cc5c",
+      "hash_copie": "9892df96e0211c90081532d7c52ead15509b44beabb95270d00e2d7f7381cc5c",
+      "taille": 3915,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P1_COORDS.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_UAE_KEEL_P1_COORDS.md",
+      "hash": "7bc6d9ce5c4cef045c90e123a03445f7003d2553430ff7de93c003ca9ed0cbf8",
+      "hash_copie": "7bc6d9ce5c4cef045c90e123a03445f7003d2553430ff7de93c003ca9ed0cbf8",
+      "taille": 1890,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P2_GRAPH.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_UAE_KEEL_P2_GRAPH.md",
+      "hash": "8b0053973c4d3e153fba61c0703d5e39800b2c15af677da02cea69653cdb5dbf",
+      "hash_copie": "8b0053973c4d3e153fba61c0703d5e39800b2c15af677da02cea69653cdb5dbf",
+      "taille": 1816,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P3_GENERATE.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_UAE_KEEL_P3_GENERATE.md",
+      "hash": "41aedacb530301ed2f1b9f206f2010ad381f7525d274b243d696a03eafe5cd14",
+      "hash_copie": "41aedacb530301ed2f1b9f206f2010ad381f7525d274b243d696a03eafe5cd14",
+      "taille": 1666,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P4_ROUTER.md",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\EPICS\\EPIC_SKILLS_UAE_KEEL_P4_ROUTER.md",
+      "hash": "1e370d3b7cdc5a04a7e4cbfbaa351b11022707ee716db50b93a879f35c1f4683",
+      "hash_copie": "1e370d3b7cdc5a04a7e4cbfbaa351b11022707ee716db50b93a879f35c1f4683",
+      "taille": 1661,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\m3-gericode3-dashboard\\impl\\__pycache__\\dashboard.cpython-312.pyc",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\m3-gericode3-dashboard\\impl\\__pycache__\\dashboard.cpython-312.pyc",
+      "hash": "699a62171801b9cbc0051e9a33307974315e3a649bbe3afbec60d1e183b04202",
+      "hash_copie": "699a62171801b9cbc0051e9a33307974315e3a649bbe3afbec60d1e183b04202",
+      "taille": 18195,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\m3-liaison-agent\\impl\\__pycache__\\active_registry.cpython-312.pyc",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\m3-liaison-agent\\impl\\__pycache__\\active_registry.cpython-312.pyc",
+      "hash": "425785da5dde4e711b6a2656bef435d9f79110f66031959dbc4aaa6796ba166d",
+      "hash_copie": "425785da5dde4e711b6a2656bef435d9f79110f66031959dbc4aaa6796ba166d",
+      "taille": 5658,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\m3-liaison-agent\\impl\\__pycache__\\liaison_agent.cpython-312.pyc",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\m3-liaison-agent\\impl\\__pycache__\\liaison_agent.cpython-312.pyc",
+      "hash": "8ea33dedb515492c0ad127bb4ef723c8e9a6f96f455a757c99f133e29d899cc2",
+      "hash_copie": "8ea33dedb515492c0ad127bb4ef723c8e9a6f96f455a757c99f133e29d899cc2",
+      "taille": 10524,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\m3-liaison-agent\\impl\\__pycache__\\message_bus.cpython-312.pyc",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\m3-liaison-agent\\impl\\__pycache__\\message_bus.cpython-312.pyc",
+      "hash": "0c444a661ebb0454cd458b87edde9e164cc5cd8fa85502041e9e530e24bc276a",
+      "hash_copie": "0c444a661ebb0454cd458b87edde9e164cc5cd8fa85502041e9e530e24bc276a",
+      "taille": 4196,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\m3-pgx-graph-analyzer\\impl\\__pycache__\\pgx_analyzer.cpython-312.pyc",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\m3-pgx-graph-analyzer\\impl\\__pycache__\\pgx_analyzer.cpython-312.pyc",
+      "hash": "7590cc842c3510ac3d07c65e56a4af1df78a6a830d4792cd9c1dbd1792eac7d9",
+      "hash_copie": "7590cc842c3510ac3d07c65e56a4af1df78a6a830d4792cd9c1dbd1792eac7d9",
+      "taille": 5119,
+      "copie_conforme": true
+    },
+    {
+      "source_clone": "D:\\DO\\WEB\\TOOLS\\SKILLS\\m3-pgx-graph-analyzer\\impl\\__pycache__\\tql_executor.cpython-312.pyc",
+      "destination_tri": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\m3-pgx-graph-analyzer\\impl\\__pycache__\\tql_executor.cpython-312.pyc",
+      "hash": "0bedc1b01d3ab8405c259b3d22228e23d5f0448766310f6b4ff03c30e80d2894",
+      "hash_copie": "0bedc1b01d3ab8405c259b3d22228e23d5f0448766310f6b4ff03c30e80d2894",
+      "taille": 12692,
+      "copie_conforme": true
+    }
+  ],
+  "manifeste": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\triage-clone-20261218T2015UTC\\manifeste_rapatriement.json",
+  "hash_manifeste": "86e33ec0b39f9459d66762b3906b383789fc846ba7d6c3adb0d03bbd92f52abd",
+  "aucune_suppression": "oui (aucun fichier du clone n'a été supprimé)"
+}

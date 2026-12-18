@@ -1,0 +1,6556 @@
+{
+  "genere_utc": "2026-12-18T19:57:28Z",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "nb_tables": 97,
+  "schema_reel": {
+    "Dim_AutoDesign": {
+      "colonnes": [
+        {
+          "nom": "autodesign_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "source_concept",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_concept_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "generated_design_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "generated_design_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "generation_method",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "confidence_score",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'proposed'",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 5
+    },
+    "Dim_Design": {
+      "colonnes": [
+        {
+          "nom": "design_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "design_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "design_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'design'",
+          "pk": 0
+        },
+        {
+          "nom": "version",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "profile",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "path",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_file",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'L0-CANON'",
+          "pk": 0
+        },
+        {
+          "nom": "repo",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'gerivdb/unified-design'",
+          "pk": 0
+        },
+        {
+          "nom": "consumers",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 104
+    },
+    "Dim_DesignCitizenLink": {
+      "colonnes": [
+        {
+          "nom": "link_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "design_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "design_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "citizen_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "citizen_status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "link_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'implements'",
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "proof_wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 24
+    },
+    "Dim_DesignCitizenSkillLink": {
+      "colonnes": [
+        {
+          "nom": "link_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "design_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "design_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "citizen_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "skill_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "link_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'implements_via'",
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "proof_wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 24
+    },
+    "Dim_DesignImplementation": {
+      "colonnes": [
+        {
+          "nom": "impl_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "design_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "engineering_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "skill_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "citizen_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "implementation_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "code_path",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 104
+    },
+    "Dim_Engineering": {
+      "colonnes": [
+        {
+          "nom": "engineering_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "engineering_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "engineering_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "version",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "path",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_file",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'L0-CANON'",
+          "pk": 0
+        },
+        {
+          "nom": "repo",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'gerivdb/unified-design'",
+          "pk": 0
+        },
+        {
+          "nom": "is_executable",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "has_intent_hash",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 388
+    },
+    "Dim_M3Branch": {
+      "colonnes": [
+        {
+          "nom": "branch_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "tree_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "branch_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "url",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "platform",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "contexte",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "statut",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "ancrage",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "memoire_persistante",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "vision_commits",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "toggle_priority",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "dernier_tour_index",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "NULL",
+          "pk": 0
+        },
+        {
+          "nom": "dernier_tour_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "NULL",
+          "pk": 0
+        },
+        {
+          "nom": "dernier_wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "NULL",
+          "pk": 0
+        },
+        {
+          "nom": "dernier_hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "NULL",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 3
+    },
+    "Dim_M3LoopExecution": {
+      "colonnes": [
+        {
+          "nom": "exec_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "loop_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "loop_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "sequence",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "execution_start_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "execution_end_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "branches_processed",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "synapses_count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "proof_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "Dim_M3LoopPlan": {
+      "colonnes": [
+        {
+          "nom": "plan_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "loop_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "loop_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "sequence",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "planned_start_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "planned_end_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'planned'",
+          "pk": 0
+        },
+        {
+          "nom": "trigger_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'manual'",
+          "pk": 0
+        },
+        {
+          "nom": "cron_expression",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "max_executions",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "executions_done",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "Dim_M3Loops": {
+      "colonnes": [
+        {
+          "nom": "loop_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "loop_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "sequence",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "current_position",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "synapses",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "loopx_registry",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "Dim_M3Tree": {
+      "colonnes": [
+        {
+          "nom": "tree_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "root_node_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cycle_detected",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "wal_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "Dim_Service_Playground": {
+      "colonnes": [
+        {
+          "nom": "ServiceKey",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "ServiceName",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "ServiceType",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'playground'",
+          "pk": 0
+        },
+        {
+          "nom": "PermanentFree",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "CardRequired",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "AutoBillingRisk",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Quota_RPM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Quota_TPM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Notes",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Created_At_UTC",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Updated_At_UTC",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 6
+    },
+    "Fact_InputOutput_Rate": {
+      "colonnes": [
+        {
+          "nom": "Rate_Key",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "ServiceKey",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Input_Tokens_Count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Output_Tokens_Count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Request_Count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Error_429_Count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Latency_Ms",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "Measured_At_UTC",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "Fact_Prefix_Hash": {
+      "colonnes": [
+        {
+          "nom": "Prefix_Hash_Key",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "ServiceKey",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "SessionId",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "PrefixHash_SHA256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "PrefixLength_Tokens",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "IsByteIdentical",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "FirstDivergentTokenPosition",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Measured_At_UTC",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 11
+    },
+    "Fact_Quota_Lock": {
+      "colonnes": [
+        {
+          "nom": "Lock_Key",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "ServiceKey",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Lock_Type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Locked_At_UTC",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Lock_Until_UTC",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Reason",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "Locked_By",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "artefact_inventory": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "artefact_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "is_executable",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_audit",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "ax_causality_chain": {
+      "colonnes": [
+        {
+          "nom": "chain_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "source_db_path",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_db_path",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "operation",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 145
+    },
+    "ax_conversation_shards": {
+      "colonnes": [
+        {
+          "nom": "shard_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "convo_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_db_path",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_db_type",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'sqlite'",
+          "pk": 0
+        },
+        {
+          "nom": "timestamp",
+          "type": "TIMESTAMP",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "participant",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'active'",
+          "pk": 0
+        },
+        {
+          "nom": "last_synced_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "ax_conversation_turns": {
+      "colonnes": [
+        {
+          "nom": "turn_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "shard_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "turn_index",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "role",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "content",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_db_path",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "proof_hash",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "chain_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 93
+    },
+    "ax_universal_db": {
+      "colonnes": [
+        {
+          "nom": "db_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "db_path",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "db_type",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "'sqlite'",
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "repo_name",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "table_count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "row_count_total",
+          "type": "BIGINT",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "last_scanned_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "sha256_hash",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "is_canonical",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "causality_chain",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'active'",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 41
+    },
+    "causal_effects": {
+      "colonnes": [
+        {
+          "nom": "effect_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "effect_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "effect_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "output_artifact",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "result_code",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "causal_events": {
+      "colonnes": [
+        {
+          "nom": "event_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "cause_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cause_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "input_artifact",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "context_json",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "deterministic",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "shard_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "causal_links": {
+      "colonnes": [
+        {
+          "nom": "link_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "cause_event_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "effect_event_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "link_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "strength",
+          "type": "REAL",
+          "notnull": 0,
+          "default": "1.0",
+          "pk": 0
+        },
+        {
+          "nom": "confidence",
+          "type": "REAL",
+          "notnull": 0,
+          "default": "1.0",
+          "pk": 0
+        },
+        {
+          "nom": "deterministic",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "talex_trace_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "curx_validation_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timx_signal_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 6
+    },
+    "causal_neural_links": {
+      "colonnes": [
+        {
+          "nom": "link_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "cause_event_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "neuron_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "influence_strength",
+          "type": "REAL",
+          "notnull": 0,
+          "default": "1.0",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "chat_citizens": {
+      "colonnes": [
+        {
+          "nom": "chat_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "environment",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "channel_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "channel_endpoint",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'inactive'",
+          "pk": 0
+        },
+        {
+          "nom": "last_seen_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_ack_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_ack_token",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "auto_start",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "window_visible",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "hitl_required",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "semantic_clusters",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2
+    },
+    "citizens": {
+      "colonnes": [
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "command",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "working_dir",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "auto_start",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "restart_policy",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "lock_file",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "log_file",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'inactive'",
+          "pk": 0
+        },
+        {
+          "nom": "vex_resident",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "vex_config_json",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 243
+    },
+    "conversation_continuity": {
+      "colonnes": [
+        {
+          "nom": "conversation_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "source_env",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_env",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_chat_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_chat_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'pending'",
+          "pk": 0
+        },
+        {
+          "nom": "message_token",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "ack_token",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "sent_at_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "answered_at_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "response_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "consumed_by",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "consumed_at_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2
+    },
+    "ctulu_inventory": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "item_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "item_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "size_bytes",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_modified_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'active'",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2
+    },
+    "curx_validations": {
+      "colonnes": [
+        {
+          "nom": "validation_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "trace_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "fragility_level",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "causal_accuracy",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "determinism_score",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "validation_method",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "validated_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "validator_entity",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "dax_entities_unified": {
+      "colonnes": [
+        {
+          "nom": "entity_id",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "name",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_type",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "version",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "'1.0.0'",
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "'active'",
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_repo",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "local_path",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "triggers",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'[]'",
+          "pk": 0
+        },
+        {
+          "nom": "domain",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "phi_weight",
+          "type": "REAL",
+          "notnull": 0,
+          "default": "0.0",
+          "pk": 0
+        },
+        {
+          "nom": "author",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'gerivdb'",
+          "pk": 0
+        },
+        {
+          "nom": "license",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'MIT'",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "entry_hash",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "source_file",
+          "type": "VARCHAR",
+          "notnull": 1,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "unified_at_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_seal",
+          "type": "VARCHAR",
+          "notnull": 0,
+          "default": "'0x243'",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 296
+    },
+    "design_audits": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "design_path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "has_contract",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "has_boot_verified",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "audit_date",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "details",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "design_implements": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "design_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "implemented_by",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "implementation_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "spec_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 104
+    },
+    "devtools_inventory": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "item_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "item_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "size_bytes",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_modified_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'active'",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 83
+    },
+    "dom_noise_index": {
+      "colonnes": [
+        {
+          "nom": "selector_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "selector_expression",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "noise_score",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "failure_rate",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "drift_count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "last_success_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_failure_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 3
+    },
+    "dom_procedure_link": {
+      "colonnes": [
+        {
+          "nom": "selector_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "step_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 2
+        },
+        {
+          "nom": "usage_count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "success_rate",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 3
+    },
+    "dom_signal_map": {
+      "colonnes": [
+        {
+          "nom": "selector_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "signal_score",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "column_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "row_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "verified",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 3
+    },
+    "end_to_end_traces": {
+      "colonnes": [
+        {
+          "nom": "trace_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "pipeline_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "start_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "end_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entities_involved",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entities": {
+      "colonnes": [
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "shard_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "version",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'draft'",
+          "pk": 0
+        },
+        {
+          "nom": "frontmatter_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_validated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "utility_score",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_repo",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "local_path",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "remote_url",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "is_canonical",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "triggers",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "''",
+          "pk": 0
+        },
+        {
+          "nom": "anti_triggers",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "''",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1123
+    },
+    "entity_affiliations": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "group_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "group_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_audits": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "auditor",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "audit_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "findings",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "remediation_status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "audit_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_boots": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "boot_verified",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "healthcheck_status",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_component": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "composant",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "m_i",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "refs_file",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 4
+    },
+    "entity_equivalences": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_a",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_b",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "equivalence_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "confidence_score",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "verified_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_errors": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "error_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "error_message",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stack_trace",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "occurrence_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "resolved_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "fix_entity",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2
+    },
+    "entity_flows": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "flow_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "transport_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "latency_s",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "success_rate",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_verified_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_history": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "action",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "actor",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "previous_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "current_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "details",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 505
+    },
+    "entity_lineage": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "child_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "parent_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "lineage_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "divergence_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_location": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "absolute_path",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "mount_point",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "is_local",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "is_remote",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "last_seen_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2462
+    },
+    "entity_provenance": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "repo_source",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "commit_sha",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "branch",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "tag",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cloned_from",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "forked_from",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "import_date",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_verified_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2306
+    },
+    "entity_regressions": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "introduced_in_commit",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "fixed_in_commit",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "test_case",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "severity",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_relations": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_a",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_b",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "relationship",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "weight",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "affinity_score",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "stratum_a",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum_b",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 98
+    },
+    "entity_similarities": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_a",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_b",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "similarity_metric",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "score",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "computed_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "entity_usage_log": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "shard_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "result",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "exit_code",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "files_modified",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 20
+    },
+    "errors": {
+      "colonnes": [
+        {
+          "nom": "error_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "code",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "message",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "context",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "resolution",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "occurrence_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "resolved_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 10
+    },
+    "extensions_m3": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "provider",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "version",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "layer",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "m3_contract",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "statut",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cdp_target_url",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cdp_port",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "local_path",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "parent_repo",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "manifest_version",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "authentification_requise",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "type_auth",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cycle_detecte",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "algo_cycle",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 5
+    },
+    "fractal_links": {
+      "colonnes": [
+        {
+          "nom": "parent_row_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "child_row_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 2
+        },
+        {
+          "nom": "scale_factor",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "relation_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 3
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 3
+    },
+    "geometric_directive": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "repo",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "action",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "declenchant",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "statut",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": "'en_attente'",
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "details",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 7
+    },
+    "geometric_state": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "repo",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "masse",
+          "type": "REAL",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "seuil",
+          "type": "REAL",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "classification",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256_etat",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "details",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 4
+    },
+    "git_commits": {
+      "colonnes": [
+        {
+          "nom": "commit_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "repo_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "repo_path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "message",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "author",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "commit_date",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "files_modified",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 34
+    },
+    "git_proofs": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "repo",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "branch",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "action",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "sha256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "skill",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "citizen",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": "'ok'",
+          "pk": 0
+        },
+        {
+          "nom": "details",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "proof_id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2308
+    },
+    "harness_components": {
+      "colonnes": [
+        {
+          "nom": "component_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "component_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "config_json",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "invariant_check": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "action",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "invariant_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "attendu",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "reporte",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "valide",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 4
+    },
+    "latent_columns": {
+      "colonnes": [
+        {
+          "nom": "column_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "column_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "column_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "fuzzy_weight",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "repo_responsable",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 5
+    },
+    "latent_rows": {
+      "colonnes": [
+        {
+          "nom": "row_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "step_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "column_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "value",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "confidence",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "proof_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 10
+    },
+    "latent_schema_versions": {
+      "colonnes": [
+        {
+          "nom": "schema_version",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "schema_hash_sha256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "latent_steps": {
+      "colonnes": [
+        {
+          "nom": "step_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "step_ordinal",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "step_label",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "domain",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "fuzzy_source",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "discrete_target",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 6
+    },
+    "loopx_routines": {
+      "colonnes": [
+        {
+          "nom": "routine_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "routine_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cron_expression",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "trigger_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_schema_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "is_active",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "last_execution_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "next_execution_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 137
+    },
+    "m3_branches": {
+      "colonnes": [
+        {
+          "nom": "branch_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "tree_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "branch_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "merged_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "merged_into",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 197
+    },
+    "m3_synapses": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "source_provider",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_provider",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "contract_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": "'actif'",
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 23
+    },
+    "m3tree_nodes": {
+      "colonnes": [
+        {
+          "nom": "node_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "node_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "parent_node_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "resource_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 66
+    },
+    "m3tree_trees": {
+      "colonnes": [
+        {
+          "nom": "tree_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "root_node_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "cycle_detected",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "wal_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 4
+    },
+    "mcp_servers": {
+      "colonnes": [
+        {
+          "nom": "server_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "backend_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "command",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "url",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'inactif'",
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_validated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_file",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "capabilities",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_seen_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 10
+    },
+    "neural_entities": {
+      "colonnes": [
+        {
+          "nom": "neuron_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "schema_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "neuron_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "layer_index",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "activation_function",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "weight",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "bias",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "neural_schemas": {
+      "colonnes": [
+        {
+          "nom": "schema_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "schema_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "schema_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "is_recurrent",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "is_deterministic",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "1",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 3
+    },
+    "pipeline_steps": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "pipeline_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "step_order",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "input_artifact",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "output_artifact",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timeout_s",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "retry_count",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "pipelines": {
+      "colonnes": [
+        {
+          "nom": "pipeline_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "trigger_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "schedule_cron",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "proc_admg_edges": {
+      "colonnes": [
+        {
+          "nom": "edge_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "trace_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "src_step_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "dst_step_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "edge_kind",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "confounder_ref",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "confidence",
+          "type": "REAL",
+          "notnull": 1,
+          "default": "1.0",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "proc_branch_state": {
+      "colonnes": [
+        {
+          "nom": "branch_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "target_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_fragment",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "current_trace_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_step_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_latent_coord",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_proof_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "selector_profile",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "proc_proofs": {
+      "colonnes": [
+        {
+          "nom": "proof_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "trace_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "step_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "proof_kind",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "exit_code",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "verifier",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "payload_ref",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "verified",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "legacy_proof_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 6
+    },
+    "proc_steps": {
+      "colonnes": [
+        {
+          "nom": "step_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "trace_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "latent_coord",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "step_order",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "step_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "actor",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "deterministic",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "input_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "output_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "proof_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "exit_code",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "started_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "completed_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "error_code",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "retry_of_step_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "legacy_step_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 46
+    },
+    "proc_traces": {
+      "colonnes": [
+        {
+          "nom": "trace_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "procedure_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "procedure_version",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "interface",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_fragment",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "branch_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "exit_code",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "started_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "completed_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "legacy_trace_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_entry_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "root_proof_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "provenance",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": "'CDP_SEND'",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 26
+    },
+    "proofs": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "action",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "exit_code",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "files_modified",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "details",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "targetId",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "skill",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "citizen",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "url_fragment",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 3675
+    },
+    "repos": {
+      "colonnes": [
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "local_path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "remote_url",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'inactif'",
+          "pk": 0
+        },
+        {
+          "nom": "entity_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'REPO'",
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_validated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 143
+    },
+    "resource_states": {
+      "colonnes": [
+        {
+          "nom": "resource_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "resource_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "state",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_state_change_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "responsible_shard",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "roadmaps": {
+      "colonnes": [
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "version",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "steps_total",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "steps_done",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 8
+    },
+    "routine_executions": {
+      "colonnes": [
+        {
+          "nom": "execution_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "routine_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "start_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "end_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "exit_code",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entities_touched",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "skill_citizen_employment": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "skill_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "citizen_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "role",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "auto_start",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 10
+    },
+    "skill_primitive_usage": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "skill_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "primitive_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "usage_context",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 5
+    },
+    "specifications": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "adr_link",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "updated_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "strates": {
+      "colonnes": [
+        {
+          "nom": "name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "layer",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "owner",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "role",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 7
+    },
+    "stratum_governance": {
+      "colonnes": [
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "responsable_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "responsable_path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "intent_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_heartbeat_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'active'",
+          "pk": 0
+        },
+        {
+          "nom": "repos_supervises_json",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 8
+    },
+    "supply_chain": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "entity_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "upstream_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "relationship_type",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "verification_status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 0
+    },
+    "talex_traces": {
+      "colonnes": [
+        {
+          "nom": "trace_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "narrative_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "act_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "scene_name",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hero_entity",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "quest_objective",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "start_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "end_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entropy_before",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "entropy_after",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "friction_before",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "friction_after",
+          "type": "REAL",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "timx_signals": {
+      "colonnes": [
+        {
+          "nom": "signal_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "signal_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "source_entity",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "qualification",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "deduplication_status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "target_entity",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "payload_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "emitted_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "received_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "processed_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 1
+    },
+    "wal_entries": {
+      "colonnes": [
+        {
+          "nom": "entry_id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "provider",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "text",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "is_complete",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "message_count",
+          "type": "INTEGER",
+          "notnull": 1,
+          "default": "0",
+          "pk": 0
+        },
+        {
+          "nom": "timestamp_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "url",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 732
+    },
+    "web_subgroup": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "repo_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "repo_source",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "local_path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "stratum",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "layer",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "role",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": "'active'",
+          "pk": 0
+        },
+        {
+          "nom": "cdp_port",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "wal_hash",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "created_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_verified_utc",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 9
+    },
+    "webx_inventory": {
+      "colonnes": [
+        {
+          "nom": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 1
+        },
+        {
+          "nom": "item_name",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "item_type",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "path",
+          "type": "TEXT",
+          "notnull": 1,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "hash_sha256",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "size_bytes",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "last_modified_utc",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "description",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": null,
+          "pk": 0
+        },
+        {
+          "nom": "status",
+          "type": "TEXT",
+          "notnull": 0,
+          "default": "'active'",
+          "pk": 0
+        },
+        {
+          "nom": "repo_exists",
+          "type": "INTEGER",
+          "notnull": 0,
+          "default": "0",
+          "pk": 0
+        }
+      ],
+      "nb_lignes": 2
+    }
+  },
+  "ecarts_vs_documentation_existante": "Documentation existante DAX non trouvee comme source de reference fiable ; schéma documenté ci-après depuis la DB réelle (lecture directe).",
+  "conclusion": "Schéma réel documenté depuis la base de compétences DAX (copie lecture-seule)."
+}

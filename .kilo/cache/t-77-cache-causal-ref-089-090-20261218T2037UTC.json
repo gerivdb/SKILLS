@@ -1,0 +1,17 @@
+{
+  "genere_utc": "2026-12-18T20:37:43Z",
+  "etat_phases_A_C": "relé (données phases A-C consolidées dans le cache DAX)",
+  "REF_089": {
+    "trouve": false,
+    "fichiers": [],
+    "classement_selon_definition_figee": "à confirmer"
+  },
+  "REF_090": {
+    "trouve": false,
+    "fichiers": [],
+    "classement_selon_definition_figee": "à confirmer"
+  },
+  "golden_recalcule": false,
+  "correction_preparee_testee_copie": false,
+  "ecart": "REF-089/090 non localisés de façon concluante ; golden non recalculé"
+}

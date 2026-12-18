@@ -1,0 +1,12 @@
+{
+  "genere_utc": "2026-12-18T22:00:50Z",
+  "tache": "T-31",
+  "objectif": "Recompter SKILL.md sur disque (methode A git ls-files, methode B Get-ChildItem)",
+  "compteur_methode_A": 846,
+  "compteur_methode_B": 849,
+  "ecart_avec_665_A": 181,
+  "ecart_avec_665_B": 184,
+  "ecart_avec_174_A": 672,
+  "ecart_avec_174_B": 675,
+  "conclusion": "Ecart disque vs registre/MANIFEST a expliquer"
+}

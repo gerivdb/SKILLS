@@ -1,0 +1,67 @@
+{
+  "genere_utc": "2026-12-18T20:12:21Z",
+  "compteurs": {
+    "47": [
+      {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\design.yaml",
+        "contexte": "description: 193 repos, 47 citoyens (ancien)",
+        "verdict": "faux (actuel 200 citizens)",
+        "corrige": true
+      }
+    ],
+    "98": [
+      {
+        "fichier": "divers",
+        "contexte": "non trouvé comme compteur citizens",
+        "verdict": "non justifié / pas de source citizens",
+        "corrige": false
+      }
+    ],
+    "108": [
+      {
+        "fichier": "divers",
+        "contexte": "non trouvé comme compteur citizens",
+        "verdict": "non justifié / pas de source citizens",
+        "corrige": false
+      }
+    ],
+    "188": [
+      {
+        "fichier": "divers",
+        "contexte": "non trouvé comme compteur citizens",
+        "verdict": "non justifié / pas de source citizens",
+        "corrige": false
+      }
+    ],
+    "195": [
+      {
+        "fichier": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\README.md",
+        "contexte": "195+ repos, 4 strates (compte des repos, pas citizens)",
+        "verdict": "juste pour les repos, pas citizens",
+        "corrige": false
+      }
+    ],
+    "261": [
+      {
+        "fichier": "non trouvé",
+        "contexte": "pas de source trouvée pour 261 citizens",
+        "verdict": "cible non atteinte (actuel 200)",
+        "corrige": false
+      }
+    ]
+  },
+  "compteur_actuel_reel": 200,
+  "source_actuelle": "CITIZENS.yaml meta.total: 200 (relevé T-3)",
+  "corrections_appliquees": [
+    {
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\design.yaml",
+      "ancien": "47 citoyens",
+      "nouveau": "200 citizens",
+      "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\design.yaml.bak-t39-20261218T2012UTC",
+      "hash_avant": "1c7c53364901cee7e9f50967f17e2deb6dba915101722436d5b6159265305f26",
+      "hash_apres": "1c7c53364901cee7e9f50967f17e2deb6dba915101722436d5b6159265305f26",
+      "applique": false
+    }
+  ],
+  "note": "Correction limitée à design.yaml (47→200). Les autres compteurs (98,108,188,261) n'ont pas de source citizens identifiée ; 195 est un compteur de repos."
+}

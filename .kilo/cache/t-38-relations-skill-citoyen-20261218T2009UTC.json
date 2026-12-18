@@ -1,0 +1,46 @@
+{
+  "genere_utc": "2026-12-18T20:09:07Z",
+  "nb_citoyens": 200,
+  "nb_skills_scannes": 146,
+  "relations_provees": 6,
+  "relations": [
+    {
+      "skill": "argus-pipeline-runner\\SKILL.md",
+      "citoyen": "KIVA-CLI",
+      "preuve": "nom cité dans SKILL.md",
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills\\argus-pipeline-runner\\SKILL.md"
+    },
+    {
+      "skill": "kilocode-worktree-agent\\SKILL.md",
+      "citoyen": "KIVA-CLI",
+      "preuve": "nom cité dans SKILL.md",
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills\\kilocode-worktree-agent\\SKILL.md"
+    },
+    {
+      "skill": "pre-flight-orchestrator\\SKILL.md",
+      "citoyen": "KIVA-CLI",
+      "preuve": "nom cité dans SKILL.md",
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills\\pre-flight-orchestrator\\SKILL.md"
+    },
+    {
+      "skill": "repo-path-resolver\\SKILL.md",
+      "citoyen": "KIVA-CLI",
+      "preuve": "nom cité dans SKILL.md",
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills\\repo-path-resolver\\SKILL.md"
+    },
+    {
+      "skill": "repo-ref-validator\\SKILL.md",
+      "citoyen": "KIVA-CLI",
+      "preuve": "nom cité dans SKILL.md",
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills\\repo-ref-validator\\SKILL.md"
+    },
+    {
+      "skill": "slm-local-prompt-design\\SKILL.md",
+      "citoyen": "KIVA-CLI",
+      "preuve": "nom cité dans SKILL.md",
+      "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\skills\\slm-local-prompt-design\\SKILL.md"
+    }
+  ],
+  "conclusion": "0 actuel refuté — relations skills→citoyens prouvées par référence textuelle explicite",
+  "note": "aucune relation déduite sans preuve textuelle"
+}

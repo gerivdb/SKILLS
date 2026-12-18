@@ -1,0 +1,116 @@
+{
+  "genere_utc": "2026-12-18T20:05:23Z",
+  "primitives_declarees": [
+    "comparison",
+    "contributions",
+    "core",
+    "deduction",
+    "detectors",
+    "formatting",
+    "logic",
+    "parsing",
+    "validation"
+  ],
+  "nb_declarees": 9,
+  "resultats": [
+    {
+      "primitive": "comparison",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\comparison",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\comparison\\comparison.py",
+      "squelette_cree": true,
+      "squelette_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\comparison\\comparison.py",
+      "ecart_prouve": false,
+      "detail": "squelette cree (aucun .py existant)"
+    },
+    {
+      "primitive": "contributions",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\contributions",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\contributions\\contributions.py",
+      "squelette_cree": true,
+      "squelette_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\contributions\\contributions.py",
+      "ecart_prouve": false,
+      "detail": "squelette cree (aucun .py existant)"
+    },
+    {
+      "primitive": "core",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\core",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\core\\core.py",
+      "squelette_cree": true,
+      "squelette_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\core\\core.py",
+      "ecart_prouve": false,
+      "detail": "squelette cree (aucun .py existant)"
+    },
+    {
+      "primitive": "deduction",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\deduction",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\deduction\\deduction.py",
+      "squelette_cree": true,
+      "squelette_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\deduction\\deduction.py",
+      "ecart_prouve": false,
+      "detail": "squelette cree (aucun .py existant)"
+    },
+    {
+      "primitive": "detectors",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\detectors",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\detectors\\detectors.py",
+      "squelette_cree": true,
+      "squelette_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\detectors\\detectors.py",
+      "ecart_prouve": false,
+      "detail": "squelette cree (aucun .py existant)"
+    },
+    {
+      "primitive": "formatting",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\formatting",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\formatting\\compound_node_formatter.py",
+      "squelette_cree": false,
+      "squelette_chemin": null,
+      "ecart_prouve": false,
+      "detail": ".py deja present: compound_node_formatter.py"
+    },
+    {
+      "primitive": "logic",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\logic",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\logic\\benchmark_latency.py",
+      "squelette_cree": false,
+      "squelette_chemin": null,
+      "ecart_prouve": false,
+      "detail": ".py deja present: benchmark_latency.py, build_output_schema.py, confidence.py, decode_answers.py, entropy_monitor.py, extract_json.py, generate_validation_report.py, integration_score.py, model_selector.py, normalize_distribution.py, prepare_questions.py, service_lifecycle.py, validate_system_one_request.py, __init__.py"
+    },
+    {
+      "primitive": "parsing",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\parsing",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\parsing\\repo_tree_parser.py",
+      "squelette_cree": false,
+      "squelette_chemin": null,
+      "ecart_prouve": false,
+      "detail": ".py deja present: repo_tree_parser.py, text_line_parser.py, yaml_parser.py, __init__.py"
+    },
+    {
+      "primitive": "validation",
+      "route1": "oui",
+      "route1_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\validation",
+      "route2": "oui",
+      "route2_chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\primitives\\validation\\gitignore_audit.py",
+      "squelette_cree": false,
+      "squelette_chemin": null,
+      "ecart_prouve": false,
+      "detail": ".py deja present: gitignore_audit.py, json_schema_validator.py, mcp_scope_check.py, tool_schema_validator.py, yaml_editor.py, __init__.py"
+    }
+  ]
+}

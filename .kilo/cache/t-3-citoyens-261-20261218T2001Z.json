@@ -1,0 +1,2088 @@
+{
+  "racine": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS",
+  "genere_utc": "2026-12-18T20:01:47.6032408+01:00",
+  "total": 200,
+  "orphelins": [
+    {
+      "role": "Agrégation de données multi-sources",
+      "stratum": "L3_EMERGENCE",
+      "id": "AGGREGATOR-CITIZEN",
+      "path": "citizens/aggregator-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Détection d'anomalies dans les métriques et les logs",
+      "stratum": "L3_EMERGENCE",
+      "id": "ANOMALY-DETECTOR",
+      "path": "citizens/anomaly-detector/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Curation et compression des archives historiques",
+      "stratum": "L3_EMERGENCE",
+      "id": "ARCHIVE-CURATOR",
+      "path": "citizens/archive-curator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Fusion automatique de branches compatibles",
+      "stratum": "L3_EMERGENCE",
+      "id": "AUTO-MERGER",
+      "path": "citizens/auto-merger/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Sauvegarde et restauration des états de travail",
+      "stratum": "L3_EMERGENCE",
+      "id": "BACKUP-CITIZEN",
+      "path": "citizens/backup-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Contrôle de bande passante et de transfert de données",
+      "stratum": "L3_EMERGENCE",
+      "id": "BANDWIDTH-GUARD",
+      "path": "citizens/bandwidth-guard/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Préchargement et gestion des caches",
+      "stratum": "L3_EMERGENCE",
+      "id": "CACHE-WARMER",
+      "path": "citizens/cache-warmer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Planification de capacité et d'allocation de ressources",
+      "stratum": "L3_EMERGENCE",
+      "id": "CAPACITY-PLANNER",
+      "path": "citizens/capacity-planner/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Suivi granulaire des changements d'état",
+      "stratum": "L3_EMERGENCE",
+      "id": "CHANGE-TRACKER",
+      "path": "citizens/change-tracker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Vérification de conformité réglementaire et interne",
+      "stratum": "L3_EMERGENCE",
+      "id": "COMPLIANCE-CITIZEN",
+      "path": "citizens/compliance-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Synchronisation des configurations cross-repo",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONFIG-SYNC",
+      "path": "citizens/config-sync/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Construction du graphe de contacts inter-agents",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONTACT-GRAPH",
+      "path": "citizens/contact-graph/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Curation et classement du contenu généré",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONTENT-CURATOR",
+      "path": "citizens/content-curator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Moteur de corrélation d'événements et de signaux",
+      "stratum": "L3_EMERGENCE",
+      "id": "CORRELATION-ENGINE",
+      "path": "citizens/correlation-engine/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Export de données vers formats externes",
+      "stratum": "L3_EMERGENCE",
+      "id": "DATA-EXPORTER",
+      "path": "citizens/data-exporter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Import de données depuis formats externes",
+      "stratum": "L3_EMERGENCE",
+      "id": "DATA-IMPORTER",
+      "path": "citizens/data-importer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Détection de blocages circulaires et deadlocks",
+      "stratum": "L3_EMERGENCE",
+      "id": "DEADLOCK-DETECTOR",
+      "path": "citizens/deadlock-detector/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance et validation des déploiements",
+      "stratum": "L3_EMERGENCE",
+      "id": "DEPLOY-GUARDIAN",
+      "path": "citizens/deploy-guardian/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Fusion intelligente de diffs et de patches",
+      "stratum": "L3_EMERGENCE",
+      "id": "DIFF-MERGER",
+      "path": "citizens/diff-merger/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Découverte automatique de nouveaux composants et repos",
+      "stratum": "L3_EMERGENCE",
+      "id": "DISCOVERY-AGENT",
+      "path": "citizens/discovery-agent/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Archivage des événements du bus et des sessions",
+      "stratum": "L3_EMERGENCE",
+      "id": "EVENT-ARCHIVER",
+      "path": "citizens/event-archiver/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Courtage d'événements entre systèmes hétérogènes",
+      "stratum": "L3_EMERGENCE",
+      "id": "EVENT-BROKER",
+      "path": "citizens/event-broker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des feature flags et des déploiements progressifs",
+      "stratum": "L3_EMERGENCE",
+      "id": "FEATURE-FLAG-CITIZEN",
+      "path": "citizens/feature-flag-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Boucle de rétroaction et d'apprentissage continu",
+      "stratum": "L3_EMERGENCE",
+      "id": "FEEDBACK-LOOP",
+      "path": "citizens/feedback-loop/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance en temps réel des modifications de fichiers",
+      "stratum": "L3_EMERGENCE",
+      "id": "FILE-WATCHER",
+      "path": "citizens/file-watcher/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Analyse des flux de données et de contrôle",
+      "stratum": "L3_EMERGENCE",
+      "id": "FLOW-ANALYZER",
+      "path": "citizens/flow-analyzer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Conversion de formats de fichiers et de données",
+      "stratum": "L3_EMERGENCE",
+      "id": "FORMAT-CONVERTER",
+      "path": "citizens/format-converter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Contrôle d'accès granulaire aux ressources partagées",
+      "stratum": "L3_EMERGENCE",
+      "id": "GATE-KEEPER",
+      "path": "citizens/gate-keeper/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Vérification de santé des services et des dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "HEALTH-CHECK-CITIZEN",
+      "path": "citizens/health-check-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Optimisation et compression d'images",
+      "stratum": "L3_EMERGENCE",
+      "id": "IMAGE-OPTIMIZER",
+      "path": "citizens/image-optimizer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Réponse automatisée aux incidents et alertes",
+      "stratum": "L3_EMERGENCE",
+      "id": "INCIDENT-RESPONDER",
+      "path": "citizens/incident-responder/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Construction et maintenance d'index de recherche",
+      "stratum": "L3_EMERGENCE",
+      "id": "INDEX-BUILDER",
+      "path": "citizens/index-builder/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Tests d'intégration inter-systèmes",
+      "stratum": "L3_EMERGENCE",
+      "id": "INTEGRATION-TESTER",
+      "path": "citizens/integration-tester/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Inventaire des actifs et des ressources",
+      "stratum": "L3_EMERGENCE",
+      "id": "INVENTORY-CITIZEN",
+      "path": "citizens/inventory-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion sécurisée des clés et des secrets",
+      "stratum": "L3_EMERGENCE",
+      "id": "KEY-VAULT",
+      "path": "citizens/key-vault/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des labels et des tags de classification",
+      "stratum": "L3_EMERGENCE",
+      "id": "LABEL-MANAGER",
+      "path": "citizens/label-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance de la latence et des temps de réponse",
+      "stratum": "L3_EMERGENCE",
+      "id": "LATENCY-MONITOR",
+      "path": "citizens/latency-monitor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Répartition de charge entre instances et workers",
+      "stratum": "L3_EMERGENCE",
+      "id": "LOAD-BALANCER-CITIZEN",
+      "path": "citizens/load-balancer-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Agrégation et centralisation des logs",
+      "stratum": "L3_EMERGENCE",
+      "id": "LOG-AGGREGATOR",
+      "path": "citizens/log-aggregator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Rotation et archivage des fichiers de log",
+      "stratum": "L3_EMERGENCE",
+      "id": "LOG-ROTATOR",
+      "path": "citizens/log-rotator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Vérification de l'intégrité des manifests",
+      "stratum": "L3_EMERGENCE",
+      "id": "MANIFEST-CHECKER",
+      "path": "citizens/manifest-checker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Export de métriques vers systèmes de monitoring",
+      "stratum": "L3_EMERGENCE",
+      "id": "METRICS-EXPORTER",
+      "path": "citizens/metrics-exporter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Assistance à la migration de données et de schémas",
+      "stratum": "L3_EMERGENCE",
+      "id": "MIGRATION-ASSISTANT",
+      "path": "citizens/migration-assistant/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Serveur mock pour tests d'intégration",
+      "stratum": "L3_EMERGENCE",
+      "id": "MOCK-SERVER",
+      "path": "citizens/mock-server/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Scan et découverte de modules et de packages",
+      "stratum": "L3_EMERGENCE",
+      "id": "MODULE-SCANNER",
+      "path": "citizens/module-scanner/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Protection des namespaces et des identifiants",
+      "stratum": "L3_EMERGENCE",
+      "id": "NAMESPACE-GUARD",
+      "path": "citizens/namespace-guard/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance réseau et détection d'anomalies",
+      "stratum": "L3_EMERGENCE",
+      "id": "NETWORK-MONITOR",
+      "path": "citizens/network-monitor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Hub de notifications et d'alertes inter-systèmes",
+      "stratum": "L3_EMERGENCE",
+      "id": "NOTIFICATION-HUB",
+      "path": "citizens/notification-hub/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion d'objets stockés et versionnés",
+      "stratum": "L3_EMERGENCE",
+      "id": "OBJECT-STORE-CITIZEN",
+      "path": "citizens/object-store-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Application de patchs et de correctifs",
+      "stratum": "L3_EMERGENCE",
+      "id": "PATCH-APPLIER",
+      "path": "citizens/patch-applier/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Profilage de performance et détection de goulots",
+      "stratum": "L3_EMERGENCE",
+      "id": "PERFORMANCE-PROFILER",
+      "path": "citizens/performance-profiler/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Audit des pipelines CI/CD et de déploiement",
+      "stratum": "L3_EMERGENCE",
+      "id": "PIPELINE-AUDITOR",
+      "path": "citizens/pipeline-auditor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Application des politiques de sécurité et de conformité",
+      "stratum": "L3_EMERGENCE",
+      "id": "POLICY-ENFORCER",
+      "path": "citizens/policy-enforcer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Allocation et gestion des ports réseau",
+      "stratum": "L3_EMERGENCE",
+      "id": "PORT-ALLOCATOR",
+      "path": "citizens/port-allocator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des quotas de ressources et de tokens",
+      "stratum": "L3_EMERGENCE",
+      "id": "QUOTA-MANAGER",
+      "path": "citizens/quota-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Limitation de taux et contrôle de flux",
+      "stratum": "L3_EMERGENCE",
+      "id": "RATE-LIMITER",
+      "path": "citizens/rate-limiter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Réconciliation d'états entre systèmes distribués",
+      "stratum": "L3_EMERGENCE",
+      "id": "RECONCILER",
+      "path": "citizens/reconciler/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance de santé à distance des nœuds",
+      "stratum": "L3_EMERGENCE",
+      "id": "REMOTE-HEALTH",
+      "path": "citizens/remote-health/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Suivi de l'allocation et de l'usage des ressources",
+      "stratum": "L3_EMERGENCE",
+      "id": "RESOURCE-TRACKER",
+      "path": "citizens/resource-tracker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion avancée des révisions et de l'historique",
+      "stratum": "L3_EMERGENCE",
+      "id": "REVISION-CONTROL",
+      "path": "citizens/revision-control/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des environnements de test isolés",
+      "stratum": "L3_EMERGENCE",
+      "id": "SANDBOX-MANAGER",
+      "path": "citizens/sandbox-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Planification et ordonnancement de tâches",
+      "stratum": "L3_EMERGENCE",
+      "id": "SCHEDULER-CITIZEN",
+      "path": "citizens/scheduler-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Rotation automatique des secrets et des certificats",
+      "stratum": "L3_EMERGENCE",
+      "id": "SECRET-ROTATOR",
+      "path": "citizens/secret-rotator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Audit de sécurité approfondi et penetration testing",
+      "stratum": "L3_EMERGENCE",
+      "id": "SECURITY-AUDITOR",
+      "path": "citizens/security-auditor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Application de séquences d'exécution ordonnées",
+      "stratum": "L3_EMERGENCE",
+      "id": "SEQUENCE-ENFORCER",
+      "path": "citizens/sequence-enforcer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Découverte automatique de services et d'endpoints",
+      "stratum": "L3_EMERGENCE",
+      "id": "SERVICE-DISCOVERY",
+      "path": "citizens/service-discovery/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des sessions utilisateur et d'authentification",
+      "stratum": "L3_EMERGENCE",
+      "id": "SESSION-MANAGER",
+      "path": "citizens/session-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Citizen de l'ombre pour tests et scénarios cachés",
+      "stratum": "L3_EMERGENCE",
+      "id": "SHADOW-CITIZEN",
+      "path": "citizens/shadow-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Traitement de signaux et d'événements en temps réel",
+      "stratum": "L3_EMERGENCE",
+      "id": "SIGNAL-PROCESSOR",
+      "path": "citizens/signal-processor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des instantanés et des points de restauration",
+      "stratum": "L3_EMERGENCE",
+      "id": "SNAPSHOT-MANAGER",
+      "path": "citizens/snapshot-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Pont de communication via sockets et IPC",
+      "stratum": "L3_EMERGENCE",
+      "id": "SOCKET-BRIDGE",
+      "path": "citizens/socket-bridge/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Génération de source maps pour le débogage",
+      "stratum": "L3_EMERGENCE",
+      "id": "SOURCE-MAP-GENERATOR",
+      "path": "citizens/source-map-generator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Implémentation de machines à états finis",
+      "stratum": "L3_EMERGENCE",
+      "id": "STATE-MACHINE-CITIZEN",
+      "path": "citizens/state-machine-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Analyse statique de code et détection de bugs",
+      "stratum": "L3_EMERGENCE",
+      "id": "STATIC-ANALYZER",
+      "path": "citizens/static-analyzer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Traitement de flux de données en continu",
+      "stratum": "L3_EMERGENCE",
+      "id": "STREAM-PROCESSOR",
+      "path": "citizens/stream-processor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des tags et des métadonnées de classification",
+      "stratum": "L3_EMERGENCE",
+      "id": "TAG-MANAGER",
+      "path": "citizens/tag-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "File d'attente de tâches et ordonnancement",
+      "stratum": "L3_EMERGENCE",
+      "id": "TASK-QUEUE",
+      "path": "citizens/task-queue/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Moteur de templates et de génération de texte",
+      "stratum": "L3_EMERGENCE",
+      "id": "TEMPLATE-ENGINE",
+      "path": "citizens/template-engine/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Contrôle de throttling et de limitation de débit",
+      "stratum": "L3_EMERGENCE",
+      "id": "THROTTLE-GUARD",
+      "path": "citizens/throttle-guard/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des tokens d'accès et d'authentification",
+      "stratum": "L3_EMERGENCE",
+      "id": "TOKEN-MANAGER",
+      "path": "citizens/token-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Cartographie de topologie des systèmes et des dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "TOPOLOGY-MAPPER",
+      "path": "citizens/topology-mapper/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Agrégation de traces distribuées",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRACE-AGGREGATOR",
+      "path": "citizens/trace-aggregator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Façonnage du trafic et contrôle de bande passante",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRAFFIC-SHAPER",
+      "path": "citizens/traffic-shaper/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Système de déclenchement d'actions basées sur des événements",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRIGGER-SYSTEM",
+      "path": "citizens/trigger-system/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Validation générique de données et de schémas",
+      "stratum": "L3_EMERGENCE",
+      "id": "VALIDATOR-CITIZEN",
+      "path": "citizens/validator-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Comparaison de versions et détection de changements",
+      "stratum": "L3_EMERGENCE",
+      "id": "VERSION-DIFF",
+      "path": "citizens/version-diff/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Réception et traitement de webhooks entrants",
+      "stratum": "L3_EMERGENCE",
+      "id": "WEBHOOK-RECEIVER",
+      "path": "citizens/webhook-receiver/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Moteur d'exécution de workflows déclaratifs",
+      "stratum": "L3_EMERGENCE",
+      "id": "WORKFLOW-ENGINE",
+      "path": "citizens/workflow-engine/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-m3driver-cdp",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-procedural-memory-dax",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-cdp-proof-auditor",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-mnemo-cdp-index",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-hermes-cdp-facts",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-mimir-cdp-wal",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-loopx-cdp-hooks",
+      "path": "'D:\\\\DO\\\\WEB\\\\TOOLS\\\\L4-TOOLS\\\\SKILLS\\\\dax-cdp-send\\\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-ops-gap-inspector",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\CTULU\\'",
+      "statut_declare": "active"
+    }
+  ],
+  "toutes_entrees": [
+    {
+      "role": "Contrôle d'accès BDCP et gestion des permissions d'entrée",
+      "stratum": "L3_EMERGENCE",
+      "id": "ACCESS-GATEKEEPER",
+      "path": "citizens/access-gatekeeper/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Traçabilité des événements et audit des modifications",
+      "stratum": "L3_EMERGENCE",
+      "id": "AUDIT-TRAIL",
+      "path": "citizens/audit-trail/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Audit de conformité des citizens et des règles",
+      "stratum": "L3_EMERGENCE",
+      "id": "AUDITOR-CITIZEN",
+      "path": "citizens/auditor-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Chaînage automatique de tâches et de dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "AUTOCHAIN",
+      "path": "citizens/autochain/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Exécution et gestion de scripts Bash dans l'écosystème",
+      "stratum": "L3_EMERGENCE",
+      "id": "BASH-CITIZEN",
+      "path": "citizens/bash-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Archivage de récits immuables et vérifiables (BLO)",
+      "stratum": "L3_EMERGENCE",
+      "id": "BLO-CITIZEN",
+      "path": "citizens/blo-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Orchestration cognitive et mémoire à long terme",
+      "stratum": "L3_EMERGENCE",
+      "id": "BRAIN-CITIZEN",
+      "path": "citizens/brain-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Nettoyage et suppression des branches orphelines",
+      "stratum": "L3_EMERGENCE",
+      "id": "BRANCH-CLEANER",
+      "path": "citizens/branch-cleaner/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Résolution des ponts inter-repos et dépendances croisées",
+      "stratum": "L3_EMERGENCE",
+      "id": "BRIDGE-RESOLVER",
+      "path": "citizens/bridge-resolver/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Surveillance et santé des bridges cross-repo",
+      "stratum": "L3_EMERGENCE",
+      "id": "BRIDGE-WARDEN",
+      "path": "citizens/bridge-warden/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Agrégation et résumé des discussions BUZZ-X",
+      "stratum": "L3_EMERGENCE",
+      "id": "BUZZ-CITIZEN",
+      "path": "citizens/buzz-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Génération automatique de changelogs à partir des commits",
+      "stratum": "L3_EMERGENCE",
+      "id": "CHANGELOG-GENERATOR",
+      "path": "citizens/changelog-generator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Validation de la structure et du contenu des changelogs",
+      "stratum": "L3_EMERGENCE",
+      "id": "CHANGELOG-VALIDATOR",
+      "path": "citizens/changelog-validator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Injection de scénarios de crise pour tests de résilience",
+      "stratum": "L3_EMERGENCE",
+      "id": "CHAOS-MONKEY",
+      "path": "citizens/chaos-monkey/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Surveillance de la santé et de l'activité des citizens",
+      "stratum": "L3_EMERGENCE",
+      "id": "CITIZEN-MONITOR",
+      "path": "citizens/citizen-monitor/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Enregistrement et déclaration des nouveaux citizens",
+      "stratum": "L3_EMERGENCE",
+      "id": "CITIZEN-REGISTRAR",
+      "path": "citizens/citizen-registrar/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Nettoyage général des artefacts et fichiers temporaires",
+      "stratum": "L3_EMERGENCE",
+      "id": "CLEANUP-BUTLER",
+      "path": "citizens/cleanup-butler/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Nettoyage spécialisé des résidus de sessions",
+      "stratum": "L3_EMERGENCE",
+      "id": "CLEANUP-CITIZEN",
+      "path": "citizens/cleanup-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Exécution de commandes système encapsulées",
+      "stratum": "L3_EMERGENCE",
+      "id": "CMD-CITIZEN",
+      "path": "citizens/cmd-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Révision de code et commentaires inline sur les PR",
+      "stratum": "L3_EMERGENCE",
+      "id": "CODE-REVIEWER",
+      "path": "citizens/code-reviewer/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Orchestration des processus cognitifs multi-agents",
+      "stratum": "L3_EMERGENCE",
+      "id": "COGNITIVE-ORCHESTRATOR",
+      "path": "citizens/cognitive-orchestrator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Analyse des commits et détection de patterns",
+      "stratum": "L3_EMERGENCE",
+      "id": "COMMIT-ANALYZER",
+      "path": "citizens/commit-analyzer/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gardien de la constitution et des règles de gouvernance",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONSTITUTION-CITIZEN",
+      "path": "citizens/constitution-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Surveillance des coûts d'infrastructure et de tokens",
+      "stratum": "L3_EMERGENCE",
+      "id": "COST-MONITOR-CITIZEN",
+      "path": "citizens/cost-monitor-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Résolution et optimisation du graphe de dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "DEPENDENCY-GRAPH-SOLVER",
+      "path": "citizens/dependency-graph-solver/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Résolution des conflits de dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "DEPENDENCY-SOLVER",
+      "path": "citizens/dependency-solver/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Analyse fine des différences et détection de changements",
+      "stratum": "L3_EMERGENCE",
+      "id": "DIFF-DETECTIVE",
+      "path": "citizens/diff-detective/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Désactivation des actions CI/CD non autorisées",
+      "stratum": "L3_EMERGENCE",
+      "id": "DISABLE-ACTIONS-CITIZEN",
+      "path": "citizens/disable-actions-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Génération automatique de documentation technique",
+      "stratum": "L3_EMERGENCE",
+      "id": "DOCUMENTATION-GENERATOR",
+      "path": "citizens/documentation-generator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Détection de dérive de configuration et de dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "DRIFT-DETECTOR",
+      "path": "citizens/drift-detector/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Répétiteur de messages pour tests de pipeline",
+      "stratum": "L3_EMERGENCE",
+      "id": "ECHO-CITIZEN",
+      "path": "citizens/echo-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Injection contrôlée d'entropie pour tests de robustesse",
+      "stratum": "L3_EMERGENCE",
+      "id": "ENTROPY-INJECTOR",
+      "path": "citizens/entropy-injector/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion des épopées et suivi des grands chantiers",
+      "stratum": "L3_EMERGENCE",
+      "id": "EPIC-CITIZEN",
+      "path": "citizens/epic-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Analyse d'empreintes de code et détection desimilarités",
+      "stratum": "L3_EMERGENCE",
+      "id": "FINGERPRINT-ANALYZER",
+      "path": "citizens/fingerprint-analyzer/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Validation et correction du frontmatter YAML des documents",
+      "stratum": "L3_EMERGENCE",
+      "id": "FRONTMATTER-GUARD",
+      "path": "citizens/frontmatter-guard/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Surveillance du système de fichiers et des modifications",
+      "stratum": "L3_EMERGENCE",
+      "id": "FS-MONITOR-CITIZEN",
+      "path": "citizens/fs-monitor-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Tests de fuzzing sur les interfaces et les APIs",
+      "stratum": "L3_EMERGENCE",
+      "id": "FUZZ-ANYTHING",
+      "path": "citizens/fuzz-anything/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Opérations Git encapsulées et gestion de versions",
+      "stratum": "L3_EMERGENCE",
+      "id": "GIT-CITIZEN",
+      "path": "citizens/git-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion des hooks Git et validation des commits",
+      "stratum": "L3_EMERGENCE",
+      "id": "GIT-HOOK-MANAGER",
+      "path": "citizens/git-hook-manager/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Interfaçage avec l'API GitHub (sans interface web)",
+      "stratum": "L3_EMERGENCE",
+      "id": "GITHUB-API-CITIZEN",
+      "path": "citizens/github-api-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Validation et harmonisation des fichiers .gitignore",
+      "stratum": "L3_EMERGENCE",
+      "id": "GITIGNORE-GUARDIAN",
+      "path": "citizens/gitignore-guardian/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Génération d'artefacts de test et de scénarios glitch",
+      "stratum": "L3_EMERGENCE",
+      "id": "GLITCH-ARTIST",
+      "path": "citizens/glitch-artist/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Porteur de messages inter-environnements (bus WAZAA)",
+      "stratum": "L3_EMERGENCE",
+      "id": "HERMES-CITIZEN",
+      "path": "citizens/hermes-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Exécution de correctifs à chaud sur les dépôts",
+      "stratum": "L3_EMERGENCE",
+      "id": "HOTFIX-EXECUTOR",
+      "path": "citizens/hotfix-executor/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Interface CLI pour le pipeline KIVA-CCI local",
+      "stratum": "L3_EMERGENCE",
+      "id": "KIVA-CLI",
+      "path": "citizens/kiva-cli/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Vérification des licences et conformité open-source",
+      "stratum": "L3_EMERGENCE",
+      "id": "LICENSE-CHECKER",
+      "path": "citizens/license-checker/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion des lores et du noyau DAG narratif",
+      "stratum": "L3_EMERGENCE",
+      "id": "LORE-CITIZEN",
+      "path": "citizens/lore-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Curation de la mémoire à long terme et des contextes",
+      "stratum": "L3_EMERGENCE",
+      "id": "MEMORY-CURATOR",
+      "path": "citizens/memory-curator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Résolution automatique des conflits de merge Git",
+      "stratum": "L3_EMERGENCE",
+      "id": "MERGE-CONFLICT-RESOLVER",
+      "path": "citizens/merge-conflict-resolver/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Validation des merge requests avant intégration",
+      "stratum": "L3_EMERGENCE",
+      "id": "MERGE-VALIDATOR",
+      "path": "citizens/merge-validator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion de la roadmap méta et des dépendances de chantier",
+      "stratum": "L3_EMERGENCE",
+      "id": "META-ROADMAP",
+      "path": "citizens/meta-roadmap/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Application de mutations ciblées sur le code",
+      "stratum": "L3_EMERGENCE",
+      "id": "MUTATION-AGENT",
+      "path": "citizens/mutation-agent/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Pont entre NEXUS et les autres couches de l'écosystème",
+      "stratum": "L3_EMERGENCE",
+      "id": "NEXUS-BRIDGE",
+      "path": "citizens/nexus-bridge/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Nœud de calcul et de traitement distribué",
+      "stratum": "L3_EMERGENCE",
+      "id": "NOE-CITIZEN",
+      "path": "citizens/noe-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion de l'ontologie et des termes conceptuels",
+      "stratum": "L3_EMERGENCE",
+      "id": "ONTOLOGY-CITIZEN",
+      "path": "citizens/ontology-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Synchronisation de l'ontologie entre repos",
+      "stratum": "L3_EMERGENCE",
+      "id": "ONTOLOGY-SYNC",
+      "path": "citizens/ontology-sync/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Fourniture de réponses et de prédictions contextualisées",
+      "stratum": "L3_EMERGENCE",
+      "id": "ORACLE-CITIZEN",
+      "path": "citizens/oracle-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Orchestration de workflows multi-étapes",
+      "stratum": "L3_EMERGENCE",
+      "id": "ORCHESTRATOR-CITIZEN",
+      "path": "citizens/orchestrator-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Correction automatique de patterns de code problématiques",
+      "stratum": "L3_EMERGENCE",
+      "id": "PATTERN-FIXER",
+      "path": "citizens/pattern-fixer/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Détection de pollution de code et de dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "POLLUTION-DETECTOR",
+      "path": "citizens/pollution-detector/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion de la précédence des règles et des priorités",
+      "stratum": "L3_EMERGENCE",
+      "id": "PRECEDENCE-MANAGER",
+      "path": "citizens/precedence-manager/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Citizen primaire de bootstrap et d'initialisation",
+      "stratum": "L3_EMERGENCE",
+      "id": "PRIMUS-CITIZEN",
+      "path": "citizens/primus-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Refactoring chirurgical et extraction de responsabilités",
+      "stratum": "L3_EMERGENCE",
+      "id": "REFACtor-SURGEON",
+      "path": "citizens/refactor-surgeon/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Synchronisation des registres cross-repo",
+      "stratum": "L3_EMERGENCE",
+      "id": "REGISTRY-SYNC",
+      "path": "citizens/registry-sync/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion des releases et du cycle de publication",
+      "stratum": "L3_EMERGENCE",
+      "id": "RELEASE-MANAGER",
+      "path": "citizens/release-manager/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Analyse statique et dynamique des dépôts",
+      "stratum": "L3_EMERGENCE",
+      "id": "REPO-ANALYZER",
+      "path": "citizens/repo-analyzer/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Entretien et curation des dépôts",
+      "stratum": "L3_EMERGENCE",
+      "id": "REPO-GARDENER",
+      "path": "citizens/repo-gardener/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Profilage des dépôts et métriques de structure",
+      "stratum": "L3_EMERGENCE",
+      "id": "REPO-PROFILER",
+      "path": "citizens/repo-profiler/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Génération de rapports d'activité et de santé",
+      "stratum": "L3_EMERGENCE",
+      "id": "REPORTER-CITIZEN",
+      "path": "citizens/reporter-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Lint des flux RSS et validation de structure",
+      "stratum": "L3_EMERGENCE",
+      "id": "RSS-LINTER",
+      "path": "citizens/rss-linter/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Cartographie des scarifications et des zones de risque",
+      "stratum": "L3_EMERGENCE",
+      "id": "SCARMAP-CITIZEN",
+      "path": "citizens/scarmap-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Scan de sécurité et détection de vulnérabilités",
+      "stratum": "L3_EMERGENCE",
+      "id": "SECURITY-SCANNER",
+      "path": "citizens/security-scanner/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Archivage des sessions et de leur contexte",
+      "stratum": "L3_EMERGENCE",
+      "id": "SESSION-ARCHIVIST",
+      "path": "citizens/session-archivist/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestionnaire de shards (sessions) KiloCode. Pilote kilo.db via --repo-root et publie kilo.session.close sur le bus WAZAA.",
+      "stratum": "L3_EMERGENCE",
+      "id": "SHARD-MANAGER",
+      "path": "citizens/shard-manager/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Vérification de signatures cryptographiques et d'authenticité",
+      "stratum": "L3_EMERGENCE",
+      "id": "SIGNATURE-VERIFIER",
+      "path": "citizens/signature-verifier/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion de la résilience et de la récupération d'incidents",
+      "stratum": "L3_EMERGENCE",
+      "id": "SISU-CITIZEN",
+      "path": "citizens/sisu-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion du cycle de vie des skills et des capacités",
+      "stratum": "L3_EMERGENCE",
+      "id": "SKILL-MANAGER",
+      "path": "citizens/skill-manager/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Validation des skills et de leur conformité",
+      "stratum": "L3_EMERGENCE",
+      "id": "SKILL-VALIDATOR",
+      "path": "citizens/skill-validator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Citizen spécialisé dans l'écosystème des skills",
+      "stratum": "L3_EMERGENCE",
+      "id": "SKILLS-CITIZEN",
+      "path": "citizens/skills-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Exploration et cartographie des dépendances de code",
+      "stratum": "L3_EMERGENCE",
+      "id": "SPIDER-CITIZEN",
+      "path": "citizens/spider-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Élagage des branches inactives et obsolètes",
+      "stratum": "L3_EMERGENCE",
+      "id": "STALE-BRANCH-PRUNER",
+      "path": "citizens/stale-branch-pruner/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion des récits TALEX et narration système",
+      "stratum": "L3_EMERGENCE",
+      "id": "TALEX-CITIZEN",
+      "path": "citizens/talex-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Exécution et orchestration des suites de tests",
+      "stratum": "L3_EMERGENCE",
+      "id": "TEST-RUNNER",
+      "path": "citizens/test-runner/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Détection et gestion des dépassements de délai",
+      "stratum": "L3_EMERGENCE",
+      "id": "TIMEOUT-SENTINEL",
+      "path": "citizens/timeout-sentinel/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Validation des traces d'exécution et de cohérence",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRACE-VALIDATOR",
+      "path": "citizens/trace-validator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Attribution de scores de confiance aux agents et repos",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRUST-SCORER",
+      "path": "citizens/trust-scorer/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Détection et nettoyage des caractères Unicode problématiques",
+      "stratum": "L3_EMERGENCE",
+      "id": "UNICODE-GUARDIAN",
+      "path": "citizens/unicode-guardian/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestion des versions et des numérotations de release",
+      "stratum": "L3_EMERGENCE",
+      "id": "VERSION-MANAGER",
+      "path": "citizens/version-manager/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Exécution des boucles de feedback vibe-based",
+      "stratum": "L3_EMERGENCE",
+      "id": "VIBE-LOOP-RUNNER",
+      "path": "citizens/vibe-loop-runner/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Citizen du bus WAZAA et de la messagerie transverse",
+      "stratum": "L3_EMERGENCE",
+      "id": "WAZAA-CITIZEN",
+      "path": "citizens/wazaa-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestionnaire de mémoire RAG. Synchronise incrémentalement kilo.db vers kilo_copy.db avec index FTS5 (kilo_memory_fts).",
+      "stratum": "L3_EMERGENCE",
+      "id": "RAG-MEMORY",
+      "path": "citizens/rag-memory/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Chef d'orchestre des sessions Chromium (pool, file d'attente, profil, port)",
+      "stratum": "L3_EMERGENCE",
+      "id": "BROWSER-CONDUCTOR",
+      "path": "citizens/browser-conductor/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Agrégation de données multi-sources",
+      "stratum": "L3_EMERGENCE",
+      "id": "AGGREGATOR-CITIZEN",
+      "path": "citizens/aggregator-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Détection d'anomalies dans les métriques et les logs",
+      "stratum": "L3_EMERGENCE",
+      "id": "ANOMALY-DETECTOR",
+      "path": "citizens/anomaly-detector/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Curation et compression des archives historiques",
+      "stratum": "L3_EMERGENCE",
+      "id": "ARCHIVE-CURATOR",
+      "path": "citizens/archive-curator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Fusion automatique de branches compatibles",
+      "stratum": "L3_EMERGENCE",
+      "id": "AUTO-MERGER",
+      "path": "citizens/auto-merger/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Sauvegarde et restauration des états de travail",
+      "stratum": "L3_EMERGENCE",
+      "id": "BACKUP-CITIZEN",
+      "path": "citizens/backup-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Contrôle de bande passante et de transfert de données",
+      "stratum": "L3_EMERGENCE",
+      "id": "BANDWIDTH-GUARD",
+      "path": "citizens/bandwidth-guard/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Préchargement et gestion des caches",
+      "stratum": "L3_EMERGENCE",
+      "id": "CACHE-WARMER",
+      "path": "citizens/cache-warmer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Planification de capacité et d'allocation de ressources",
+      "stratum": "L3_EMERGENCE",
+      "id": "CAPACITY-PLANNER",
+      "path": "citizens/capacity-planner/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Suivi granulaire des changements d'état",
+      "stratum": "L3_EMERGENCE",
+      "id": "CHANGE-TRACKER",
+      "path": "citizens/change-tracker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Vérification de conformité réglementaire et interne",
+      "stratum": "L3_EMERGENCE",
+      "id": "COMPLIANCE-CITIZEN",
+      "path": "citizens/compliance-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Synchronisation des configurations cross-repo",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONFIG-SYNC",
+      "path": "citizens/config-sync/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Construction du graphe de contacts inter-agents",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONTACT-GRAPH",
+      "path": "citizens/contact-graph/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Curation et classement du contenu généré",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONTENT-CURATOR",
+      "path": "citizens/content-curator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Moteur de corrélation d'événements et de signaux",
+      "stratum": "L3_EMERGENCE",
+      "id": "CORRELATION-ENGINE",
+      "path": "citizens/correlation-engine/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Export de données vers formats externes",
+      "stratum": "L3_EMERGENCE",
+      "id": "DATA-EXPORTER",
+      "path": "citizens/data-exporter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Import de données depuis formats externes",
+      "stratum": "L3_EMERGENCE",
+      "id": "DATA-IMPORTER",
+      "path": "citizens/data-importer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Détection de blocages circulaires et deadlocks",
+      "stratum": "L3_EMERGENCE",
+      "id": "DEADLOCK-DETECTOR",
+      "path": "citizens/deadlock-detector/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance et validation des déploiements",
+      "stratum": "L3_EMERGENCE",
+      "id": "DEPLOY-GUARDIAN",
+      "path": "citizens/deploy-guardian/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Fusion intelligente de diffs et de patches",
+      "stratum": "L3_EMERGENCE",
+      "id": "DIFF-MERGER",
+      "path": "citizens/diff-merger/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Découverte automatique de nouveaux composants et repos",
+      "stratum": "L3_EMERGENCE",
+      "id": "DISCOVERY-AGENT",
+      "path": "citizens/discovery-agent/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Archivage des événements du bus et des sessions",
+      "stratum": "L3_EMERGENCE",
+      "id": "EVENT-ARCHIVER",
+      "path": "citizens/event-archiver/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Courtage d'événements entre systèmes hétérogènes",
+      "stratum": "L3_EMERGENCE",
+      "id": "EVENT-BROKER",
+      "path": "citizens/event-broker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des feature flags et des déploiements progressifs",
+      "stratum": "L3_EMERGENCE",
+      "id": "FEATURE-FLAG-CITIZEN",
+      "path": "citizens/feature-flag-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Boucle de rétroaction et d'apprentissage continu",
+      "stratum": "L3_EMERGENCE",
+      "id": "FEEDBACK-LOOP",
+      "path": "citizens/feedback-loop/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance en temps réel des modifications de fichiers",
+      "stratum": "L3_EMERGENCE",
+      "id": "FILE-WATCHER",
+      "path": "citizens/file-watcher/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Analyse des flux de données et de contrôle",
+      "stratum": "L3_EMERGENCE",
+      "id": "FLOW-ANALYZER",
+      "path": "citizens/flow-analyzer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Conversion de formats de fichiers et de données",
+      "stratum": "L3_EMERGENCE",
+      "id": "FORMAT-CONVERTER",
+      "path": "citizens/format-converter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Contrôle d'accès granulaire aux ressources partagées",
+      "stratum": "L3_EMERGENCE",
+      "id": "GATE-KEEPER",
+      "path": "citizens/gate-keeper/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Vérification de santé des services et des dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "HEALTH-CHECK-CITIZEN",
+      "path": "citizens/health-check-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Optimisation et compression d'images",
+      "stratum": "L3_EMERGENCE",
+      "id": "IMAGE-OPTIMIZER",
+      "path": "citizens/image-optimizer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Réponse automatisée aux incidents et alertes",
+      "stratum": "L3_EMERGENCE",
+      "id": "INCIDENT-RESPONDER",
+      "path": "citizens/incident-responder/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Construction et maintenance d'index de recherche",
+      "stratum": "L3_EMERGENCE",
+      "id": "INDEX-BUILDER",
+      "path": "citizens/index-builder/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Tests d'intégration inter-systèmes",
+      "stratum": "L3_EMERGENCE",
+      "id": "INTEGRATION-TESTER",
+      "path": "citizens/integration-tester/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Inventaire des actifs et des ressources",
+      "stratum": "L3_EMERGENCE",
+      "id": "INVENTORY-CITIZEN",
+      "path": "citizens/inventory-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion sécurisée des clés et des secrets",
+      "stratum": "L3_EMERGENCE",
+      "id": "KEY-VAULT",
+      "path": "citizens/key-vault/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des labels et des tags de classification",
+      "stratum": "L3_EMERGENCE",
+      "id": "LABEL-MANAGER",
+      "path": "citizens/label-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance de la latence et des temps de réponse",
+      "stratum": "L3_EMERGENCE",
+      "id": "LATENCY-MONITOR",
+      "path": "citizens/latency-monitor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Répartition de charge entre instances et workers",
+      "stratum": "L3_EMERGENCE",
+      "id": "LOAD-BALANCER-CITIZEN",
+      "path": "citizens/load-balancer-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Agrégation et centralisation des logs",
+      "stratum": "L3_EMERGENCE",
+      "id": "LOG-AGGREGATOR",
+      "path": "citizens/log-aggregator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Rotation et archivage des fichiers de log",
+      "stratum": "L3_EMERGENCE",
+      "id": "LOG-ROTATOR",
+      "path": "citizens/log-rotator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Vérification de l'intégrité des manifests",
+      "stratum": "L3_EMERGENCE",
+      "id": "MANIFEST-CHECKER",
+      "path": "citizens/manifest-checker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Export de métriques vers systèmes de monitoring",
+      "stratum": "L3_EMERGENCE",
+      "id": "METRICS-EXPORTER",
+      "path": "citizens/metrics-exporter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Assistance à la migration de données et de schémas",
+      "stratum": "L3_EMERGENCE",
+      "id": "MIGRATION-ASSISTANT",
+      "path": "citizens/migration-assistant/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Serveur mock pour tests d'intégration",
+      "stratum": "L3_EMERGENCE",
+      "id": "MOCK-SERVER",
+      "path": "citizens/mock-server/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Scan et découverte de modules et de packages",
+      "stratum": "L3_EMERGENCE",
+      "id": "MODULE-SCANNER",
+      "path": "citizens/module-scanner/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Protection des namespaces et des identifiants",
+      "stratum": "L3_EMERGENCE",
+      "id": "NAMESPACE-GUARD",
+      "path": "citizens/namespace-guard/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance réseau et détection d'anomalies",
+      "stratum": "L3_EMERGENCE",
+      "id": "NETWORK-MONITOR",
+      "path": "citizens/network-monitor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Hub de notifications et d'alertes inter-systèmes",
+      "stratum": "L3_EMERGENCE",
+      "id": "NOTIFICATION-HUB",
+      "path": "citizens/notification-hub/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion d'objets stockés et versionnés",
+      "stratum": "L3_EMERGENCE",
+      "id": "OBJECT-STORE-CITIZEN",
+      "path": "citizens/object-store-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Application de patchs et de correctifs",
+      "stratum": "L3_EMERGENCE",
+      "id": "PATCH-APPLIER",
+      "path": "citizens/patch-applier/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Profilage de performance et détection de goulots",
+      "stratum": "L3_EMERGENCE",
+      "id": "PERFORMANCE-PROFILER",
+      "path": "citizens/performance-profiler/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Audit des pipelines CI/CD et de déploiement",
+      "stratum": "L3_EMERGENCE",
+      "id": "PIPELINE-AUDITOR",
+      "path": "citizens/pipeline-auditor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Application des politiques de sécurité et de conformité",
+      "stratum": "L3_EMERGENCE",
+      "id": "POLICY-ENFORCER",
+      "path": "citizens/policy-enforcer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Allocation et gestion des ports réseau",
+      "stratum": "L3_EMERGENCE",
+      "id": "PORT-ALLOCATOR",
+      "path": "citizens/port-allocator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des quotas de ressources et de tokens",
+      "stratum": "L3_EMERGENCE",
+      "id": "QUOTA-MANAGER",
+      "path": "citizens/quota-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Limitation de taux et contrôle de flux",
+      "stratum": "L3_EMERGENCE",
+      "id": "RATE-LIMITER",
+      "path": "citizens/rate-limiter/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Réconciliation d'états entre systèmes distribués",
+      "stratum": "L3_EMERGENCE",
+      "id": "RECONCILER",
+      "path": "citizens/reconciler/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Surveillance de santé à distance des nœuds",
+      "stratum": "L3_EMERGENCE",
+      "id": "REMOTE-HEALTH",
+      "path": "citizens/remote-health/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Suivi de l'allocation et de l'usage des ressources",
+      "stratum": "L3_EMERGENCE",
+      "id": "RESOURCE-TRACKER",
+      "path": "citizens/resource-tracker/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion avancée des révisions et de l'historique",
+      "stratum": "L3_EMERGENCE",
+      "id": "REVISION-CONTROL",
+      "path": "citizens/revision-control/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des environnements de test isolés",
+      "stratum": "L3_EMERGENCE",
+      "id": "SANDBOX-MANAGER",
+      "path": "citizens/sandbox-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Planification et ordonnancement de tâches",
+      "stratum": "L3_EMERGENCE",
+      "id": "SCHEDULER-CITIZEN",
+      "path": "citizens/scheduler-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Rotation automatique des secrets et des certificats",
+      "stratum": "L3_EMERGENCE",
+      "id": "SECRET-ROTATOR",
+      "path": "citizens/secret-rotator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Audit de sécurité approfondi et penetration testing",
+      "stratum": "L3_EMERGENCE",
+      "id": "SECURITY-AUDITOR",
+      "path": "citizens/security-auditor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Application de séquences d'exécution ordonnées",
+      "stratum": "L3_EMERGENCE",
+      "id": "SEQUENCE-ENFORCER",
+      "path": "citizens/sequence-enforcer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Découverte automatique de services et d'endpoints",
+      "stratum": "L3_EMERGENCE",
+      "id": "SERVICE-DISCOVERY",
+      "path": "citizens/service-discovery/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des sessions utilisateur et d'authentification",
+      "stratum": "L3_EMERGENCE",
+      "id": "SESSION-MANAGER",
+      "path": "citizens/session-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Citizen de l'ombre pour tests et scénarios cachés",
+      "stratum": "L3_EMERGENCE",
+      "id": "SHADOW-CITIZEN",
+      "path": "citizens/shadow-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Traitement de signaux et d'événements en temps réel",
+      "stratum": "L3_EMERGENCE",
+      "id": "SIGNAL-PROCESSOR",
+      "path": "citizens/signal-processor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des instantanés et des points de restauration",
+      "stratum": "L3_EMERGENCE",
+      "id": "SNAPSHOT-MANAGER",
+      "path": "citizens/snapshot-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Pont de communication via sockets et IPC",
+      "stratum": "L3_EMERGENCE",
+      "id": "SOCKET-BRIDGE",
+      "path": "citizens/socket-bridge/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Génération de source maps pour le débogage",
+      "stratum": "L3_EMERGENCE",
+      "id": "SOURCE-MAP-GENERATOR",
+      "path": "citizens/source-map-generator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Implémentation de machines à états finis",
+      "stratum": "L3_EMERGENCE",
+      "id": "STATE-MACHINE-CITIZEN",
+      "path": "citizens/state-machine-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Analyse statique de code et détection de bugs",
+      "stratum": "L3_EMERGENCE",
+      "id": "STATIC-ANALYZER",
+      "path": "citizens/static-analyzer/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Traitement de flux de données en continu",
+      "stratum": "L3_EMERGENCE",
+      "id": "STREAM-PROCESSOR",
+      "path": "citizens/stream-processor/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des tags et des métadonnées de classification",
+      "stratum": "L3_EMERGENCE",
+      "id": "TAG-MANAGER",
+      "path": "citizens/tag-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "File d'attente de tâches et ordonnancement",
+      "stratum": "L3_EMERGENCE",
+      "id": "TASK-QUEUE",
+      "path": "citizens/task-queue/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Moteur de templates et de génération de texte",
+      "stratum": "L3_EMERGENCE",
+      "id": "TEMPLATE-ENGINE",
+      "path": "citizens/template-engine/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Contrôle de throttling et de limitation de débit",
+      "stratum": "L3_EMERGENCE",
+      "id": "THROTTLE-GUARD",
+      "path": "citizens/throttle-guard/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Gestion des tokens d'accès et d'authentification",
+      "stratum": "L3_EMERGENCE",
+      "id": "TOKEN-MANAGER",
+      "path": "citizens/token-manager/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Cartographie de topologie des systèmes et des dépendances",
+      "stratum": "L3_EMERGENCE",
+      "id": "TOPOLOGY-MAPPER",
+      "path": "citizens/topology-mapper/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Agrégation de traces distribuées",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRACE-AGGREGATOR",
+      "path": "citizens/trace-aggregator/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Façonnage du trafic et contrôle de bande passante",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRAFFIC-SHAPER",
+      "path": "citizens/traffic-shaper/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Système de déclenchement d'actions basées sur des événements",
+      "stratum": "L3_EMERGENCE",
+      "id": "TRIGGER-SYSTEM",
+      "path": "citizens/trigger-system/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Validation générique de données et de schémas",
+      "stratum": "L3_EMERGENCE",
+      "id": "VALIDATOR-CITIZEN",
+      "path": "citizens/validator-citizen/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Comparaison de versions et détection de changements",
+      "stratum": "L3_EMERGENCE",
+      "id": "VERSION-DIFF",
+      "path": "citizens/version-diff/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Réception et traitement de webhooks entrants",
+      "stratum": "L3_EMERGENCE",
+      "id": "WEBHOOK-RECEIVER",
+      "path": "citizens/webhook-receiver/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Moteur d'exécution de workflows déclaratifs",
+      "stratum": "L3_EMERGENCE",
+      "id": "WORKFLOW-ENGINE",
+      "path": "citizens/workflow-engine/",
+      "statut_declare": "planned"
+    },
+    {
+      "role": "Pilotage du pipeline de continuité E2E (9 étages, auto-guérison)",
+      "stratum": "L3_EMERGENCE",
+      "id": "CONTINUITY-LOOP",
+      "path": "citizens/continuity-loop-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Pont WISPX (port 9333) → Syngrep vault (.sx/.sg/.sc)",
+      "stratum": "L3_EMERGENCE",
+      "id": "WISP-SYNGREP",
+      "path": "citizens/wisp-syngrep-citizen/",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "cdp-session-manager",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-m3driver-cdp",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-procedural-memory-dax",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-cdp-proof-auditor",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-mnemo-cdp-index",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-hermes-cdp-facts",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-mimir-cdp-wal",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-loopx-cdp-hooks",
+      "path": "'D:\\\\DO\\\\WEB\\\\TOOLS\\\\L4-TOOLS\\\\SKILLS\\\\dax-cdp-send\\\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": null,
+      "stratum": null,
+      "id": "citizen-ops-gap-inspector",
+      "path": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\CTULU\\'",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Agent LLM piloté par Kilo pour lecture, écriture, shell, analyse de code et remédiation d'incident",
+      "stratum": "L3_EMERGENCE",
+      "id": "CLINE",
+      "path": "citizens/cline/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gardien de l'autonomie du merge Cline-Dev. Vérifie qu'aucun push distant n'est effectué sans approbation humaine intermédiaire en V1 (write_policy read_only, pas de bail Swarm disponible).",
+      "stratum": "L3_EMERGENCE",
+      "id": "MERGE_KEEPER",
+      "path": "citizens/merge-keeper/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Développeur augmenté par les citizens Kilo (écriture dans shard, CI local, basculement LLM, préparation merge)",
+      "stratum": "L3_EMERGENCE",
+      "id": "CLINE-DEV",
+      "path": "citizens/cline-dev/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Agent de navigation Chromium de haut niveau (intent LLM → CDP délégué aux citizens existants)",
+      "stratum": "L3_EMERGENCE",
+      "id": "CLINE_CDP_NAVIGATOR",
+      "path": "citizens/cline-cdp-navigator/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Gestionnaire de baux Swarm pour écriture dans l'environnement ENV2",
+      "stratum": "L3_EMERGENCE",
+      "id": "SWARM_LEASE_MANAGER",
+      "path": "citizens/swarm-lease-manager/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Exécution CI locale (KIVA-CLI) pour validation des modifications de code",
+      "stratum": "L3_EMERGENCE",
+      "id": "KIVA_CI_RUNNER",
+      "path": "citizens/kiva-ci-runner/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Review de code automatique et détection de contradictions dans les diffs",
+      "stratum": "L3_EMERGENCE",
+      "id": "MERGE_REVIEWER",
+      "path": "citizens/merge-reviewer/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Surveillance de kilo.jsonc en temps réel et détection de dérives de configuration",
+      "stratum": "L3_EMERGENCE",
+      "id": "KILO_CONFIG_GUARDIAN",
+      "path": "citizens/kilo-config-guardian/",
+      "statut_declare": "active"
+    },
+    {
+      "role": "Audit des citoyens existants. Vérifie la conformité des citoyens aux règles de gouvernance et détecte les dérives.",
+      "stratum": "L3_EMERGENCE",
+      "id": "CITIZEN_AUDITOR",
+      "path": "citizens/citizen-auditor/",
+      "statut_declare": "active"
+    }
+  ],
+  "fichier_citoyens": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\CITIZENS\\CITIZENS.yaml",
+  "orphelins_count": 96,
+  "meta_declare": {
+    "planned": "88",
+    "active": "112",
+    "total": "200"
+  }
+}

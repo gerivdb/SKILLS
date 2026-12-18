@@ -1,0 +1,72 @@
+{
+  "genere_utc": "2026-12-18T19:50:29Z",
+  "objectif": "Couche minimale epic/roadmap/task pour DAX et NEXUS (statut proposed, pas de promotion silencieuse)",
+  "DAX": {
+    "couche_deja_presente": true,
+    "action": "aucune creation (eviter doublon), existence constatee",
+    "dossiers": {
+      "epics": {
+        "existe": true,
+        "fichiers": [
+          {
+            "fichier": "EPIC-DAX-001.md",
+            "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\EPICS\\EPIC-DAX-001.md",
+            "hash_sha256": "877170a52bc7c2124469233a97288887f16bf2f8be1a428624a59284bf7ec289",
+            "taille": 383
+          }
+        ]
+      },
+      "roadmaps": {
+        "existe": true,
+        "fichiers": [
+          {
+            "fichier": "RM-DAX-001.md",
+            "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\ROADMAPS\\RM-DAX-001.md",
+            "hash_sha256": "ddb844783207e0b08c25a7bbd996715e6fe05dd0e8ff4189322eebc65036461a",
+            "taille": 291
+          }
+        ]
+      },
+      "tasks": {
+        "existe": true,
+        "fichiers": [
+          {
+            "fichier": "TASK-DAX-001.md",
+            "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\TASKS\\TASK-DAX-001.md",
+            "hash_sha256": "c7ede40841f49057b3074566d270a54ddc094f1064fd517884e9cfeafd4d65bb",
+            "taille": 261
+          }
+        ]
+      }
+    }
+  },
+  "NEXUS": {
+    "couche_deja_presente": false,
+    "action": "creation de la couche minimale",
+    "fichiers_crees": [
+      {
+        "dossier": "EPICS",
+        "fichier": "EPIC-NEXUS-001.md",
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\NEXUS\\EPICS\\EPIC-NEXUS-001.md",
+        "hash_sha256": "80c9f4589ea9c84db4f46f44fc2b50340f779ffea092df687ad6d21861057c76",
+        "taille": 342
+      },
+      {
+        "dossier": "ROADMAPS",
+        "fichier": "RM-NEXUS-001.md",
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\NEXUS\\ROADMAPS\\RM-NEXUS-001.md",
+        "hash_sha256": "941d9c991045e5153889bcaa85863601d4b466fa3d43e0d33335a48a6f684408",
+        "taille": 315
+      },
+      {
+        "dossier": "TASKS",
+        "fichier": "TASK-NEXUS-001.md",
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\NEXUS\\TASKS\\TASK-NEXUS-001.md",
+        "hash_sha256": "4ec159a854874c74738bc6a71be09601029bd8fc7b1ab03bbfcf61bf6477bc43",
+        "taille": 371
+      }
+    ],
+    "statut": "proposed"
+  },
+  "regle_respectee": "pas de promotion silencieuse ; tous les fichiers en statut proposed"
+}

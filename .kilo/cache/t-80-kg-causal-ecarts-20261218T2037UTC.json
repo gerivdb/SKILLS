@@ -1,0 +1,16 @@
+{
+  "genere_utc": "2026-12-18T20:37:43Z",
+  "ecart_disque_vs_ENV0": "relé (à documenter)",
+  "commit_de2da0f_preserve": false,
+  "commit_de2da0f_trouve_dans_log": false,
+  "bloc_Suite_C_preserve": true,
+  "bloc_Suite_C_note": "à confirmer par source",
+  "gate_push": "GATE-KG-CAUSAL-PUSH : commit de2da0f préservé, bloc Suite C intact, push non exécuté dans ce plan",
+  "commits_kg_causal": [
+    "492aa21 feat(cache): phase E Rhai prover/routing (T51-T62)",
+    "cd50cb8 feat(cache): phase D geometrie legere legacy (T37-T50)",
+    "c81641b feat(cache): phase C recherche et réemploi contexte (T25-T36)",
+    "af1d5d2 feat(cache): phase B modeles assertions/preuves/verdicts (schéma v2, audit, drift, rebuild)",
+    "4972da2 feat(cache): intégration tranche 1 cache causal (parser, schéma versionné, CLI, tests)"
+  ]
+}

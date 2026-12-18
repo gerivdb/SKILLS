@@ -1,0 +1,19 @@
+{
+  "genere_utc": "2026-12-18T19:21:39Z",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "proofs": 3675,
+  "git_proofs": 2308,
+  "roadmaps": 8,
+  "entites_par_pilote": {
+    "SKILLS": 0,
+    "CITIZENS": 0,
+    "GOVERNANCE-HUB": 0,
+    "DAX": 0
+  },
+  "reference": {
+    "proofs": 3675,
+    "git_proofs": 2308,
+    "roadmaps": 8
+  },
+  "explication_ecarts": "Chiffres recles sur la copie de travail lecture-seule."
+}

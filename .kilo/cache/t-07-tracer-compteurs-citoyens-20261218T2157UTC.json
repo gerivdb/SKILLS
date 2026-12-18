@@ -1,0 +1,33 @@
+{
+  "genere_utc": "2026-12-18T21:57:17Z",
+  "tache": "T-07",
+  "objectif": "Tracer les compteurs CITIZENS historiques (47/98/108/188/195/261)",
+  "compteurs": {
+    "47": {
+      "source": "design.yaml (ancien)",
+      "verdict": "faux, remplace par 200 reel"
+    },
+    "98": {
+      "source": "non trouve comme compteur citoyens",
+      "verdict": "non justifie"
+    },
+    "108": {
+      "source": "non trouve comme compteur citoyens",
+      "verdict": "non justifie"
+    },
+    "188": {
+      "source": "non trouve comme compteur citoyens",
+      "verdict": "non justifie"
+    },
+    "195": {
+      "source": "README (195+ repos, pas citizens)",
+      "verdict": "juste pour les repos, pas citizens"
+    },
+    "261": {
+      "source": "cible annoncee",
+      "verdict": "non atteinte, reel 200"
+    }
+  },
+  "total_reel": 200,
+  "source_actuelle": "CITIZENS.yaml meta.total"
+}

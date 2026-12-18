@@ -1,0 +1,16 @@
+{
+  "genere_utc": "2026-12-18T21:56:25Z",
+  "tache": "T-11",
+  "objectif": "Valider le schema CITIZENS.yaml (colonnes requises)",
+  "colonnes_requises": [
+    "id",
+    "path",
+    "statut",
+    "stratum"
+  ],
+  "entrees_sans_id": [],
+  "entrees_sans_path": [],
+  "entrees_sans_statut": [],
+  "schema_valide": true,
+  "nb_entrees": 200
+}

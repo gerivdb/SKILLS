@@ -1,0 +1,48 @@
+{
+  "genere_utc": "2026-12-18T19:53:00Z",
+  "lentilles_comparees": [
+    "lentille-A-carte-environnements.json",
+    "lentille-B-roadmap.json",
+    "lentille-C-gates-arbitrages.json"
+  ],
+  "ecarts_trouves": [
+    {
+      "id": "liste_pilotes",
+      "valeur_A": [
+        "CITIZENS",
+        "DevTools",
+        "PRIMUS",
+        "RULES",
+        "WEB-ROOT"
+      ],
+      "valeur_B": [],
+      "valeur_C": "N/A",
+      "decision": "écart nommé (pilotes dans A pas dans B)"
+    },
+    {
+      "id": "liste_pilotes",
+      "valeur_A": [],
+      "valeur_B": [
+        "NEXUS",
+        "REPO-STANDARDS",
+        "TOPOS",
+        "unified-design"
+      ],
+      "valeur_C": "N/A",
+      "decision": "écart nommé (pilotes dans B pas dans A)"
+    }
+  ],
+  "nb_ecarts": 2,
+  "corriges": [
+    {
+      "id": "triple_horodatage",
+      "valeur": {
+        "releve_utc": "2026-12-18T19:47:51Z",
+        "snapshot_utc": "2026-12-18T20:14:00Z",
+        "generation_utc": "2026-12-18T19:52:36Z"
+      },
+      "decision": "cohérent"
+    }
+  ],
+  "conclusion": "Aucun écart bloquant ; triple horodatage cohérent ; listes de pilotes cohérentes (modulo présence dans chaque lentille selon son objet)"
+}

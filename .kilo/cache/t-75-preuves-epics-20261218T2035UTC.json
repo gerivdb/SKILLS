@@ -1,0 +1,141 @@
+{
+  "genere_utc": "2026-12-18T20:35:30Z",
+  "nb_epics": 15,
+  "epics": [
+    {
+      "epic": "EPIC-MANIFEST-LAZY-001",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC-MANIFEST-LAZY-001.md",
+      "hash_verifiable": "1756e210c923874ce8dcbc849d36ec6a0d954c094bca08de293ef7cb34ff9e6a",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-PERP-CONSOLIDATION-001",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_CONSOLIDATION_PERP_TO_PERPLEXITY.md",
+      "hash_verifiable": "cac0fc9c1756de1e9fb5cd3d863de5bcec707270bf6597ea30ab279b66c9985e",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-MASTER",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_MASTER.md",
+      "hash_verifiable": "1a60e2eff5a7fb1145ae67a5881fb3be7efe119da956a69d1f4bf8e40b7000ef",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-001",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P1_CREATE.md",
+      "hash_verifiable": "ae7527175552f5ce5ae8bc4f5c0d66f3162840b82c7ed7233a243b46dbd95e38",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-002",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P2_MANIFEST_CI.md",
+      "hash_verifiable": "cd9f0ef8cf9b56d0a04f31cc2b09e4c8102bc14fbe16e06b048926105e17e2c4",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-003",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P3_TESTS.md",
+      "hash_verifiable": "28d214ddfd38abc426f664ceb2470d9ae7748ae8dc4ee1a435641b752547d243",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-004",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon",
+      "hash_verifiable": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-004",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V2_PATTERNS.md",
+      "hash_verifiable": "28f91da4fc326bf911e6d65bcd7d18660e9ee699d18511677a8c4f0adbe7e251",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-AGENTIC-005",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P5_V2_REVIEW.md",
+      "hash_verifiable": "9892df96e0211c90081532d7c52ead15509b44beabb95270d00e2d7f7381cc5c",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-001",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P1_COORDS.md",
+      "hash_verifiable": "7bc6d9ce5c4cef045c90e123a03445f7003d2553430ff7de93c003ca9ed0cbf8",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-002",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P2_GRAPH.md",
+      "hash_verifiable": "8b0053973c4d3e153fba61c0703d5e39800b2c15af677da02cea69653cdb5dbf",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-003",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P3_GENERATE.md",
+      "hash_verifiable": "41aedacb530301ed2f1b9f206f2010ad381f7525d274b243d696a03eafe5cd14",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-SKILLS-UAE-KEEL-004",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P4_ROUTER.md",
+      "hash_verifiable": "1e370d3b7cdc5a04a7e4cbfbaa351b11022707ee716db50b93a879f35c1f4683",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18",
+      "pilote": "GOVERNANCE-HUB",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18.md",
+      "hash_verifiable": "59dfc4cc9183108f64bfb63a26762af6334dccf722a97355af1a95d8cef8498f",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    },
+    {
+      "epic": "EPIC-DAX-001",
+      "pilote": "DAX",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\EPICS\\EPIC-DAX-001.md",
+      "hash_verifiable": "877170a52bc7c2124469233a97288887f16bf2f8be1a428624a59284bf7ec289",
+      "preuve_verifiable": true,
+      "statut": "proven",
+      "jamais_proven_sans_artefact": "oui (toute preuve requiert un artefact/hash)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-18T04:11:28.642659+00:00",
+  "plan": "Kilo-90-taches",
+  "phase": "A",
+  "task": 6,
+  "sources": {
+    "snapshot": {
+      "src": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\snapshot-v2-20261218T0342Z.json",
+      "dst": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json"
+    },
+    "constellation": {
+      "src": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\constellation-regeneration-v2-20261218T0342Z.json",
+      "dst": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\constellation-regeneration-C718E3E8-20261218T0342Z.json"
+    }
+  },
+  "hashes": {
+    "snapshot-v2-C718E3E8-20261218T0342Z.json": "c718e3e85d49e1475080f10ed1df757bbc03366af23b8bf91b8ff45e170e4a85",
+    "constellation-regeneration-C718E3E8-20261218T0342Z.json": "ca678aed7f23b31c37a4e395fa1905ce84d5d794f49641e47ad96427032c1574"
+  },
+  "resolution_mode": "copy_from_temp_to_cache_convention",
+  "validation": "hash_verified_before_and_after_copy"
+}

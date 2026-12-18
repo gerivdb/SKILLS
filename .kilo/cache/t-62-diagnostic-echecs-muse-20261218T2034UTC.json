@@ -1,0 +1,16 @@
+{
+  "genere_utc": "2026-12-18T20:34:09Z",
+  "echec_1": {
+    "cause_prouvee": "Serveur Muse (kg_l_server, port 8796) non présent localement",
+    "preuve": "Aucun fichier kg_l_server trouvé, port 8796 non en écoute"
+  },
+  "echec_2": {
+    "cause_prouvee": "Idem — serveur absent",
+    "preuve": "Idem"
+  },
+  "echec_3": {
+    "cause_prouvee": "Idem — serveur absent",
+    "preuve": "Idem"
+  },
+  "conclusion": "Cause prouvée : absence du serveur Muse, pas de supposition"
+}

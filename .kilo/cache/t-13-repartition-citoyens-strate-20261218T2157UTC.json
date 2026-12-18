@@ -1,0 +1,10 @@
+{
+  "genere_utc": "2026-12-18T21:57:17Z",
+  "tache": "T-13",
+  "objectif": "Classer les citoyens par strate",
+  "repartition_par_strate": {
+    "L3_EMERGENCE": 191,
+    "non_declare": 9
+  },
+  "total": 200
+}

@@ -1,0 +1,114 @@
+{
+  "genere_utc": "2026-12-18T20:19:48Z",
+  "suppression_totale": 0,
+  "merge_totale": 6,
+  "push_totale": 0,
+  "repos": [
+    {
+      "repo": "SKILLS",
+      "head": "b598ad6bbe38dfe46596c3f6a6e67e03574096a6",
+      "status_propre": false,
+      "nb_lignes_status": 153,
+      "suppressions": 0,
+      "merges_dans_log": 0,
+      "log_recent": [
+        "b598ad6 doc(DAX): schema reel DAX documenté (T-29, 97 tables, copie lecture-seule)",
+        "ed8995a feat(SKILLS): plan Kilo-90 phase F gouvernance et registres maitres (T-51 a T-60)",
+        "7ab31d5 feat(SKILLS): plan Kilo-90 phase E clone SKILLS et triages (T-41 a T-50)",
+        "c651645 feat(SKILLS): plan Kilo-90 phase D SKILLS CITIZENS VEX PRIMUS (T-31 a T-40)",
+        "0fc8030 feat(SKILLS): plan Kilo-90 phase C DAX definitions et preuves (T-21 a T-30)"
+      ]
+    },
+    {
+      "repo": "L3-CITIZENS/CITIZENS",
+      "head": "11f1837ee54ddd44c35284e2f87458ee9a561cae",
+      "status_propre": false,
+      "nb_lignes_status": 22,
+      "suppressions": 0,
+      "merges_dans_log": 0,
+      "log_recent": [
+        "11f1837 doc(citizens): corriger compteur citizens 47→200 (design.yaml, T-39)",
+        "a8e4b7d fix(registries): déclarer 61 citoyens orphelins, total 261",
+        "4ef1a9b feat(citizen): add 22 L2/L4 citizens (BOINC-LLM-P2P, WAZAA, ROOTX, CURX, TIMX, TALEX, NODEX, box, buzz-x, cline, data-miner, flex-wt-wazaa, gitnote, admg-ml, flex, 2025-0902-optimiser-Perplexity, 2025-0903-comparateur-IA-code, 2025-0905-FRUSTRATION, 2025-0906-JP-PETIT, 2025-1103-DOC-UNV-DEV, pulse, dag-3, birdy, keep-x, wispX, brain-cli, iris, hermes, llux)",
+        "a2294b4 feat(citizen): add 7 L2 citizens (BOINC-LLM-P2P, WAZAA, ROOTX, CURX, TIMX, TALEX, NODEX)",
+        "d6b364d feat(citizens): add 7 L3 citizens for strate L2 (BOINC-LLM-P2P, WAZAA, ROOTX, CURX, TIMX, TALEX, NODEX)"
+      ]
+    },
+    {
+      "repo": "GOVERNANCE-HUB",
+      "head": "04e26e7060b8050a0204b96ceecfe03aff18d8db",
+      "status_propre": false,
+      "nb_lignes_status": 14,
+      "suppressions": 0,
+      "merges_dans_log": 2,
+      "log_recent": [
+        "04e26e70 docs(governance): add ADR for neurosemantic/neurosymbolic pole",
+        "17c95291 Merge PR #411",
+        "6b8fe1d0 fix: terminer le merge de main dans feat/sot-127-alignment",
+        "d8764778 fix: résoudre conflit ontology_term_gate.py (supprimé sur main, modifié sur feature)",
+        "33c53706 Merge PR #410"
+      ]
+    },
+    {
+      "repo": "RULES",
+      "head": "fe0a91d43f260e485a36cda8d8c2b95ad5457185",
+      "status_propre": false,
+      "nb_lignes_status": 44,
+      "suppressions": 0,
+      "merges_dans_log": 0,
+      "log_recent": [
+        "fe0a91d feat(strate-L2): add 7 M3 nodes and branches for BOINC-LLM-P2P, WAZAA, ROOTX, CURX, TIMX, TALEX, NODEX",
+        "b1749fa feat(m3): add LOOPX node and branch M3",
+        "0f480e6 feat(strate-L2): add 7 M3 nodes and branches for BOINC-LLM-P2P, WAZAA, ROOTX, CURX, TIMX, TALEX, NODEX",
+        "7123724 feat(meta): add M3 nodes and synapses for 10 ONTOLOGY concepts",
+        "dd1a542 feat(m3): add M3 TREE branches for all rules, ADRs, and citizens (198 branches)"
+      ]
+    },
+    {
+      "repo": "DAX",
+      "head": "e70f068c5a51e89507651fb35f87e7ca85625cfd",
+      "status_propre": false,
+      "nb_lignes_status": 14,
+      "suppressions": 0,
+      "merges_dans_log": 3,
+      "log_recent": [
+        "e70f068 feat(DAX): plan Kilo-90 T-15 couche minimale epic/roadmap/task (statut proposed)",
+        "38845c0 feat(dax): ajouter 7 roadmaps pilotes (RM-01 à RM-07)",
+        "d1c7070 Merge PR #56 via sync plan",
+        "41d59d5 Merge PR #55 via sync plan",
+        "fa3090a Merge PR #54 via sync plan"
+      ]
+    },
+    {
+      "repo": "DevTools",
+      "head": "b27b37ab3badf73d81b50b22daa6610aa29b14b7",
+      "status_propre": false,
+      "nb_lignes_status": 665,
+      "suppressions": 0,
+      "merges_dans_log": 0,
+      "log_recent": [
+        "b27b37ab fix(gate): index directory-based ontology concepts via rglob",
+        "0805a99b feat(devtools): Etape 2 - README + .gitignore",
+        "0fde5f67 feat(debt-002): ajouter SCRIPTS et tools de GOVERNANCE-HUB",
+        "1e9a0890 fix(devtools): delegate chromium-debug-launcher to canonical Profile 2 launcher via CDP PUT",
+        "e609a89c feat(devtools): add swarm-lease-mcp.ps1 MCP server for GEN-013 lease management"
+      ]
+    },
+    {
+      "repo": "PRIMUS",
+      "head": "22621111636e31e005d7b215867a70292e59d383",
+      "status_propre": false,
+      "nb_lignes_status": 10,
+      "suppressions": 0,
+      "merges_dans_log": 1,
+      "log_recent": [
+        "2262111 [HOTL-STEP] chore(hooks): archiver anciens fichiers .bat .githooks remplacés",
+        "89650c0 [HOTL-STEP] fix(doc): ajouter frontmatter canonique à docs/README.md",
+        "304b5ed Merge PR #4: fix(primus): ajouter SKILL.md canonique et hooks git manquants",
+        "14e4947 [HOTL-STEP] fix(primus): ajouter hook pre-push manquant",
+        "4e814cb [HOTL-STEP] fix(primus): ajouter hooks pre-commit et commit-msg manquants"
+      ]
+    }
+  ],
+  "conclusion": "ÉCARTS DÉTECTÉS"
+}

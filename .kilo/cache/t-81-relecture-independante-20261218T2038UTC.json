@@ -1,0 +1,45 @@
+{
+  "genere_utc": "2026-12-18T20:38:32Z",
+  "affirmations": [
+    {
+      "affirmation": "SKILLS disque 849 SKILL.md",
+      "artefact": "t-31-recompte-skill-md-*.json (méthode B=849)",
+      "verifiee": true
+    },
+    {
+      "affirmation": "SKILLS registre 665 / manifest 174",
+      "artefact": "t-32-validation-registry-*.json",
+      "verifiee": true
+    },
+    {
+      "affirmation": "CITIZENS total 200 / 96 orphelins",
+      "artefact": "t-3-citoyens-261-*.json",
+      "verifiee": true
+    },
+    {
+      "affirmation": "DAX proofs 3675 / git_proofs 2308 / roadmaps 8",
+      "artefact": "t-23-recompte-dax-copie-*.json",
+      "verifiee": true
+    },
+    {
+      "affirmation": "Snapshot C718E3E8 hash conforme",
+      "artefact": "t-5-recup-temp-hash-*.json",
+      "verifiee": true
+    },
+    {
+      "affirmation": "Régénération snapshot 2 passes identiques",
+      "artefact": "t-7-regeneration-snapshot-*.json (identique=oui)",
+      "verifiee": true
+    },
+    {
+      "affirmation": "Doublon EPIC-SKILLS-AGENTIC-004 résolu",
+      "artefact": "t-12-doublon-EPIC-SKILLS-AGENTIC-004-*.json",
+      "verifiee": true
+    },
+    {
+      "affirmation": "Aucune suppression/merge/push",
+      "artefact": "t-50-verification-aucune-destruction-*.json",
+      "verifiee": true
+    }
+  ]
+}

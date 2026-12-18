@@ -1,0 +1,289 @@
+{
+  "genere_utc": "2026-12-18T20:26:06Z",
+  "reclassees": [
+    {
+      "nom": "vault_narratif",
+      "ancien_role": "vault_narratif",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\VOLTX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\VOLTX"
+    },
+    {
+      "nom": "coeur_cognitif",
+      "ancien_role": "coeur_cognitif",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\BRAIN correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\BRAIN"
+    },
+    {
+      "nom": "ontologie_semantique",
+      "ancien_role": "ontologie_semantique",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\ONTOLOGY correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\ONTOLOGY"
+    },
+    {
+      "nom": "gouvernance_sot",
+      "ancien_role": "gouvernance_sot",
+      "nouveau_role_prouve": "GOVERNANCE-HUB",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB correspond à la racine GOVERNANCE-HUB",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB"
+    },
+    {
+      "nom": "capacite_preuve_formelle",
+      "ancien_role": "capacite_preuve_formelle",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\RHAI correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RHAI"
+    },
+    {
+      "nom": "pont_env2_env3",
+      "ancien_role": "pont_env2_env3",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\RAGX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RAGX"
+    },
+    {
+      "nom": "outil_ecosysteme",
+      "ancien_role": "outil_ecosysteme",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\CUBE-A correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\CUBE-A"
+    },
+    {
+      "nom": "orchestration_pipeline",
+      "ancien_role": "orchestration_pipeline",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\MATRIX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\MATRIX"
+    },
+    {
+      "nom": "wiki_atomique",
+      "ancien_role": "wiki_atomique",
+      "nouveau_role_prouve": "CITIZENS",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\MIMIR correspond à la racine CITIZENS",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\MIMIR"
+    },
+    {
+      "nom": "responsable_strate_l0",
+      "ancien_role": "responsable_strate_l0",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\MAX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\MAX"
+    },
+    {
+      "nom": "coordinateur_strates",
+      "ancien_role": "coordinateur_strates",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\STRAX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\STRAX"
+    },
+    {
+      "nom": "referentiel_regles_execution",
+      "ancien_role": "referentiel_regles_execution",
+      "nouveau_role_prouve": "RULES",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES correspond à la racine RULES",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES"
+    },
+    {
+      "nom": "meta_langage_syngrep",
+      "ancien_role": "meta_langage_syngrep",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L0-CANON\\ENV3-repo\\syngrep correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\ENV3-repo\\syngrep"
+    },
+    {
+      "nom": "registre_registres",
+      "ancien_role": "registre_registres",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L1-INFRA\\NEXUS correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\NEXUS"
+    },
+    {
+      "nom": "orchestrateur",
+      "ancien_role": "orchestrateur",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L1-INFRA\\KIVA correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\KIVA"
+    },
+    {
+      "nom": "gateway_manager",
+      "ancien_role": "gateway_manager",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L1-INFRA\\GATEWAY-MANAGER correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\GATEWAY-MANAGER"
+    },
+    {
+      "nom": "topologie_cartographie",
+      "ancien_role": "topologie_cartographie",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS"
+    },
+    {
+      "nom": "audit_meta_coherence",
+      "ancien_role": "audit_meta_coherence",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L1-INFRA\\ARGUS correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\ARGUS"
+    },
+    {
+      "nom": "responsable_strate_l1",
+      "ancien_role": "responsable_strate_l1",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L1-INFRA\\NUX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\NUX"
+    },
+    {
+      "nom": "codec_plateforme",
+      "ancien_role": "codec_plateforme",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\PLIX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\PLIX"
+    },
+    {
+      "nom": "orchestration_runtime",
+      "ancien_role": "orchestration_runtime",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\KIX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\KIX"
+    },
+    {
+      "nom": "context_forge",
+      "ancien_role": "context_forge",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\MOX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\MOX"
+    },
+    {
+      "nom": "documentation_technique",
+      "ancien_role": "documentation_technique",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\BRAIN-DOCS correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\BRAIN-DOCS"
+    },
+    {
+      "nom": "runner_temporel",
+      "ancien_role": "runner_temporel",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\TIMX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\TIMX"
+    },
+    {
+      "nom": "moteur_quantification",
+      "ancien_role": "moteur_quantification",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\QUANTX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\QUANTX"
+    },
+    {
+      "nom": "moteur_capture_notes",
+      "ancien_role": "moteur_capture_notes",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\KEEP-X correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\KEEP-X"
+    },
+    {
+      "nom": "middleware_cdp_dom",
+      "ancien_role": "middleware_cdp_dom",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\WISPX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\WISPX"
+    },
+    {
+      "nom": "agent_llm",
+      "ancien_role": "agent_llm",
+      "nouveau_role_prouve": "CITIZENS",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LLUX correspond à la racine CITIZENS",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\LLUX"
+    },
+    {
+      "nom": "documentation_universitaire",
+      "ancien_role": "documentation_universitaire",
+      "nouveau_role_prouve": "CITIZENS",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\DOC-UNIV-DEV correspond à la racine CITIZENS",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\DOC-UNIV-DEV"
+    },
+    {
+      "nom": "bus_ternaire",
+      "ancien_role": "bus_ternaire",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA"
+    },
+    {
+      "nom": "engine_conversationnel",
+      "ancien_role": "engine_conversationnel",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\src\\wazaa_bus_citizens\\conversation_engine.py correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\WAZAA\\src\\wazaa_bus_citizens\\conversation_engine.py"
+    },
+    {
+      "nom": "couche_semantique",
+      "ancien_role": "couche_semantique",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\VERSES correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\VERSES"
+    },
+    {
+      "nom": "canal_communication",
+      "ancien_role": "canal_communication",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BUZZ-X correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BUZZ-X"
+    },
+    {
+      "nom": "wrapper_overlay_unkernel",
+      "ancien_role": "wrapper_overlay_unkernel",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\UNKERNEL-X correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\UNKERNEL-X"
+    },
+    {
+      "nom": "operateur_ternaire",
+      "ancien_role": "operateur_ternaire",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\DAG-3\\engine\\janus.py correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\DAG-3\\engine\\janus.py"
+    },
+    {
+      "nom": "conservateur_strate_l5",
+      "ancien_role": "conservateur_strate_l5",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L5-ARCHIVE\\ARX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L5-ARCHIVE\\ARX"
+    },
+    {
+      "nom": "orchestrateur_strate_l6",
+      "ancien_role": "orchestrateur_strate_l6",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L6-WORK\\WORX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L6-WORK\\WORX"
+    },
+    {
+      "nom": "outils_developpement",
+      "ancien_role": "outils_developpement",
+      "nouveau_role_prouve": "DevTools",
+      "preuve": "local_path C:\\DevTools correspond à la racine DevTools",
+      "repo": "C:\\DevTools"
+    },
+    {
+      "nom": "registre_l4_tools",
+      "ancien_role": "registre_l4_tools",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BOX correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\BOX"
+    },
+    {
+      "nom": "outil_wasm_kernel",
+      "ancien_role": "outil_wasm_kernel",
+      "nouveau_role_prouve": "WEB-ROOT",
+      "preuve": "local_path D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\unkernel correspond à la racine WEB-ROOT",
+      "repo": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\unkernel"
+    }
+  ],
+  "ecarts_restants": [],
+  "nb_reclassees": 40,
+  "nb_ecarts_restants": 0,
+  "note": "Rôle reclassé seulement quand prouvé par le repo (local_path) ; écart nommé quand la preuve manque"
+}

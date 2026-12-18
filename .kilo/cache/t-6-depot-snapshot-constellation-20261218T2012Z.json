@@ -1,0 +1,39 @@
+{
+  "genere_utc": "2026-12-18T20:12:11.8589164+01:00",
+  "manifeste": {
+    "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-manifest-20261218T0342Z.json",
+    "hash": "45DE4FADCE95D37D8FFB2C1D0AF36829DA0CC2AD33A835672410F29C6C133C3D"
+  },
+  "emplacement_choisi": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache (repo SKILLS, strate L4-TOOLS)",
+  "snapshot": {
+    "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json",
+    "hash": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85",
+    "mode_validation": "hash_verified_before_and_after_copy",
+    "source_temp": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\snapshot-v2-20261218T0342Z.json",
+    "mode_resolution": "copy_from_temp_to_cache_convention"
+  },
+  "pointeur": {
+    "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-pointer.yaml",
+    "hash": "79753C74D9B822B2F3884B6BC675E22F6A3265E03916F7BCE42B838F4513298A",
+    "declare_dans": "snapshot-pointer.yaml"
+  },
+  "racines_heads": {
+    "GOVERNANCE-HUB": "04e26e7060b8050a0204b96ceecfe03aff18d8db",
+    "RULES": "fe0a91d43f260e485a36cda8d8c2b95ad5457185",
+    "PRIMUS": "22621111636e31e005d7b215867a70292e59d383",
+    "DAX": "e70f068c5a51e89507651fb35f87e7ca85625cfd",
+    "WEB-ROOT": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+    "CITIZENS": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+    "SKILLS": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+    "WAZAA": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+    "DevTools": "b27b37ab3badf73d81b50b22daa6610aa29b14b7"
+  },
+  "constellation": {
+    "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\constellation-regeneration-C718E3E8-20261218T0342Z.json",
+    "hash": "CA678AED7F23B31C37A4E395FA1905CE84D5D794F49641E47AD96427032C1574",
+    "mode_validation": "hash_verified_before_and_after_copy",
+    "source_temp": "C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\constellation-regeneration-v2-20261218T0342Z.json",
+    "mode_resolution": "copy_from_temp_to_cache_convention"
+  },
+  "justification": "Convention en vigueur (snapshot-pointer.yaml deja en place). Pas de copie concurrente."
+}

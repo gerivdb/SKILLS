@@ -1,0 +1,18 @@
+{
+  "genere_utc": "2026-12-18T21:59:36Z",
+  "tache": "T-25",
+  "objectif": "Tester la migration DAX sur copie (integrite, cles, rollback)",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z.bak-migration-20261218T2159UTC",
+  "hash_avant": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69",
+  "hash_sauvegarde": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69",
+  "hash_apres": "8d0b6035a6f041a3d594b0428f52584c8412c5531e42f74a3bad3fbe131d9c69",
+  "integrite_avant": "ok",
+  "integrite_pendant": "ok",
+  "integrite_apres": "ok",
+  "nb_avant": 296,
+  "nb_pendant": 297,
+  "nb_apres": 296,
+  "rollback_demontré": true,
+  "conclusion": "Migration testee sur copie, rollback demontré, DB reelle non modifiee"
+}

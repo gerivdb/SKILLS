@@ -1,0 +1,47 @@
+{
+  "genere_utc": "2026-12-18T19:48:52Z",
+  "rms": {
+    "RM-08": {
+      "rm": "RM-08",
+      "route1": {
+        "trouve": false,
+        "preuves": [],
+        "description": "DAX uniquement (DB + fichiers ROADMAPS DAX)"
+      },
+      "route2": {
+        "trouve": false,
+        "preuves": [],
+        "description": "Dossiers ROADMAPS des 9 racines (sans DB DAX)"
+      },
+      "conclusion": "absent (introuvable sur les deux routes independantes)"
+    },
+    "RM-09": {
+      "rm": "RM-09",
+      "route1": {
+        "trouve": false,
+        "preuves": [],
+        "description": "DAX uniquement (DB + fichiers ROADMAPS DAX)"
+      },
+      "route2": {
+        "trouve": false,
+        "preuves": [],
+        "description": "Dossiers ROADMAPS des 9 racines (sans DB DAX)"
+      },
+      "conclusion": "absent (introuvable sur les deux routes independantes)"
+    },
+    "RM-10": {
+      "rm": "RM-10",
+      "route1": {
+        "trouve": false,
+        "preuves": [],
+        "description": "DAX uniquement (DB + fichiers ROADMAPS DAX)"
+      },
+      "route2": {
+        "trouve": false,
+        "preuves": [],
+        "description": "Dossiers ROADMAPS des 9 racines (sans DB DAX)"
+      },
+      "conclusion": "absent (introuvable sur les deux routes independantes)"
+    }
+  }
+}

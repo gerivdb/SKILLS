@@ -1,0 +1,180 @@
+{
+  "genere_utc": "2026-12-18T20:12:54Z",
+  "clone": "D:\\DO\\WEB\\TOOLS\\SKILLS",
+  "branche": "main",
+  "head": "a6b592bc164b8e0e0724d2a0ee492a282da04654",
+  "status_short": [
+    "?? .kilo/plans/",
+    "?? .kilo/sandbox/"
+  ],
+  "nb_lignes_status": 2,
+  "compteur_methode_A_disque": 772,
+  "compteur_methode_B_git_tracked": 772,
+  "verdict_772_vs_464": "ni 772 ni 464 : méthode A=772, méthode B=772",
+  "ecart_772": 0,
+  "ecart_464": 308,
+  "fichiers_methode_A": [
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\atomic-task-planner\\SKILL.md",
+      "hash": "a4b5500001ffb4bdbc2193ffa650a06533db08226ca6efbfdd6b3f74ac4ff7cf"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\branch-taxonomy-enforcer\\SKILL.md",
+      "hash": "6a83a721135348e12fa28e8a572dd226f03b46f066bc739b11d1d1aed75f070b"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\close-loop-detector\\SKILL.md",
+      "hash": "8f766b95ba8581502d8cfa4f316f09a62e5f261c8127b29f306229ea47cbfc08"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\curx-pre-impl-routine\\SKILL.md",
+      "hash": "b7619c15dbd16e1e01edec04a3b145f7ebd1fb9c2e93e74e0b6b7fd92a636d98"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\devtools-branch-taxonomy\\SKILL.md",
+      "hash": "eb2d312d6bce6c6c303c1150c1bb098e9712298ab5d3441604ac9840d8f4174a"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\git-remote-safety-guard\\SKILL.md",
+      "hash": "119dedb1ab030889a17e1f5a602166a12df9d880d019499665582a9eb5eb0bfe"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\git-workflow-guardian\\SKILL.md",
+      "hash": "e1cd6f1fdc4a54c5629fee7d3826ae7a3b4dcafb80b76aa541b78c31ce25bcd3"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\micro-commit-orchestrator\\SKILL.md",
+      "hash": "235168e8b1ba686789fc65ba36ca68d2e4e3ea7b9be81bd607840ffc354ac332"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\pr-review-resolver\\SKILL.md",
+      "hash": "65136471e8d2bee2edef47714de120e9c0e08b5e50281af867732b66bd133938"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\pre-push-path-audit\\SKILL.md",
+      "hash": "4df19e70df1d5b6001b596834ee7d81907913a8795e24058b834d8cc05089339"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\session-workflow-closer\\SKILL.md",
+      "hash": "ddac832e4e8bac9346f88c516e62681d48a40bd0f0e300b78cf362bfbc15d847"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\slm-micro-executor\\SKILL.md",
+      "hash": "607b7a38555a2f73da3a41992c2a52a412672a4b676add4ec06aaef32ec0745b"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE\\task-graph-validator\\SKILL.md",
+      "hash": "30ba86f13ce9afd4a97302dfafb5190957a62b2bc2a530f8bbb45bdd96962cac"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\act-protocol-runner\\SKILL.md",
+      "hash": "3564c3dbed2becf9de32f1126adff06dabb82b2cf10b216e5034f5c66d2989be"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-benchmark\\SKILL.md",
+      "hash": "284469be3e739093081611203506032b1ac8a388e52241b2e6de31d95dd55c06"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-debug\\SKILL.md",
+      "hash": "2c3541b7923e3cd6aae37bfa6ab6f9f1d93662430ac611ffba788eca286e19c7"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-doc-generator\\SKILL.md",
+      "hash": "1c4336429dc934839e04b3b90c72cb505cf825966cbb1d528c0d147bdd956288"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-lint\\SKILL.md",
+      "hash": "22fe524f3de3f5235669f26f314f5e9b7ef6f31d5202a99f7d957660ad243c99"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-parser\\SKILL.md",
+      "hash": "cbf649df2f07c61643f2597fc4dea7bf9d14c24fbd1a38f6451be9e5a034ed4e"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-test-generator\\SKILL.md",
+      "hash": "0fea768737533d93beb45cb5c5b5a8fbc97371511b0d3d6b0fac9b46b1175256"
+    }
+  ],
+  "fichiers_methode_B": [
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/atomic-task-planner/SKILL.md",
+      "hash": "a4b5500001ffb4bdbc2193ffa650a06533db08226ca6efbfdd6b3f74ac4ff7cf"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/branch-taxonomy-enforcer/SKILL.md",
+      "hash": "6a83a721135348e12fa28e8a572dd226f03b46f066bc739b11d1d1aed75f070b"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/close-loop-detector/SKILL.md",
+      "hash": "8f766b95ba8581502d8cfa4f316f09a62e5f261c8127b29f306229ea47cbfc08"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/curx-pre-impl-routine/SKILL.md",
+      "hash": "b7619c15dbd16e1e01edec04a3b145f7ebd1fb9c2e93e74e0b6b7fd92a636d98"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/devtools-branch-taxonomy/SKILL.md",
+      "hash": "eb2d312d6bce6c6c303c1150c1bb098e9712298ab5d3441604ac9840d8f4174a"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/git-remote-safety-guard/SKILL.md",
+      "hash": "119dedb1ab030889a17e1f5a602166a12df9d880d019499665582a9eb5eb0bfe"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/git-workflow-guardian/SKILL.md",
+      "hash": "e1cd6f1fdc4a54c5629fee7d3826ae7a3b4dcafb80b76aa541b78c31ce25bcd3"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/micro-commit-orchestrator/SKILL.md",
+      "hash": "235168e8b1ba686789fc65ba36ca68d2e4e3ea7b9be81bd607840ffc354ac332"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/pr-review-resolver/SKILL.md",
+      "hash": "65136471e8d2bee2edef47714de120e9c0e08b5e50281af867732b66bd133938"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/pre-push-path-audit/SKILL.md",
+      "hash": "4df19e70df1d5b6001b596834ee7d81907913a8795e24058b834d8cc05089339"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/session-workflow-closer/SKILL.md",
+      "hash": "ddac832e4e8bac9346f88c516e62681d48a40bd0f0e300b78cf362bfbc15d847"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/slm-micro-executor/SKILL.md",
+      "hash": "607b7a38555a2f73da3a41992c2a52a412672a4b676add4ec06aaef32ec0745b"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\TRANSVERSE/task-graph-validator/SKILL.md",
+      "hash": "30ba86f13ce9afd4a97302dfafb5190957a62b2bc2a530f8bbb45bdd96962cac"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\act-protocol-runner/SKILL.md",
+      "hash": "3564c3dbed2becf9de32f1126adff06dabb82b2cf10b216e5034f5c66d2989be"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-benchmark/SKILL.md",
+      "hash": "284469be3e739093081611203506032b1ac8a388e52241b2e6de31d95dd55c06"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-debug/SKILL.md",
+      "hash": "2c3541b7923e3cd6aae37bfa6ab6f9f1d93662430ac611ffba788eca286e19c7"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-doc-generator/SKILL.md",
+      "hash": "1c4336429dc934839e04b3b90c72cb505cf825966cbb1d528c0d147bdd956288"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-lint/SKILL.md",
+      "hash": "22fe524f3de3f5235669f26f314f5e9b7ef6f31d5202a99f7d957660ad243c99"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-parser/SKILL.md",
+      "hash": "cbf649df2f07c61643f2597fc4dea7bf9d14c24fbd1a38f6451be9e5a034ed4e"
+    },
+    {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS\\admg-ml-test-generator/SKILL.md",
+      "hash": "0fea768737533d93beb45cb5c5b5a8fbc97371511b0d3d6b0fac9b46b1175256"
+    }
+  ]
+}

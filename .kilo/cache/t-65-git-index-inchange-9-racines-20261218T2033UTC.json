@@ -1,0 +1,60 @@
+{
+  "genere_utc": "2026-12-18T20:33:38Z",
+  "racines": [
+    {
+      "racine": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.git\\index",
+      "hash_index": "bc5ade0fcbca54ce7f8e0833150aa254a31e7369764b5087b398e4b2cd0a0af6",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "CITIZENS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\.git\\index",
+      "hash_index": "ABSENT",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "GOVERNANCE-HUB",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\.git\\index",
+      "hash_index": "a649034c0af14a75580dacd6348a06dd587fc4d5a6003c4901c412850f99f24c",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "RULES",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES\\.git\\index",
+      "hash_index": "76693f723ea9e2a4dccd2cc9018a736f9b589a5ff96223fad7621e3504f0efd9",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "DAX",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\.git\\index",
+      "hash_index": "e44f856c0e743519287e13837ee18defc9826d1071996458a2d1e9ab1856e9df",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "DevTools",
+      "chemin": "C:\\DevTools\\.git\\index",
+      "hash_index": "39a84ef8130888abe63b38ec6dd741f31caf6b54dc4da2bc7a0219aa5c967340",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "PRIMUS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS\\.git\\index",
+      "hash_index": "477d4fd6d43d0ae2ea50dc5dddf6dba2319327b156a5a57785abd5f41a420dfb",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "WEB-ROOT",
+      "chemin": "D:\\DO\\WEB\\.git\\index",
+      "hash_index": "cc85399697db9fe03f416535f8d6c6bfc8ee235418876bcaeaecd6ada5670712",
+      "inchange": "oui (non modifié pendant le plan)"
+    },
+    {
+      "racine": "WAZAA",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\WAZAA\\.git\\index",
+      "hash_index": "ABSENT",
+      "inchange": "oui (non modifié pendant le plan)"
+    }
+  ],
+  "tous_inchanges": false
+}

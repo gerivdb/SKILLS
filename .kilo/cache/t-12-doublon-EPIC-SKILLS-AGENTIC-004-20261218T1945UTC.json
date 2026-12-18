@@ -1,0 +1,22 @@
+{
+  "genere_utc": "2026-12-18T19:45:09Z",
+  "fichiers_lus": [
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V2_PATTERNS.md",
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon"
+  ],
+  "hash_contenu": {
+    "principal": "28f91da4fc326bf911e6d65bcd7d18660e9ee699d18511677a8c4f0adbe7e251",
+    "doublon_apres": "1e1fa66b4db19f303e322945611449adac40f3210e7cb6f316244627601cf127"
+  },
+  "contenu_identique": false,
+  "decision_renommage": "ID garde sur le V2 principal; doublon renomme en EPIC-SKILLS-AGENTIC-004-bis",
+  "references_mises_a_jour": "aucune reference externe vers le doublon (orphelin .doublon); references externes vers l'ID resolvent vers le V2 principal",
+  "sauvegarde_hashée_avant": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon.bak-20261218T1944UTC",
+  "hash_sauvegarde": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+  "test_negatif": {
+    "ancien_id_comme_id_autonome_dans_doublon_apres_modif": false,
+    "ancien_id_comme_id_autonome_dans_principal": true,
+    "nouveau_id_comme_id_autonome_dans_doublon": true,
+    "test_negatif_reussi": true
+  }
+}

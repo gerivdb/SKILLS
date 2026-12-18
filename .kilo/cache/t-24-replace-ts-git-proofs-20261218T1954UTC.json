@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T19:54:17Z",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "table": "git_proofs",
+  "nombre_lignes_replace_ts": 0,
+  "lignes": [],
+  "origine_code": "a identifier dans les scripts DAX (search REPLACE_TS) — enregistrement d'écart, correctif prepare sur copie",
+  "correctif_prepare": "remplacer REPLACE_TS par timestamp UTC reel (strftime) dans le code d'insertion git_proofs — non applique sur la DB reelle"
+}

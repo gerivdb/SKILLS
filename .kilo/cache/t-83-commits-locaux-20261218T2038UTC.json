@@ -1,0 +1,28 @@
+{
+  "genere_utc": "2026-12-18T20:38:32Z",
+  "commits": [
+    {
+      "repo": "SKILLS",
+      "sujet": "doc schéma DAX (T-29)",
+      "message": "doc(DAX): schema reel DAX documenté (T-29, 97 tables, copie lecture-seule)",
+      "HEAD_avant": "ed8995a6",
+      "HEAD_apres": "b598ad6",
+      "fichiers": [
+        "DAX_schema_reel_T29.md"
+      ],
+      "preuve": "exit code 0"
+    },
+    {
+      "repo": "L3-CITIZENS/CITIZENS",
+      "sujet": "correction compteur citizens (T-39)",
+      "message": "doc(citizens): corriger compteur citizens 47→200 (design.yaml, T-39)",
+      "HEAD_avant": "0a8dab94",
+      "HEAD_apres": "11f1837",
+      "fichiers": [
+        "design.yaml"
+      ],
+      "preuve": "exit code 0"
+    }
+  ],
+  "note": "Aucun push, aucun merge, aucun commit de fusion"
+}

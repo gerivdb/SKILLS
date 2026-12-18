@@ -1,0 +1,28 @@
+{
+  "genere_utc": "2026-12-18T20:33:13Z",
+  "objectif": "Reproduire localement la fenêtre T0 non répondante (serveur Muse, health, list_roots, read_file étalon, git_status)",
+  "serveur_muse_trouve": false,
+  "port_8796_ecoute": false,
+  "tests": {
+    "health": {
+      "code": null,
+      "reponse": "serveur non trouvé localement"
+    },
+    "list_roots": {
+      "code": null,
+      "reponse": "serveur non trouvé localement"
+    },
+    "read_file_etalon": {
+      "code": null,
+      "reponse": "serveur non trouvé localement"
+    },
+    "git_status": {
+      "code": null,
+      "reponse": "serveur non trouvé localement"
+    }
+  },
+  "logs": "Aucun serveur Muse/kg_l_server trouvé dans C:\\DevTools ni D:\\DO\\WEB\\TOOLS ; aucune référence au port 8796",
+  "exit_codes": "N/A (serveur absent)",
+  "ecart_nomme": "Serveur Muse (fenêtre T0) non présent localement ; impossible de reproduire la fenêtre non répondante sans le serveur",
+  "conclusion": "Fenêtre T0 non reproduite (serveur absent). À traiter lors de l'arbitrage Geri."
+}

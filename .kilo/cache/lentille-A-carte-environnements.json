@@ -1,0 +1,65 @@
+{
+  "nom": "carte-environnements",
+  "horodatage": {
+    "releve_utc": "2026-12-18T19:47:51Z",
+    "snapshot_utc": "2026-12-18T20:14:00Z",
+    "generation_utc": "2026-12-18T19:52:36Z"
+  },
+  "racines": {
+    "SKILLS": {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+      "strate": "L4-TOOLS",
+      "environnement": "ENV2",
+      "profil": "Profil 2 (CDP 9222)"
+    },
+    "CITIZENS": {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS",
+      "strate": "L3-CITIZENS",
+      "environnement": "ENV2",
+      "profil": "Profil 2 (CDP 9222)"
+    },
+    "GOVERNANCE-HUB": {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+      "strate": "L0-CANON",
+      "environnement": "ENV0/ENV2",
+      "profil": "Profil 2 (CDP 9222)"
+    },
+    "RULES": {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES",
+      "strate": "L0-CANON",
+      "environnement": "ENV0/ENV2",
+      "profil": "Profil 2 (CDP 9222)"
+    },
+    "DAX": {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+      "strate": "L1-INFRA",
+      "environnement": "ENV2",
+      "profil": "Profil 2 (CDP 9222)"
+    },
+    "DevTools": {
+      "chemin": "C:\\DevTools",
+      "strate": "L0-INFRASTRUCTURE",
+      "environnement": "ENV0",
+      "profil": "local"
+    },
+    "PRIMUS": {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS",
+      "strate": "L4-TOOLS",
+      "environnement": "ENV2",
+      "profil": "Profil 2 (CDP 9222)"
+    },
+    "WEB-ROOT": {
+      "chemin": "D:\\DO\\WEB",
+      "strate": "L0-CANON",
+      "environnement": "ENV0/ENV2",
+      "profil": "local"
+    },
+    "WAZAA": {
+      "chemin": "D:\\DO\\WEB\\TOOLS\\WAZAA",
+      "strate": "L4-TOOLS",
+      "environnement": "ENV2",
+      "profil": "Profil 2 (CDP 9222)"
+    }
+  },
+  "nb_racines": 9
+}

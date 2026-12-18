@@ -1,0 +1,15 @@
+{
+  "genere_utc": "2026-12-18T21:56:25Z",
+  "tache": "T-04",
+  "objectif": "Recalculer le total CITIZENS après corrections",
+  "meta_declare": {
+    "total": "200",
+    "active": "112",
+    "planned": "88"
+  },
+  "total_reel": 200,
+  "orphelins": 97,
+  "existant": 103,
+  "introuvable": 97,
+  "cible_261_atteint": false
+}

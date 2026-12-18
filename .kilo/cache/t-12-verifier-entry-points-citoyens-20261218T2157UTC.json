@@ -1,0 +1,20 @@
+{
+  "genere_utc": "2026-12-18T21:57:17Z",
+  "tache": "T-12",
+  "objectif": "Verifier les entry_points des citoyens (run.py, vex.yaml, SKILL.md)",
+  "citoyens_sans_entry_point": [
+    "autochain",
+    "bridge-resolver",
+    "deepseek-session-navigator",
+    "gitignore-guardian",
+    "kiva-cli",
+    "registry",
+    "relate-drain-backfill-daemon",
+    "repo-analyzer",
+    "shard-e-conformity-guardian",
+    "shard-f-synaptic-gateway",
+    "skill-manager",
+    "__pycache__"
+  ],
+  "nb_sans_entry_point": 12
+}

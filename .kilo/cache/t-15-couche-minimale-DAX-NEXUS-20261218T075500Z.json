@@ -1,0 +1,16 @@
+﻿{
+    "date_utc":  "2026-12-18T06:47:46.7462002+01:00",
+    "dax":  {
+                "epics_cree":  "EPIC-DAX-001.md",
+                "statut":  "proposed",
+                "task_cree":  "TASK-DAX-001.md",
+                "roadmap_cree":  "RM-DAX-001.md"
+            },
+    "format":  "conforme aux autres pilotes, statut proposed, contenu issu des faits prouves",
+    "nexus":  {
+                  "statut":  "repertoire_absent_sur_disque",
+                  "note":  "couche non creee (creation de repertoire = changement structurel, pas dans ce plan)"
+              },
+    "titre":  "Couche minimale epic/roadmap/task pour DAX et NEXUS",
+    "task":  "T-15"
+}

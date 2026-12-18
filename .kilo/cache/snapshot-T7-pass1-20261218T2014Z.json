@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-12-18T00:00:00Z",
+  "racines": {
+    "DAX": {
+      "statut": "capture",
+      "head": "e70f068c5a51e89507651fb35f87e7ca85625cfd"
+    },
+    "WAZAA": {
+      "statut": "capture",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+    },
+    "DevTools": {
+      "statut": "capture",
+      "head": "b27b37ab3badf73d81b50b22daa6610aa29b14b7"
+    },
+    "SKILLS": {
+      "statut": "capture",
+      "head": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a"
+    },
+    "WEB-ROOT": {
+      "statut": "capture",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+    },
+    "CITIZENS": {
+      "statut": "capture",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+    },
+    "RULES": {
+      "statut": "capture",
+      "head": "fe0a91d43f260e485a36cda8d8c2b95ad5457185"
+    },
+    "GOVERNANCE-HUB": {
+      "statut": "capture",
+      "head": "04e26e7060b8050a0204b96ceecfe03aff18d8db"
+    },
+    "PRIMUS": {
+      "statut": "capture",
+      "head": "22621111636e31e005d7b215867a70292e59d383"
+    }
+  },
+  "dax": {
+    "roadmaps": 8,
+    "proofs": 3675,
+    "git_proofs": 2308,
+    "entites_par_pilote": {}
+  },
+  "plan": "90-taches-autonome-snapshot-v2",
+  "gates_respectes": [
+    "aucune_destruction",
+    "aucune_suppression",
+    "aucun_push",
+    "aucun_merge",
+    "aucun_schema",
+    "aucun_cout"
+  ],
+  "ecarts": [
+    "deux_tables_DAX_definitions_differentes",
+    "doublon_ID_SKILLS_EPIC-SKILLS-AGENTIC-004",
+    "RM-04_a_RM-07_deduits_non_confirmes",
+    "REPLACE_TS_git_proofs_timestamp",
+    "clone_hors_strate_SKILLS_deux_emplacements"
+  ]
+}

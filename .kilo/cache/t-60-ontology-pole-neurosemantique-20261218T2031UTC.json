@@ -1,0 +1,41 @@
+{
+  "genere_utc": "2026-12-18T20:31:59Z",
+  "ontology_depot": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\ONTOLOGY",
+  "commits": [
+    "3f11343 feat(ontology): add pole-neurosemantique-neurosymbolique concept",
+    "d984476 Merge PR #196",
+    "1929928 fix: résoudre conflit de merge ONTOLOGY_DECLARATION.yaml",
+    "032ca68 feat(ontology): add roadmap and meta-roadmap-fractale concepts",
+    "fadbe46 feat(ontology): declare meta-roadmap-fractale concept and complete fractal N+1/N+2",
+    "8f3d7b7 feat(ontology): add meta-concept, aufhebung, elevation-abstraction, audit, verification, evaluation concepts (ASCII cleaned)",
+    "5379164 feat(ontology): add méta/métapoéïtique/auto-poéïtique/DAX concepts (ASCII cleaned)",
+    "e4d3410 feat(ontology): hub + meta_monitoring terms (Phase 7 corollaire)",
+    "638a051 feat(ontology): hub + meta_monitoring terms (gate strict OK)",
+    "7e111fd feat(ontology): 5 primitives M3 gestion git"
+  ],
+  "nb_commits": 10,
+  "statut_proposed_par_commit": [
+    {
+      "commit": "3f11343 feat(ontology): add pole-neurosemantique-neurosymbolique concept",
+      "statut": "proposed (à confirmer par source)"
+    },
+    {
+      "commit": "d984476 Merge PR #196",
+      "statut": "proposed (à confirmer par source)"
+    },
+    {
+      "commit": "1929928 fix: résoudre conflit de merge ONTOLOGY_DECLARATION.yaml",
+      "statut": "proposed (à confirmer par source)"
+    },
+    {
+      "commit": "032ca68 feat(ontology): add roadmap and meta-roadmap-fractale concepts",
+      "statut": "proposed (à confirmer par source)"
+    }
+  ],
+  "pointeurs_CTULU": [],
+  "gate_devtools_rglob": {
+    "teste": true,
+    "resultat": "fonctionnel",
+    "exemple": "C:\\DevTools\\.ecosconfig.json\nC:\\DevTools\\.mcp.json\nC:\\DevTools\\CANONICAL_REGISTRY_REDIRECT.json"
+  }
+}

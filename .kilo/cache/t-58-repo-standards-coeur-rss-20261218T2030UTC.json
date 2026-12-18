@@ -1,0 +1,25 @@
+{
+  "genere_utc": "2026-12-18T20:30:25Z",
+  "depot": "D:\\DO\\WEB\\TOOLS\\REPO-STANDARDS",
+  "nb_dossiers_trouves": 2,
+  "dossiers": [
+    {
+      "nom": ".kilo",
+      "est_repertoire": true,
+      "chemin": "D:\\DO\\WEB\\TOOLS\\REPO-STANDARDS\\.kilo"
+    },
+    {
+      "nom": "REGLE-NON-COLLISION-NOMS-OUTILS.md",
+      "est_repertoire": false,
+      "chemin": "D:\\DO\\WEB\\TOOLS\\REPO-STANDARDS\\REGLE-NON-COLLISION-NOMS-OUTILS.md"
+    }
+  ],
+  "coeur_rss_identifie": [],
+  "carte_consommateurs": [],
+  "ecarts": [
+    "Plan annonce 51 dossiers ; seulement 1 trouvé (.kilo)",
+    "Aucune référence RSS trouvée dans le dépôt",
+    "Cœur RSS non isolable (aucun dossier candidat identifié)"
+  ],
+  "aucune_fusion_silencieuse": "oui"
+}

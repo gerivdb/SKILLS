@@ -1,0 +1,18 @@
+{
+  "genere_utc": "2026-12-18T19:59:18Z",
+  "fichier": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\REGISTRY.yaml",
+  "schema_ok": false,
+  "total_skills_declare": null,
+  "competences_reelles": 0,
+  "ecart_total": null,
+  "ids_uniques": true,
+  "doublons_ids": [],
+  "chemins_existants_ok": true,
+  "chemins_manquants": [],
+  "nb_chemins_manquants": 0,
+  "header_metadata_concordants": true,
+  "test_negatif_entree_casse": {
+    "pass": false,
+    "detail": "entree cassee non detectee"
+  }
+}

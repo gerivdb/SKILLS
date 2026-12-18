@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T21:59:36Z",
+  "tache": "T-22",
+  "objectif": "Quantifier REPLACE_TS dans git_proofs",
+  "lignes_touchees": 0,
+  "lignes": [],
+  "correctif_prepare": "Remplacer REPLACE_TS par timestamp UTC reel (strftime) dans le code dinsertion git_proofs — non applique sur la DB reelle",
+  "origine_code": "DAX DB, table git_proofs (action/details)"
+}

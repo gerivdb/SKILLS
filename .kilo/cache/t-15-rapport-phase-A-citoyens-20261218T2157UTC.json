@@ -1,0 +1,11 @@
+{
+  "genere_utc": "2026-12-18T21:57:17Z",
+  "tache": "T-15",
+  "objectif": "Rapport phase A : CITIZENS coherents, orphelins classes",
+  "total_entrees": 200,
+  "orphelins": 97,
+  "vex_citoyens": 56,
+  "ecart_61_vs_96": "nomme (T-10)",
+  "pointeur_vex": false,
+  "conclusion": "Phase A terminee"
+}

@@ -1,0 +1,493 @@
+{
+  "genere_utc": "2026-12-18T19:51:58Z",
+  "source_graphe": "t-16-graph-corrige-20261218T1951UTC.json",
+  "nb_noeuds": 40,
+  "par_statut": {
+    "capture": 26,
+    "proposition": 14
+  },
+  "par_type": {
+    "meta": 1,
+    "pole": 5,
+    "repo": 9,
+    "epic": 14,
+    "task": 1,
+    "proof": 10
+  },
+  "statuts_autorises": [
+    "capture",
+    "committe_ENV2",
+    "fige",
+    "proposition",
+    "publie_ENV0",
+    "verifie_ENV2"
+  ],
+  "noeuds": [
+    {
+      "id": "meta-ecosysteme-gerivdb",
+      "type": "meta",
+      "libelle": "Ecosystème gerivdb (niveau écologie)",
+      "preuve": {},
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "citizen-access-gatekeeper",
+      "type": "pole",
+      "libelle": "citizen-access-gatekeeper",
+      "preuve": {},
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "citizen-audit-trail",
+      "type": "pole",
+      "libelle": "citizen-audit-trail",
+      "preuve": {},
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "citizen-mimir",
+      "type": "pole",
+      "libelle": "citizen-mimir",
+      "preuve": {},
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "citizen-mnemo",
+      "type": "pole",
+      "libelle": "citizen-mnemo",
+      "preuve": {},
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "citizen-hermes",
+      "type": "pole",
+      "libelle": "citizen-hermes",
+      "preuve": {},
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-SKILLS",
+      "type": "repo",
+      "libelle": "SKILLS",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+        "head": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+        "commit": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-CITIZENS",
+      "type": "repo",
+      "libelle": "CITIZENS",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS",
+        "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+        "commit": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-GOVERNANCE-HUB",
+      "type": "repo",
+      "libelle": "GOVERNANCE-HUB",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+        "head": "04e26e7060b8050a0204b96ceecfe03aff18d8db",
+        "commit": "04e26e7060b8050a0204b96ceecfe03aff18d8db"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-RULES",
+      "type": "repo",
+      "libelle": "RULES",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES",
+        "head": "fe0a91d43f260e485a36cda8d8c2b95ad5457185",
+        "commit": "fe0a91d43f260e485a36cda8d8c2b95ad5457185"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-DAX",
+      "type": "repo",
+      "libelle": "DAX",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+        "head": "e70f068c5a51e89507651fb35f87e7ca85625cfd",
+        "commit": "e70f068c5a51e89507651fb35f87e7ca85625cfd"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-DevTools",
+      "type": "repo",
+      "libelle": "DevTools",
+      "preuve": {
+        "chemin": "C:\\DevTools",
+        "head": "b27b37ab3badf73d81b50b22daa6610aa29b14b7",
+        "commit": "b27b37ab3badf73d81b50b22daa6610aa29b14b7"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-PRIMUS",
+      "type": "repo",
+      "libelle": "PRIMUS",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS",
+        "head": "22621111636e31e005d7b215867a70292e59d383",
+        "commit": "22621111636e31e005d7b215867a70292e59d383"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-WEB-ROOT",
+      "type": "repo",
+      "libelle": "WEB-ROOT",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB",
+        "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+        "commit": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "repo-WAZAA",
+      "type": "repo",
+      "libelle": "WAZAA",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\WAZAA",
+        "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+        "commit": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-MANIFEST-LAZY-001",
+      "type": "epic",
+      "libelle": "EPIC-MANIFEST-LAZY-001",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC-MANIFEST-LAZY-001.md",
+        "hash": "1756e210c923874ce8dcbc849d36ec6a0d954c094bca08de293ef7cb34ff9e6a",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-PERP-CONSOLIDATION-001",
+      "type": "epic",
+      "libelle": "EPIC-PERP-CONSOLIDATION-001",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_CONSOLIDATION_PERP_TO_PERPLEXITY.md",
+        "hash": "cac0fc9c1756de1e9fb5cd3d863de5bcec707270bf6597ea30ab279b66c9985e",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-AGENTIC-MASTER",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-AGENTIC-MASTER",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_MASTER.md",
+        "hash": "1a60e2eff5a7fb1145ae67a5881fb3be7efe119da956a69d1f4bf8e40b7000ef",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-AGENTIC-001",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-AGENTIC-001",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P1_CREATE.md",
+        "hash": "ae7527175552f5ce5ae8bc4f5c0d66f3162840b82c7ed7233a243b46dbd95e38",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-AGENTIC-002",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-AGENTIC-002",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P2_MANIFEST_CI.md",
+        "hash": "cd9f0ef8cf9b56d0a04f31cc2b09e4c8102bc14fbe16e06b048926105e17e2c4",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-AGENTIC-003",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-AGENTIC-003",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P3_TESTS.md",
+        "hash": "28d214ddfd38abc426f664ceb2470d9ae7748ae8dc4ee1a435641b752547d243",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-AGENTIC-004",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-AGENTIC-004",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon",
+        "hash": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-AGENTIC-005",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-AGENTIC-005",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P5_V2_REVIEW.md",
+        "hash": "9892df96e0211c90081532d7c52ead15509b44beabb95270d00e2d7f7381cc5c",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-UAE-KEEL-001",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-UAE-KEEL-001",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P1_COORDS.md",
+        "hash": "7bc6d9ce5c4cef045c90e123a03445f7003d2553430ff7de93c003ca9ed0cbf8",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-UAE-KEEL-002",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-UAE-KEEL-002",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P2_GRAPH.md",
+        "hash": "8b0053973c4d3e153fba61c0703d5e39800b2c15af677da02cea69653cdb5dbf",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-UAE-KEEL-003",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-UAE-KEEL-003",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P3_GENERATE.md",
+        "hash": "41aedacb530301ed2f1b9f206f2010ad381f7525d274b243d696a03eafe5cd14",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-SKILLS-UAE-KEEL-004",
+      "type": "epic",
+      "libelle": "EPIC-SKILLS-UAE-KEEL-004",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P4_ROUTER.md",
+        "hash": "1e370d3b7cdc5a04a7e4cbfbaa351b11022707ee716db50b93a879f35c1f4683",
+        "pilote": "SKILLS"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18",
+      "type": "epic",
+      "libelle": "EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18.md",
+        "hash": "59dfc4cc9183108f64bfb63a26762af6334dccf722a97355af1a95d8cef8498f",
+        "pilote": "GOVERNANCE-HUB"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "epic-EPIC-DAX-001",
+      "type": "epic",
+      "libelle": "EPIC-DAX-001",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\EPICS\\EPIC-DAX-001.md",
+        "hash": "877170a52bc7c2124469233a97288887f16bf2f8be1a428624a59284bf7ec289",
+        "pilote": "DAX"
+      },
+      "statut": "proposition",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "task-TASK-DAX-001",
+      "type": "task",
+      "libelle": "TASK-DAX-001",
+      "preuve": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\TASKS\\TASK-DAX-001.md",
+        "hash": "c7ede40841f49057b3074566d270a54ddc094f1064fd517884e9cfeafd4d65bb",
+        "pilote": "DAX"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "libelle": "proof-1",
+      "preuve": {
+        "action": "gateway-manager-mcp-filesystem-cabling",
+        "entity": "gateway-manager-mcp-filesystem-cabling",
+        "hash": "6185B04014C7C78F016973FADC4DCB44FAE98B7C662C956BFC5C3A0720A9D7DB",
+        "timestamp": "2026-11-28T07:08:55Z"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-2",
+      "type": "proof",
+      "libelle": "proof-2",
+      "preuve": {
+        "action": "gateway-manager-mcp-filesystem-cabling",
+        "entity": "gateway-manager-mcp-filesystem-cabling",
+        "hash": "97CC76C7B90D1BB5A2C9B6FB838FF6C007C63EE1C92BB0A7B0F6F49D1C443983",
+        "timestamp": "2026-11-28T07:08:55Z"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-3",
+      "type": "proof",
+      "libelle": "proof-3",
+      "preuve": {
+        "action": "gateway-manager-stdio-client-fix",
+        "entity": "gateway-manager-stdio-client-fix",
+        "hash": "90FE1B67EDC87EA71DA4D793D3B83F063B86FF59EFC8C3B46DA8C385084F2BC4",
+        "timestamp": "2026-11-28T07:30:00Z"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-4",
+      "type": "proof",
+      "libelle": "proof-4",
+      "preuve": {
+        "action": "unify_skills_citizens_registry",
+        "entity": "dax_entities_unified",
+        "hash": "722ee3fdbc730f09d3f82f0e6004469683d1abcf1ab8184d39943c65e5206b9e",
+        "timestamp": "2026-11-29T01:20:38Z"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-5",
+      "type": "proof",
+      "libelle": "proof-5",
+      "preuve": {
+        "action": "unify_skills_citizens_registry",
+        "entity": "dax_entities_unified",
+        "hash": "7618e82a6696ecbc8302b6f4560a0ae65e6c817f0debf1a3f12639c9bf32ebf6",
+        "timestamp": "2026-11-29T01:22:58Z"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-6",
+      "type": "proof",
+      "libelle": "proof-6",
+      "preuve": {
+        "action": "dom_extract_qwen_env6",
+        "entity": "turn_qwen_20261129022916",
+        "hash": "ed95a0089f86c5c440e0ff5508a8c1f906bf574a4aedba670df94872286df9e1",
+        "timestamp": "2026-11-29T02:29:16.446300+00:00"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-7",
+      "type": "proof",
+      "libelle": "proof-7",
+      "preuve": {
+        "action": "dom_write_qwen_env6",
+        "entity": "turn_qwen_write_20261129024033",
+        "hash": "cca19e69c5e9e0cd11a70e2a03f094b60fa6acea8d0db771d9cb2a87ef0ecd4c",
+        "timestamp": "2026-11-29T02:40:33.563996+00:00"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-8",
+      "type": "proof",
+      "libelle": "proof-8",
+      "preuve": {
+        "action": "dom_write_qwen_env6_input_dispatch",
+        "entity": "turn_qwen_write_20261129025125",
+        "hash": "cca19e69c5e9e0cd11a70e2a03f094b60fa6acea8d0db771d9cb2a87ef0ecd4c",
+        "timestamp": "2026-11-29T02:51:25.616010+00:00"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-9",
+      "type": "proof",
+      "libelle": "proof-9",
+      "preuve": {
+        "action": "dom_extract_gemini_env6",
+        "entity": "turn_gemini_dad7e670_20261129030202",
+        "hash": "64c6bb7aed58d1ae1227c148d23451679c8d82b70484c420fd7d19aa3401cb59",
+        "timestamp": "2026-11-29T03:02:03.079175+00:00"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    },
+    {
+      "id": "proof-10",
+      "type": "proof",
+      "libelle": "proof-10",
+      "preuve": {
+        "action": "dom_extract_gemini_env6",
+        "entity": "turn_gemini_dad7e670_20261129030241",
+        "hash": "3c316fb34047d552a9232a06b4dec3a2dd9689bbc9e6e6489cd25c855a7f1f75",
+        "timestamp": "2026-11-29T03:02:41.945133+00:00"
+      },
+      "statut": "capture",
+      "horodatage": "2026-12-18T19:51:58Z"
+    }
+  ]
+}

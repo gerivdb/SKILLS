@@ -1,0 +1,68 @@
+{
+  "version": "v2",
+  "pilotes": [
+    {
+      "skill_md": 512,
+      "nom": "SKILLS",
+      "non_committes": 12,
+      "branche": "main",
+      "rm": "RM-01",
+      "head": "fc933b8e718eb13ba2685697fa0b314df43e3ba2",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS"
+    },
+    {
+      "nom": "GOVERNANCE-HUB",
+      "non_committes": 14,
+      "branche": "main",
+      "rm": "RM-02",
+      "head": "04e26e7060b8050a0204b96ceecfe03aff18d8db",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB"
+    },
+    {
+      "nom": "DAX",
+      "non_committes": 11,
+      "branche": "main",
+      "rm": "RM-03",
+      "head": "d1c707002efbb31b982d8af47e4cfd5a6434f3a9",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX"
+    },
+    {
+      "nom": "TOPOS",
+      "non_committes": 12,
+      "branche": "feat/r-rapide-recherche-env2-20261202",
+      "rm": "RM-04",
+      "head": "3ecc761c6800852510a82b8f4d5fb6e46cafbf71",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS"
+    },
+    {
+      "nom": "NEXUS",
+      "non_committes": 12,
+      "branche": "feat/distribution-dispatcher",
+      "rm": "RM-05",
+      "head": "f229788a8bd3f6cf8da9cf86233111c93f61d13f",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\NEXUS"
+    },
+    {
+      "nom": "REPO-STANDARDS",
+      "non_committes": 32,
+      "branche": "main",
+      "rm": "RM-06",
+      "head": "691c4015981c3718dcafea5bc80f91f7b649202c",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\REPO-STANDARDS"
+    },
+    {
+      "nom": "unified-design",
+      "non_committes": 6,
+      "branche": "main",
+      "rm": "RM-07",
+      "head": "1a35cc34d96a155356ce48c19472bb15eb3f9e58",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\unified-design"
+    }
+  ],
+  "date": "2026-12-18T02:00:00Z",
+  "gates": {
+    "G1": "gate-G1",
+    "DAX_INDEX": "gate-DAX-INDEX",
+    "VALIDATION": "gate-VALIDATION"
+  }
+}

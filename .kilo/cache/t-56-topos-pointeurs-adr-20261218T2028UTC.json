@@ -1,0 +1,17 @@
+{
+  "genere_utc": "2026-12-18T20:28:58Z",
+  "depot": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS",
+  "pointeur_ADR_2026_12_17_003": {
+    "present": false,
+    "fichiers_trouves": [],
+    "cible_declaree": "ADR-2026-12-17-003",
+    "resolu": false
+  },
+  "pointeurs_fiches_environnements": {
+    "present": false,
+    "fichiers_trouves": [],
+    "resolu": false
+  },
+  "ecart": "Pointeur vers ADR-2026-12-17-003 absent de TOPOS ; pointeurs vers fiches environnements absents",
+  "conclusion": "Écarts nommés, pas de création de pointeur (ferait l'objet d'une décision d'arbitrage)"
+}

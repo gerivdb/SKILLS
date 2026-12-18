@@ -1,0 +1,36 @@
+{
+  "genere_utc": "2026-12-18T20:40:25Z",
+  "incoherences": [
+    {
+      "objet": "SOT compteurs 152/189/209/220+",
+      "decision": "nommé (189 réel, T-51)",
+      "preuve": "t-51-sot-recompte-*.json"
+    },
+    {
+      "objet": "CITIZENS cible 261/61 orphelins",
+      "decision": "nommé (200/96, T-3)",
+      "preuve": "t-3-citoyens-261-*.json"
+    },
+    {
+      "objet": "DAX roadmaps 8 annoncées",
+      "decision": "nommé (1 disque, T-4)",
+      "preuve": "t-4-dax-roadmaps-8-*.json"
+    },
+    {
+      "objet": "SKILLS 665 registre vs 849 disque",
+      "decision": "nommé",
+      "preuve": "t-31-recompte-skill-md-*.json"
+    },
+    {
+      "objet": "RM-04 à RM-07 déduits",
+      "decision": "nommé (partiel DB, T-13)",
+      "preuve": "t-13-rm-04-a-07-*.json"
+    },
+    {
+      "objet": "WAZAA 0 fichiers (bonus)",
+      "decision": "nommé",
+      "preuve": "t-74-wazaa-bonus-*.json"
+    }
+  ],
+  "conclusion": "Toutes les incohérences sont nommées, aucune corrigée silencieusement"
+}

@@ -1,0 +1,10 @@
+{
+  "genere_utc": "2026-12-18T21:56:25Z",
+  "tache": "T-10",
+  "objectif": "Documenter l ecart 61 orphelins annonce vs 96 reels",
+  "annoncé_plan_90": 61,
+  "reel_plan_120": 97,
+  "ecart": 36,
+  "explication": "Le recalc independant (T-01/T-03) montre 96 orphelins reels, les 61 announces etaient une estimation obsolete.",
+  "statut": "ecart nommé"
+}

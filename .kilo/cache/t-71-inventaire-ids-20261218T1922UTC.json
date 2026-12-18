@@ -1,0 +1,149 @@
+{
+  "genere_utc": "2026-12-18T19:22:22Z",
+  "total_ids": 17,
+  "total_fichiers_scannes": 152,
+  "collisions": [
+    {
+      "EPIC-SKILLS-AGENTIC-004": 2
+    }
+  ],
+  "ids_non_conformes": [],
+  "ids": [
+    {
+      "id": "EPIC-MANIFEST-LAZY-001",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC-MANIFEST-LAZY-001.md",
+      "hash": "1756e210c923874ce8dcbc849d36ec6a0d954c094bca08de293ef7cb34ff9e6a",
+      "taille": 1796
+    },
+    {
+      "id": "EPIC-PERP-CONSOLIDATION-001",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_CONSOLIDATION_PERP_TO_PERPLEXITY.md",
+      "hash": "cac0fc9c1756de1e9fb5cd3d863de5bcec707270bf6597ea30ab279b66c9985e",
+      "taille": 9127
+    },
+    {
+      "id": "EPIC-SKILLS-AGENTIC-MASTER",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_MASTER.md",
+      "hash": "1a60e2eff5a7fb1145ae67a5881fb3be7efe119da956a69d1f4bf8e40b7000ef",
+      "taille": 7773
+    },
+    {
+      "id": "EPIC-SKILLS-AGENTIC-001",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P1_CREATE.md",
+      "hash": "ae7527175552f5ce5ae8bc4f5c0d66f3162840b82c7ed7233a243b46dbd95e38",
+      "taille": 4697
+    },
+    {
+      "id": "EPIC-SKILLS-AGENTIC-002",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P2_MANIFEST_CI.md",
+      "hash": "cd9f0ef8cf9b56d0a04f31cc2b09e4c8102bc14fbe16e06b048926105e17e2c4",
+      "taille": 3854
+    },
+    {
+      "id": "EPIC-SKILLS-AGENTIC-003",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P3_TESTS.md",
+      "hash": "28d214ddfd38abc426f664ceb2470d9ae7748ae8dc4ee1a435641b752547d243",
+      "taille": 6116
+    },
+    {
+      "id": "EPIC-SKILLS-AGENTIC-004",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon",
+      "hash": "82a0dc451b53389565e97085a4d9177cddd031d97ca00fb4a36c223f4b8df46a",
+      "taille": 3978
+    },
+    {
+      "id": "EPIC-SKILLS-AGENTIC-004",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P4_V2_PATTERNS.md",
+      "hash": "28f91da4fc326bf911e6d65bcd7d18660e9ee699d18511677a8c4f0adbe7e251",
+      "taille": 4246
+    },
+    {
+      "id": "EPIC-SKILLS-AGENTIC-005",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_AGENTIC_P5_V2_REVIEW.md",
+      "hash": "9892df96e0211c90081532d7c52ead15509b44beabb95270d00e2d7f7381cc5c",
+      "taille": 3915
+    },
+    {
+      "id": "EPIC-SKILLS-UAE-KEEL-001",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P1_COORDS.md",
+      "hash": "7bc6d9ce5c4cef045c90e123a03445f7003d2553430ff7de93c003ca9ed0cbf8",
+      "taille": 1890
+    },
+    {
+      "id": "EPIC-SKILLS-UAE-KEEL-002",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P2_GRAPH.md",
+      "hash": "8b0053973c4d3e153fba61c0703d5e39800b2c15af677da02cea69653cdb5dbf",
+      "taille": 1816
+    },
+    {
+      "id": "EPIC-SKILLS-UAE-KEEL-003",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P3_GENERATE.md",
+      "hash": "41aedacb530301ed2f1b9f206f2010ad381f7525d274b243d696a03eafe5cd14",
+      "taille": 1666
+    },
+    {
+      "id": "EPIC-SKILLS-UAE-KEEL-004",
+      "type": "epics",
+      "pilote": "SKILLS",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\EPICS\\EPIC_SKILLS_UAE_KEEL_P4_ROUTER.md",
+      "hash": "1e370d3b7cdc5a04a7e4cbfbaa351b11022707ee716db50b93a879f35c1f4683",
+      "taille": 1661
+    },
+    {
+      "id": "EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18",
+      "type": "epics",
+      "pilote": "GOVERNANCE-HUB",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18.md",
+      "hash": "59dfc4cc9183108f64bfb63a26762af6334dccf722a97355af1a95d8cef8498f",
+      "taille": 9247
+    },
+    {
+      "id": "EPIC-DAX-001",
+      "type": "epics",
+      "pilote": "DAX",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\EPICS\\EPIC-DAX-001.md",
+      "hash": "877170a52bc7c2124469233a97288887f16bf2f8be1a428624a59284bf7ec289",
+      "taille": 383
+    },
+    {
+      "id": "RM-DAX-001",
+      "type": "roadmaps",
+      "pilote": "DAX",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\ROADMAPS\\RM-DAX-001.md",
+      "hash": "ddb844783207e0b08c25a7bbd996715e6fe05dd0e8ff4189322eebc65036461a",
+      "taille": 291
+    },
+    {
+      "id": "TASK-DAX-001",
+      "type": "tasks",
+      "pilote": "DAX",
+      "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\TASKS\\TASK-DAX-001.md",
+      "hash": "c7ede40841f49057b3074566d270a54ddc094f1064fd517884e9cfeafd4d65bb",
+      "taille": 261
+    }
+  ]
+}

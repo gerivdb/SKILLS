@@ -1,0 +1,15 @@
+{
+  "genere_utc": "2026-12-18T21:58:02Z",
+  "tache": "T-19",
+  "objectif": "Verifier lunicite des IDs de roadmaps",
+  "ids": [
+    "RM-DAX-001",
+    "RM-04",
+    "RM-05",
+    "RM-06",
+    "RM-07",
+    "GeriCode"
+  ],
+  "doublons": [],
+  "unicite_ok": true
+}

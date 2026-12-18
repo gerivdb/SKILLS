@@ -1,0 +1,882 @@
+{
+  "genere_utc": "2026-12-18T21:56:25Z",
+  "tache": "T-01",
+  "objectif": "Verifier les orphelins CITIZENS par deux routes independantes",
+  "total_entrees": 200,
+  "orphelins_count": 97,
+  "orphelins": [
+    {
+      "id": "AGGREGATOR-CITIZEN",
+      "path_declare": "citizens/aggregator-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "ANOMALY-DETECTOR",
+      "path_declare": "citizens/anomaly-detector/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "ARCHIVE-CURATOR",
+      "path_declare": "citizens/archive-curator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "AUTO-MERGER",
+      "path_declare": "citizens/auto-merger/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "BACKUP-CITIZEN",
+      "path_declare": "citizens/backup-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "BANDWIDTH-GUARD",
+      "path_declare": "citizens/bandwidth-guard/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "CACHE-WARMER",
+      "path_declare": "citizens/cache-warmer/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "CAPACITY-PLANNER",
+      "path_declare": "citizens/capacity-planner/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "CHANGE-TRACKER",
+      "path_declare": "citizens/change-tracker/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "COMPLIANCE-CITIZEN",
+      "path_declare": "citizens/compliance-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "CONFIG-SYNC",
+      "path_declare": "citizens/config-sync/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "CONTACT-GRAPH",
+      "path_declare": "citizens/contact-graph/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "CONTENT-CURATOR",
+      "path_declare": "citizens/content-curator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "CORRELATION-ENGINE",
+      "path_declare": "citizens/correlation-engine/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "DATA-EXPORTER",
+      "path_declare": "citizens/data-exporter/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "DATA-IMPORTER",
+      "path_declare": "citizens/data-importer/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "DEADLOCK-DETECTOR",
+      "path_declare": "citizens/deadlock-detector/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "DEPLOY-GUARDIAN",
+      "path_declare": "citizens/deploy-guardian/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "DIFF-MERGER",
+      "path_declare": "citizens/diff-merger/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "DISCOVERY-AGENT",
+      "path_declare": "citizens/discovery-agent/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "EVENT-ARCHIVER",
+      "path_declare": "citizens/event-archiver/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "EVENT-BROKER",
+      "path_declare": "citizens/event-broker/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "FEATURE-FLAG-CITIZEN",
+      "path_declare": "citizens/feature-flag-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "FEEDBACK-LOOP",
+      "path_declare": "citizens/feedback-loop/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "FILE-WATCHER",
+      "path_declare": "citizens/file-watcher/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "FLOW-ANALYZER",
+      "path_declare": "citizens/flow-analyzer/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "FORMAT-CONVERTER",
+      "path_declare": "citizens/format-converter/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "GATE-KEEPER",
+      "path_declare": "citizens/gate-keeper/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "HEALTH-CHECK-CITIZEN",
+      "path_declare": "citizens/health-check-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "IMAGE-OPTIMIZER",
+      "path_declare": "citizens/image-optimizer/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "INCIDENT-RESPONDER",
+      "path_declare": "citizens/incident-responder/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "INDEX-BUILDER",
+      "path_declare": "citizens/index-builder/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "INTEGRATION-TESTER",
+      "path_declare": "citizens/integration-tester/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "INVENTORY-CITIZEN",
+      "path_declare": "citizens/inventory-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "KEY-VAULT",
+      "path_declare": "citizens/key-vault/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "LABEL-MANAGER",
+      "path_declare": "citizens/label-manager/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "LATENCY-MONITOR",
+      "path_declare": "citizens/latency-monitor/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "LOAD-BALANCER-CITIZEN",
+      "path_declare": "citizens/load-balancer-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "LOG-AGGREGATOR",
+      "path_declare": "citizens/log-aggregator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "LOG-ROTATOR",
+      "path_declare": "citizens/log-rotator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "MANIFEST-CHECKER",
+      "path_declare": "citizens/manifest-checker/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "METRICS-EXPORTER",
+      "path_declare": "citizens/metrics-exporter/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "MIGRATION-ASSISTANT",
+      "path_declare": "citizens/migration-assistant/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "MOCK-SERVER",
+      "path_declare": "citizens/mock-server/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "MODULE-SCANNER",
+      "path_declare": "citizens/module-scanner/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "NAMESPACE-GUARD",
+      "path_declare": "citizens/namespace-guard/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "NETWORK-MONITOR",
+      "path_declare": "citizens/network-monitor/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "NOTIFICATION-HUB",
+      "path_declare": "citizens/notification-hub/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "OBJECT-STORE-CITIZEN",
+      "path_declare": "citizens/object-store-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "PATCH-APPLIER",
+      "path_declare": "citizens/patch-applier/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "PERFORMANCE-PROFILER",
+      "path_declare": "citizens/performance-profiler/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "PIPELINE-AUDITOR",
+      "path_declare": "citizens/pipeline-auditor/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "POLICY-ENFORCER",
+      "path_declare": "citizens/policy-enforcer/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "PORT-ALLOCATOR",
+      "path_declare": "citizens/port-allocator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "QUOTA-MANAGER",
+      "path_declare": "citizens/quota-manager/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "RATE-LIMITER",
+      "path_declare": "citizens/rate-limiter/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "RECONCILER",
+      "path_declare": "citizens/reconciler/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "REMOTE-HEALTH",
+      "path_declare": "citizens/remote-health/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "RESOURCE-TRACKER",
+      "path_declare": "citizens/resource-tracker/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "REVISION-CONTROL",
+      "path_declare": "citizens/revision-control/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SANDBOX-MANAGER",
+      "path_declare": "citizens/sandbox-manager/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SCHEDULER-CITIZEN",
+      "path_declare": "citizens/scheduler-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SECRET-ROTATOR",
+      "path_declare": "citizens/secret-rotator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SECURITY-AUDITOR",
+      "path_declare": "citizens/security-auditor/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SEQUENCE-ENFORCER",
+      "path_declare": "citizens/sequence-enforcer/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SERVICE-DISCOVERY",
+      "path_declare": "citizens/service-discovery/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SESSION-MANAGER",
+      "path_declare": "citizens/session-manager/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SHADOW-CITIZEN",
+      "path_declare": "citizens/shadow-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SIGNAL-PROCESSOR",
+      "path_declare": "citizens/signal-processor/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SNAPSHOT-MANAGER",
+      "path_declare": "citizens/snapshot-manager/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SOCKET-BRIDGE",
+      "path_declare": "citizens/socket-bridge/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "SOURCE-MAP-GENERATOR",
+      "path_declare": "citizens/source-map-generator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "STATE-MACHINE-CITIZEN",
+      "path_declare": "citizens/state-machine-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "STATIC-ANALYZER",
+      "path_declare": "citizens/static-analyzer/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "STREAM-PROCESSOR",
+      "path_declare": "citizens/stream-processor/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TAG-MANAGER",
+      "path_declare": "citizens/tag-manager/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TASK-QUEUE",
+      "path_declare": "citizens/task-queue/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TEMPLATE-ENGINE",
+      "path_declare": "citizens/template-engine/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "THROTTLE-GUARD",
+      "path_declare": "citizens/throttle-guard/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TOKEN-MANAGER",
+      "path_declare": "citizens/token-manager/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TOPOLOGY-MAPPER",
+      "path_declare": "citizens/topology-mapper/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TRACE-AGGREGATOR",
+      "path_declare": "citizens/trace-aggregator/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TRAFFIC-SHAPER",
+      "path_declare": "citizens/traffic-shaper/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "TRIGGER-SYSTEM",
+      "path_declare": "citizens/trigger-system/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "VALIDATOR-CITIZEN",
+      "path_declare": "citizens/validator-citizen/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "VERSION-DIFF",
+      "path_declare": "citizens/version-diff/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "WEBHOOK-RECEIVER",
+      "path_declare": "citizens/webhook-receiver/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "WORKFLOW-ENGINE",
+      "path_declare": "citizens/workflow-engine/",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "cdp-session-manager\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-m3driver-cdp\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-procedural-memory-dax\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-cdp-proof-auditor\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\scripts\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-mnemo-cdp-index\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-hermes-cdp-facts\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-mimir-cdp-wal\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\dax-cdp-send\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-loopx-cdp-hooks\n",
+      "path_declare": "'D:\\\\DO\\\\WEB\\\\TOOLS\\\\L4-TOOLS\\\\SKILLS\\\\dax-cdp-send\\\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    },
+    {
+      "id": "citizen-ops-gap-inspector\n",
+      "path_declare": "'D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\CTULU\\'\n",
+      "route1": "non",
+      "route1_chemin": null,
+      "route2": "non",
+      "route2_chemin": null,
+      "statut_final": "introuvable"
+    }
+  ]
+}

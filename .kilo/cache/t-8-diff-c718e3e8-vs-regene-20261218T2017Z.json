@@ -1,0 +1,32 @@
+{
+  "nb_differences": 4,
+  "differences": [
+    {
+      "explication": "Nombre de racines: 7 (C718E3E8) -> 9 (regenere). TOPOS/NEXUS/REPO-STANDARDS/unified-design sortent du perimetre; CITIZENS/RULES/DevTools/PRIMUS/WEB-ROOT/WAZAA entrent.",
+      "valeur_regene": "{\r\n  \"DAX\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"e70f068c5a51e89507651fb35f87e7ca85625cfd\"\r\n  },\r\n  \"WAZAA\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb\"\r\n  },\r\n  \"DevTools\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"b27b37ab3badf73d81b50b22daa6610aa29b14b7\"\r\n  },\r\n  \"SKILLS\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"ed8995a6725f381172ba6b8d6084e863fe4b7d5a\"\r\n  },\r\n  \"WEB-ROOT\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb\"\r\n  },\r\n  \"CITIZENS\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb\"\r\n  },\r\n  \"RULES\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"fe0a91d43f260e485a36cda8d8c2b95ad5457185\"\r\n  },\r\n  \"GOVERNANCE-HUB\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"04e26e7060b8050a0204b96ceecfe03aff18d8db\"\r\n  },\r\n  \"PRIMUS\": {\r\n    \"statut\": \"capture\",\r\n    \"head\": \"22621111636e31e005d7b215867a70292e59d383\"\r\n  }\r\n}",
+      "champ": "racines/pilotes",
+      "valeur_c718": "{\r\n  \"SKILLS\": {\r\n    \"head\": \"b9567c385eff1e827c0dc055f3bc6c39c9a21fb4\",\r\n    \"statut\": \"aligne ENV0\"\r\n  },\r\n  \"GOVERNANCE-HUB\": {\r\n    \"head\": \"04e26e70\",\r\n    \"statut\": \"aligne ENV0\"\r\n  },\r\n  \"DAX\": {\r\n    \"head\": \"d1c70700\",\r\n    \"statut\": \"aligne ENV0\"\r\n  },\r\n  \"TOPOS\": {\r\n    \"head\": \"3ecc761c\",\r\n    \"statut\": \"aligne ENV0\"\r\n  },\r\n  \"NEXUS\": {\r\n    \"head\": \"f229788a\",\r\n    \"statut\": \"aligne ENV0\"\r\n  },\r\n  \"REPO-STANDARDS\": {\r\n    \"head\": \"d67440ea\",\r\n    \"statut\": \"aligne ENV0\"\r\n  },\r\n  \"unified-design\": {\r\n    \"head\": \"1a35cc34\",\r\n    \"statut\": \"aligne ENV0\"\r\n  }\r\n}"
+    },
+    {
+      "explication": "Ecart HEAD DAX daté 2026-12-18: d1c70700 (C718E3E8) -> e70f068c5a51e89507651fb35f87e7ca85625cfd (actuel).",
+      "valeur_regene": "e70f068c5a51e89507651fb35f87e7ca85625cfd",
+      "champ": "DAX.head",
+      "valeur_c718": "d1c70700"
+    },
+    {
+      "explication": "HEAD SKILLS: b9567c3 (C718E3E8) -> ed8995a6725f381172ba6b8d6084e863fe4b7d5a (commit post-ENV0).",
+      "valeur_regene": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+      "champ": "SKILLS.head",
+      "valeur_c718": "b9567c385eff1e827c0dc055f3bc6c39c9a21fb4"
+    },
+    {
+      "explication": "Horodatage regenere fixe (determinisme) 2026-12-18T00:00:00Z vs 03:42:00Z.",
+      "valeur_regene": "12/18/2026 00:00:00",
+      "champ": "timestamp_utc",
+      "valeur_c718": "12/18/2026 03:42:00"
+    }
+  ],
+  "regenere": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-T7-pass1-20261218T2014Z.json",
+  "genere_utc": "2026-12-18T20:17:08.8755644+01:00",
+  "c718e3e8": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\snapshot-v2-C718E3E8-20261218T0342Z.json"
+}

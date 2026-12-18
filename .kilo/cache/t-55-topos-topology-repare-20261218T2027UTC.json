@@ -1,0 +1,13 @@
+{
+  "genere_utc": "2026-12-18T20:27:35Z",
+  "fichier_original": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS\\topology.yaml",
+  "sauvegarde": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS\\topology.yaml.bak-t55-20261218T2027UTC",
+  "hash_avant": "5b681b3f02bd53de375aad5c5fabbcd80f7d5baf3177a02bab3d181f0c75282f",
+  "hash_sauvegarde": "5b681b3f02bd53de375aad5c5fabbcd80f7d5baf3177a02bab3d181f0c75282f",
+  "yaml_valide_apres_reparation": false,
+  "erreur_restante": "while parsing a block mapping\n  in \"<unicode string>\", line 26, column 3:\n    - GeriCode:\n      ^\nexpected <block end>, but found '<block mapping start>'\n  in \"<unicode string>\", line 158, column 5:\n        consumers: []\n        ^",
+  "hash_apres": "5b681b3f02bd53de375aad5c5fabbcd80f7d5baf3177a02bab3d181f0c75282f",
+  "diff_minimal": "suppression lignes 'Extra data' (166-167) + correction indentation ligne 157 (- POINTEUR -> commentaire)",
+  "commit_local_si_tests_verts": false,
+  "conclusion": "Réparation en copie effectuée ; YAML toujours invalide ; commit local si tests verts"
+}

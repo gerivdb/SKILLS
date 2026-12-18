@@ -1,0 +1,24 @@
+{
+  "genere_utc": "2026-12-18T20:16:18Z",
+  "terme": "clone illégitime",
+  "definition_proposee": "Un clone illégitime est une copie locale d'un dépôt gerivdb située hors des strates L* valides (L0-CANON, L0-INFRASTRUCTURE, L1-INFRA, L2-PLATFORM, L3-CITIZENS, L4-TOOLS, L5-ARCHIVE, L6-WORK) sous D:\\DO\\WEB\\TOOLS\\, c'est-à-dire un clone dont le chemin ne commence pas par D:\\DO\\WEB\\TOOLS\\L<chiffre 0-6>\\, ou un clone d'un dépôt non répertorié dans known_repositories.yaml (SOT), ou un clone dont le local_path déclaré dans le SOT ne correspond pas à l'emplacement effectif.",
+  "conventions_strates_invoquées": [
+    "L0-CANON → D:\\DO\\WEB\\TOOLS\\L0-CANON\\",
+    "L0-INFRASTRUCTURE → D:\\DO\\WEB\\TOOLS\\L0-INFRASTRUCTURE\\",
+    "L1-INFRA → D:\\DO\\WEB\\TOOLS\\L1-INFRA\\",
+    "L2-PLATFORM → D:\\DO\\WEB\\TOOLS\\L2-PLATFORM\\",
+    "L3-CITIZENS → D:\\DO\\WEB\\TOOLS\\L3-CITIZENS\\",
+    "L4-TOOLS → D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\",
+    "L5-ARCHIVE → D:\\DO\\WEB\\TOOLS\\L5-ARCHIVE\\",
+    "L6-WORK → D:\\DO\\WEB\\TOOLS\\L6-WORK\\"
+  ],
+  "critères_illégitimité": [
+    "chemin sous D:\\DO\\WEB\\TOOLS\\<NOM> sans préfixe L* (ex: D:\\DO\\WEB\\TOOLS\\SKILLS)",
+    "dépôt absent de known_repositories.yaml (SOT)",
+    "local_path déclaré dans le SOT différent de l'emplacement effectif",
+    "re-clonage d'un dépôt déjà présent à son local_path (doublon)"
+  ],
+  "cas_constate": "D:\\DO\\WEB\\TOOLS\\SKILLS (clone hors strate de gerivdb/SKILLS, 772 SKILL.md, HEAD a6b592bc) — clone illégitime au sens de cette définition, contenu unique rapatrie en zone de tri (T-43), aucune suppression executee",
+  "statut": "proposed",
+  "ecart_nomme": "aucune définition écrite préexistante trouvée dans les conventions de strates ; cette définition est une première proposition (proposed) à valider par arbitrage Geri"
+}

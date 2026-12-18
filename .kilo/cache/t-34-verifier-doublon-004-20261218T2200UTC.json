@@ -1,0 +1,8 @@
+{
+  "genere_utc": "2026-12-18T22:00:50Z",
+  "tache": "T-34",
+  "objectif": "Verifier doublon EPIC-SKILLS-AGENTIC-004 (resolu en plan 90 T-12)",
+  "ancien_id_ne_resout_plus": true,
+  "nouveau_id_-bis_resout": true,
+  "conclusion": "Doublon resolu (renommage en -bis, sauvegarde hashee)"
+}

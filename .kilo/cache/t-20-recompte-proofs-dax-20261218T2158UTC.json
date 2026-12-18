@@ -1,0 +1,9 @@
+{
+  "genere_utc": "2026-12-18T21:58:02Z",
+  "tache": "T-20",
+  "objectif": "Recompter proofs sur la copie de travail DAX (lecture seule)",
+  "copie": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db.copy-travail-20261218T2020Z",
+  "proofs": 3675,
+  "reference_proofs": 3675,
+  "ecart_proofs": 0
+}

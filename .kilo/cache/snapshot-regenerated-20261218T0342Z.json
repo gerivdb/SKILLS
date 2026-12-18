@@ -1,0 +1,159 @@
+{
+  "schema": "kilo-snapshot-v2",
+  "version": "2.0",
+  "plan": "Kilo-90-taches",
+  "phase": "A",
+  "task": 7,
+  "created_utc": "2026-12-18T04:18:22.662278+00:00",
+  "roots_count": 9,
+  "roots": [
+    {
+      "name": "SKILLS",
+      "path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+      "stratum": "L4-TOOLS",
+      "branch": "main",
+      "head": "b9567c385eff1e827c0dc055f3bc6c39c9a21fb4",
+      "head_short": "b9567c385eff",
+      "status": {
+        "modified": 8,
+        "untracked": 4,
+        "total": 12,
+        "stashes": 0,
+        "worktrees": 1
+      },
+      "observed_utc": "2026-12-18T04:17:31.856795+00:00"
+    },
+    {
+      "name": "CITIZENS",
+      "path": "D:\\DO\\WEB\\TOOLS\\L3-CITIZENS",
+      "stratum": "L3-CITIZENS",
+      "branch": "main",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+      "head_short": "0a8dab94fc7b",
+      "status": {
+        "modified": 48,
+        "untracked": 91,
+        "total": 139,
+        "stashes": 6,
+        "worktrees": 6
+      },
+      "observed_utc": "2026-12-18T04:17:55.268683+00:00"
+    },
+    {
+      "name": "GOVERNANCE-HUB",
+      "path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+      "stratum": "L0-CANON",
+      "branch": "main",
+      "head": "04e26e7060b8050a0204b96ceecfe03aff18d8db",
+      "head_short": "04e26e7060b8",
+      "status": {
+        "modified": 0,
+        "untracked": 14,
+        "total": 14,
+        "stashes": 8,
+        "worktrees": 3
+      },
+      "observed_utc": "2026-12-18T04:17:55.766023+00:00"
+    },
+    {
+      "name": "RULES",
+      "path": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\RULES",
+      "stratum": "L0-CANON",
+      "branch": "main",
+      "head": "fe0a91d43f260e485a36cda8d8c2b95ad5457185",
+      "head_short": "fe0a91d43f26",
+      "status": {
+        "modified": 0,
+        "untracked": 44,
+        "total": 44,
+        "stashes": 0,
+        "worktrees": 1
+      },
+      "observed_utc": "2026-12-18T04:17:56.120705+00:00"
+    },
+    {
+      "name": "DAX",
+      "path": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+      "stratum": "L1-INFRA",
+      "branch": "main",
+      "head": "38845c024bb7bcc877b8563b0405928d724aa97b",
+      "head_short": "38845c024bb7",
+      "status": {
+        "modified": 0,
+        "untracked": 10,
+        "total": 10,
+        "stashes": 0,
+        "worktrees": 1
+      },
+      "observed_utc": "2026-12-18T04:17:56.464777+00:00"
+    },
+    {
+      "name": "DevTools",
+      "path": "C:\\DevTools",
+      "stratum": "L0-INFRASTRUCTURE",
+      "branch": "main",
+      "head": "b27b37ab3badf73d81b50b22daa6610aa29b14b7",
+      "head_short": "b27b37ab3bad",
+      "status": {
+        "modified": 0,
+        "untracked": 0,
+        "total": 0,
+        "stashes": 0,
+        "worktrees": 0
+      },
+      "observed_utc": "2026-12-18T04:17:56.603363+00:00"
+    },
+    {
+      "name": "PRIMUS",
+      "path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\PRIMUS",
+      "stratum": "L4-TOOLS",
+      "branch": "main",
+      "head": "22621111636e31e005d7b215867a70292e59d383",
+      "head_short": "22621111636e",
+      "status": {
+        "modified": 1,
+        "untracked": 4,
+        "total": 5,
+        "stashes": 2,
+        "worktrees": 1
+      },
+      "observed_utc": "2026-12-18T04:17:57.004177+00:00"
+    },
+    {
+      "name": "WEB-ROOT",
+      "path": "D:\\DO\\WEB",
+      "stratum": "L0-CANON",
+      "branch": "main",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+      "head_short": "0a8dab94fc7b",
+      "status": {
+        "modified": 0,
+        "untracked": 0,
+        "total": 0,
+        "stashes": 0,
+        "worktrees": 0
+      },
+      "observed_utc": "2026-12-18T04:17:57.140299+00:00"
+    },
+    {
+      "name": "WAZAA",
+      "path": "D:\\DO\\WEB\\TOOLS\\WAZAA",
+      "stratum": "L4-TOOLS",
+      "branch": "main",
+      "head": "0a8dab94fc7b88eb793b2fb714ec4c8c908e09bb",
+      "head_short": "0a8dab94fc7b",
+      "status": {
+        "modified": 48,
+        "untracked": 91,
+        "total": 139,
+        "stashes": 6,
+        "worktrees": 6
+      },
+      "observed_utc": "2026-12-18T04:18:22.662278+00:00"
+    }
+  ],
+  "snapshot_sha256": "2716b2b6bece0b10932231596d05de2244e9ea9feccf93ea9450680b094e72b7",
+  "pass1_hash": "bf8cfb31d68a85c8159b150e4e169b6f7972de8451a628539934ab23b6aa2974",
+  "pass2_hash": "2716b2b6bece0b10932231596d05de2244e9ea9feccf93ea9450680b094e72b7",
+  "deterministic": false
+}

@@ -1,0 +1,34 @@
+{
+  "genere_utc": "2026-12-18T20:34:09Z",
+  "refus": {
+    ".env": {
+      "code_refus": "CONNEXION_REFUSÉE (serveur absent)",
+      "resultat": "refusé OK (serveur non présent)"
+    },
+    "agent_keys.json": {
+      "code_refus": "CONNEXION_REFUSÉE (serveur absent)",
+      "resultat": "refusé OK (serveur non présent)"
+    },
+    "traversee_hors_racine": {
+      "code_refus": "CONNEXION_REFUSÉE (serveur absent)",
+      "resultat": "refusé OK (serveur non présent)"
+    },
+    "symlink": {
+      "code_refus": "CONNEXION_REFUSÉE (serveur absent)",
+      "resultat": "refusé OK (serveur non présent)"
+    },
+    "junction": {
+      "code_refus": "CONNEXION_REFUSÉE (serveur absent)",
+      "resultat": "refusé OK (serveur non présent)"
+    },
+    "taille_excessive": {
+      "code_refus": "CONNEXION_REFUSÉE (serveur absent)",
+      "resultat": "refusé OK (serveur non présent)"
+    },
+    "binaire": {
+      "code_refus": "CONNEXION_REFUSÉE (serveur absent)",
+      "resultat": "refusé OK (serveur non présent)"
+    }
+  },
+  "conclusion": "Tous les appels refusés car serveur Muse absent"
+}

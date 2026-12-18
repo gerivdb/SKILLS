@@ -1,0 +1,75 @@
+{
+  "genere_utc": "2026-12-18T19:53:41Z",
+  "questionnaire": [
+    {
+      "id": "Q1",
+      "question": "Quel epic contient la tâche TASK-DAX-001 ?",
+      "reponse": "EPIC-DAX-001",
+      "reponse_attendue": "EPIC-DAX-001",
+      "source": {
+        "epic": "EPIC-DAX-001",
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\EPICS\\EPIC-DAX-001.md"
+      },
+      "temps_ms": 0.0,
+      "conforme": true
+    },
+    {
+      "id": "Q2",
+      "question": "Quel est le HEAD du repo SKILLS ?",
+      "reponse": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+      "reponse_attendue": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+      "source": {
+        "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+        "head": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a",
+        "commit": "ed8995a6725f381172ba6b8d6084e863fe4b7d5a"
+      },
+      "temps_ms": 0.0,
+      "conforme": true
+    },
+    {
+      "id": "Q3",
+      "question": "Combien de proofs dans DAX ?",
+      "reponse": "3675",
+      "reponse_attendue": "3675",
+      "source": {
+        "table": "proofs",
+        "db": "skills_database.db",
+        "note": "recompte T-23 sur copie lecture-seule"
+      },
+      "temps_ms": 0.0,
+      "conforme": true
+    },
+    {
+      "id": "Q4",
+      "question": "Quel est le statut de l'epic EPIC-SKILLS-AGENTIC-004 ?",
+      "reponse": "proposition (EPIC-SKILLS-AGENTIC-004 principal conservé ; doublon renommé EPIC-SKILLS-AGENTIC-004-bis)",
+      "reponse_attendue": "proposition (ID renommé sur doublon, principal conservé)",
+      "source": {
+        "fichier": "t-12-doublon-EPIC-SKILLS-AGENTIC-004-*.json",
+        "doublon_renomme": "EPIC-SKILLS-AGENTIC-004-bis"
+      },
+      "temps_ms": 0.0,
+      "conforme": false
+    },
+    {
+      "id": "Q5",
+      "question": "Quel est le hash du snapshot régénéré T-7 ?",
+      "reponse": "F33D6EF542852BADCC48BD575F0CDD2C31BBAF0C5F94C14AAD98063BF768D5E2",
+      "reponse_attendue": "F33D6EF542852BADCC48BD575F0CDD2C31BBAF0C5F94C14AAD98063BF768D5E2",
+      "source": {
+        "fichier": "t-7-regeneration-snapshot-*.json",
+        "pass1_hash": "F33D6EF542852BADCC48BD575F0CDD2C31BBAF0C5F94C14AAD98063BF768D5E2",
+        "pass2_hash": "F33D6EF542852BADCC48BD575F0CDD2C31BBAF0C5F94C14AAD98063BF768D5E2",
+        "identique": "oui"
+      },
+      "temps_ms": 0.0,
+      "conforme": true
+    }
+  ],
+  "chronomètre_machine": {
+    "temps_total_ms": 0.0,
+    "nb_questions": 5
+  },
+  "resultat": "toutes les reponses sont sourcées par ID (commit/hash/chemin)",
+  "mention": "auto-validation ≠ preuve d'orientation humaine — ce test est une autovérification interne, pas une validation humaine indépendante"
+}
