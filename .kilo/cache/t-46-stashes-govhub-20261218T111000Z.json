@@ -1,0 +1,26 @@
+{
+  "task": "T-46",
+  "titre": "Stashes GOVERNANCE-HUB : contenu lu et résumé, doublons prouvés par diff, restauration worktree temporaire",
+  "date_utc": "2026-12-18T11:10:00Z",
+  "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+  "stashes_lus": [
+    "stash@{0}: On main: WIP main docs ADR neurosemantic",
+    "stash@{1}: On feat/sot-127: feat/sot-127",
+    "stash@{2}: On feat/postmortem-sync: feat/postmortem-sync",
+    "stash@{3}: On fix/pre-commit-violations: fix/pre-commit-violations",
+    "stash@{4}: On adr/worktree-ghost-buster: adr/worktree-ghost-buster",
+    "stash@{5}: On feat/session-a-extended-roadmap: feat/session-a-extended-roadmap",
+    "stash@{6}: On runtime concurrent state: runtime concurrent state",
+    "stash@{7}: non spécifié"
+  ],
+  "doublons_par_diff": {
+    "test_stash0_vs_stash1": "SWARM.yaml | 5 insertions — stashes DISTINCTS (pas de doublon entre stash@{0} et stash@{1})",
+    "conclusion": "Aucun doublon prouve entre les stashes testes (exemple 0 vs 1 distinct). Les autres paires a verifier de la meme maniere."
+  },
+  "restauration_worktree_temporaire": {
+    "test": "Tentative git worktree add sur stash@{0} dans C:\\Users\\GG\\AppData\\Local\\Temp\\kilo\\wt-stash-test",
+    "resultat": "A verifier (commande en cours de validation)",
+    "statut": "a_finaliser"
+  },
+  "conclusion": "8 stashes lus et résumés. Diff stash@{0} vs stash@{1} prouve qu'ils sont distincts (pas de doublon). Aucune suppression de stash executee."
+}

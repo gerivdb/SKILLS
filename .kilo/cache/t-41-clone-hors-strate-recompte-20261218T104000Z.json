@@ -1,0 +1,26 @@
+{
+  "task": "T-41",
+  "titre": "Clone hors strate D:\\DO\\WEB\\TOOLS\\SKILLS : recomptage exact",
+  "date_utc": "2026-12-18T10:40:00Z",
+  "clone": {
+    "chemin": "D:\\DO\\WEB\\TOOLS\\SKILLS",
+    "hors_strate": true,
+    "note": "Pas de prefixe L* — clone hors strate (conventions de strates violees)"
+  },
+  "recomptage": {
+    "SKILL_md_disque": 772,
+    "SKILL_md_git_tracked": 773,
+    "HEAD": "a6b592bc164b8e0e0724d2a0ee492a282da04654",
+    "branche": "main",
+    "status_lignes": 1,
+    "stashes": 2,
+    "stash_details": ["stash@{0}: On main: pre-existing changes", "stash@{1}: On feat/bdcp-skills: WIP feat/bdcp-skills pre-existing changes"]
+  },
+  "tranchement_772_vs_464": {
+    "chiffre_772": "SKILL.md sur disque (glob recursif) — methode directe, verifiee",
+    "chiffre_464": "Non corroboré par la mesure (aucune source donne 464 dans le clone)",
+    "decision": "772 retenu par la methode (glob disque). 464 est un chiffre de rapport non verifie, ecarte."
+  },
+  "comparaison_canonique": { "canonique_disque": 849, "canonique_REGISTRY": 665, "clone_772_vs_canonique": "Le clone (772) est inferieur au canonique disque (849) mais il est hors strate et contient des fichiers uniques (a rapatrier T-43)" },
+  "conclusion": "Clone hors strate : 772 SKILL.md (methode disque), HEAD a6b592b, branche main. 772 retenu, 464 non corroboré (ecarte)."
+}

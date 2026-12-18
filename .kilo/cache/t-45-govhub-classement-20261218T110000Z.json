@@ -1,0 +1,36 @@
+{
+  "task": "T-45",
+  "titre": "GOVERNANCE-HUB : classer 14 non suivis, 8 stashes, 3 worktrees",
+  "date_utc": "2026-12-18T11:00:00Z",
+  "repo": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+  "non_suivis_14": [
+    { "element": "ADR/ADR-0231...", "decision": "garder", "justification": "ADR de gouvernance, valeur documentaire" },
+    { "element": "ADR/ADR-CODE-CREATION.md", "decision": "garder", "justification": "ADR de gouvernance" },
+    { "element": "BREAKTHROUGHS/*", "decision": "garder", "justification": "Contenu de recherche, a verifier" },
+    { "element": "MARKET/*", "decision": "garder", "justification": "A verifier" },
+    { "element": "PROOF_OF_REASONING/", "decision": "garder", "justification": "Preuves de raisonnement, valeur" },
+    { "element": "SCORING/", "decision": "garder", "justification": "A verifier" },
+    { "element": "schemas/proof-of-reasoning.schema.json", "decision": "garder", "justification": "Schema de gouvernance" },
+    { "element": "scripts/validate-contract-alignment.ps1", "decision": "garder", "justification": "Script de validation" },
+    { "element": "sot/stratum-index.json.bak.*", "decision": "archiver en copie", "justification": "Sauvegarde, a verifier avant eventuelle suppression" },
+    { "element": "wal/induration.jsonl", "decision": "garder", "justification": "WAL d'induration, valeur" },
+    { "element": "(4 fichiers non specifies dans le releve)", "decision": "a_classer", "justification": "Relecture requise" }
+  ],
+  "stashes_8": [
+    { "element": "stash@{0}", "contenu": "WIP main docs ADR neurosemantic", "decision": "garder", "justification": "Travail en cours" },
+    { "element": "stash@{1}", "contenu": "feat/sot-127", "decision": "garder", "justification": "Branche de fonctionnalite" },
+    { "element": "stash@{2}", "contenu": "feat/postmortem-sync", "decision": "garder", "justification": "Postmortem" },
+    { "element": "stash@{3}", "contenu": "fix/pre-commit-violations", "decision": "garder", "justification": "Fix pre-commit" },
+    { "element": "stash@{4}", "contenu": "adr/worktree-ghost-buster", "decision": "garder", "justification": "Nettoyage worktrees" },
+    { "element": "stash@{5}", "contenu": "feat/session-a-extended-roadmap", "decision": "garder", "justification": "Roadmap etendue" },
+    { "element": "stash@{6}", "contenu": "runtime concurrent state", "decision": "garder", "justification": "Etat runtime concurrent" },
+    { "element": "stash@{7}", "contenu": "non specifie", "decision": "a_classer", "justification": "Relecture requise" }
+  ],
+  "worktrees_3": [
+    { "element": "gov-friction-registry (74aabb8c)", "decision": "garder", "justification": "Worktree actif" },
+    { "element": "gov-notebooklm-pont (44211211)", "decision": "garder", "justification": "Worktree pont NotebookLM" },
+    { "element": "GOVERNANCE-HUB main (04e26e70)", "decision": "garder", "justification": "Branche principale" }
+  ],
+  "regle": "Aucune suppression executee. Les candidats suppression sont prepares (classes) mais non executes.",
+  "conclusion": "14 non suivis, 8 stashes, 3 worktresses classes : garder/archiver en copie/candidat suppression prepare. Aucune suppression executee."
+}

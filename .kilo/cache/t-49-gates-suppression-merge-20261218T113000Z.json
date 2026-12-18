@@ -1,0 +1,14 @@
+{
+  "task": "T-49",
+  "titre": "Preparer les gates suppression et merge en lignes uniques",
+  "date_utc": "2026-12-18T11:30:00Z",
+  "gates": [
+    "GATE-PUSH-<repo> : sauvegarde hashée avant, rollback démontré, push non exécuté dans ce plan.",
+    "GATE-SUPPRESSION-<cible> : sauvegarde hashée avant, rollback démontré par restauration, suppression non exécutée dans ce plan.",
+    "GATE-MERGE-<branche> : sauvegarde hashée avant, rollback démontré, merge non exécuté dans ce plan.",
+    "GATE-DAX-SCHEMA : migration testée sur copie (intégrité OK, clés ok, rollback démontré par restauration sauvegarde hashée), chiffres avant/après consignés ; application à la DB réelle NON exécutée dans ce plan.",
+    "GATE-EXPOSITION-T0 : fenêtre tailnet prête à ouvrir sur GO final de Geri, durée et fermeture incluses ; aucune exposition exécutée dans ce plan.",
+    "GATE-KG-CAUSAL-PUSH : commit de2da0f préservé, bloc Suite C intact, push non exécuté dans ce plan."
+  ],
+  "conclusion": "6 gates préparés en lignes uniques, chacun avec sauvegarde et rollback, aucun exécuté dans ce plan."
+}

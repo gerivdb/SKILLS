@@ -1,0 +1,18 @@
+{
+  "task": "T-44",
+  "titre": "Definir clone illégitime depuis conventions de strates",
+  "date_utc": "2026-12-18T10:55:00Z",
+  "statut": "proposed",
+  "conventions_invoquees": [
+    "hitl-clone-gate (ADR-091) : clone sous D:\\DO\\WEB\\TOOLS\\ require local_path sous strate L* (L0-CANON..L6-WORK)",
+    "clone-causal-prevention (ADR-20260622-001) : interdiction absolue de creer un clone dans D:\\DO\\WEB\\TOOLS\\<NOM> sans prefixe L*"
+  ],
+  "definition_proposee": "Un clone illegitime est une copie locale d'un depot git gerivdb situee en dehors d'une strate L* valide (c-a-d dans D:\\DO\\WEB\\TOOLS\\<NOM> sans prefixe L0-CANON, L1-INFRA, L2-PLATFORM, L3-CITIZENS, L4-TOOLS, L5-ARCHIVE, L6-WORK), ou dont le chemin ne correspond pas au local_path declare dans known_repositories.yaml, ou cree sans verification des checks 1-4 du hitl-clone-gate.",
+  "exemples": [
+    "D:\\DO\\WEB\\TOOLS\\SKILLS (clone hors strate, pas de prefixe L*) -> illegitime selon cette definition",
+    "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS (canonique, sous L4-TOOLS) -> legitime"
+  ],
+  "alternative_ecartee": "Ne pas definir le clone illégitime par le seul nombre de fichiers (772 vs 665) — ce critere n'est pas une convention de strates.",
+  "cout_retour_arriere": "Faible (changement de definition textuelle, statut proposed révisable)",
+  "conclusion": "Definition de clone illégitime proposee (statut proposed), basee sur les conventions de strates (prefixe L* obligatoire, local_path SOT). Aucun clone illégitime n'est supprime dans ce plan."
+}

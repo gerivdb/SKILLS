@@ -1,0 +1,11 @@
+{
+  "task": "T-43",
+  "titre": "Contenu unique du clone : rapatriement en copie reversible (neant car CLONE_UNIQUE=0)",
+  "date_utc": "2026-12-18T10:50:00Z",
+  "resultat_T42": "CLONE_UNIQUE = 0 (aucun SKILL.md présent dans le clone mais absent du canonique)",
+  "action": "Aucun fichier a rapatrier (contenu unique du clone nul)",
+  "zone_de_tri": "Non creee (rien a trier)",
+  "manifeste_hashe": "Vide (aucun fichier)",
+  "suppression": "Aucune suppression execuite",
+  "conclusion": "Le clone hors strate ne contient aucun contenu unique par rapport au canonique (tous ses SKILL.md existent dans le canonique, 29 divergent, 77 presentes uniquement dans le canonique). T-43 : neant a rapatrier."
+}

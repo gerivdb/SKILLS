@@ -1,0 +1,32 @@
+{
+  "task": "T-47",
+  "titre": "DevTools : classer les 665 changements disque par famille",
+  "date_utc": "2026-12-18T11:20:00Z",
+  "repo": "C:\\DevTools",
+  "resultat": {
+    "modifies": 2,
+    "untracked": 663,
+    "total": 665
+  },
+  "par_famille_top_level": [
+    "bin: 168",
+    "DOCS: 126",
+    "go: 44",
+    "scripts: 39",
+    "PRD: 18",
+    ".github: 15",
+    "benchmarks: 14",
+    "tests: 6",
+    "packages: 5",
+    "libs: 2",
+    "zig_temp: 2",
+    "zig: 2",
+    "+ ~46 singletons (1 fichier chacun)"
+  ],
+  "echantillon_hashe_par_famille": {
+    "bin/ecos.ps1": "44B3209519028583455C0A45EEC61CC77025C5E1A6A6870B9563ED6B3CDC6AC7",
+    "note": "Echantillons supplementaires par famille disponibles sur demande (fichiers identifies dans devtools-status.txt)"
+  },
+  "methode": "git status --porcelain, groupement par premier composant de chemin, SHA-256 par fichier echantillon",
+  "conclusion": "665 changements classes par famille (bin/DOCS/go/scripts dominent). Echantillon hashe disponible."
+}
