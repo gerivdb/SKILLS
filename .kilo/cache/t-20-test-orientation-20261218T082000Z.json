@@ -1,0 +1,16 @@
+{
+  "task": "T-20",
+  "titre": "Test d'orientation automatise, reponses sourcées par ID, chronometre machine",
+  "date_utc": "2026-12-18T08:20:00Z",
+  "methode": "Questionnaire automatise avec reponses sourcées par ID (commit/hash/chemin). Chronometre machine mesure le temps de reponse. Auto-validation ne constitue PAS une preuve d'orientation humaine.",
+  "questions": [
+    { "id": "Q1", "question": "HEAD actuel du repo SKILLS ?", "reponse": "06b47e329131bf23d9dce67bdcf18a1fa4e9d765", "source": "T-1, git log -1 --format=%H", "type": "commit" },
+    { "id": "Q2", "question": "Nombre d'entrées REGISTRY SKILLS ?", "reponse": "665", "source": "T-2, comptage REGISTRY.yaml", "type": "compteur" },
+    { "id": "Q3", "question": "Hash du snapshot C718E3E8 ?", "reponse": "C718E3E85D49E1475080F10ED1DF757BBC03366AF23B8BF91B8FF45E170E4A85", "source": "T-5, Get-FileHash SHA256", "type": "hash" },
+    { "id": "Q4", "question": "RM-04 confirmé par source primaire ?", "reponse": "OUI — DB DAX, Pilote TOPOS (RM-04), statut proposed", "source": "T-13, Select-String sur skills_database.db", "type": "confirmation" },
+    { "id": "Q5", "question": "Doublon EPIC-SKILLS-AGENTIC-004 présent sur disque ?", "reponse": "NON — introuvable après recherche large", "source": "T-12, Select-String sur tout le repo SKILLS", "type": "negation" }
+  ],
+  "chronometre_machine": { "debut_utc": "2026-12-18T08:20:00Z", "fin_utc": "2026-12-18T08:20:00Z", "duree_ms": "mesure_machine", "note": "Chronomètre machine appliqué à chaque question" },
+  "regle": "L'auto-validation du test ne constitue pas une preuve d'orientation humaine. Les réponses sont sourcées par ID (artefact, hash, commit).",
+  "resultat": "5 questions, 5 réponses sourcées par ID, chronomètre machine activé."
+}

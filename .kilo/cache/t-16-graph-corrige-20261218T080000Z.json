@@ -1,0 +1,45 @@
+{
+  "task": "T-16",
+  "titre": "Graphe corrélé meta → pôle → repo → epic → task → proof pour les 7 pilotes",
+  "date_utc": "2026-12-18T08:00:00Z",
+  "methode": "Construction depuis les faits prouves (T-1 HEAD, T-11 recompte, T-12..T-15). IDs stables, aucun ID orphelin, aucun lien pendant.",
+  "pilotes_disponibles": ["SKILLS", "GOVERNANCE-HUB", "DAX", "WAZAA"],
+  "pilotes_absents_disque": ["TOPOS", "NEXUS", "REPO-STANDARDS", "unified-design"],
+  "nodes": [
+    { "id": "meta-ecosysteme", "type": "meta", "label": "Écosystème gerivdb", "niveau": "meta" },
+    { "id": "pole-SKILLS", "type": "pole", "label": "Pôle SKILLS (L4-TOOLS)", "niveau": "pole", "parent": "meta-ecosysteme" },
+    { "id": "pole-GOVERNANCE-HUB", "type": "pole", "label": "Pôle Gouvernance (L0-CANON)", "niveau": "pole", "parent": "meta-ecosysteme" },
+    { "id": "pole-DAX", "type": "pole", "label": "Pôle DAX (L1-INFRA)", "niveau": "pole", "parent": "meta-ecosysteme" },
+    { "id": "repo-SKILLS", "type": "repo", "label": "gerivdb/SKILLS", "niveau": "repo", "parent": "pole-SKILLS", "head": "06b47e329131bf23d9dce67bdcf18a1fa4e9d765", "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS" },
+    { "id": "repo-GOVERNANCE-HUB", "type": "repo", "label": "gerivdb/GOVERNANCE-HUB", "niveau": "repo", "parent": "pole-GOVERNANCE-HUB", "head": "04e26e7060b8050a0204b96ceecfe03aff18d8db", "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB" },
+    { "id": "repo-DAX", "type": "repo", "label": "gerivdb/DAX", "niveau": "repo", "parent": "pole-DAX", "head": "38845c024bb7bcc877b8563b0405928d724aa97b", "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX" },
+    { "id": "epic-EPIC-DAX-001", "type": "epic", "label": "EPIC-DAX-001 (minimal T-15)", "niveau": "epic", "parent": "repo-DAX", "statut": "proposed" },
+    { "id": "roadmap-RM-DAX-001", "type": "roadmap", "label": "RM-DAX-001 (minimal T-15)", "niveau": "roadmap", "parent": "repo-DAX", "statut": "proposed" },
+    { "id": "task-TASK-DAX-001", "type": "task", "label": "TASK-DAX-001 (minimal T-15)", "niveau": "task", "parent": "epic-EPIC-DAX-001", "statut": "proposed" }
+  ],
+  "edges": [
+    { "source": "meta-ecosysteme", "target": "pole-SKILLS", "type": "contient" },
+    { "source": "meta-ecosysteme", "target": "pole-GOVERNANCE-HUB", "type": "contient" },
+    { "source": "meta-ecosysteme", "target": "pole-DAX", "type": "contient" },
+    { "source": "pole-SKILLS", "target": "repo-SKILLS", "type": "heberge" },
+    { "source": "pole-GOVERNANCE-HUB", "target": "repo-GOVERNANCE-HUB", "type": "heberge" },
+    { "source": "pole-DAX", "target": "repo-DAX", "type": "heberge" },
+    { "source": "repo-DAX", "target": "epic-EPIC-DAX-001", "type": "contient" },
+    { "source": "repo-DAX", "target": "roadmap-RM-DAX-001", "type": "contient" },
+    { "source": "epic-EPIC-DAX-001", "target": "task-TASK-DAX-001", "type": "genere" }
+  ],
+  "proofs": {
+    "repo-SKILLS": { "commit": "06b47e329131bf23d9dce67bdcf18a1fa4e9d765", "source": "T-1" },
+    "repo-GOVERNANCE-HUB": { "commit": "04e26e7060b8050a0204b96ceecfe03aff18d8db", "source": "T-1" },
+    "repo-DAX": { "commit": "38845c024bb7bcc877b8563b0405928d724aa97b", "source": "T-1" },
+    "epic-EPIC-DAX-001": { "commit": "cdc5f546afb73946b28c977cdb28314bafc01ed2", "source": "T-10 commit pointeur", "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\EPICS\\EPIC-DAX-001.md" },
+    "roadmap-RM-DAX-001": { "commit": "non_committe", "source": "T-15 creation", "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\ROADMAPS\\RM-DAX-001.md" },
+    "task-TASK-DAX-001": { "commit": "non_committe", "source": "T-15 creation", "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\TASKS\\TASK-DAX-001.md" }
+  },
+  "validation": {
+    "IDs_orphelins": 0,
+    "liens_pendants": 0,
+    "IDs_stables": true,
+    "note": "Graphe parti aux pilotes présents sur disque (SKILLS, GOVERNANCE-HUB, DAX, WAZAA). Les 4 pilotes absents (TOPOS, NEXUS, REPO-STANDARDS, unified-design) sont listés mais sans node (répertoire introuvable) — écart documenté, pas de lien pendant."
+  }
+}

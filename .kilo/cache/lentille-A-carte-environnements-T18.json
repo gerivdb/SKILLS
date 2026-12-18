@@ -1,0 +1,12 @@
+{
+  "lentille": "A",
+  "titre": "Carte environnements",
+  "type": "carte_environnements",
+  "source_snapshot": "snapshot-T7-pass1-20261218T070000Z.json (hash 16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C)",
+  "horodatage": { "releve_utc": "2026-12-18T03:45:00Z", "snapshot_utc": "2026-12-18T07:00:00Z", "generation_utc": "2026-12-18T08:10:00Z" },
+  "environnements": [
+    { "nom": "ENV2", "racines": ["SKILLS", "CITIZENS", "GOVERNANCE-HUB", "RULES", "DAX", "DevTools", "PRIMUS", "WEB-ROOT", "WAZAA"], "profil_chromium": "Profile 2 (CDP 9222)" },
+    { "nom": "ENV0", "racines": ["SKILLS (b9567c3 prouve)", "CITIZENS (a8e4b7d prouve)", "DAX (38845c0 prouve)"], "note": "HEAD prouves ENV0, plan 60 tâches termine" }
+  ],
+  "conclusion": "9 racines T0 activees sur ENV2. ENV0 garde les HEAD de reference du plan 60 tâches."
+}

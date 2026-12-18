@@ -1,0 +1,16 @@
+{
+  "task": "T-13",
+  "titre": "Confirmer ou refuter RM-04 a RM-07 par source primaire DAX",
+  "date_utc": "2026-12-18T07:45:00Z",
+  "source_primaire": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db (table roadmaps, lecture directe)",
+  "methode": "recherche chaine RM-0[4-7] dans le fichier DB binaire (source primaire, pas ordre de tableau)",
+  "resultat_par_rm": {
+    "RM-04": "CONFIRME — entite DB : 'Pilote TOPOS (RM-04)', version 1.0.0, statut proposed, hash 8c654210b08cd3d8c0b43d0c14383a60456fcfd2040c518275d975a433ab668c2026-12-18T03:03:19.273937+00:00",
+    "RM-05": "CONFIRME — entite DB : 'Pilote NEXUS (RM-05)', version 1.0.0, statut proposed, hash a7f4c87c11a249fe3bb4c85374fb4ce879b23087e6155c9ff8ff21f082408c8d2026-12-18T03:03:19.273937+00:00",
+    "RM-06": "CONFIRME — entite DB : 'Pilote REPO-STANDARDS (RM-06)', version 1.0.0, statut proposed, hash c93153024de36dbe9a56aa42355244f70c785c82d1d74c25f0f6a95b908fc7262026-12-18T03:03:19.273937+00:00",
+    "RM-07": "CONFIRME — entite DB : 'Pilote unified-design (RM-07)', version 1.0.0, statut proposed, hash 7ff35591ecc1b83105e67081cccf06741e16e7be35e8c1dfb54aed9b57441a682026-12-18T03:03:19.273937+00:00"
+  },
+  "ecart_disque_vs_DB": "Aucun fichier roadmap sur disque pour TOPOS/NEXUS/REPO-STANDARDS/unified-design (repertoires pilotes absents du disque, cf T-11), mais les 4 entites RM-04 a RM-07 sont présentes dans la DB DAX source primaire. L'ecart est documente : entite DB existe, fichier disque absent.",
+  "correction_T4": "T-4 avait mentionne RM-04 a RM-07 comme 'refutes' (pas de fichier disque). T-13 corrige par la source primaire DB : ils sont CONFIRMES dans la DB. Pas de fichier disque, pas d'erreur DB.",
+  "conclusion": "RM-04, RM-05, RM-06, RM-07 : confirmes par source primaire DAX (DB). Statut proposed. Ecart disque/DB documente."
+}

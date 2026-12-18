@@ -1,0 +1,26 @@
+{
+  "task": "T-12",
+  "titre": "Resolution doublon EPIC-SKILLS-AGENTIC-004",
+  "date_utc": "2026-12-18T07:35:00Z",
+  "id_cible": "EPIC-SKILLS-AGENTIC-004",
+  "route1_fichiers_epics": {
+    "repertoire": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics",
+    "fichiers_lus": 0,
+    "contenu_compares": []
+  },
+  "route2_recherche_large": {
+    "perimetre": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS (tout le repo)",
+    "pattern": "EPIC-SKILLS-AGENTIC-004",
+    "resultat": "0 occurrence",
+    "conclusion": "introuvable"
+  },
+  "route3_REGISTRY_MANIFEST": {
+    "REGISTRY.yaml": "0 occurrence",
+    "MANIFEST.json": "0 occurrence"
+  },
+  "etat_actuel": "Le doublon EPIC-SKILLS-AGENTIC-004 signale dans les ecarts du snapshot C718E3E8 est introuvable sur disque apres deux routes independantes (recherche large + REGISTRY/MANIFEST). Aucun fichier a renommer, aucune reference a mettre a jour.",
+  "doublon_actuel": 0,
+  "action_prise": "Aucune (doublon absent). Ecart dejà nomme dans le snapshot ; pas d'invention, pas de doublon silencieux.",
+  "test_negatif": "Recherche de l'ancien doublon EPIC-SKILLS-AGENTIC-004 retourne 0 occurrence (pass).",
+  "conclusion": "Doublon EPIC-SKILLS-AGENTIC-004 : absent sur disque, aucun doublon actuel, écart documente, pas de modification."
+}

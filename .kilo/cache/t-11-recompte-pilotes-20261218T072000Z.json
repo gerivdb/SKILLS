@@ -1,0 +1,984 @@
+﻿{
+    "date_utc":  "2026-12-18T06:43:44.4602008+01:00",
+    "pilotes":  {
+                    "DAX":  {
+                                "count_tasks":  0,
+                                "tasks":  [
+
+                                          ],
+                                "path":  "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX",
+                                "roadmaps":  [
+
+                                             ],
+                                "count_roadmaps":  0,
+                                "count_epics":  0,
+                                "epics":  [
+
+                                          ]
+                            },
+                    "TOPOS":  {
+                                  "statut":  "ABSENT_sur_disque",
+                                  "note":  "pilote du snapshot C718E3E8, repertoire introuvable (ecart documentÃ©)"
+                              },
+                    "unified-design":  {
+                                           "statut":  "ABSENT_sur_disque",
+                                           "note":  "pilote du snapshot C718E3E8, repertoire introuvable (ecart documentÃ©)"
+                                       },
+                    "SKILLS":  {
+                                   "count_tasks":  3,
+                                   "tasks":  [
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\perplexity\\build\\perplexity_canonical\\task-automator.md",
+                                                     "sha256":  "12056D6E4A62F44FE5E3D44D7CA2C630F3E0C36FB1D7F2D1380CAF55ED40A909",
+                                                     "size":  2099
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\perplexity\\build\\perplexity_canonical\\build\\perplexity_canonical\\task-automator.md",
+                                                     "sha256":  "64F965C285750396720BA3E4EBA45C63110C582DD942B887EB4008FC155C4C19",
+                                                     "size":  2120
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\perplexity\\skills\\task-automator.md",
+                                                     "sha256":  "B58E10F04D07E69D97C771E04BED7DAA3EA7E247C597D0F2FA57A726BAEC467B",
+                                                     "size":  2255
+                                                 }
+                                             ],
+                                   "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS",
+                                   "roadmaps":  [
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\roadmap-recherche-rapide.md",
+                                                        "sha256":  "8655DC1C6411420FCA45813EE325A605D347B72049A8E8F3993FB1FFB43A16B5",
+                                                        "size":  6195
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\lentille-A-meta-roadmap.json",
+                                                        "sha256":  "1FA9DF6123808424A6F783276ED0BDBD9027404B73126E1E38B135F980B45653",
+                                                        "size":  1921
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\t-4-dax-roadmaps-20261218T055500Z.json",
+                                                        "sha256":  "6857533F3CB70EA790EE525EBD3805B23E3CD5C839F47BA1F7909D9B47F9DDA6",
+                                                        "size":  1843
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\t-45-dax-roadmaps-absentes.md",
+                                                        "sha256":  "C2EBEB5129E235ED995CE03B416AADD7C3923F145FFB04AEABF96401FA8F2BED",
+                                                        "size":  674
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\ROADMAPS\\ROADMAP-CBM-N2_SKILLS-BRIDGE-GAPS.md",
+                                                        "sha256":  "AD2F11DC9B886D0EDFDC023CF56A6B73207EC573A84B47D391A1ECAE7B0B9C4D",
+                                                        "size":  836
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\ROADMAPS\\ROADMAP-CBM-N2_SKILLS-DEDUPLICATE.md",
+                                                        "sha256":  "DC1C8E16B9565F81345D69454B696F977A398AE83923A74E928B646931429B98",
+                                                        "size":  836
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\ROADMAPS\\ROADMAP-CBM-N2_SKILLS-MODULARIZE.md",
+                                                        "sha256":  "584D25674AA4F5B6497B936DE125BD060F46E2A145253F5DEFDC5AE28732C4B9",
+                                                        "size":  830
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\ROADMAPS\\ROADMAP-CBM-N2_SKILLS-PURIFY.md",
+                                                        "sha256":  "D18D66A06E06277C2EB95B4856259874BB13E1C0C354338529E95EF2400DADFB",
+                                                        "size":  806
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\ROADMAPS\\ROADMAP-CBM-N2_SKILLS-REUSE.md",
+                                                        "sha256":  "3FEF3763C6F6EF12E29EB787347C9A3969D00A536CD95450ACFA675E39B396D1",
+                                                        "size":  800
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\ROADMAPS\\SKILLS-ROADMAP.md",
+                                                        "sha256":  "E14AAFD4A53736AC4AAE56920A1B25FAEECD9604CD8D9FADDC19CAC386B44A6E",
+                                                        "size":  1232
+                                                    },
+                                                    {
+                                                        "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\scripts\\generate_roadmap_template.py",
+                                                        "sha256":  "EAA59BDB82F22B6B5AD763F2BFD91403212717FB25B054566BC3A90A28D4276B",
+                                                        "size":  9818
+                                                    }
+                                                ],
+                                   "count_roadmaps":  11,
+                                   "count_epics":  26,
+                                   "epics":  [
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-N2_SKILLS-BRIDGE-GAPS.md",
+                                                     "sha256":  "D91D2C29FB464496774BA7E8AED212013C0C4BC0E561C81D8C834789491C522F",
+                                                     "size":  491
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-N2_SKILLS-DEDUPLICATE.md",
+                                                     "sha256":  "315C9D61442C7F43BD77F9D5564B7BB32899AD7E408073FDA3090768C49D2C6F",
+                                                     "size":  491
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-N2_SKILLS-MODULARIZE.md",
+                                                     "sha256":  "4706A0FE3BE78ED0EB5D4F22117286B33EA8DA9E68B77FCC15A579A166883C1A",
+                                                     "size":  486
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-N2_SKILLS-PURIFY.md",
+                                                     "sha256":  "230E1F903D7F09DAEFCA5F38A0CED2BC75D0A8010B2F92EB47504F0D49963509",
+                                                     "size":  466
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-N2_SKILLS-REUSE.md",
+                                                     "sha256":  "3BA21EB204ABD754330D5CB0FA9C9322EA44C082D6AE151FD0BB921BA89245F3",
+                                                     "size":  461
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-SKILLS-BRIDGE-GAPS.md",
+                                                     "sha256":  "312CACC2A387D2A96870F6A8FB60A5164D091E5EC9B154EF467ECB8B9CBD9323",
+                                                     "size":  482
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-SKILLS-DEDUPLICATE.md",
+                                                     "sha256":  "543E7A0ABF257E93E5054B7B22EF72B00E4875DE2BC4C56E5EB95AFAEC3F3DF1",
+                                                     "size":  482
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-SKILLS-MODULARIZE.md",
+                                                     "sha256":  "12A7A4F0EFD288C8C3CD73B20D318F03A1E5B4AB97121699C3A10EC8FD6C1610",
+                                                     "size":  477
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-SKILLS-PURIFY.md",
+                                                     "sha256":  "FE4EDFD65C550DD7B2DE66015A5DD3F7102A9DA99E5F123FC964D249EF34A66F",
+                                                     "size":  457
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-CBM-SKILLS-REUSE.md",
+                                                     "sha256":  "1BBE84E749B7D11D5C5C806D9974525A721EEC6F24A9B1987D86CAB67BCC6783",
+                                                     "size":  452
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC-MANIFEST-LAZY-001.md",
+                                                     "sha256":  "1756E210C923874CE8DCBC849D36EC6A0D954C094BCA08DE293EF7CB34FF9E6A",
+                                                     "size":  1796
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_CONSOLIDATION_PERP_TO_PERPLEXITY.md",
+                                                     "sha256":  "CAC0FC9C1756DE1E9FB5CD3D863DE5BCEC707270BF6597EA30AB279B66C9985E",
+                                                     "size":  9127
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_PERP_PERPLEXITY_CONSOLIDATION.md",
+                                                     "sha256":  "FCB34C6EEC88B1256D6F9C3FCE872C29CD47C2282D81D51D6727ED4327619F19",
+                                                     "size":  4667
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_PILIER_CURIOSITE.md",
+                                                     "sha256":  "D311BC250ECBA0995E75DAEFAB92A01D9C0AFF03E1637B3BB04DB59C98878A38",
+                                                     "size":  1468
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_AGENTIC_MASTER.md",
+                                                     "sha256":  "1A60E2EFF5A7FB1145AE67A5881FB3BE7EFE119DA956A69D1F4BF8E40B7000EF",
+                                                     "size":  7773
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_AGENTIC_P1_CREATE.md",
+                                                     "sha256":  "AE7527175552F5CE5AE8BC4F5C0D66F3162840B82C7ED7233A243B46DBD95E38",
+                                                     "size":  4697
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_AGENTIC_P2_MANIFEST_CI.md",
+                                                     "sha256":  "CD9F0EF8CF9B56D0A04F31CC2B09E4C8102BC14FBE16E06B048926105E17E2C4",
+                                                     "size":  3854
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_AGENTIC_P3_TESTS.md",
+                                                     "sha256":  "28D214DDFD38ABC426F664CEB2470D9AE7748AE8DC4EE1A435641B752547D243",
+                                                     "size":  6116
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_AGENTIC_P4_V1_REVIEW.md.doublon",
+                                                     "sha256":  "82A0DC451B53389565E97085A4D9177CDDD031D97CA00FB4A36C223F4B8DF46A",
+                                                     "size":  3978
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_AGENTIC_P4_V2_PATTERNS.md",
+                                                     "sha256":  "28F91DA4FC326BF911E6D65BCD7D18660E9EE699D18511677A8C4F0ADBE7E251",
+                                                     "size":  4246
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_AGENTIC_P5_V2_REVIEW.md",
+                                                     "sha256":  "9892DF96E0211C90081532D7C52EAD15509B44BEABB95270D00E2D7F7381CC5C",
+                                                     "size":  3915
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_UAE_KEEL_P1_COORDS.md",
+                                                     "sha256":  "7BC6D9CE5C4CEF045C90E123A03445F7003D2553430FF7DE93C003CA9ED0CBF8",
+                                                     "size":  1890
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_UAE_KEEL_P2_GRAPH.md",
+                                                     "sha256":  "8B0053973C4D3E153FBA61C0703D5E39800B2C15AF677DA02CEA69653CDB5DBF",
+                                                     "size":  1816
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_UAE_KEEL_P3_GENERATE.md",
+                                                     "sha256":  "41AEDACB530301ED2F1B9F206F2010AD381F7525D274B243D696A03EAFE5CD14",
+                                                     "size":  1666
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\epics\\EPIC_SKILLS_UAE_KEEL_P4_ROUTER.md",
+                                                     "sha256":  "1E370D3B7CDC5A04A7E4CBFBAA351B11022707EE716DB50B93A879F35C1F4683",
+                                                     "size":  1661
+                                                 },
+                                                 {
+                                                     "path":  "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\Mistral\\EPICS\\EPIC_MISTRAL_SKILLS_GOVERNANCE.md",
+                                                     "sha256":  "7BC2A4A90061CD846FB5BD2AAFA8E0DB69440EB5E9983F7D68C7A9328668EAA9",
+                                                     "size":  11377
+                                                 }
+                                             ]
+                               },
+                    "NEXUS":  {
+                                  "statut":  "ABSENT_sur_disque",
+                                  "note":  "pilote du snapshot C718E3E8, repertoire introuvable (ecart documentÃ©)"
+                              },
+                    "GOVERNANCE-HUB":  {
+                                           "count_tasks":  5,
+                                           "tasks":  [
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ADR\\ADR-SLM-TASK-DIMENSIONING.md",
+                                                             "sha256":  "8422294C08CECC60EF586BD14B18E4A3678FF0EB2D755326657CFE79AD846FD7",
+                                                             "size":  2395
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\docs\\task_423_completion_report.md",
+                                                             "sha256":  "DD1F1B887162E355E05188091A9BCA667195114058F8DE29328AAFD074B7BA66",
+                                                             "size":  6312
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\MARKET\\tasks.json",
+                                                             "sha256":  "23DE70FFEDC930957FD55BECFE38961F329AB47F21D8C0FF13B7F942F9F1E551",
+                                                             "size":  1803
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRD-MOC\\general\\PRD-MOC-GEN-042-SUB-06-provision-admin-tasks-2026-09-06.md",
+                                                             "sha256":  "C387BEF7215A61A6F09C12CF428951953E2F9C17435E0AA0D16764F2E4AEF083",
+                                                             "size":  11402
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\SCORING\\task-market.py",
+                                                             "sha256":  "6C518DFA1BDEB0370CC2A198A1DF30A0A281E547EDFD0213DCAA803098C64B8D",
+                                                             "size":  9072
+                                                         }
+                                                     ],
+                                           "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB",
+                                           "roadmaps":  [
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ARCHITECTURE-META-ROADMAP-9-ENGINES.md",
+                                                                "sha256":  "D65D77F41DE1185BF43D7A27BCC5721F26341E1B3118ED0A98EA9947816019A6",
+                                                                "size":  5918
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRD-MOC-BITNET-ENV2-ROADMAP-20261202.md",
+                                                                "sha256":  "542E59142705E4A4EA72E7591E038FCDFDC976E4850DD623BB6A84843384A015",
+                                                                "size":  12850
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ADR\\ADR-0233-meta-roadmap-fractale-ontology.md",
+                                                                "sha256":  "F532AD695542F6934CD84675914FAB72A97FD1683FFB2C0AA1BCD06EB5EDA6B9",
+                                                                "size":  3477
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ADR\\ADR-2026-09-01-002-EGMI-ROADMAP-P0-P3.md",
+                                                                "sha256":  "D40B51FA3DC57E503C7DD0E9A51A28B56221A4A5686C47EE7AB1D01F9B69BD4C",
+                                                                "size":  3387
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\docs\\meta-roadmap-documentation-ecosysteme-env2-complete.md",
+                                                                "sha256":  "AC97F390004AA1F42F35DFF56A8FF76D6128E13B5D659B1DEC4525BE28E10D03",
+                                                                "size":  31274
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\docs\\meta-roadmap-documentation-ecosysteme-env2.md",
+                                                                "sha256":  "310E93255354362C983EAB5D034485AD380332D00AF14E451A627A967075D3FF",
+                                                                "size":  23935
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\docs\\meta-roadmap-resolution-conflits-docs.md",
+                                                                "sha256":  "9EF9068C0078332834D1D2E856F6BD8F6648561FD532F7D752B682E99E91ABC0",
+                                                                "size":  9664
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\INTENTS\\INTENT-META-ROADMAP-ENGINES.md",
+                                                                "sha256":  "8D73E9C7701AC5A4B0048E4379CDB651B5EBE832ECF4366C5537EBCA8BAB0B99",
+                                                                "size":  3442
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\INTENTS\\INTENT-META-ROADMAP-SKILLS-INVENTORY.md",
+                                                                "sha256":  "109E47F09164693243D24D8B3A271CBB6C1CD88D2DA328F0D55ACBBB9B144AFC",
+                                                                "size":  13632
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\INTENTS\\INTENT-SUBALTERN-RSS-V3-ROADMAPS-20260626.md",
+                                                                "sha256":  "06B3340A0AD82EB637F7009FFD4C06647D3BAFF75C3D9645BA5B4BF43722B79C",
+                                                                "size":  2491
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ISSUES\\ISSUE-2026-06-26-001-ROADMAPS-V2-DEPLOY.md",
+                                                                "sha256":  "1ADD9280F0D0597C4F4F210EE126E02F43A73E46E4E85FA7FCB0A3CBB80FC056",
+                                                                "size":  2046
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRD-MOC\\PRD-MOC-LLUX-OPTIMIZATION-RECOVERY-ROADMAP.md",
+                                                                "sha256":  "7ADBCBB5EF61CFAEB8CCBB99E1388249FD593E7B6E15D7C5AEA9B708DFF4C62E",
+                                                                "size":  11932
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRD-MOC\\PRD-MOC-SESSION-A-EXTENDED-ROADMAP-20261013.md",
+                                                                "sha256":  "22D46916D13BEFEE8F646F38C1A142E6501892A7B8A1651E4E232E8B7D63C17B",
+                                                                "size":  5969
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRD-MOC\\general\\PRD-MOC-GEN-meta-roadmap-citizen-wal-+-prd-moc-+-ctulu-+-kg-l-20261105.md",
+                                                                "sha256":  "963EF70D4CFFFD65CE2C22C5AE9D657514CECDCDBA3122B1E1A330530F950F25",
+                                                                "size":  2438
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRD-MOC\\general\\PRD-MOC-GEN-meta-roadmap-citizen-wal-+-prd-moc-20261105.md",
+                                                                "sha256":  "0A95CA485CE794CED36073B77715EE8A3EB04225CE997BF8A6EC5881B679AEB6",
+                                                                "size":  2264
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\PRD-MOC\\general\\PRD-MOC-GEN-META-ROADMAP-ENGINES-20261105.md",
+                                                                "sha256":  "8E5C54C1BC40DE1A1AD3AE56A96265C9DA458594653060B0C8581649889EA52B",
+                                                                "size":  12889
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\reports\\roadmap-extension-post-axis4-20261005.md",
+                                                                "sha256":  "1C83AB883ADFD73A70575507819687B40D74E704C9A232C5FF1F428F805386B0",
+                                                                "size":  1856
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ROADMAPS\\GOVERNANCE-HUB-ROADMAP.md",
+                                                                "sha256":  "A7F63D696149F958F0755FAB7B062733234933D6B7B66A2BF6E3C1E4684F74A7",
+                                                                "size":  606
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ROADMAPS\\ROADMAP-CLINE-CLOSED-LOOP-20261210.md",
+                                                                "sha256":  "F292364A5D811BACD1434B5C0B08A1A0D9F07E1EE3C1A94D2CC232129208F35C",
+                                                                "size":  6168
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ROADMAPS\\ROADMAP-CLINE-DEV-AUTONOMY-20261210.md",
+                                                                "sha256":  "BDEC77B107D0621C6E8F47B61BFA8A0C547DCCEFE9914EA1D5D044F0BFB0B956",
+                                                                "size":  5437
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ROADMAPS\\ROADMAP-CLINE-KILO-CITIZEN-ENV2-20261210.md",
+                                                                "sha256":  "AAC290FE55586F3178B6F887FB421AF6E2AF583570C89B31BF68A34D6F5A1082",
+                                                                "size":  7298
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ROADMAPS\\ROADMAP-CLINE-WAZAA-BUS-20261210.md",
+                                                                "sha256":  "3F451577B647E0122698CE4CE69090BEB88911E58BCFE4BF76B700F29C5E442E",
+                                                                "size":  5509
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ROADMAPS\\ROADMAP-DOM-AUTOPOIETIQUE-ELC-DF-20261204.md",
+                                                                "sha256":  "53B7F6EA3E566B0DD8D9D1A5A2F4B1FE579DA7EEC43541843A94CD74CAFDB3E9",
+                                                                "size":  10570
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\vectus\\roadmap_composer.py",
+                                                                "sha256":  "49772671D9D4E0B08131F16747D80A7F6A55E10CA24BD19BEA83138674291A95",
+                                                                "size":  9250
+                                                            },
+                                                            {
+                                                                "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\vectus\\meta-roadmap\\META_ROADMAP.yaml",
+                                                                "sha256":  "B1AD4D5F66ED019D3A57CA81D9EC43777898B9154F898A985FF93AA698A50B59",
+                                                                "size":  6932
+                                                            }
+                                                        ],
+                                           "count_roadmaps":  25,
+                                           "count_epics":  107,
+                                           "epics":  [
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ADR\\ADR-100-epic-attention-patch-policy.md",
+                                                             "sha256":  "68DCB3B4F18756181545EB6A4C343AA3A3A3F3A536781F196BA23D1F3A681FFB",
+                                                             "size":  4173
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\ADR\\ADR-2026-06-23-002-ONE-COMMIT-PER-EPIC.md",
+                                                             "sha256":  "B65F30D12581D9A7E7EA95D1532CBC466B294B6DB2A6D6ED10ADD00D316BEC8F",
+                                                             "size":  1640
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\docs\\templates\\EPIC-template.md",
+                                                             "sha256":  "DA99CA2751464DC6D51D176537F3F38C58804AE2BC3A9820B6EFE514F32BC8A3",
+                                                             "size":  638
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-0-PHASE0-PREREQUIS.md",
+                                                             "sha256":  "321CA2E7EFCB1CFDDCB7C3FBAC73C8F28B8CAA4F373EDC54DF7A1C9FC84C949B",
+                                                             "size":  1585
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-000-index.md",
+                                                             "sha256":  "67B2FE31799F43059CBCDC64F098BD5B3721A02A2B5AE9C6FF6E0B7E4267294C",
+                                                             "size":  14009
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-1-PHASE1-SOT-GAPS.md",
+                                                             "sha256":  "8C3E1A08EABC5736D228FB7FC058E87E050CE0E768A4779E0F05647437996B70",
+                                                             "size":  2546
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-187-purger-nexus-gov-hub-ecos-cli.md",
+                                                             "sha256":  "71FE10082B572CC396B6196D735EE170E2770E31602627217C534F9122A697ED",
+                                                             "size":  967
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-188-eliminer-7-duplications-inter-repos.md",
+                                                             "sha256":  "0DD005267F5B103A37F6F441EA5E080795E4991FA80E3743D7A621A70639A95A",
+                                                             "size":  869
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-189-frontieres-agents-strates-l6-l9.md",
+                                                             "sha256":  "F8715571C7893561ECBAA19793135C902751DC30F04FC46FC9CB9BDE40A3404D",
+                                                             "size":  932
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-190-uae-kronos-argus-swarm-ontology.md",
+                                                             "sha256":  "40B033D9853298A68621EC6A546341F2F592B21F6BDAD1F51CDCBA0D898B798A",
+                                                             "size":  1072
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-191-COVALENCE-TOPOLOGY-MANAGEMENT.md",
+                                                             "sha256":  "B804D07BE457C7469A1983FFB26A665747B5038346682E2D902454511876691E",
+                                                             "size":  3903
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-2-PHASE2-MOTEUR-ARGUS.md",
+                                                             "sha256":  "DFD661379FD64BB7A3770C5956B43DB946CB4C08E4AF27CD2972EF74E7C4D0D5",
+                                                             "size":  2077
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-200-interconnexion-magistrale-ecosysteme.md",
+                                                             "sha256":  "8714206C148E6B92B70591A42E7946E2ACBB9B019BDA5954C4F909117A6F7967",
+                                                             "size":  4310
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-201-strata-audit-local-path-env2.md",
+                                                             "sha256":  "C5B49A9B9CC6C743F33060CE626FEBBBF9AF67160A488912FE93E5CE3862D529",
+                                                             "size":  3574
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-202-trix-transformation-pipeline.md",
+                                                             "sha256":  "A0C1DE11AE4B3E965FB87C388A339D588C44C00E29A08846C5A869FF09C607AB",
+                                                             "size":  3840
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-2026-06-26-001-INTENT-MAGISTRAL-SYSTEM.md",
+                                                             "sha256":  "3A67F716ECF1C835F2AAA94BAF4714DA8D1E1AB3B744CCCDD1A158F497B154C7",
+                                                             "size":  3866
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-203-vdb-tql-graphe-vivant.md",
+                                                             "sha256":  "0B93E89C3759E8B0BDC03F1B210FCDF02AEC067607CF9A97F6B82FE5AB3DA547",
+                                                             "size":  3992
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-204-topos-topologie-dynamique.md",
+                                                             "sha256":  "4D5DA5E51E34CAC90D73D99207E3A46BB044C884FF2269FFCA84B3E1B407FE02",
+                                                             "size":  3956
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-205-pipeline-tina-verses-plix.md",
+                                                             "sha256":  "B250836984E08A289233E6E2DF132C5B3D1C9699157A4D1C32F50009A884A40E",
+                                                             "size":  4773
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-206-trix-consommateurs-p11-p12-chapeau.md",
+                                                             "sha256":  "F1866E2CCBE314B1035A9C4A971E6DBF8C87D0F9706F6EDF362A8753B28D4373",
+                                                             "size":  3999
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-207-kiva-001-test-repair-agent.md",
+                                                             "sha256":  "D2299A283647AB662B87637D61C4BD32ADCE7786B8CA44F5BAF77D2F16896CC3",
+                                                             "size":  3430
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-208-kiva-002-stub-generator.md",
+                                                             "sha256":  "3013C4114990F9A1A83669D0E7AD14D3939F522917B962DA6C826117C177F58C",
+                                                             "size":  2638
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-209-kiva-003-windows-auditor.md",
+                                                             "sha256":  "4611ED05AED1887F856D13ADAD788A4771102BF948C22F5F8F7310C5FD482B20",
+                                                             "size":  2602
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-210-kiva-004-shared-types-registry.md",
+                                                             "sha256":  "B86127254A413C0DC7ECE6D756292D8AC69818EF84CDB37992842C5B7229FCDD",
+                                                             "size":  2737
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-211-kiva-005-subprocess-mocks.md",
+                                                             "sha256":  "17A5463B8BE2CE667180961320672302B6500C1854D874553BB461E04DE9A654",
+                                                             "size":  2689
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-212-kiva-007-auto-chain-integration.md",
+                                                             "sha256":  "690F5990D1D08CD8559E6AB09CF356A615A32FF466EB023C17333A22B6310CE2",
+                                                             "size":  2758
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-213-kiva-008-pipeline-chain.md",
+                                                             "sha256":  "8D9325E6849EC632FB11D572E5EBFE162B6A840892334EF1ADBC2E75F09137B3",
+                                                             "size":  2935
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-214-swarm-coordination-multi-instance.md",
+                                                             "sha256":  "ECD700E4F616BDF4A06F1FDB157921D4CA28DD5AFA886F5F9AA2E5CAC005A3B4",
+                                                             "size":  2647
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-215-strata-audit-local-path-env2.md",
+                                                             "sha256":  "DBE63CA1734587B0C490483E59CA3B57F27533C94084555468B40C2CB3A2CD99",
+                                                             "size":  2946
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-216-bot-reviewer-github.md",
+                                                             "sha256":  "01C73ACC3ACFCF6741474012231CF9CAA5529044F4E464341C9983C75E220A05",
+                                                             "size":  2607
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-217-gateway-manager-trix-daemon-migration.md",
+                                                             "sha256":  "8E6C864E4CCE2AA6F59008AAA2E1565DE9DCEBCAE326AE5E5825A5360E4F6439",
+                                                             "size":  2630
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-218-bdcp-core-extraction.md",
+                                                             "sha256":  "55A84DE7FEA18FFF8FDE5E088908A27F5FAD54F82087D482DFA6FCBB5FA19543",
+                                                             "size":  2506
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-218-trix-sdk-python-extraction-versioning.md",
+                                                             "sha256":  "695DE9AAFA7E39DB13C0D58936909486E427E6525D30B0C218FC9A5BDF315D21",
+                                                             "size":  2862
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-219-keel-ipc-zig-abstract-transport.md",
+                                                             "sha256":  "96C83B193D0A9118AA994710030A8F49FA20AEDBC30F7DEF31D51043585518FE",
+                                                             "size":  2784
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-220-brain-trix-pubsub-events-reactive.md",
+                                                             "sha256":  "E647269030DDA367B96FA33181DACAFE79359C0C1C97AD830E89AB0C9ABDA9DC",
+                                                             "size":  2879
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-221-ecos-cli-health-hook-bootstrap.md",
+                                                             "sha256":  "17640F5EA5A74EB276E07B1190A17E2C9E95E2F9B4819B9ED833A7A7A07F3119",
+                                                             "size":  2858
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-222-trix-execution-context-ipc-fs-wsl2.md",
+                                                             "sha256":  "872843406935C5A602EE810D67B68999C345AF40F4D814F64C8E81FA287C3DE9",
+                                                             "size":  3504
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-223-repo-mirror-projection-holographique.md",
+                                                             "sha256":  "FCB105B5A39A3858D15A17874BFAEE95371CE3F3B30CEBE7A7A91C2FDFA63310",
+                                                             "size":  4219
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-224-base243-encoder-portage-matriciel.md",
+                                                             "sha256":  "D0016C8AAD112AB64889E98D917667A641666D9FFC15C0D6C3E7DADC2F8BE837",
+                                                             "size":  5922
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-225-echo-ir-projection-cross-repo.md",
+                                                             "sha256":  "E4CA7CA2F18DFD2D6AED3B60B219BB56D04DF0C21D7D4042BAF4453B8541427C",
+                                                             "size":  3160
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-226-phi-lens-carte-holographique.md",
+                                                             "sha256":  "84F843CAF422E23169AE141CB1F8D53C97CB46078120B5C1F1F95727A2FD516B",
+                                                             "size":  4269
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-227-trix-ir-coherence-3d.md",
+                                                             "sha256":  "D4E6786CE36421401D435AEB8C266EEDB1DC0B4B4A9DAB7767A4DB3C320667C3",
+                                                             "size":  3262
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-228-genome-ir-extraction-architecturale.md",
+                                                             "sha256":  "48C68EBCE3A27DE987EA096FDE079188C1191B0596F7A066893DA4C234413235",
+                                                             "size":  3185
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-229-causal-diff-temporel.md",
+                                                             "sha256":  "A4D54B8294E700CA5FCE3238982B598D252269F5FEDB3441B8FFB7E95EC5D192",
+                                                             "size":  3229
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-230-inverse-ir-scaffold-phi-conforme.md",
+                                                             "sha256":  "32A18B7B8DCEE5506326228EBE9937B2462F46879CF2C87BC1D93982EE7BFFB0",
+                                                             "size":  3311
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-231-resonance-ir-patterns-cross-strates.md",
+                                                             "sha256":  "402C768610DF2B5A524ED0F5F5796C5E464F4D7450951095F03F31D1BFA7AB86",
+                                                             "size":  3270
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-232-collapse-ir-reduction-phi-minimum.md",
+                                                             "sha256":  "F6FAA7F9423005842892142CB27E32A4135F711E5128DBDA78E47968DDBEFE53",
+                                                             "size":  3503
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-233-metacluster-propagation.md",
+                                                             "sha256":  "9F56A3FD7D5859C6FCE578BCE1FE44E0C648DCF7C2CBAA3F3CFAC152D3939836",
+                                                             "size":  3804
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-234-mimir-ir-boot-index.md",
+                                                             "sha256":  "DD6327C2272C76037F48DC357CAA66B47C37A6FDEE011E466C7E6B213B3700CF",
+                                                             "size":  4362
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-235-mimir-diff-wal-causal.md",
+                                                             "sha256":  "07F7E46C15A506247595A5BBD9617DDA859159FBDF3BF16A7FF6CFEA58C8CA9C",
+                                                             "size":  4454
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-236-git-sync-guard-2026-06-29.md",
+                                                             "sha256":  "AC1F50EC957357F7DF191EF700EA2CC50B0656C9B1D94035125C7D8AFA3DEB94",
+                                                             "size":  4876
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-236-mimir-phi-carte-sante.md",
+                                                             "sha256":  "F5DD5983862EC12B1DBBB034D06169E4EB2674E6ABE6C3E6267CAB69073073D9",
+                                                             "size":  4044
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-237-mimir-resonance-patterns.md",
+                                                             "sha256":  "3E3BFDC2C30A73D176BBE4237A781649D13811F9291CFECA5F3EC52B2D0FA795",
+                                                             "size":  4473
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-238-mimir-collapse-guard.md",
+                                                             "sha256":  "1C4929B0F7D815530422A085F854AF62D5E5CD2E900858A9D16D1597E5E1F00C",
+                                                             "size":  4565
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-239-triade-runtime-magistral.md",
+                                                             "sha256":  "7E0D9B628FC76FE816A39B55CF4C5F2B2CD75C4D49ED8C413CB23EA354F68F81",
+                                                             "size":  7366
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-240-trix-sandbox-souverain-dx-solo.md",
+                                                             "sha256":  "AADBA6002DA6778B95FA1F5A63BAB98E3446159E042795DA9D9B2CB01A16A6D9",
+                                                             "size":  10989
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-241-kiva-kubelet-local-orchestration.md",
+                                                             "sha256":  "D8C0FC991B26C4722BDA4DC33FA77369674EEF62AFF564D0E22B3CA441CF8B7F",
+                                                             "size":  6956
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-242-repomix-fork-split-mono-repo.md",
+                                                             "sha256":  "77CFA56EE9C78A0B1415AE23316999FBD21BA33343C6595C3C247484E03C02DB",
+                                                             "size":  7044
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-243-zig-consolidation.md",
+                                                             "sha256":  "3E24DE77BBC8049BCDC1F18E34BD231A4A6B6953978978A31CF7D7DAA9F43145",
+                                                             "size":  4743
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-244-git-meta-consolidation.md",
+                                                             "sha256":  "E9BC14058659014CD3D27CBE7D6A06D6EE5AD1B8D2C64865C05E8CE9F807210C",
+                                                             "size":  3022
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-245-trix-deepening.md",
+                                                             "sha256":  "FEFBF3D408335D7FEB60FC44540FD5D7556FABD75E964E1A7B41177ABC6251D4",
+                                                             "size":  4780
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-246-kiva-kubelet-full.md",
+                                                             "sha256":  "E9A516017942CB8EFEEB36E9661DA3D3F30315BF4E7DBC4E7E0A1C1D8EBF746A",
+                                                             "size":  3810
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-247-repomix-fork-full.md",
+                                                             "sha256":  "7171D7ECF4DC782B7CC1B5AAAF826D5E9288F5BBF41EE64C332F35D11C7891FA",
+                                                             "size":  3530
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-248-anti-drift-systemic.md",
+                                                             "sha256":  "EA226E2417DC0546A643992711AAA9BFE14AEC38DEE611AE3B69DA227007CDDA",
+                                                             "size":  4168
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-249-container-on-tick-hierarchy.md",
+                                                             "sha256":  "9E38CBDE3D66D27D831DDB9E65A4326D5220A561A6BDD22378ED81E5A8252A53",
+                                                             "size":  2683
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-250-game-loop-trixd-100ms.md",
+                                                             "sha256":  "4FC264AAE9348A058563A75E43684305B488BF851EAAB88B85C8F7C2DCFC8D04",
+                                                             "size":  2564
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-251-event-bus-container-propagation.md",
+                                                             "sha256":  "8EB3AB550331CDD63D0E008C44097B21EF48C371F18A2A2ED057BBA7F2FDB9D1",
+                                                             "size":  2672
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-252-trit-timeline-sequencer.md",
+                                                             "sha256":  "F9F19E094C81502C97411E6DA9189B8AFBBF30229F193C86D9504115C9200508",
+                                                             "size":  2678
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-253-registry-scaffold-cli.md",
+                                                             "sha256":  "89B98E2D14960DDBB06DB7D03FACD975827254D58BABA70FFAB42A83F0391577",
+                                                             "size":  3138
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-254-mcp-extensions-spawn-goto-state.md",
+                                                             "sha256":  "4E6C44D42A616C2BA03374D6AF37C63207A9ADA9C2BA13EDC596AEF0700BFE57",
+                                                             "size":  3020
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-255-conscience-ecosystemique.md",
+                                                             "sha256":  "80C5300DCF453927117E47ECFA4E4B1439C12806092AC81DC1C1A7828AECD1A8",
+                                                             "size":  4457
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-256-sot-enrichment-75-repos.md",
+                                                             "sha256":  "4D3C734639173ADF083D8009432B1EFB69FEB855B40FBD48777A61438A8601E4",
+                                                             "size":  2551
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-257-ternary-state-mapper-185-repos.md",
+                                                             "sha256":  "3ED745760926BCFC16C8D4F214FD41374CA897871F675F46DF93E9B85B662CED",
+                                                             "size":  2798
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-258-base243-gap-analysis-234-zones.md",
+                                                             "sha256":  "B389DC8AF648EEC9DC6686C41AC64CA65CF7B9598BB1730B744E7D9D3B78CAE3",
+                                                             "size":  2934
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-259-five-ternary-dimensions-ontology.md",
+                                                             "sha256":  "2E81087AB1A62053BC2B6A589C8145150B55E0C26BCAA12921F9314243FDC866",
+                                                             "size":  2505
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-260-holographic-27-probe-continu.md",
+                                                             "sha256":  "1DCF9A357D43DC8A5B1E7FBBE95464194EBDB1CD8F7396A3C016309115C1810C",
+                                                             "size":  2885
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-261-friction-intent-emitter-kiva-pipeline.md",
+                                                             "sha256":  "F9A553F561F0C66B64998CFA5F6F9D7C48123A550A12DAA3CC45699C550DB7A2",
+                                                             "size":  2857
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-262-epic-moon-006-extension-base243.md",
+                                                             "sha256":  "27C8E46A9A95E7F4F305A1929E164E2EA9291A23CEF8A01C721643F443EF75F4",
+                                                             "size":  2547
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-263-genome-ir-opcodes-mc003-mc005.md",
+                                                             "sha256":  "9A9FC6B9FA44608752B5CA479090BDEF94D3EB3EDCFE28251AF0208AA0011EAC",
+                                                             "size":  2655
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-264-situation-consciousness-snapshot.md",
+                                                             "sha256":  "48902390AE52418BA02FEE9087EE191E877DDD8C64A97BD265ACA99AB4A857C0",
+                                                             "size":  2483
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-265-ternary-vector-intent-templates.md",
+                                                             "sha256":  "E3287CA3B079B616363128EAA08593BF963ACF69E784571396FF37E5D599F235",
+                                                             "size":  2650
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-266-causal-drift-monitor.md",
+                                                             "sha256":  "5F052E8CB832AF303507FC6115BBDB85BFF7E0B4D46FA86383AD9A724C6F8B71",
+                                                             "size":  2543
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-267-plix-ternary-router-deferred.md",
+                                                             "sha256":  "A9B6B9511F534DB7F522D0E28FCDDFE3B40B09F72B077DE66DC0B25C17F77FB5",
+                                                             "size":  2486
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-268-causal-chain-orchestrator-5-mc.md",
+                                                             "sha256":  "87489A7B8BC4635442A208E5A56100B846EDC714004E2E52318B7087BDAEF29D",
+                                                             "size":  2535
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-269-nexus-dashboard-9-clusters.md",
+                                                             "sha256":  "32A61A7E2DE68A06B8FC4AD59E3C8EFFD0C5DE07BFC7F6AE5C8D3638A0AE8289",
+                                                             "size":  2418
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-270-focus-beam-yaml-swarm.md",
+                                                             "sha256":  "20AB95CD680D459287A40EA8C3CD8EEFD758441FC3BB2D71EF13EB08E243DB6D",
+                                                             "size":  2458
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-3-PHASE3-INTEGRATION.md",
+                                                             "sha256":  "FEFD56F37357FE016A9A9F621C90F64BFFD94DF4C7FEDA9A60EA8A04F510D43C",
+                                                             "size":  2131
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-300.md",
+                                                             "sha256":  "6C6826C04CF087E7342F282B7AC00BDA00313C15B2301E0C6DEB515360A6D781",
+                                                             "size":  5066
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-301.md",
+                                                             "sha256":  "F30696532C663376042F5F29FA7068A0FEE475E84694F17497D37A0659B74367",
+                                                             "size":  3669
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-302.md",
+                                                             "sha256":  "86FDB76E639BF35349D6E9E425FA2718F6F17E8CD37ED3A36DE627E5FBDC0F82",
+                                                             "size":  3917
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-303.md",
+                                                             "sha256":  "63634E782970CB3B977342726E130DE5D6CFCA33F2B97E1B534611963C59615F",
+                                                             "size":  3946
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-304.md",
+                                                             "sha256":  "E4B063B08772C67CE86DF2AB801D358477B4D2D52EE6F4EBB967F3DDB259E718",
+                                                             "size":  3256
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-305.md",
+                                                             "sha256":  "57DE13F4BD77B25B6DABEF66C188DDD8684D2BF50C85333FF610F5FCF3BAA19B",
+                                                             "size":  4762
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-306.md",
+                                                             "sha256":  "000F478DB1D8014AFC89006CED314E7FF0F93144E803559D813F9CAC224E52D8",
+                                                             "size":  3833
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-307.md",
+                                                             "sha256":  "CBDC577C8F63B9256EE8A26F4FBE33072C3BEF2E5C899797105F353333A85704",
+                                                             "size":  7745
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-308.md",
+                                                             "sha256":  "346E0C281E39B9DA86462E7B6611979EB2A1A901359E9166F350016A62A1DC1C",
+                                                             "size":  8811
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-309.md",
+                                                             "sha256":  "57CD2C7224C1229C5DB629A51B46C809A7405C690D787E0128230DD9A2A44505",
+                                                             "size":  6505
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-310.md",
+                                                             "sha256":  "C685E30881061E15A6D660ED7835F5D197B758BDCD18B5B6A6B5E3ABC1C68929",
+                                                             "size":  7955
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-ENV2-SYNC-AUTOMATION-2026-06-27.md",
+                                                             "sha256":  "2700128D54E729603977495F303F62DD2972DC325F7C7606B7E63621D221A8D5",
+                                                             "size":  2524
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-HERMES-1-CREER-MEMORY-PROVIDER-ABC.md",
+                                                             "sha256":  "B473FC96604EE07DC5659F47F0DB2B092943ECDE636FEB856247736C0F4FA800",
+                                                             "size":  2523
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-HERMES-2-CREER-MEMORY-MANAGER.md",
+                                                             "sha256":  "CE6B1F61C486086DB307A95AB37D4C125DD2D4962FFDAE354917818FAF3C1CC0",
+                                                             "size":  1797
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-LLM-LOCAL-GATEWAY-2026-09-23.md",
+                                                             "sha256":  "BFF82E0612BEDFEF46828657618EC494567347591328A9F75D0A3E957DCB9642",
+                                                             "size":  1230
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-MDU-ARCHITECTURE-UNIFICATION-2026-07-18.md",
+                                                             "sha256":  "59DFC4CC9183108F64BFB63A26762AF6334DCCF722A97355AF1A95D8CEF8498F",
+                                                             "size":  9247
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPIC-MOON-006-extension-base243.md",
+                                                             "sha256":  "F54E4CFC50BB78BF965308F8CC2D371CBC1BB35773FE7694CB922F533840158C",
+                                                             "size":  2386
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\EPICS\\EPICS-000-index.md",
+                                                             "sha256":  "CB61B75157F8C493C8C4AB3ADD0E5E7AB591DF7EB75E5FDF6CA8DAF6A4B86217",
+                                                             "size":  9306
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\schemas\\epic.schema.yaml",
+                                                             "sha256":  "F023A719673FC42445EAB1DC4F6C7C63EE8D377620B74AC1A9757AD007DB5586",
+                                                             "size":  857
+                                                         },
+                                                         {
+                                                             "path":  "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\templates\\EPIC.md",
+                                                             "sha256":  "E087AFDBEDD22267345402E902DF10C49AA846800130E730BC4A84CF45F10670",
+                                                             "size":  759
+                                                         }
+                                                     ]
+                                       },
+                    "WAZAA":  {
+                                  "count_tasks":  0,
+                                  "tasks":  [
+
+                                            ],
+                                  "path":  "D:\\DO\\WEB\\TOOLS\\WAZAA",
+                                  "roadmaps":  [
+
+                                               ],
+                                  "count_roadmaps":  0,
+                                  "count_epics":  0,
+                                  "epics":  [
+
+                                            ]
+                              },
+                    "REPO-STANDARDS":  {
+                                           "statut":  "ABSENT_sur_disque",
+                                           "note":  "pilote du snapshot C718E3E8, repertoire introuvable (ecart documentÃ©)"
+                                       }
+                },
+    "absents":  [
+                    "TOPOS",
+                    "NEXUS",
+                    "REPO-STANDARDS",
+                    "unified-design"
+                ],
+    "reference_constellation_precedente":  {
+                                               "roadmaps":  48,
+                                               "tasks":  36,
+                                               "epics":  201
+                                           },
+    "methode":  "glob documentÃ© : *EPIC* pour epics, *roadmap* (imatch) pour roadmaps, *task* (imatch) pour tÃ¢ches ; hash SHA-256 par fichier",
+    "ecart":  {
+                  "roadmaps":  -12,
+                  "tasks":  -28,
+                  "epics":  -68
+              },
+    "titre":  "Recompte exact epics roadmaps tÃ¢ches pilotes + WAZAA",
+    "task":  "T-11",
+    "totaux":  {
+                   "roadmaps":  36,
+                   "tasks":  8,
+                   "epics":  133
+               }
+}

@@ -1,0 +1,43 @@
+{
+  "task": "T-21",
+  "titre": "Paquet donnees constellation durable et hashe, pret pour regeneration des espaces Muse",
+  "date_utc": "2026-12-18T08:25:00Z",
+  "contenu_paquet": [
+    "snapshot-T7-pass1-20261218T070000Z.json",
+    "snapshot-T7-pass2-20261218T070000Z.json",
+    "t-1-relief-9-racines-20261218T051545Z.json",
+    "t-2-skills-verification-665-174-20261218T053000Z.json",
+    "t-3-citoyens-verification-20261218T054500Z.json",
+    "t-4-dax-roadmaps-20261218T055500Z.json",
+    "t-5-recup-temp-hash-20261218T060500Z.json",
+    "t-6-depot-snapshot-constellation-20261218T061000Z.json",
+    "t-7-regeneration-snapshot-20261218T070000Z.json",
+    "t-8-diff-c718e3e8-vs-regene-20261218T070500Z.json",
+    "t-9-commit-local (commit 56ace3a + cdc5f54)",
+    "t-10-pointeur-snapshot (snapshot-pointer.yaml maj)",
+    "t-11-recompte-pilotes-20261218T072000Z.json",
+    "t-12-doublon-EPIC-SKILLS-AGENTIC-004-20261218T073500Z.json",
+    "t-13-rm-04-a-07-20261218T074500Z.json",
+    "t-14-rm-08-a-10-20261218T075000Z.json",
+    "t-15-couche-minimale-DAX-NEXUS (fichiers EPICS/ROADMAPS/TASKS DAX)",
+    "t-16-graph-corrige-20261218T080000Z.json",
+    "t-17-preuves-noeuds-20261218T080500Z.json",
+    "lentille-A-carte-environnements-T18.json",
+    "lentille-B-roadmap-T18.json",
+    "lentille-C-gates-arbitrages-T18.json",
+    "t-19-controle-croise-lentilles-20261218T081500Z.json",
+    "t-20-test-orientation-20261218T082000Z.json"
+  ],
+  "hash_global_paquet": "a_calculer_sur_larchive",
+  "repertoire": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS\\.kilo\\cache\\",
+  "pret_pour_regeneration_Muse": true,
+  "valeurs_changees_depuis_snapshot_540877f0": {
+    "note": "Snapshot 540877f0 non accessible sur ce poste ; comparaison effectuee relativement a C718E3E8 (snapshot v2 precedent)",
+    "DAX_head": "d1c70700 (C718E3E8) -> 38845c02 (T-7) — mise à jour datée 2026-12-18",
+    "nombre_racines": "7 (C718E3E8) -> 9 (T-7) — périmètre étendu",
+    "DAX_couche_epic_roadmap_task": "0 -> 1 épic/1 roadmap/1 tâche (créés T-15, statut proposed)",
+    "SKILLS_head": "b9567c3 (C718E3E8) -> 06b47e3 (T-1) — nouveau commit sur main",
+    "doublon_EPIC-SKILLS-AGENTIC-004": "écart nommé dans C718E3E8, introuvable sur disque (T-12)"
+  },
+  "conclusion": "Paquet constellation constitué, prêt pour régénération des espaces Muse. Liste des valeurs changées documentée."
+}

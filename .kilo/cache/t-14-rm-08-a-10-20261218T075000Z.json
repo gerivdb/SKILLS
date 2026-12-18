@@ -1,0 +1,24 @@
+{
+  "task": "T-14",
+  "titre": "RM-08 a RM-10 : prouver absence ou existence par deux routes",
+  "date_utc": "2026-12-18T07:50:00Z",
+  "route1_DB_DAX": {
+    "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\data\\skills_database.db",
+    "pattern": "RM-08 ; RM-09 ; RM-10",
+    "resultat": "0 occurrence",
+    "conclusion": "absent de la DB source primaire"
+  },
+  "route2_fichiers_DAX": {
+    "perimetre": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX (tous fichiers)",
+    "pattern": "RM-08 ; RM-09 ; RM-10",
+    "resultat": "0 occurrence",
+    "conclusion": "absent des fichiers DAX"
+  },
+  "resultat_par_rm": {
+    "RM-08": "ABSENT — deux routes negatives (DB + fichiers)",
+    "RM-09": "ABSENT — deux routes negatives (DB + fichiers)",
+    "RM-10": "ABSENT — deux routes negatives (DB + fichiers)"
+  },
+  "regle_appliquee": "Introuvable a l'emplacement cherche != inexistant, mais les deux routes independantes ont ete parcourues -> conclusion ABSENT (pas d'inexistant non verifie).",
+  "conclusion": "RM-08, RM-09, RM-10 : absents, prouves par deux routes independantes."
+}

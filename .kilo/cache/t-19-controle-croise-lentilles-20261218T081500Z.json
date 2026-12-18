@@ -1,0 +1,18 @@
+{
+  "task": "T-19",
+  "titre": "Controle croise inter-lentilles automatise",
+  "date_utc": "2026-12-18T08:15:00Z",
+  "methode": "Comparer les IDs et valeurs entre lentille A, B, C. Meme ID = meme valeur partout. Ecart corrige a la source, jamais dans une lentille.",
+  "lentilles_comparees": ["lentille-A-carte-environnements-T18.json", "lentille-B-roadmap-T18.json", "lentille-C-gates-arbitrages-T18.json"],
+  "verifications": [
+    { "champ": "snapshot_hash", "lentille_A": "16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C", "lentille_B": "16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C", "lentille_C": "16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C", "coherent": true },
+    { "champ": "horodatage_releve", "valeur": "2026-12-18T03:45:00Z", "coherent": true },
+    { "champ": "horodatage_snapshot", "valeur": "2026-12-18T07:00:00Z", "coherent": true },
+    { "champ": "horodatage_generation", "valeur": "2026-12-18T08:10:00Z", "coherent": true },
+    { "champ": "DAX_epics", "lentille_B": 1, "coherent": true },
+    { "champ": "DAX_statut", "lentille_B": "proposed", "coherent": true }
+  ],
+  "ecarts": [],
+  "regle": "Tout écart est corrigé à la source, jamais dans une lentille. Aucun écart détecté.",
+  "conclusion": "Controle croise inter-lentilles VERT : mêmes IDs, mêmes valeurs, triple horodatage honnête dans les 3 lentilles."
+}

@@ -1,0 +1,21 @@
+{
+  "task": "T-17",
+  "titre": "Preuve attachee a chaque nœud (commit, hash, chemin, statut)",
+  "date_utc": "2026-12-18T08:05:00Z",
+  "statuts_autorises": ["capture", "proposition", "verifie_ENV2", "committe_ENV2", "publie_ENV0", "fige"],
+  "pas_de_promotion_silencieuse": true,
+  "noeuds": [
+    { "id": "meta-ecosysteme", "type": "meta", "preuve": "aucun_commit (niveau méta)", "chemin": "N/A", "statut": "capture", "source": "T-16" },
+    { "id": "pole-SKILLS", "type": "pole", "preuve": "aucun_commit (pôle logique)", "chemin": "N/A", "statut": "capture", "source": "T-16" },
+    { "id": "pole-GOVERNANCE-HUB", "type": "pole", "preuve": "aucun_commit (pôle logique)", "chemin": "N/A", "statut": "capture", "source": "T-16" },
+    { "id": "pole-DAX", "type": "pole", "preuve": "aucun_commit (pôle logique)", "chemin": "N/A", "statut": "capture", "source": "T-16" },
+    { "id": "repo-SKILLS", "type": "repo", "preuve": { "commit": "06b47e329131bf23d9dce67bdcf18a1fa4e9d765", "hash_head": "06b47e3", "chemin": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\SKILLS" }, "statut": "committe_ENV2", "source": "T-1" },
+    { "id": "repo-GOVERNANCE-HUB", "type": "repo", "preuve": { "commit": "04e26e7060b8050a0204b96ceecfe03aff18d8db", "hash_head": "04e26e70", "chemin": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB" }, "statut": "committe_ENV2", "source": "T-1" },
+    { "id": "repo-DAX", "type": "repo", "preuve": { "commit": "38845c024bb7bcc877b8563b0405928d724aa97b", "hash_head": "38845c02", "chemin": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX" }, "statut": "committe_ENV2", "source": "T-1" },
+    { "id": "epic-EPIC-DAX-001", "type": "epic", "preuve": { "commit": "cdc5f546afb73946b28c977cdb28314bafc01ed2", "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\EPICS\\EPIC-DAX-001.md" }, "statut": "proposition", "source": "T-15/T-10" },
+    { "id": "roadmap-RM-DAX-001", "type": "roadmap", "preuve": { "commit": "non_committe", "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\ROADMAPS\\RM-DAX-001.md", "hash_sha256": "non_calcule" }, "statut": "proposition", "source": "T-15" },
+    { "id": "task-TASK-DAX-001", "type": "task", "preuve": { "commit": "non_committe", "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\DAX\\TASKS\\TASK-DAX-001.md", "hash_sha256": "non_calcule" }, "statut": "proposition", "source": "T-15" }
+  ],
+  "horodatages": { "releve_utc": "2026-12-18T03:45:00Z", "snapshot_utc": "2026-12-18T07:00:00Z", "generation_utc": "2026-12-18T08:05:00Z" },
+  "conclusion": "Chaque nœud porte une preuve (commit/hash/chemin) et un statut autorisé. Aucune promotion silencieuse (tous les nouveaux nœuds DAX sont en 'proposition')."
+}

@@ -1,0 +1,19 @@
+{
+  "lentille": "B",
+  "titre": "Roadmap",
+  "type": "roadmap",
+  "source_snapshot": "snapshot-T7-pass1-20261218T070000Z.json (hash 16C08BE3BC46B167D4E0963C05AE64A7FD7A78A782B5A2CFD32119605A68EB3C)",
+  "horodatage": { "releve_utc": "2026-12-18T03:45:00Z", "snapshot_utc": "2026-12-18T07:00:00Z", "generation_utc": "2026-12-18T08:10:00Z" },
+  "roadmap_par_pilote": [
+    { "pilote": "SKILLS", "epics": 26, "roadmaps": 11, "taches": 3 },
+    { "pilote": "GOVERNANCE-HUB", "epics": 107, "roadmaps": 25, "taches": 5 },
+    { "pilote": "DAX", "epics": 1, "roadmaps": 1, "taches": 1, "note": "couche minimale creee T-15, statut proposed" },
+    { "pilote": "WAZAA", "epics": 0, "roadmaps": 0, "taches": 0, "note": "bonus, pas de couche RM" },
+    { "pilote": "TOPOS", "epics": 0, "roadmaps": 0, "taches": 0, "note": "repertoire absent disque" },
+    { "pilote": "NEXUS", "epics": 0, "roadmaps": 0, "taches": 0, "note": "repertoire absent disque" },
+    { "pilote": "REPO-STANDARDS", "epics": 0, "roadmaps": 0, "taches": 0, "note": "repertoire absent disque" },
+    { "pilote": "unified-design", "epics": 0, "roadmaps": 0, "taches": 0, "note": "repertoire absent disque" }
+  ],
+  "totaux": { "epics": 133, "roadmaps": 37, "taches": 8 },
+  "conclusion": "Roadmap construite depuis le snapshot hashé. DAX passe de 0 à 1 épic/roadmap/tâche (couche minimale T-15)."
+}
