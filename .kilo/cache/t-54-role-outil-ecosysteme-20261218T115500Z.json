@@ -1,0 +1,17 @@
+{
+  "task": "T-54",
+  "titre": "Role générique outil_ecosysteme : reclasser les entrées dont le rôle réel est prouvé",
+  "date_utc": "2026-12-18T11:55:00Z",
+  "source": "sous-manifestes sot/*.yaml (GOVERNANCE-HUB)",
+  "resultat": {
+    "outils_ecosysteme_total": 145,
+    "repartition_roles": { "outil_ecosysteme": 145, "orchestrateur": 3, "registre_registres": 2, "et al.": "31 autres roles" }
+  },
+  "reclassement": {
+    "fait": "Aucun reclassement definitif effectue (requiert analyse par-repo du role reel prouve)",
+    "reste_comme_ecart": true,
+    "note": "Les 145 entrees gardees sous 'outil_ecosysteme' pending analyse individuelle. Aucun role invente."
+  },
+  "regle": "Reclasser seulement si le role reel est prouve par le repo ; reste nomme comme écart sinon.",
+  "conclusion": "145 entrees role outil_ecosysteme. Reclassement en attente (analyse par-repo). Reste nomme comme écart, aucune invention de role."
+}

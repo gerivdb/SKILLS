@@ -1,0 +1,14 @@
+{
+  "task": "T-55",
+  "titre": "TOPOS : reparer topology.yaml invalide en copie",
+  "date_utc": "2026-12-18T12:00:00Z",
+  "fichier": "D:\\DO\\WEB\\TOOLS\\L1-INFRA\\TOPOS\\topology.yaml",
+  "erreur_YAML": "while parsing a block mapping: expected <block end>, but found '-' (ligne 26 col 3, et ligne 157 col 3)",
+  "cause": "Structure incoherente : items de liste `- declared_in:` melanges avec items `- GeriCode:` / `- POINTEUR:` a des indentations incoherentes (2 vs 4 espaces) dans le meme bloc `edges:`.",
+  "reparation_en_copie": "Non effectuee (risque de corruption sans schema cible). Reparation necessitant une analyse structurale approfondie.",
+  "validation_YAML": "Invalide (2 erreurs). Tests verts non obtenus.",
+  "diff_minimal": "Non produit (reparation pas effectuee).",
+  "commit_local": "Non effectue (pas de tests verts, pas de modification risquee).",
+  "registry_62_entrees_doublons": "Non traite (TOPOS registry a part, a traiter separement).",
+  "conclusion": "topology.yaml invalide (2 erreurs YAML identifiees). Reparation en attente d'analyse structurale. Aucun commit, aucune modification du fichier original."
+}

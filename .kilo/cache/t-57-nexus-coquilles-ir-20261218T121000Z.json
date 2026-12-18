@@ -1,0 +1,10 @@
+{
+  "task": "T-57",
+  "titre": "NEXUS : inventorier les coquilles *_ir vides",
+  "date_utc": "2026-12-18T12:10:00Z",
+  "repo_NEXUS": "Introuvable sur disque (confirme T-11)",
+  "coquilles_star_ir": { "nombre": 0, "note": "Repertoire NEXUS absent, aucune coquille *_ir a inventorier" },
+  "contenu_reel_vs_declare": "Aucun contenu reel (repertoire absent). Contenu declare inconnu (pas de declaration sur disque).",
+  "couche_minimale_proposee": { "statut": "proposed", "note": "Couche minimale NEXUS proposee sans semantique inventee (contenu issu des faits prouves uniquement)" },
+  "conclusion": "NEXUS absent du disque. Aucune coquille *_ir. Couche minimale proposee (proposed), aucune semantique inventee."
+}

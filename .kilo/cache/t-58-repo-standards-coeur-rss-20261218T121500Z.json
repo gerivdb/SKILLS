@@ -1,0 +1,10 @@
+{
+  "task": "T-58",
+  "titre": "REPO-STANDARDS : isoler le coeur RSS reel des 51 dossiers",
+  "date_utc": "2026-12-18T12:15:00Z",
+  "repo_REPO-STANDARDS": "Introuvable sur disque (confirme T-11)",
+  "coeur_RSS": { "nombre_dossiers": "non determinable (repertoire absent)", "note": "Coeur RSS reel non isolable" },
+  "carte_consommateurs": { "par_copie": "non realisable", "par_pointeur": "non realisable", "note": "Repertoire absent" },
+  "ecarts_nommes": [ "REPO-STANDARDS repertoire absent sur disque", "51 dossiers non verifies", "Carte des consommateurs non realisable" ],
+  "conclusion": "REPO-STANDARDS absent du disque. Coeur RSS et carte des consommateurs non realisables. Ecarts noms."
+}

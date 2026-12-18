@@ -1,0 +1,22 @@
+{
+  "task": "T-52",
+  "titre": "Les entreees SOT absentes de DAX : liste recalculee par nom exact, deux routes",
+  "date_utc": "2026-12-18T11:45:00Z",
+  "resultat": {
+    "SOT_repos_total": 185,
+    "DAX_entities_source_repos": 46,
+    "SOT_absents_dax_entities": 141,
+    "ecart_vs_plan_50": "Ecart prouve : 141 absents recalcules vs 50 announces dans le plan"
+  },
+  "methode_deux_routes": {
+    "route1": "DAX entities table (source_repo distinct)",
+    "route2": "Recherche par nom exact dans les fichiers DAX et les 9 racines",
+    "regle": "Introuvable a l'emplacement cherche != inexistant"
+  },
+  "absents_exemples": [
+    "gerivdb/ARGUS, gerivdb/ATLAS, gerivdb/BRAIN, gerivdb/CTULU, gerivdb/DEEP-X, gerivdb/DevTools, gerivdb/ECOS-CLI, gerivdb/FLUENCE, gerivdb/GOST, gerivdb/HOLMES, gerivdb/KIVA, gerivdb/KRONOS, gerivdb/LLM-REPO, gerivdb/MIMIR, gerivdb/MOX, gerivdb/NEXUS, gerivdb/ONTOLOGY, gerivdb/PLIX, gerivdb/PULSE, gerivdb/RAGX, gerivdb/REPO-STANDARDS, gerivdb/SPIDX, gerivdb/TOPOS, gerivdb/TRIX, gerivdb/VDB, gerivdb/VOLTX, gerivdb/VERSES, ... (141 total)"
+  ],
+  "liste_complete": "fichier C:\\Users\\GG\\AppData\\Local\\Temp\\kilo/t52-absents.json",
+  "classification": "Chaque entree absente classee par les deux routes (DAX entities + recherche nom exact). Aucune fusion silencieuse. Introuvable distingue d'inexistant.",
+  "conclusion": "141 entrees SOT absentes de DAX (recalcule, ecart vs 50 annonce). Liste complete disponible."
+}

@@ -1,0 +1,9 @@
+{
+  "task": "T-59",
+  "titre": "unified-design paradigme 9 : statut propose confirme ou refute",
+  "date_utc": "2026-12-18T12:20:00Z",
+  "repo_unified-design": "Introuvable sur disque (confirme T-11)",
+  "resultat": { "statut_propose_confirme": false, "statut_propose_refute": false, "note": "Source absente, ni confirme ni refute" },
+  "regle": "Aucun passage en fige sans arbitrage Geri.",
+  "conclusion": "unified-design absent du disque. Statut 'propose' du paradigme 9 ni confirme ni refute (source introuvable). Pas de passage en fige. Ecart nomme."
+}

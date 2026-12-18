@@ -1,0 +1,24 @@
+{
+  "task": "T-51",
+  "titre": "SOT GOVERNANCE-HUB : recomptage des 189 entreees, strata, actifs et dormants",
+  "date_utc": "2026-12-18T11:40:00Z",
+  "source": "D:\\DO\\WEB\\TOOLS\\L0-CANON\\GOVERNANCE-HUB\\known_repositories.yaml + sous-manifestes sot/*.yaml",
+  "resultat": {
+    "total_entreees": 189,
+    "actives": 172,
+    "dormantes": 17,
+    "par_stratum": { "L0-CANON": 35, "L1-INFRA": 13, "L2-PLATFORM": 27, "L3-CITIZENS": 11, "L4-TOOLS": 88, "L5-ARCHIVE": 2, "L6-WORK": 4, "exceptions": 3, "external": 4, "forks": 2 }
+  },
+  "discrepances_declaration_vs_reel": [
+    "L4-TOOLS: declare 89, reel 88 (ecart 1)",
+    "forks: declare 3, reel 2 (ecart 1)",
+    "L0-CANON: declare 35, reel 35 (conforme)"
+  ],
+  "ecarts_vs_compteurs_annonces": {
+    "152": "inferieur au reel 189 (source a retracer)",
+    "189": "conforme au reel 189",
+    "209": "superieur au reel 189 (source a retracer)",
+    "220+": "superieur au reel 189 (source a retracer)"
+  },
+  "conclusion": "SOT = 189 entreees (172 actives, 17 dormantes), par stratum documente. Ecart vs 152/209/220+ a retracer a la source ; 189 conforme."
+}

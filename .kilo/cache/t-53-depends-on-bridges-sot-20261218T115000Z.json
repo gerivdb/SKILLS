@@ -1,0 +1,24 @@
+{
+  "task": "T-53",
+  "titre": "depends_on et bridges du SOT : remplir depuis references explicites prouvees",
+  "date_utc": "2026-12-18T11:50:00Z",
+  "source": "sous-manifestes sot/*.yaml (GOVERNANCE-HUB)",
+  "resultat": {
+    "repos_avec_depends_on_non_vide": 9,
+    "repos_avec_bridges_non_vide": 0,
+    "regle": "champ vide quand la preuve manque, jamais devine"
+  },
+  "depends_on_provees": [
+    "gerivdb/BRAIN -> [gerivdb/WAZAA]",
+    "gerivdb/NEXUS -> [gerivdb/BRAIN, gerivdb/CTULU]",
+    "gerivdb/GATEWAY-MANAGER -> [gerivdb/NEXUS]",
+    "gerivdb/FLUENCE -> [gerivdb/CANDIDATOR, gerivdb/DATA-MINER]",
+    "gerivdb/KG-L -> [gerivdb/KG-CAUSAL]",
+    "gerivdb/CTULU -> [gerivdb/WAZAA]",
+    "gerivdb/DATA-MINER -> [gerivdb/TOOL-FACTORY-1]",
+    "janus_involution -> [gerivdb/DAG-3]",
+    "gerivdb/CANDIDATOR -> [gerivdb/TOOL-FACTORY-1]"
+  ],
+  "bridges": "Tous vides (0) — champ vide car preuve manquante, jamais devine.",
+  "conclusion": "depends_on rempli pour 9 repos depuis references explicites. bridges = champ vide partout. Aucune dependance devinee."
+}

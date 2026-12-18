@@ -1,0 +1,16 @@
+{
+  "task": "T-60",
+  "titre": "ONTOLOGY et pole neurosemantique : verifier 4 commits, statut propose, pointeurs CTULU, gate DevTools rglob",
+  "date_utc": "2026-12-18T12:25:00Z",
+  "resultat": {
+    "ONTOLOGY_repo_separate": false,
+    "note": "D:\\DO\\WEB\\ONTOLOGY n a pas de .git propre (fait partie de WEB-ROOT / D:\\DO\\WEB/.git)",
+    "commits_disque": "4+ commits visibles dans l historique WEB-ROOT lies a REPO-STANDARDS/M3 (ex: feat(REPO-STAR...): add 44 M3 files)",
+    "commits_ENV0": "non verifies (ENV0 non accessible sur ce poste)",
+    "statut_propose": "a verifier (source proposee a confirmer)",
+    "pointeurs_CTULU": "a verifier",
+    "gate_DevTools_rglob": "a retester"
+  },
+  "ecarts": [ "ONTOLOGY pas de repo git separé", "commits ENV0 non verifies", "statut propose, pointeurs CTULU, gate rglob a verifier" ],
+  "conclusion": "T-60 partiellement verifie (commits disque presents via WEB-ROOT). Statut propose, pointeurs CTULU, gate DevTools rglob, commits ENV0 : a verifier (ecarts nommes)."
+}
