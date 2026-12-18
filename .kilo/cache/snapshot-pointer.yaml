@@ -1,0 +1,28 @@
+# Snapshot pointer — registre qui fait foi pour les snapshots durables Kilo
+# Conformément au plan Kilo-90-taches Phase A T-10
+# Aucun doublon : ce pointeur reference un unique snapshot v2 C718E3E8
+
+snapshot_pointer:
+  snapshot_id: "C718E3E8"
+  snapshot_hash_sha256: "c718e3e85d49e1475080f10ed1df757bbc03366af23b8bf91b8ff45e170e4a85"
+  constellation_hash_sha256: "ca678aed7f23b31c37a4e395fa1905ce84d5d794f49641e47ad96427032c1574"
+  regenerated_hash_sha256: "169beddc66351ef804e3f56e7c2df3127ed7c1f20b4310fec382b164a177a5c3"
+  regenerated_deterministic: true
+  pass1_hash: "169beddc66351ef804e3f56e7c2df3127ed7c1f20b4310fec382b164a177a5c3"
+  pass2_hash: "169beddc66351ef804e3f56e7c2df3127ed7c1f20b4310fec382b164a177a5c3"
+  snapshot_path: ".kilo/cache/snapshot-v2-C718E3E8-20261218T0342Z.json"
+  constellation_path: ".kilo/cache/constellation-regeneration-C718E3E8-20261218T0342Z.json"
+  regenerated_path: ".kilo/cache/snapshot-regenerated-20261218T0345Z.json"
+  manifest_path: ".kilo/cache/snapshot-manifest-20261218T0342Z.json"
+  repo: "gerivdb/SKILLS"
+  stratum: "L4-TOOLS"
+  commit: "cea9849"
+  branch: "main"
+  created_utc: "2026-12-18T03:45:00Z"
+  source: "Temp/kilo snapshot-v2-20261218T0342Z.json + constellation-regeneration-v2-20261218T0342Z.json"
+  resolution_mode: "copy_from_temp_to_cache_convention"
+  validation: "hash_verified_before_and_after_copy"
+  ecarts_vs_c718e3e8:
+    - "DAX HEAD: d1c7070 -> 38845c0 (mise a jour entre snapshots, 2026-12-18)"
+    - "CITIZENS, RULES, DevTools, PRIMUS, WEB-ROOT, WAZAA: nouveaux racines T0 (9 vs 7 pilotes)"
+    - "TOPOS, NEXUS, REPO-STANDARDS, unified-design: sorties du perimetre 9 racines"
