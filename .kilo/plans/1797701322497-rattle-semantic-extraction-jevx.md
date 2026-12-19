@@ -268,23 +268,23 @@ Dans le modèle opérationnel ENV2, **RATL-X** explore le labyrinthe des chemins
 
 **Règle `rule-dom-empiricism`** : tout composant (`HOLMES`, `BATVERSE`, `JEVX`) interagissant avec une interface web ou un DOM doit exécuter une sonde CDP du DOM réel avant toute supposition sur sa structure. Ne jamais présumer d'attributs HTML sans preuve CDP préalable.
 
-## 15. Plan maître et sous-plans (rattachement `G.E.R.I.C.O.D.E.` — HYPOTHÉTIQUE)
+## 15. Plan maître et sous-plans (rattachement `Gericode` — HYPOTHÉTIQUE)
 
-**Statut :** `G.E.R.I.C.O.D.E.` n'est pas vérifié sur disque (non trouvé dans les recherches antérieures). Ce sous-plan est conditionnel à la confirmation de l'existence du repo et de ses points d'entrée.
+**Statut :** `Gericode` n'est pas vérifié sur disque (non trouvé dans les recherches antérieures). Ce sous-plan est conditionnel à la confirmation de l'existence du repo et de ses points d'entrée.
 
-Plutôt qu'un bloc unique, le plan se décompose en **un plan maître** et **trois sous-plans** rattachés au harness `G.E.R.I.C.O.D.E.` (sans recréer de couches `formule_*` non demandées) :
+Plutôt qu'un bloc unique, le plan se décompose en **un plan maître** et **trois sous-plans** rattachés au harness `Gericode` (sans recréer de couches `formule_*` non demandées) :
 
 * **Sous-plan A — Contrat ternaire (`JEVX` / `SYNX` / `SPLIT`)** : schémas d'entrée/sortie pour `dispatch`, `merge` et `transition_sync`, plus règle de rejet et marqueur de péremption.
 * **Sous-plan B — Boucle d'enquête (`RATL-X` + `HOLMES` + `BATVERSE`)** : format de trace (piste explorée, hypothèse causale, objection adverse, niveau de preuve), flux de validation avant routage.
-* **Sous-plan C — Câblage `G.E.R.I.C.O.D.E.` (mode `improve`)** : exposer les deux passes (audit/enquête puis arbitrage) comme consignes du mode `improve` partagé entre ENV2, VSIX et Desktop.
+* **Sous-plan C — Câblage `Gericode` (mode `improve`)** : exposer les deux passes (audit/enquête puis arbitrage) comme consignes du mode `improve` partagé entre ENV2, VSIX et Desktop.
 
 ## 16. Points de vigilance — non vérifié sur disque
 
 Ce qui suit repose sur le cadrage posé ici et **doit être vérifié sur disque avant toute écriture** :
 
-* Existence réelle des dépôts `G.E.R.I.C.O.D.E.` et `JEVX` dans `known_repositories.yaml` (JEVX confirmé via `mode-dispatcher.ps1`).
-* Existence de points d'entrée / API dans `G.E.R.I.C.O.D.E.` (causality engine, forensic, enquête).
-* Façon dont `G.E.R.I.C.O.D.E.` charge ses modes sans collision avec le mode `improve` déjà présent dans `kilo.jsonc`.
+* Existence réelle des dépôts `Gericode` et `JEVX` dans `known_repositories.yaml` (JEVX confirmé via `mode-dispatcher.ps1`).
+* Existence de points d'entrée / API dans `Gericode` (causality engine, forensic, enquête).
+* Façon dont `Gericode` charge ses modes sans collision avec le mode `improve` déjà présent dans `kilo.jsonc`.
 * Aucun de ces dépôts n'a été cloné, lu ou modifié dans le cadre de ce plan.
 * `HOLMES` et `BATVERSE` sont confirmés présents sur disque (`D:\DO\WEB\TOOLS\L4-TOOLS\HOLMES`, `D:\DO\WEB\TOOLS\L4-TOOLS\BATVERSE`) et référencés dans le SOT `L4-TOOLS.yaml`.
 
