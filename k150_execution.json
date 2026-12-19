@@ -1,0 +1,20 @@
+{
+  "k150_execution": {
+    "plan_id": "k150-registres-execution-20261219",
+    "plan_hash": "sha256:34BA2A84291FB80465725CC18CDFDC1C92356BF1D0B70FB3B82F5F49BF381ADC",
+    "executed_utc": "2026-12-19T03:23:00Z",
+    "session": "kilo-b",
+    "arbitre": "Geri",
+    "mode": "ecriture_registres_additif_unique",
+    "registre": "SKILLS",
+    "dossiers": 596,
+    "skill_md": 849,
+    "skills_index_hash": "sha256:74AB6A99C17820E757A4B57A1AF5E1D503722CE72D385C55526BEA69CB9FC548",
+    "registry_hash": "sha256:88B9D05A927856BDBD12FE841D87AA1E2F4F6323DCDBB1720C5378373419F165",
+    "ecriture": "additif_seulement",
+    "suppression": "aucune",
+    "push": "non_execute",
+    "merge": "non_execute",
+    "token_lu_publie": "aucun"
+  }
+}
