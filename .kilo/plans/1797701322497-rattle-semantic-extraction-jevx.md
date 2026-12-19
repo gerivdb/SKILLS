@@ -1,11 +1,11 @@
 ---
 type: PLAN
-version: "3.3.0"
+version: "3.4.0"
 status: implementation_ready
-date: "2026-12-19T19:45:00Z"
+date: "2026-12-19T19:55:00Z"
 intent_hash: 0xPLAN_RATL-X_TOPOLOGICAL_CORE_20261219
 author: Architect (Kilo)
-scope: RATL-X = core engine topologique Rattle + extraction sémantique vers JEVX/GeriCode + intégration TOPOS, CUBE-A, KEEL, TQL, DAX, M3 (Tree/Branch/Synapse/Driver/Loops/Cube), PRIMUS, WEBX + ontologie ternaire JEVX/SYNX/SPLIT + boucle d'enquête RATL-X/RHAI/HOLMES/BATVERSE/JEVX — aucun code Rattle natif n'est cloné, buildé ou intégré sur ENV2. Corrections appliquées : règles git-atomic-commit, hitl-clone-gate, explicit-path-compliance, no-silent-import-masking, rule-dom-empiricism, CUBE-A non déprécié, KEEL existant réutilisé, PRIMUS existant référencé, ontologie ternaire spécifiée, boucle d'enquête spécifiée, sous-plans A/B/C définis, HOLMES et BATVERSE intégrés comme adaptateurs RATL-X.
+scope: RATL-X = core engine topologique Rattle + extraction sémantique vers JEVX/GeriCode + intégration TOPOS, CUBE-A, KEEL, TQL, DAX, M3 (Tree/Branch/Synapse/Driver/Loops/Cube), PRIMUS, WEBX + ontologie ternaire JEVX/SYNX/SPLIT + boucle d'enquête RATL-X/RHAI/HOLMES/BATVERSE/JEVX — aucun code Rattle natif n'est cloné, buildé ou intégré sur ENV2. Corrections appliquées : règles git-atomic-commit, hitl-clone-gate, explicit-path-compliance, no-silent-import-masking, rule-dom-empiricism, CUBE-A non déprécié, KEEL existant réutilisé, PRIMUS existant référencé, ontologie ternaire spécifiée + étape d'implémentation, boucle d'enquête spécifiée, sous-plans A/B/C définis, HOLMES et BATVERSE intégrés comme adaptateurs RATL-X, RHAI ajouté comme script local KG-CAUSAL.
 plan_file: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797701322497-rattle-semantic-extraction-jevx.md
 ---
 
@@ -34,6 +34,7 @@ plan_file: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797701322497-rattle-sema
 | **PRIMUS** | L4-TOOLS | Index M3 TREE des ADR, référencé TOPOS, strate L4-TOOLS (dépôt M3 TREE existant) | `ADR\M3-TREE-ADR.md`, `0xSTD_M3_TREE_ADR_PRIMUS_20261123` |
 | **WEBX** | L2-PLATFORM | Consommateur via UNKERNEL-X wasm, proxy CDP, citoyens M3 (Tree/Branch/Synapse/Driver/Loops/Cube) | `PRD-MOC-WEBX-CDP-PROXY-UNKERNEL-X`, `atoms/m3-*.md` |
 | **M3 primitives** | L2-PLATFORM (unified-design/atoms) | M3 Tree (carte), Branch (itinéraire), Synapse (arêtes causales), Driver (moteur), Loops (boucles), Cube (projection 5D) | `atoms/m3-tree.md`, `m3-branch.md`, `m3-synapse.md`, `m3-driver-unified-referential.md` |
+| **RHAI** | L4-TOOLS (KG-CAUSAL/scripts) | Validation structurelle fichiers `.causal` (bijectivité, acyclicité, LCLOCK, VERSION) | `D:\DO\WEB\TOOLS\L4-TOOLS\KG-CAUSAL\scripts\rhai_validator.py` |
 
 **Conclusion** : PRIMUS est bien le dépôt M3 TREE (ADR `0xSTD_M3_TREE_ADR_PRIMUS_20261123`, strate L4-TOOLS, topos_node L4-TOOLS). Il s'appuie sur TOPOS comme fondement topologique et ne crée pas de carte parallèle. RATL-X ne recrée pas ce dépôt, il y ajoute un adaptateur.
 
@@ -220,6 +221,7 @@ PRIMUS est déjà le dépôt M3 TREE ADR (ADR `0xSTD_M3_TREE_ADR_PRIMUS_20261123
 | Utiliser `cube_a/homology.py` | Déprécié — utiliser `cube_a/cubical_persistence.py` + `cube_a/h1.py` |
 | Réinventer un moteur DAG | `keel_core/dag_engine.py::DagEngine` existe déjà — le réutiliser |
 | Créer PRIMUS comme dépôt M3 TREE | PRIMUS existe déjà (ADR `0xSTD_M3_TREE_ADR_PRIMUS_20261123`) |
+| RHAI comme repo séparé | RHAI est un script local (`D:\DO\WEB\TOOLS\L4-TOOLS\KG-CAUSAL\scripts\rhai_validator.py`), pas un repo à cloner. Déjà importé dans ROOTX et CURX. À ajouter à `known_repositories.yaml` si référencement formel requis. |
 
 ## 13. Ontologie ternaire autour de JEVX (`SYNX` / `SPLIT`) — SPÉCIFICATION À IMPLÉMENTER
 
@@ -237,6 +239,10 @@ Pour que la triade soit complète ontologiquement (et pas seulement un regroupem
 
 * **Tierce / médiation d'état** : si `SYNX` (convergence) et `SPLIT` (divergence) sont en tension, `JEVX` fait office de tiers arbitre, mais il manque souvent un **état neutre / tampon** (quarantaine ou rejet explicite) pour éviter qu'un `merge` raté ne boucle en `dispatch`.
 * **Réversibilité** : `dispatch` et `merge` sont symétriques sur le papier, mais la *synchronisation de transition* doit porter un marqueur de péremption (sinon l'anti-concept de `JEVX` devient la rigidité).
+
+**Étape d'implémentation suivante (à exécuter après validation HITL) :**
+
+* Créer les schémas d'entrée/sortie pour `dispatch`, `merge` et `transition_sync` dans `jevx-mode-hotswap.ps1` (`D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\.kilo\orchestrator\jevx-mode-hotswap.ps1`), avec règle de rejet et marqueur de péremption sur la synchronisation de transition. Max 3 fichiers liés, 1 commit.
 
 ## 14. Articulation `RATL-X` → `RHAI` → `HOLMES` → `BATVERSE` → `JEVX`
 
@@ -262,7 +268,9 @@ Dans le modèle opérationnel ENV2, **RATL-X** explore le labyrinthe des chemins
 
 **Règle `rule-dom-empiricism`** : tout composant (`HOLMES`, `BATVERSE`, `JEVX`) interagissant avec une interface web ou un DOM doit exécuter une sonde CDP du DOM réel avant toute supposition sur sa structure. Ne jamais présumer d'attributs HTML sans preuve CDP préalable.
 
-## 15. Plan maître et sous-plans (rattachement `G.E.R.I.C.O.D.E.`)
+## 15. Plan maître et sous-plans (rattachement `G.E.R.I.C.O.D.E.` — HYPOTHÉTIQUE)
+
+**Statut :** `G.E.R.I.C.O.D.E.` n'est pas vérifié sur disque (non trouvé dans les recherches antérieures). Ce sous-plan est conditionnel à la confirmation de l'existence du repo et de ses points d'entrée.
 
 Plutôt qu'un bloc unique, le plan se décompose en **un plan maître** et **trois sous-plans** rattachés au harness `G.E.R.I.C.O.D.E.` (sans recréer de couches `formule_*` non demandées) :
 
@@ -300,11 +308,12 @@ Aucune étape n'est exécutée tant que le préflight `Test-Path` ne retourne pa
 - Les chemins dans RATL-X sont absolus et explicites (pas de chemin relatif)
 - Les adaptateurs Python de RATL-X font fail hard sur tout import critique manquant (pas de try/except silencieux)
 - Toute supposition sur UNKERNEL-X est précédée d'une sonde CDP/DOM (rule-dom-empiricism)
-- L'ontologie ternaire `JEVX` / `SYNX` / `SPLIT` est spécifiée (section 13)
+- L'ontologie ternaire `JEVX` / `SYNX` / `SPLIT` est spécifiée (section 13) avec étape d'implémentation définie
 - La boucle d'enquête `RATL-X` → `RHAI` → `HOLMES` → `BATVERSE` → `JEVX` est spécifiée (section 14)
 - RHAI est identifié comme étape de validation structurelle (bijectivité, acyclicité, LCLOCK, VERSION) entre exploration et déduction (section 14)
 - `HOLMES` et `BATVERSE` sont vérifiés sur disque et intégrés comme adaptateurs RATL-X (section 14 et 16)
-- Les adaptateurs `adapters/holmes/README.md` et `adapters/batverse/README.md` sont créés dans RATL-X
+- Les adaptateurs `adapters/holmes/README.md` et `adapters/batverse/README.md` sont créés dans RATL-X et committés (L4-TOOLS `b5707595`)
+- Le plan v3.3.0 est committé dans SKILLS (`8512b23`) et poussé vers `origin/main`
 - Les sous-plans A, B, C sont spécifiés (section 15)
 - Le plan est finalisé et sauvegardé à `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797701322497-rattle-semantic-extraction-jevx.md`
 
