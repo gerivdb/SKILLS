@@ -1,11 +1,11 @@
 ---
 type: PLAN
-version: "3.5.0"
+version: "3.6.0"
 status: implementation_ready
-date: "2026-12-19T20:00:00Z"
+date: "2026-12-19T21:35:00Z"
 intent_hash: 0xPLAN_RATL-X_TOPOLOGICAL_CORE_20261219
 author: Architect (Kilo)
-scope: RATL-X = core engine topologique Rattle + extraction sémantique vers JEVX/GeriCode + intégration TOPOS, CUBE-A, KEEL, TQL, DAX, M3 (Tree/Branch/Synapse/Driver/Loops/Cube), PRIMUS, WEBX + ontologie ternaire JEVX/SYNX/SPLIT + boucle d'enquête RATL-X/RHAI/HOLMES/BATVERSE/JEVX + plan de tests et validation (sections 19.1-19.9) — aucun code Rattle natif n'est cloné, buildé ou intégré sur ENV2. Corrections appliquées : règles git-atomic-commit, hitl-clone-gate, explicit-path-compliance, no-silent-import-masking, rule-dom-empiricism, CUBE-A non déprécié, KEEL existant réutilisé, PRIMUS existant référencé, ontologie ternaire spécifiée + étape d'implémentation, boucle d'enquête spécifiée, sous-plans A/B/C définis, HOLMES et BATVERSE intégrés comme adaptateurs RATL-X, RHAI ajouté comme script local KG-CAUSAL, tests 19.1-19.9 définis.
+scope: RATL-X = core engine topologique Rattle + extraction sémantique vers JEVX/GeriCode + intégration TOPOS, CUBE-A, KEEL, TQL, DAX, M3 (Tree/Branch/Synapse/Driver/Loops/Cube), PRIMUS, WEBX + ontologie ternaire JEVX/SYNX/SPLIT + boucle d'enquête RATL-X/RHAI/HOLMES/BATVERSE/JEVX + plan de tests et validation (sections 19.1-19.9) + création de 5 nouveaux modes (intuition, deduction, causal-analyst, anomaly-detector, mode-orchestrator) + optimisation du hot-swap inter-modes — aucun code Rattle natif n'est cloné, buildé ou intégré sur ENV2. Corrections appliquées : règles git-atomic-commit, hitl-clone-gate, explicit-path-compliance, no-silent-import-masking, rule-dom-empiricism, CUBE-A non déprécié, KEEL existant réutilisé, PRIMUS existant référencé, ontologie ternaire spécifiée + étape d'implémentation, boucle d'enquête spécifiée, sous-plans A/B/C définis, HOLMES et BATVERSE intégrés comme adaptateurs RATL-X, RHAI ajouté comme script local KG-CAUSAL, tests 19.1-19.9 définis, 5 nouveaux modes spécifiés, optimisation hot-swap spécifiée.
 plan_file: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797701322497-rattle-semantic-extraction-jevx.md
 ---
 
@@ -570,9 +570,160 @@ Si un test échoue, s'arrêter et corriger avant de continuer.
 - `resultat` : `PASS` ou `FAIL` avec message d'erreur
 - `sortie_stdout` : sortie brute de la commande de test
 
----
+## 20. Création de 5 nouveaux modes — intuition, déduction, analyse causale, détection d'anomalies, orchestrateur de modes
 
-**Plan file** : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\.kilo\plans\1797701322497-rattle-semantic-extraction-jevx.md`
+### 20.1 Contexte et justification
+
+Les 21 modes actuels (7 standards + 14 ajoutés lors de cette session) couvrent l'audit, l'exécution, la documentation, le diagnostic et le déploiement. Aucun de ces modes n'est conçu pour :
+
+- **Intuition générative** : reconnaissance de patterns transverses, génération d'hypothèses ouvertes sans prémisse structurée, exploration de chemins possibles sans contrainte de preuve préalable.
+- **Déduction causale formelle** : construction et validation de DAG causaux, preuve par élimination, détection de trous topologiques, arêtes manquantes.
+- **Détection active d'anomalies** : écarts, contradictions, ruptures de preuve, cas limites, scénarios d'échec.
+- **Orchestration'apprenante des modes** : sélection du meilleur mode suivant selon le contexte ENV2, mémoire des séquences de switch réussies, optimisation du coût de basculement.
+
+Ces 5 nouveaux modes s'appuient sur les 130+ repos de DAX comme sources de preuves et de patterns (TOPOS, CUBE-A, KEEL, TQL, TALEX, VOLTX, LLUX, PLIX, MIMIR, KG-CAUSAL, HOLMES, BATVERSE, RHAI, ROOTX, etc.).
+
+### 20.2 Mode 1 : `intuition` (nouveau)
+
+| Attribut | Valeur |
+|----------|--------|
+| `kind` | `agent_definition` |
+| `vocation` | `exploration` |
+| `write_policy` | `read_only` |
+| `config_path` | `C:\Users\GG\.config\kilo\agents\intuition.md` |
+
+**Rôle :** Reconnaissance de patterns transverses (cross-repo), génération d'hypothèses ouvertes sans prémisse structurée, exploration de chemins possibles sans contrainte de preuve préalable. Alimenté par TALEX, VOLTX, PLIX, MIMIR et les 130+ repos de DAX.
+
+**Étapes d'implémentation :**
+1. Créer `C:\Users\GG\.config\kilo\agents\intuition.md` avec les consignes de reconnaissance de patterns et génération d'hypothèses.
+2. Créer `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\.kilo\identities\intuition.identity.json` (schéma agent-identity).
+3. Ajouter l'entrée `"intuition"` dans `C:\Users\GG\.config\kilo\kilo.jsonc` section `"modes"`.
+4. Ajouter l'entrée dans `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\L2-PLATFORM.yaml` (CHECK-1 hitl-clone-gate).
+5. Ajouter les transitions dans `mode-dispatcher.ps1` (matrice `ALLOWED_MODES` + `TRANSITIONS`).
+6. Tester selon la section 19 (tests 1-7 adaptés).
+
+### 20.3 Mode 2 : `deduction` (nouveau)
+
+| Attribut | Valeur |
+|----------|--------|
+| `kind` | `agent_definition` |
+| `vocation` | `reasoning` |
+| `write_policy` | `read_only` |
+| `config_path` | `C:\Users\GG\.config\kilo\agents\deduction.md` |
+
+**Rôle :** Raisonnement causal, preuve par élimination, déduction par l'absurde, construction de DAG causaux (KEEL `DagEngine`, CUBE-A `cubical_persistence`, TALEX `UnifiedSemanticGraph`, KG-CAUSAL).
+
+**Étapes d'implémentation :**
+1. Créer `C:\Users\GG\.config\kilo\agents\deduction.md`.
+2. Créer `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\.kilo\identities\deduction.identity.json`.
+3. Ajouter l'entrée `"deduction"` dans `kilo.jsonc`.
+4. Ajouter l'entrée dans `L2-PLATFORM.yaml`.
+5. Ajouter les transitions dans `mode-dispatcher.ps1`.
+6. Tester selon la section 19.
+
+### 20.4 Mode 3 : `causal-analyst` (nouveau)
+
+| Attribut | Valeur |
+|----------|--------|
+| `kind` | `agent_definition` |
+| `vocation` | `diagnostic` |
+| `write_policy` | `read_only` |
+| `config_path` | `C:\Users\GG\.config\kilo\agents\causal-analyst.md` |
+
+**Rôle :** Détection de lacunes causales, analyse de graphes causaux, identification de root causes, amplificateurs, sinks dans le multivers (BATVERSE `VerseCausalEngine`, HOLMES `CausalEngine`, KG-CAUSAL).
+
+**Étapes d'implémentation :**
+1. Créer `C:\Users\GG\.config\kilo\agents\causal-analyst.md`.
+2. Créer `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\.kilo\identities\causal-analyst.identity.json`.
+3. Ajouter l'entrée `"causal-analyst"` dans `kilo.jsonc`.
+4. Ajouter l'entrée dans `L2-PLATFORM.yaml`.
+5. Ajouter les transitions dans `mode-dispatcher.ps1`.
+6. Tester selon la section 19.
+
+### 20.5 Mode 4 : `anomaly-detector` (nouveau)
+
+| Attribut | Valeur |
+|----------|--------|
+| `kind` | `agent_definition` |
+| `vocation` | `audit` |
+| `write_policy` | `read_only` |
+| `config_path` | `C:\Users\GG\.config\kilo\agents\anomaly-detector.md` |
+
+**Rôle :** Détection d'écarts, contradictions, ruptures de preuve, cas limites, scénarios d'échec (BATVERSE `CriminalityTensor`, forensic adverse, ROOTX runners).
+
+**Étapes d'implémentation :**
+1. Créer `C:\Users\GG\.config\kilo\agents\anomaly-detector.md`.
+2. Créer `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\.kilo\identities\anomaly-detector.identity.json`.
+3. Ajouter l'entrée `"anomaly-detector"` dans `kilo.jsonc`.
+4. Ajouter l'entrée dans `L2-PLATFORM.yaml`.
+5. Ajouter les transitions dans `mode-dispatcher.ps1`.
+6. Tester selon la section 19.
+
+### 20.6 Mode 5 : `mode-orchestrator` (nouveau)
+
+| Attribut | Valeur |
+|----------|--------|
+| `kind` | `agent_definition` |
+| `vocation` | `orchestration` |
+| `write_policy` | `read_only` |
+| `config_path` | `C:\Users\GG\.config\kilo\agents\mode-orchestrator.md` |
+
+**Rôle :** Sélection du meilleur mode suivant selon le contexte ENV2, apprentissage des séquences de switch réussies, optimisation du coût de basculement, recommandation d'itinéraire de modes (JEVX comme exécution, ce mode comme cerveau de sélection). Maintient une matrice de transition apprise : `mode_courant -> mode_suivant -> score_de_succès -> contexte_déclencheur`.
+
+**Étapes d'implémentation :**
+1. Créer `C:\Users\GG\.config\kilo\agents\mode-orchestrator.md`.
+2. Créer `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\.kilo\identities\mode-orchestrator.identity.json`.
+3. Ajouter l'entrée `"mode-orchestrator"` dans `kilo.jsonc`.
+4. Ajouter l'entrée dans `L2-PLATFORM.yaml`.
+5. Ajouter les transitions dans `mode-dispatcher.ps1`.
+6. Tester selon la section 19.
+
+### 20.7 Optimisation du hot-swap inter-modes
+
+Le mode `mode-orchestrator` maintient une **matrice de transition apprise** stockée dans DAX (tables `proofs` et `wal_entries`) :
+
+```
+mode_courant -> mode_suivant -> score_de_succès -> contexte_déclencheur -> timestamp_utc
+```
+
+Cette matrice s'alimente à chaque switch JEVX réussi. Elle permet de recommander le mode suivant optimal sans passer par la résolution par mots-clés (Pattern Router actuelle), qui est trop restrictive.
+
+**Règles d'optimisation :**
+- Un mode ne peut basculer que vers un mode dans sa matrice `TRANSITIONS` (règle ontologique ternaire).
+- Le score de succès s'incrémente à chaque exécution réussie (pas d'erreur CDP, pas de rejet de transition).
+- Le mode `mode-orchestrator` peut proposer un mode différent de celui demandé par l'utilisateur si le score de succès est supérieur.
+- Chaque switch produit une preuve matérielle (hash SHA-256 + timestamp UTC) enregistrée dans DAX.
+
+### 20.8 Ordre d'implémentation des 5 modes
+
+| Ordre | Mode | Raison |
+|-------|------|--------|
+| 1 | `deduction` | Le mode le plus manquant pour la déduction formelle. S'appuie sur KEEL, CUBE-A, KG-CAUSAL existants. |
+| 2 | `intuition` | Complémentaire de déduction. S'appuie sur TALEX, VOLTX, PLIX, MIMIR. |
+| 3 | `causal-analyst` | Spécialise la déduction sur les graphes causaux (HOLMES, BATVERSE, KG-CAUSAL). |
+| 4 | `anomaly-detector` | Détection active d'anomalies (BATVERSE `CriminalityTensor`, ROOTX forensique). |
+| 5 | `mode-orchestrator` | Optimise le hot-swap entre tous les modes (apprend des séquences de switch). |
+
+### 20.9 Preuves matérielles requises (chaque nouveau mode)
+
+- Hash SHA-256 du fichier `.md` et du `.identity.json`
+- Timestamp UTC de création
+- Entrée dans le SOT `L2-PLATFORM.yaml`
+- Test de syntaxe PowerShell/Python selon le cas
+- Test d'import des dépendances critiques (règle `no-silent-import-masking`)
+- Test de la matrice de transitions dans `mode-dispatcher.ps1`
+
+### 20.10 Checklist de clôture du plan v3.6.0
+
+- [ ] 5 nouveaux modes créés dans `kilo.jsonc` (`intuition`, `deduction`, `causal-analyst`, `anomaly-detector`, `mode-orchestrator`)
+- [ ] 5 identités `.identity.json` créées dans `GeriCode/.kilo/identities/`
+- [ ] 5 entrées ajoutées dans `L2-PLATFORM.yaml` (SOT)
+- [ ] Matrice de transitions mise à jour dans `mode-dispatcher.ps1` pour les 5 nouveaux modes
+- [ ] Matrice de transition apprise implémentée dans `mode-orchestrator` (stockage DAX)
+- [ ] Tous les 7 tests existants (section 19) passent encore après ajout des 5 modes
+- [ ] Tests 1-7 adaptés pour chacun des 5 nouveaux modes (syntaxe, imports, boucle d'enquête, preuves DAX, ontologie ternaire)
+- [ ] Tous les commits respectent `git-atomic-commit` (max 3 fichiers par commit)
+- [ ] Tous les changements poussés vers les remotes (`gerivdb/GeriCode`, `gerivdb/SKILLS`, `gerivdb/L4-TOOLS`, `C:\Users\GG`)
 
 ---
 
