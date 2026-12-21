@@ -78,7 +78,7 @@ example:
   scenario_id: "scenario-001"
   prerequis_manquants:
     - type: "fichier"
-      description: "Fichier D:\\DO\\WEB\\TOOLS\L4-TOOLS\SKILLS\gate_metacohherence.py manquant"
+      description: 'Fichier D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\gate_metacohherence.py manquant'
       critique: true
     - type: "registre"
       description: "Registre CTULU bridge-registry.yaml non à jour"

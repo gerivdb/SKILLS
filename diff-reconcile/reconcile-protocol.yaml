@@ -35,7 +35,7 @@ read_write_policy:
 archive_policy:
   avant_ecriture:
     creer_sauvegarde: true
-    repertoire_sauvegarde: "D:\DO\WEB\TOOLS\L5-ARCHIVE\reconcile-backups"
+    repertoire_sauvegarde: 'D:\DO\WEB\TOOLS\L5-ARCHIVE\reconcile-backups'
     format_nom: "{fichier}_{timestamp_utc}.bak"
   retention_jours: 90
   verification_integrite:
