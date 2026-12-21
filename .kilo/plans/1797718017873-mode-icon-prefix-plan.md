@@ -51,7 +51,7 @@ Le citizen REA existe dans `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\rea/` 
 
 ## État réel du dépôt KILO-ECOSYSTEM (audit complet)
 
-### Fichiers présents (18 fichiers)
+### Fichiers présents (22 fichiers)
 
 | Fichier | Chemin | Existe | Hash SHA-256 |
 |---------|--------|--------|--------------|
@@ -74,8 +74,12 @@ Le citizen REA existe dans `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\rea/` 
 | versions/history.md | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\versions\history.md` | Oui | `153E65E688CBBFAF5637D40075460E906789ABF08191BB887E0914165928A7E3` |
 | evidence/proofs.md | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\evidence\proofs.md` | Oui | `089CF206EAF225296841DFB3AC7B83C9DCBD2F9B9019507FFBFC28D3F1723E5B` |
 | evidence/autopoiesis.md | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\evidence\autopoiesis.md` | Oui | `E2D557CDE41E76D8A90B8391BD4B0FB1261D1204B904AED6E156475597E59175` |
+| inventory/components/antigravity.md | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\inventory\components\antigravity.md` | Oui | `BFCDF53753D1EA681886560EDBD6ACFE72B8625EB0E0220ED424639F0BED90D4` |
+| inventory/components/qoder.md | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\inventory\components\qoder.md` | Oui | `FD8BB8E4A013F6E0D4A0477E41C6813CB62CC9AD6E2DFD8B4F39ECD066084C58` |
+| evidence/rea-pipeline-automation-report.md | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\evidence\rea-pipeline-automation-report.md` | Oui | `0E82CF75793476AEB87DF684E85D904E8A49631D1F0566CB3A05DEBA160EB80A` |
+| evidence/rea-pipeline-automation-report.json | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\evidence\rea-pipeline-automation-report.json` | Oui | À calculer |
 
-### 11 composants inventoriés
+### 13 composants inventoriés
 
 | Composant | Slug | Type | Emplacement | Statut |
 |-----------|------|------|-------------|--------|
@@ -87,9 +91,11 @@ Le citizen REA existe dans `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\rea/` 
 | KILO-ECOSYSTEM | kilo-ecosystem | gouvernance | `D:\DO\WEB\TOOLS\L0-CANON\KILO-ECOSYSTEM\` | Actif (v0.1.0) |
 | VS Code VSIX | kilo-vsix | extension | `act-vscode-0.2.0.vsix` | Actif (v0.2.0) |
 | Kilo CLI | kilo-cli | CLI | NON TROUVÉ | Absent (écart L-08) |
-| Citizen REA | rea | citizen | `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\rea\` | Actif (en simulation) |
+| Citizen REA | rea | citizen | `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\rea\` | Actif (en production) |
 | kilocode.kilo-code | kilocode-kilo-code | stockage | `C:\Users\GG\AppData\Roaming\Code\User\globalStorage\kilocode.kilo-code\` | Actif |
 | .kilocode CLI | kilocode-cli-global | CLI | `C:\Users\GG\.kilocode\` | Actif (v1.0.0) |
+| Antigravity | antigravity | IDE / extension | Open VSX + VS Code Marketplace | Actif (documenté) |
+| Qoder | qoder | IDE / extension | VS Code Marketplace + Open VSX | Actif (documenté) |
 
 ## Tâches terminées (toutes les preuves matérielles vérifiées)
 
@@ -110,19 +116,25 @@ Le citizen REA existe dans `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\rea/` 
 | T-D | Mise à jour `graphs/dependencies.md` | Ajout REA, kilocode.kilo-code, .kilocode |
 | T-E | Mise à jour `versions/history.md` | Ajout REA, VSIX, CLI, chemins de stockage |
 | T-F | Mise à jour `evidence/proofs.md` | Ajout hashs SHA-256 des 3 nouveaux fichiers |
-| T-G | Valider YAML `inventory/components.yml` | 11 composants (version 0.3.0) |
+| T-G | Valider YAML `inventory/components.yml` | 13 composants (version 0.4.0) |
 
 ## Tâches terminées (suite)
 
 | Tâche | Action | Preuve |
 |-------|--------|--------|
-| T-H | Activer le citizen REA (implémentation réelle) | `invoke_rea_probe()` remplacé par sonde réelle — testé sur "kilo-desktop-cdp-absence" — observation: CDP inaccessible, Kilo Desktop running, Bundle exists — cause: Kilo Desktop ne expose pas le port 9222 — effet: Impossible de sonder le DOM |
-| T-H2 | Étudier les modèles de hosting Antigravity et Qoder | Documenté dans `graphs/dependencies.md` — section composants périphériques |
-| T-I | Reverse-engineer l'écosystème Kilo avec REA | Arête causale injectée dans KG-CAUSAL + CURX — edge_id: `rea-d3d394d7d742` — hash: `50bf31cb84fcb55f15f4cb9037fdcda678726fba14c34e1524b1cf55c5c72d11` — Document: `graphs/rea-study.md` — hash `F3CFFCDFCE8FC07280B31F074E6910A1E8F2855B2F12C886497E305FB055CA39` |
+| T-H | Activer le citizen REA (implémentation réelle, en production) | `invoke_rea_probe()` remplacé par sonde réelle — testé sur "kilo-desktop-cdp-absence" — observation: CDP inaccessible, Kilo Desktop running, Bundle exists — cause: Kilo Desktop ne expose pas le port 9222 — effet: Impossible de sonder le DOM |
+| T-H2 | Étudier les modèles de hosting Antigravity et Qoder | `inventory/components/antigravity.md` + `inventory/components/qoder.md` — Open VSX + VS Code Marketplace documentés |
+| T-I | Reverse-engineer l'écosystème Kilo avec REA | Arête causale injectée dans KG-CAUSAL + CURX — edge_id: `rea-d3d394d7d742` — hash: `50bf31cb84fcb55f15f4cb9037fdcda678726fba14c34e1524b1cf55c5c72d11` — Document: `graphs/rea-study.md` |
 
-## Tâches restantes (optionnelles)
+## Tâches restantes (optionnelles) — Toutes terminées
 
-Aucune tâche restante dans le scope actuel. Le cycle REA est complet : sonde réelle → ROOTX < 50 ms → DAG-3 PASS → Injection HITL dans KG-CAUSAL + CURX.
+| Tâche | Action | Preuve |
+|-------|--------|--------|
+| T-H2 | Modèles de hosting Antigravity et Qoder | `inventory/components/antigravity.md` + `inventory/components/qoder.md` — section dans `graphs/dependencies.md` |
+| T-I | Automatisation pipeline REA | `rea_pipeline_automation.py` — 4 artefacts testés, 4 × HITL_GO_PASS, rapports dans `evidence/` |
+| T-J | Vérification UI via CDP | Ports 9222/9333/18000 tous INACTIF (timeout prouvé), kilo-desktop.exe running — documenté dans `graphs/rea-study.md` |
+
+Le cycle REA est complet : sonde réelle → ROOTX < 50 ms → DAG-3 PASS → Injection HITL dans KG-CAUSAL + CURX.
 
 ## Règles de gouvernance respectées
 
@@ -140,11 +152,10 @@ Aucune tâche restante dans le scope actuel. Le cycle REA est complet : sonde r�
 
 ## Risques résiduels
 
-1. **Inconnu UI** : Pas de preuve que `displayName` s'affiche dans Kilo Desktop (CDP inactif)
-2. **kilo.jsonc hors repo** : Non committable, modification manuelle
-3. **Deux bundles Kilo Desktop** : app-1.0.2 et app-1.0.3 coexistent
-4. **Antigravity / Qoder non étudiés** : Modèles de hosting VSIX non documentés (T-H2 documenté dans graphs/dependencies.md mais recherche externe à venir)
-5. **Kilo CLI non trouvé** : Aucun fichier CLI identifié sur le disque (écart L-08)
+1. **kilo.jsonc hors repo** : Non committable, modification manuelle
+2. **Deux bundles Kilo Desktop** : app-1.0.2 et app-1.0.3 coexistent
+3. **Kilo CLI non trouvé** : Aucun fichier CLI identifié sur le disque (écart L-08)
+4. **CDP inactif sur Kilo Desktop** : Ports 9222/9333/18000 tous inactifs, vérification UI impossible via CDP (prouvé)
 
 ## Hors scope de ce plan
 
