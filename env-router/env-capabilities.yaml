@@ -1,0 +1,100 @@
+---
+# Schéma des capacités par ENV — Env Router
+# Version: 1.0.0
+# IntentHash: 0xENV_CAPABILITIES_V1_20261221
+# Date: 2026-12-21
+#
+# Déclare les capacités de chaque environnement (ENV2, ENV3, ENV6).
+# Le routeur utilise ce schéma pour refuser toute action non supportée
+# par la cible courante (ex. pas de shell local depuis ENV3).
+
+schema_version: "1.0.0"
+intent_hash: 0xENV_CAPABILITIES_V1_20261221
+created_utc: "2026-12-21T18:25:00Z"
+
+environments:
+  ENV2:
+    name: "ENV2 — Exécution locale (HP Z600)"
+    stratum: "execution_locale"
+    shell_local:
+      autorise: true
+      commande_autorisee: ["cmd /c", "bash -c", "python", "git", "zig"]
+      commande_interdite: ["pwsh -Command", "pwsh -File", "powershell -Command", "Read-Host", "pause"]
+    lecture_disque:
+      autorise: true
+      chemins_autorises: ["C:\\DevTools", "D:\\DO\\WEB"]
+    ecriture_disque:
+      autorise: true
+      chemins_autorises: ["C:\\DevTools", "D:\\DO\\WEB"]
+      interdits: ["L0-CANON", "NEXUS"]  # sauf registres autorisés comme SOT
+    ecriture_registre:
+      autorise: false
+      raison: "BDCP — clapet réseau fermé par défaut"
+    modification_notes:
+      autorise: false
+      raison: "Pas de réconciliation automatique sans validation explicite"
+    window_hidden:
+      obligatoire: true
+      creationflag: "CREATE_NO_WINDOW"
+    gpu_inviolable:
+      cpu_only: true
+      fermi_inutilisable: true
+
+  ENV3:
+    name: "ENV3 — Planification / mémoire cloud"
+    stratum: "planification"
+    shell_local:
+      autorise: false
+      raison: "Aucune exécution locale depuis ENV3"
+    lecture_disque:
+      autorise: false
+      raison: "ENV3 n'a pas d'accès disque local ENV2"
+    ecriture_disque:
+      autorise: false
+      raison: "Pas d'écriture disque depuis ENV3"
+    ecriture_registre:
+      autorise: false
+    modification_notes:
+      autorise: false
+    window_hidden:
+      obligatoire: false
+    gpu_inviolable:
+      cpu_only: true
+      fermi_inutilisable: true
+
+  ENV6:
+    name: "ENV6 — Playground / bac à sable"
+    stratum: "playground"
+    shell_local:
+      autorise: true
+      commande_autorisee: ["python", "git", "bash -c"]
+      commande_interdite: ["pwsh -Command", "pwsh -File", "Read-Host"]
+    lecture_disque:
+      autorise: true
+      chemins_autorises: ["C:\\DevTools", "D:\\DO\\WEB"]
+    ecriture_disque:
+      autorise: true
+      chemins_autorises: ["C:\\Users\\GG\\AppData\\Local\\Temp\\kilo"]
+    ecriture_registre:
+      autorise: false
+    modification_notes:
+      autorise: false
+    window_hidden:
+      obligatoire: true
+    gpu_inviolable:
+      cpu_only: true
+      fermi_inutilisable: true
+
+# ---------------------------------------------------------------------------
+# Règles de routage
+# ---------------------------------------------------------------------------
+routing_rules:
+  - id: RR-1
+    name: "Refus par défaut"
+    description: "Toute action non explicitement autorisée est refusée."
+  - id: RR-2
+    name: "Coherence ENV"
+    description: "Une action demandée sur ENV2 ne peut pas être exécutée depuis ENV3 sans handover explicite."
+  - id: RR-3
+    name: "Shell-Only"
+    description: "Interdiction absolue de pwsh -Command / pwsh -File / Read-Host. Utiliser cmd /c wrapper."
