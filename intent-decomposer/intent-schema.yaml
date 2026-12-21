@@ -1,0 +1,127 @@
+---
+# Schéma canonique du contrat d'intention — Intent Decomposer
+# Version: 1.0.0
+# IntentHash: 0xINTENT_SCHEMA_V1_20261221
+# Date: 2026-12-21
+#
+# Ce schéma définit le contrat d'entrée/sortie du parseur d'intention déclarative.
+# Il sépare ce qui est explicitement demandé de ce qui est implicite, sans inventer
+# d'IDs ni de chemins. Ne doit pas combler les trous par estimation.
+
+schema_version: "1.0.0"
+intent_hash: 0xINTENT_SCHEMA_V1_20261221
+created_utc: "2026-12-21T18:15:00Z"
+
+# ---------------------------------------------------------------------------
+# SECTION 1 — Contrat d'entrée (ce que le parseur reçoit)
+# ---------------------------------------------------------------------------
+input_contract:
+  raw_prompt:
+    type: string
+    required: true
+    description: "Prompt brut tel que fourni par l'utilisateur"
+  context:
+    type: object
+    required: false
+    description: "Contexte optionnel (fichiers lus, sessions précédentes, etc.)"
+    default: {}
+  target_env:
+    type: string
+    required: false
+    description: "Environnement cible (ENV2 | ENV3 | ENV6)"
+    default: "ENV2"
+    allowed_values: ["ENV2", "ENV3", "ENV6"]
+
+# ---------------------------------------------------------------------------
+# SECTION 2 — Contrat de sortie (ce que le parseur produit)
+# ---------------------------------------------------------------------------
+output_contract:
+  intent_id:
+    type: string
+    required: true
+    description: "Identifiant unique de l'intention (UUID v4)"
+  timestamp_utc:
+    type: string
+    required: true
+    description: "Horodatage ISO-8601 UTC de la décomposition"
+  explicit:
+    type: object
+    required: true
+    description: "Ce qui est explicitement demandé dans le prompt"
+    fields:
+      - objectif
+      - livrable_precise
+      - perimètre
+      - fichiers_cibles
+  implicit:
+    type: object
+    required: true
+    description: "Ce qui est implicite, déduit mais non explicitement demandé"
+    fields:
+      - dépendances_non_dites
+      - prérequis_environnement
+      - invariants_applicables
+  prerequis_de_preuve:
+    type: array
+    required: true
+    description: "Liste des preuves matérielles requises (hash SHA-256, timestamp, etc.)"
+    items:
+      type: object
+      fields:
+        - type_de_preuve
+        - chemin_cible
+        - methode_de_verification
+  lacunes_autorisees:
+    type: array
+    required: true
+    description: "Ce qui est déduit mais NON vérifié (à ne pas combler par estimation)"
+    items:
+      type: string
+  critere_arret:
+    type: object
+    required: true
+    description: "Condition sous laquelle le parseur s'arrête sans combler les trous"
+    fields:
+      - condition_bloquante
+      - alternative_directe
+
+# ---------------------------------------------------------------------------
+# SECTION 3 — Règles de décomposition
+# ---------------------------------------------------------------------------
+decomposition_rules:
+  - id: R1
+    name: "Pas d'invention d'IDs"
+    description: "Interdit d'inventer des intent_hash, wallet_reference, lock_file, etc."
+  - id: R2
+    name: "Pas d'invention de chemins"
+    description: "Interdit de construire des chemins par défaut. Tout chemin doit être explicite ou marqué comme manquant."
+  - id: R3
+    name: "Pas de comblement par estimation"
+    description: "Interdit de combler les trous implicites par une estimation. Les lacunes doivent être listées explicitement."
+  - id: R4
+    name: "Séparation explicite / implicite"
+    description: "Chaque élément doit être classé soit dans explicit, soit dans implicit, jamais dans les deux."
+  - id: R5
+    name: "Critère d'arrêt non négociable"
+    description: "Si une lacune critique bloque l'exécution, le parseur s'arrête et retourne la liste des prérequis manquants."
+
+# ---------------------------------------------------------------------------
+# SECTION 4 — Format de preuve matérielle
+# ---------------------------------------------------------------------------
+proof_format:
+  hash_sha256:
+    type: string
+    required: true
+    description: "Empreinte SHA-256 du texte brut du contrat"
+  timestamp_utc:
+    type: string
+    required: true
+    description: "Horodatage ISO-8601 UTC de la création du contrat"
+  files_modified:
+    type: array
+    required: false
+    description: "Liste des fichiers modifiés par le parseur (doit être vide s'il n'y a pas d'écriture)"
+  exit_code:
+    type: integer
+    required: true
+    description: "0 = succès, 1 = blocage (lacunes critiques non résolues)"
