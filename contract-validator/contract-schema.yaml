@@ -1,0 +1,200 @@
+---
+# Schéma de contrat unifié — Contract Validator
+# Version: 1.0.0
+# IntentHash: 0xCONTRACT_SCHEMA_V1_20261221
+# Date: 2026-12-21
+#
+# Schéma de contrat agnostique réutilisable par tous les registres :
+# CTULU, NEXUS, LOOPX, VEX, intent-decomposer, env-router, etc.
+#
+# Rôle : validateur de contrat qui empêche l'inférence silencieuse sur
+# des champs absents. Rejet par défaut sur champ manquant.
+
+schema_version: "1.0.0"
+intent_hash: 0xCONTRACT_SCHEMA_V1_20261221
+created_utc: "2026-12-21T18:30:00Z"
+
+# ---------------------------------------------------------------------------
+# SECTION 1 — Champs obligatoires de tout contrat
+# ---------------------------------------------------------------------------
+required_fields:
+  - name: "schema_version"
+    type: "string"
+    description: "Version du schéma utilisé"
+  - name: "intent_hash"
+    type: "string"
+    description: "IntentHash canonique (doit commencer par 0x)"
+  - name: "created_utc"
+    type: "string"
+    description: "Horodatage ISO-8601 UTC de création"
+  - name: "hash_sha256"
+    type: "string"
+    description: "Empreinte SHA-256 du contenu brut du contrat"
+  - name: "exit_code"
+    type: "integer"
+    description: "0 = succès, 1 = blocage, 2 = erreur fatale"
+
+# ---------------------------------------------------------------------------
+# SECTION 2 — Champs par type de contrat
+# ---------------------------------------------------------------------------
+contract_types:
+  intent_contract:
+    description: "Contrat d'entrée/sortie du parseur d'intention"
+    fields:
+      - name: "timestamp_utc"
+        type: "string"
+        required: true
+      - name: "explicit"
+        type: "object"
+        required: true
+        subfields:
+          - "objectif"
+          - "livrable_precise"
+          - "perimetre"
+          - "fichiers_cibles"
+      - name: "implicit"
+        type: "object"
+        required: true
+        subfields:
+          - "dependances_non_dites"
+          - "prerequis_environnement"
+          - "invariants_applicables"
+      - name: "prerequis_de_preuve"
+        type: "array"
+        required: true
+      - name: "lacunes_autorisees"
+        type: "array"
+        required: true
+      - name: "critere_arret"
+        type: "object"
+        required: true
+        subfields:
+          - "condition_bloquante"
+          - "alternative_directe"
+      - name: "proof_format"
+        type: "object"
+        required: true
+
+  env_route_contract:
+    description: "Contrat de routage d'environnement"
+    fields:
+      - name: "timestamp_utc"
+        type: "string"
+        required: true
+      - name: "route"
+        type: "string"
+        required: true
+        allowed_values: ["autorise", "blocked"]
+      - name: "target_env"
+        type: "string"
+        required: true
+        allowed_values: ["ENV2", "ENV3", "ENV6"]
+      - name: "shell_local_autorise"
+        type: "boolean"
+        required: true
+      - name: "ecriture_disque_autorise"
+        type: "boolean"
+        required: true
+      - name: "modification_notes_autorise"
+        type: "boolean"
+        required: true
+      - name: "ecriture_registre_autorise"
+        type: "boolean"
+        required: true
+      - name: "blocked_reasons"
+        type: "array"
+        required: true
+      - name: "hash_sha256"
+        type: "string"
+        required: true
+      - name: "exit_code"
+        type: "integer"
+        required: true
+
+  blockage_report_contract:
+    description: "Contrat de rapport de blocage"
+    fields:
+      - name: "timestamp_utc"
+        type: "string"
+        required: true
+      - name: "scenario_id"
+        type: "string"
+        required: true
+      - name: "prerequis_manquants"
+        type: "array"
+        required: true
+      - name: "alternative_directe"
+        type: "string"
+        required: true
+      - name: "statut"
+        type: "string"
+        required: true
+        allowed_values: ["deduit", "verifie"]
+      - name: "hash_sha256"
+        type: "string"
+        required: true
+
+  diff_propose_contract:
+    description: "Contrat de diff proposé (sans écriture)"
+    fields:
+      - name: "timestamp_utc"
+        type: "string"
+        required: true
+      - name: "fichier_cible"
+        type: "string"
+        required: true
+      - name: "diff_contenu"
+        type: "string"
+        required: true
+      - name: "ecriture_reelle"
+        type: "boolean"
+        required: true
+        allowed_values: [false]
+      - name: "hash_sha256"
+        type: "string"
+        required: true
+
+  checkpoint_contract:
+    description: "Contrat de checkpoint LOOPX"
+    fields:
+      - name: "timestamp_utc"
+        type: "string"
+        required: true
+      - name: "etape_courante"
+        type: "string"
+        required: true
+      - name: "etat_fige"
+        type: "object"
+        required: true
+      - name: "prerequis_restants"
+        type: "array"
+        required: true
+      - name: "hash_reprise"
+        type: "string"
+        required: true
+      - name: "hash_sha256"
+        type: "string"
+        required: true
+
+# ---------------------------------------------------------------------------
+# SECTION 3 — Règles de validation
+# ---------------------------------------------------------------------------
+validation_rules:
+  - id: VR-1
+    name: "Rejet par défaut sur champ manquant"
+    description: "Tout champ requis manquant entraîne un rejet (exit_code = 1)."
+  - id: VR-2
+    name: "IntentHash obligatoire et format 0x"
+    description: "Le champ intent_hash doit être présent et commencer par 0x."
+  - id: VR-3
+    name: "Hash SHA-256 obligatoire"
+    description: "Le champ hash_sha256 doit être présent et être un hash SHA-256 valide (64 caractères hexadécimaux)."
+  - id: VR-4
+    name: "Horodatage ISO-8601 UTC"
+    description: "Tous les champs timestamp_utc et created_utc doivent être au format ISO-8601 UTC."
+  - id: VR-5
+    name: "Pas d'inférence silencieuse"
+    description: "Interdit de déduire ou combler un champ absent. Le champ doit être présent ou le contrat est rejeté."
+  - id: VR-6
+    name: "Pas de try/except silencieux sur les imports"
+    description: "Tout import manquant doit provoquer un arrêt immédiat (fail hard)."
