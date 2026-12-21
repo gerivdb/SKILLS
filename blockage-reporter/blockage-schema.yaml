@@ -1,0 +1,88 @@
+---
+# Schéma de rapport de blocage — Blockage Reporter
+# Version: 1.0.0
+# IntentHash: 0xBLOCKAGE_SCHEMA_V1_20261221
+# Date: 2026-12-21
+#
+# Définit la structure d'un rapport de blocage structuré :
+# inventaire des prérequis manquants, alternative directe,
+# statut « déduit vs vérifié ».
+#
+# Rôle : empêche le modèle de combler les trous par estimation.
+# Fournit un critère d'arrêt non négociable (pas de « fait » sans trace
+# ou livrable relu).
+
+schema_version: "1.0.0"
+intent_hash: 0xBLOCKAGE_SCHEMA_V1_20261221
+created_utc: "2026-12-21T18:40:00Z"
+
+# ---------------------------------------------------------------------------
+# SECTION 1 — Structure du rapport de blocage
+# ---------------------------------------------------------------------------
+blockage_report:
+  required_fields:
+    - name: "timestamp_utc"
+      type: "string"
+      description: "Horodatage ISO-8601 UTC du rapport"
+    - name: "scenario_id"
+      type: "string"
+      description: "Identifiant du scénario (UUID ou référence explicite)"
+    - name: "prerequis_manquants"
+      type: "array"
+      description: "Inventaire des prérequis manquants pour exécuter la tâche"
+      items:
+        type: "object"
+        fields:
+          - name: "type"
+            type: "string"
+            description: "Type de prérequis manquant (fichier, compétence, registre, accès, etc.)"
+          - name: "description"
+            type: "string"
+            description: "Description du prérequis manquant"
+          - name: "critique"
+            type: "boolean"
+            description: "Si vrai, le prérequis est bloquant (arrêt immédiat)"
+    - name: "alternative_directe"
+      type: "string"
+      description: "Alternative la plus directe si bloqué (ex. autre chemin, autre outil, autre approche)"
+    - name: "statut"
+      type: "string"
+      description: "Statut du rapport"
+      allowed_values: ["deduit", "verifie"]
+    - name: "hash_sha256"
+      type: "string"
+      description: "Empreinte SHA-256 du contenu brut du rapport"
+
+# ---------------------------------------------------------------------------
+# SECTION 2 — Règles du rapport de blocage
+# ---------------------------------------------------------------------------
+blockage_rules:
+  - id: BR-1
+    name: "Pas de comblement par estimation"
+    description: "Interdit de combler un prérequis manquant par une estimation. Le prérequis doit être listé explicitement."
+  - id: BR-2
+    name: "Critère d'arrêt non négociable"
+    description: "Si un prérequis critique est manquant, le rapport doit indiquer l'arrêt immédiat avec alternative directe."
+  - id: BR-3
+    name: "Statut déduit vs vérifié"
+    description: "Le statut doit être 'deduit' (déduit sans preuve) ou 'verifie' (vérifié par preuve brute). Jamais ambigu."
+  - id: BR-4
+    name: "Hash SHA-256 obligatoire"
+    description: "Chaque rapport doit être accompagné de son empreinte SHA-256 pour preuve d'intégrité."
+
+# ---------------------------------------------------------------------------
+# SECTION 3 — Exemple de rapport de blocage
+# ---------------------------------------------------------------------------
+example:
+  timestamp_utc: "2026-12-21T18:40:00Z"
+  scenario_id: "scenario-001"
+  prerequis_manquants:
+    - type: "fichier"
+      description: "Fichier D:\\DO\\WEB\\TOOLS\L4-TOOLS\SKILLS\gate_metacohherence.py manquant"
+      critique: true
+    - type: "registre"
+      description: "Registre CTULU bridge-registry.yaml non à jour"
+      critique: false
+  alternative_directe: "Créer le fichier manquant avant de poursuivre, ou utiliser une autre approche d'audit"
+  statut: "deduit"
+  hash_sha256: "placeholder"
