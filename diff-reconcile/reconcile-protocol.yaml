@@ -1,0 +1,73 @@
+---
+# Protocole de réconciliation — Diff Reconcile
+# Version: 1.0.0
+# IntentHash: 0xRECONCILE_PROTOCOL_V1_20261221
+# Date: 2026-12-21
+#
+# Politique de lecture/écriture à la demande, archivage des anciennes versions.
+# Pas de réconciliation automatique sans confirmation explicite.
+
+schema_version: "1.0.0"
+intent_hash: 0xRECONCILE_PROTOCOL_V1_20261221
+created_utc: "2026-12-21T18:45:00Z"
+
+# ---------------------------------------------------------------------------
+# SECTION 1 — Politique de lecture/écriture
+# ---------------------------------------------------------------------------
+read_write_policy:
+  lecture:
+    autorisee: true
+    description: "Lecture libre de tout fichier du workspace"
+  ecriture:
+    autorisee: false
+    description: "Écriture interdite par défaut — nécessite validation explicite"
+    conditions:
+      - "Le fichier cible doit exister ou être explicitement créé"
+      - "Un diff proposé doit être généré avant toute écriture"
+      - "Validation explicite requise avant commit"
+  reconciliation_automatique:
+    autorisee: false
+    description: "Interdiction de réconcilier automatiquement sans confirmation"
+
+# ---------------------------------------------------------------------------
+# SECTION 2 — Archivage des anciennes versions
+# ---------------------------------------------------------------------------
+archive_policy:
+  avant_ecriture:
+    creer_sauvegarde: true
+    repertoire_sauvegarde: "D:\DO\WEB\TOOLS\L5-ARCHIVE\reconcile-backups"
+    format_nom: "{fichier}_{timestamp_utc}.bak"
+  retention_jours: 90
+  verification_integrite:
+    hash_sha256_requis: true
+
+# ---------------------------------------------------------------------------
+# SECTION 3 — Protocole de diff proposé
+# ---------------------------------------------------------------------------
+diff_protocol:
+  generation:
+    mode: "lecture_seule"
+    description: "Le diff est généré sans modifier le fichier cible"
+  validation:
+    explicite: true
+    description: "Validation requise avant toute application du diff"
+  application:
+    automatique: false
+    description: "Pas d'application automatique — confirmation utilisateur requise"
+
+# ---------------------------------------------------------------------------
+# SECTION 4 — Règles du protocole
+# ---------------------------------------------------------------------------
+rules:
+  - id: RP-1
+    name: "Zéro écriture implicite"
+    description: "Aucune écriture sur disque sans validation explicite préalable."
+  - id: RP-2
+    name: "Diff avant écriture"
+    description: "Un diff doit être généré et présenté avant toute modification de fichier."
+  - id: RP-3
+    name: "Sauvegarde avant écrasement"
+    description: "Toute écrasement de fichier doit être précédée d'une sauvegarde avec hash SHA-256."
+  - id: RP-4
+    name: "Pas de réconciliation silencieuse"
+    description: "Interdit de réconcilier des versions sans confirmation explicite de l'utilisateur."
