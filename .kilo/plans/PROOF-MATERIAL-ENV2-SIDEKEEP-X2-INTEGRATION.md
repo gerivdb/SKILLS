@@ -155,10 +155,47 @@
 
 ## 6. Preuve matérielle globale
 
-- **Hash global de synthèse :** `66dfa49a69ff6c0b213c709470707e518dacaa708e9e56e888ebedbad63260f4`
+- **Hash global de synthèse (fichiers ENV2 + SOT) :** `66dfa49a69ff6c0b213c709470707e518dacaa708e9e56e888ebedbad63260f4`
+- **Hash global des fichiers unified-design :** `7a73718e4a4156305561196b714c5a52bb6edaba1f2744f7296c63bdee0b352f`
 - **Algorithme :** SHA-256
-- **Timestamp UTC :** 2026-12-22T05:03:32.6090373Z
-- **Fichiers inclus dans la synthèse :** 49 fichiers
+- **Timestamp UTC (premières preuves) :** 2026-12-22T05:03:32.6090373Z
+- **Timestamp UTC (corrections lacunes) :** 2026-12-22T05:20:00Z
+- **Fichiers inclus dans la synthèse ENV2 :** 49 fichiers
+- **Preuves DAX insérées :** 42 entrées dans table `proofs`
+- **Preuves RAGX stockées :** 1 fichier source + 1 entrée WAL 0x243
+- **Note RAGX unified-design :** 1 fichier (7 atoms + 9 designs + 3 fichiers transverses)
+
+---
+
+## 7. Corrections des lacunes restantes (CA-004 à CA-009)
+
+| ID | Lacune | Statut | Action | Preuve |
+|----|--------|--------|--------|--------|
+| CA-004 | Preuve RAGX manquante | ✅ RÉSOLU | Stockage dans `vaults/ragx-governance/sources/proof-sidekeep-x2-env2-integration-20261222.json` + entrée WAL 0x243 | Hash RAGX: `66dfa49a69ff6c0b213c709470707e518dacaa708e9e56e888ebedbad63260f4` |
+| CA-006 | Preuve DAX partielle | ✅ RÉSOLU | 42 entrées hash SHA-256 par fichier dans table `proofs` de DAX | Timestamp: 2026-12-22T05:14:41Z |
+| CA-007 | Incohérence nommage | ✅ DOCUMENTÉ | Note RAGX `notes/ca007-naming-consistency.md` | Conformité `design.schema.json` (pattern `^[a-z0-9-]+$`) |
+| CA-008 | Hash unified-design manquant | ✅ RÉSOLU | Note RAGX `notes/unified-design-hashes-*.md` avec hash de 19 fichiers | Hash global: `7a73718e4a4156305561196b714c5a52bb6edaba1f2744f7296c63bdee0b352f` |
+| CA-009 | Plan non committé | ✅ RÉSOLU | Commit git `346900a` dans repo SKILLS | Fichiers: plan, preuve matérielle, tests d'intégration |
+| CA-010 | Validation designs schéma | ✅ RÉSOLU | 9/9 designs validés contre `design.schema.json` | Rapport de validation |
+
+---
+
+## 8. État final des lacunes causales
+
+Toutes les 10 lacunes causales identifiées sont désormais résolues ou documentées :
+
+| ID | Gravité | Statut |
+|----|---------|--------|
+| CA-001 | Élevée | ✅ RÉSOLU (git init 4 repos) |
+| CA-002 | Élevée | ✅ RÉSOLU (4 ADRs créés) |
+| CA-003 | Moyenne | ✅ RÉSOLU (TOPOS mis à jour) |
+| CA-004 | Élevée | ✅ RÉSOLU (preuve RAGX stockée) |
+| CA-005 | Moyenne | ✅ RÉSOLU (VEX citizen déclaré) |
+| CA-006 | Moyenne | ✅ RÉSOLU (42 preuves DAX) |
+| CA-007 | Faible | ✅ DOCUMENTÉ (note RAGX) |
+| CA-008 | Moyenne | ✅ RÉSOLU (hash unified-design) |
+| CA-009 | Moyenne | ✅ RÉSOLU (commit git) |
+| CA-010 | Faible | ✅ RÉSOLU (9 designs validés) |
 
 ---
 
