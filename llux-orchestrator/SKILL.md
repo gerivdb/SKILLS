@@ -35,6 +35,11 @@ Arrête l'instance LLUX et libère le verrou VEX.
 - Libère le fichier de verrou `.kilo\locks\llux-inference-citizen.lock`
 - Génère une preuve matérielle finale
 
+### ragx
+Intégration RAGX : génère une réponse augmentée via l'API HTTP LLUX.
+- Invoque `scripts/ragx_inference.ps1` (lecture contexte, appel POST /v1/chat/completions, écriture WAL RAGX)
+- Génère une preuve matérielle via `scripts/proof_material.ps1`
+
 ## Invariants respectés
 
 | ID | Invariant | Application |
