@@ -5,12 +5,12 @@ Construit le graphe NetworkX DiGraph G(V,E) depuis la structure NEXUS. Noeuds: r
 
 ## Outil CTULU
 - **Package**: `graph_builder` (PRD-082)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\graph-builder\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/graph-builder/`
 - **CLI**: `graph-builder --nexus <NEXUS_path> --out graphs/ [--dry-run] [--wal] [--output json|text]`
 
 ## Contrat CLI (PRD-019)
 ```bash
-graph-builder --nexus D:\DO\WEB\TOOLS\L1-INFRA\NEXUS --out graphs/ --output json
+graph-builder --nexus ${ECOS_ROOT}/L1-INFRA/NEXUS --out graphs/ --output json
 ```
 
 ## Types de noeuds

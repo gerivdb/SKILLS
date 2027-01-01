@@ -57,7 +57,7 @@ Ce skill s'active quand :
 ### Étape 2 — Encapsulation standardisée
 
 ```
-→ Créer le répertoire de l'outil sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\minimax-mcp\tools\
+→ Créer le répertoire de l'outil sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/minimax-mcp/tools/
 → Générer la définition de l'outil (input, output, handler, schema)
 → Lier l'outil à un skill existant dans skills-index.json (si applicable)
 → Vérifier que tous les chemins sont absolus et explicites

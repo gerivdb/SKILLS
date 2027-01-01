@@ -48,10 +48,10 @@ Ingester les metadonnees de tous les repos actifs, construire le graphe de depen
 
 ```powershell
 # Charger TOPOS
-$topos = Get-Content "D:\DO\WEB\TOOLS\L1-INFRA\TOPOS\repo-manifest.yaml" -Raw | ConvertFrom-Yaml
+$topos = Get-Content "${ECOS_ROOT}/L1-INFRA/TOPOS/repo-manifest.yaml" -Raw | ConvertFrom-Yaml
 
 # Charger GOVERNANCE-HUB
-$repos = Get-Content "D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\known_repositories.yaml" -Raw | ConvertFrom-Yaml
+$repos = Get-Content "${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/known_repositories.yaml" -Raw | ConvertFrom-Yaml
 ```
 
 ### Etape 2 — Ingester les repos
@@ -84,8 +84,8 @@ graphe:
 
 ### Etape 4 — Mettre a jour l'index
 
-- Sauvegarder le graphe dans `D:\DO\WEB\TOOLS\L4-TOOLS\N243\data\graph.yaml`
-- Mettre a jour les embeddings dans `D:\DO\WEB\TOOLS\L4-TOOLS\N243\data\embeddings.json`
+- Sauvegarder le graphe dans `${ECOS_ROOT}/L4-TOOLS/N243/data/graph.yaml`
+- Mettre a jour les embeddings dans `${ECOS_ROOT}/L4-TOOLS/N243/data/embeddings.json`
 - Logger dans WAL
 
 ## Criteres
@@ -108,4 +108,4 @@ graphe:
 - `TOPOS/repo-manifest.yaml`
 - `GOVERNANCE-HUB/known_repositories.yaml`
 - `ONTOLOGY/ONTOLOGY.yaml`
-- `D:\DO\WEB\TOOLS\L4-TOOLS\N243\`
+- `${ECOS_ROOT}/L4-TOOLS/N243/`

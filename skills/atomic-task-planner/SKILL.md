@@ -63,7 +63,7 @@ SLM execution requires atomic steps (1 tool call, <=150 tokens). This skill deco
 {
   "template": "deployment",
   "steps": [
-    {"tool": "write", "target": "C:\\DevTools\\source_file", "verify": "Test-Path"},
+    {"tool": "write", "target": "${DEVTOOLS_HUB}//source_file", "verify": "Test-Path"},
     {"tool": "bash", "command": "Copy-Item source dest1", "verify": "Test-Path dest1"},
     {"tool": "bash", "command": "Copy-Item source dest2", "verify": "Test-Path dest2"}
   ],

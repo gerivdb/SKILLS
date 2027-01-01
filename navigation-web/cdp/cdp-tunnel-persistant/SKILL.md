@@ -108,8 +108,8 @@ WS close (uniquement après la dernière opération)
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-tunnel-persistant\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-tunnel-persistant\impl\cdp_tunnel_persistant.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-tunnel-persistant/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-tunnel-persistant/impl/cdp_tunnel_persistant.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T02:XX:XXZ | WAL: 0x243 | IntentHash: 0xSKILL_CDP_TUNNEL_PERSISTANT_20261125

@@ -23,7 +23,7 @@ Use the 3-level search protocol (INDEX -> STRATA -> RECURSIVE):
 ```powershell
 $repos = @()
 foreach ($s in @("L0-CANON","L1-INFRA","L2-PLATFORM","L3-CITIZENS","L4-TOOLS","L5-ARCHIVE","L6-WORK")) {
-    $dirs = Get-ChildItem "D:\DO\WEB\TOOLS\$s" -Directory -ErrorAction SilentlyContinue
+    $dirs = Get-ChildItem "${ECOS_ROOT}/$s" -Directory -ErrorAction SilentlyContinue
     foreach ($d in $dirs) {
         $repos += @{name=$d.Name; root=$d.FullName}
     }
@@ -33,8 +33,8 @@ foreach ($s in @("L0-CANON","L1-INFRA","L2-PLATFORM","L3-CITIZENS","L4-TOOLS","L
 ### Step 2 - Run scanner per repo
 
 ```powershell
-$scanner = "D:\DO\WEB\TOOLS\L3-CITIZENS\ARGUS\scanners\declared\repo_coverage_health.yaml"
-$gov = "D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB"
+$scanner = "${ECOS_ROOT}/L3-CITIZENS/ARGUS/scanners/declared/repo_coverage_health.yaml"
+$gov = "${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB"
 
 foreach ($r in $repos) {
     $out = python -m engine.declarative_runner $scanner `

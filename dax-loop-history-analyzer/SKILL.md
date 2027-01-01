@@ -65,5 +65,5 @@ Produire un rapport listant les patterns détectés avec fréquence et recommand
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-history-analyzer/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-history-analyzer/dax_loop_history_analyzer.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-history-analyzer/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-history-analyzer/dax_loop_history_analyzer.py` |

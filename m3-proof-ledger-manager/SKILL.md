@@ -6,7 +6,7 @@ status: active
 intent_hash: 0xM3_PROOF_LEDGER_MANAGER_20261202
 description: Gestionnaire de preuves matérielles M3 : vérifie et scelle les empreintes SHA-256 et horodatages UTC des livrables et rapports. Chaque preuve est attachée aux événements WAZAA et aux rapports JSON.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-proof-ledger-manager
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-proof-ledger-manager
 trigger: proof, seal, sha256, ledger, evidence, material
 anti_trigger: push, gh, github_actions, remote
 author: kilo

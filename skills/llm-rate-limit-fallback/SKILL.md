@@ -27,7 +27,7 @@ Upstream error from Nvidia: ResourceExhausted: Worker local total request limit 
 - Log dans WAL: `[LLM_FALLBACK] from=nemotron-3-ultra-free to=glm-4.5 reason=rate_limit_32`
 
 ### Niveau 2: GATEWAY-MANAGER (Server-side) - **RECOMMANDE**
-- Routeur central LLM (`D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\src\gateway_manager\router.py`)
+- Routeur central LLM (`${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/src/gateway_manager/router.py`)
 - Detection native `ResourceExhausted: Worker local total request limit reached (32/32)`
 - Backend dedie: `openrouter-nemotron-free` avec quota 30 RPM (conservative)
 - Failover automatique vers `google-ai-studio`, `groq`, `github-models`, etc.
@@ -117,6 +117,6 @@ if "ResourceExhausted" in error_text and "Worker local total request limit reach
 - INTENT cross-repo : `GOVERNANCE-HUB/INTENTS/INTENT-LLM-RATE-LIMIT-FALLBACK-CROSSREPO.md`
 - INTENT local FLUENCE : `FLUENCE/INTENTS/INTENT-NEMOTRON-3-ULTRA-RATE-LIMIT.md`
 - AGENT_RAM : `GOVERNANCE-HUB/AGENT_RAM.yaml` section `llm_known_errors` -> `ERR_LLM_001`
-- GATEWAY-MANAGER : `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\src\gateway_manager\router.py`
-- Provider registry : `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\managers\llm_provider_registry.py`
-- Backends config : `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\config\backends.yaml`
+- GATEWAY-MANAGER : `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/src/gateway_manager/router.py`
+- Provider registry : `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/managers/llm_provider_registry.py`
+- Backends config : `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/config/backends.yaml`

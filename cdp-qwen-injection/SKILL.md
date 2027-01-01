@@ -7,9 +7,9 @@ Procédure d'injection et de lecture dans une conversation Qwen authentifiée vi
 Toute mention de : 'Qwen', 'chat.qwen.ai', 'CDP 9222', 'profil 2', 'injection input', 'lecture DOM', 'injection qwen', 'cdp-qwen'.
 
 ## Référence globale
-- **Repo skills** : `D:\DO\WEB\TOOLS\SKILLS` (gerivdb/SKILLS, versionné)
-- **Repo citizens** : `D:\DO\WEB\TOOLS\L3-CITIZENS` (gerivdb/L3-CITIZENS, versionné)
-- **Repo scripts** : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit` (versionné)
+- **Repo skills** : `${ECOS_ROOT}/SKILLS` (gerivdb/SKILLS, versionné)
+- **Repo citizens** : `${ECOS_ROOT}/L3-CITIZENS` (gerivdb/L3-CITIZENS, versionné)
+- **Repo scripts** : `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit` (versionné)
 
 ## Dépendance
 - `websockets` (déjà installé dans l'environnement Python local)
@@ -38,7 +38,7 @@ Se reconnecter en WebSocket à la même target, exécuter `Runtime.evaluate` ave
 
 ## Script canonique
 **Fichier** : `inject_qwen_m3.py`  
-**Emplacement** : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\inject_qwen_m3.py`  
+**Emplacement** : `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit/scripts/inject_qwen_m3.py`  
 **Usage** :
 ```powershell
 python inject_qwen_m3.py
@@ -59,8 +59,8 @@ Toute réponse Qwen doit être capturée avec :
 - URL de la conversation
 
 ## Lien avec WEBX et GOST
-- WEBX (`D:\DO\WEB\TOOLS\L2-PLATFORM\WEBX`) : source de vérité pour les drivers et profils, mais ne charge pas de profil utilisateur existant (profils temporaires isolés)
-- GOST (`D:\DO\WEB\TOOLS\L0-CANON\GOST`) : cadre d'accès furtif, reçoit le document M3 (`M3-REFLEXION-PROCEDURALE-SCENARIOS-GOST.md`) et l'ADR-001 (renommage BDCP → MODE_FURTIF)
+- WEBX (`${ECOS_ROOT}/L2-PLATFORM/WEBX`) : source de vérité pour les drivers et profils, mais ne charge pas de profil utilisateur existant (profils temporaires isolés)
+- GOST (`${ECOS_ROOT}/L0-CANON/GOST`) : cadre d'accès furtif, reçoit le document M3 (`M3-REFLEXION-PROCEDURALE-SCENARIOS-GOST.md`) et l'ADR-001 (renommage BDCP → MODE_FURTIF)
 
 ## IntentHash
 `0xSKILL_CDP_QWEN_INJECTION_20261122`

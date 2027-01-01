@@ -92,8 +92,8 @@ Preuve brute : timestamp UTC, hash SHA-256 du contenu extrait, longueur, URL ver
 
 - URL canonique : `https://notebook.google.com/?pli=1`
 - Skills lies : `cdp-gemini-notebook-auth`, `m3-omni-notebook-bridge`, `m3-notebook-workspace-registrar`, `cdp-gemini-read`
-- Règle territoire : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\chromium-profile2-territory-respect.md`
-- Règle invariants runtime : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\chromium-runtime-invariants.md`
+- Règle territoire : `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/chromium-profile2-territory-respect.md`
+- Règle invariants runtime : `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/chromium-runtime-invariants.md`
 
 ## IntentHash
 

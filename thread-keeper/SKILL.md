@@ -19,7 +19,7 @@ Récolter automatiquement les skills (SKILL.md), les valider ou les purger par u
 ## Déclencheur
 
 Ce skill s'active quand :
-- Un nouveau SKILL.md est créé ou modifié dans D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\
+- Un nouveau SKILL.md est créé ou modifié dans ${ECOS_ROOT}/L4-TOOLS/SKILLS/
 - Un skill doit être validé via validate-skill.ps1
 - Un skill doit être purgé par manque d'usage (score ≤ -5)
 - Les skills doivent être synchronisés via MCP local entre plusieurs instances
@@ -48,7 +48,7 @@ Ce skill s'active quand :
 ### Étape 1 — Récolte des skills
 
 ```
-→ Scanner D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\ pour les fichiers SKILL.md
+→ Scanner ${ECOS_ROOT}/L4-TOOLS/SKILLS/ pour les fichiers SKILL.md
 → Extraire le frontmatter YAML (name, description, version, intent_hash, triggers)
 → Vérifier l'absence de doublon (même name ou même intent_hash)
 → Enregistrer dans le registre local de récolte

@@ -62,5 +62,5 @@ Avant tout envoi, vérifier que le message n'a pas déjà été envoyé sans ré
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-cycle-preventer/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-cycle-preventer/dax_loop_cycle_preventer.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-cycle-preventer/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-cycle-preventer/dax_loop_cycle_preventer.py` |

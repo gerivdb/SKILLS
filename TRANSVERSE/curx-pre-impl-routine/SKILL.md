@@ -54,17 +54,17 @@ Toute tache d'implementation CURX touchant :
 
 ### Étape 1 — Lire les PRD/MOC et documents de reference
 ```
-GET C:\DevTools\CURX\PRD-CURX\*.md
-GET C:\DevTools\PRD-MOC\PRD-MOC-CURX-*.md
-GET C:\DevTools\CURX_IDEAS.md
-GET C:\DevTools\INTENT-MAGISTRAL-CURX-DAG.md
+GET ${DEVTOOLS_HUB}/CURX/PRD-CURX/*.md
+GET ${DEVTOOLS_HUB}/PRD-MOC/PRD-MOC-CURX-*.md
+GET ${DEVTOOLS_HUB}/CURX_IDEAS.md
+GET ${DEVTOOLS_HUB}/INTENT-MAGISTRAL-CURX-DAG.md
 → Verifier que le plan d'amelioration 100% est documente
 → Si absent : STOP — completer les PRD/MOC avant implementation
 ```
 
 ### Étape 2 — Verifier l'etat actuel du benchmark
 ```powershell
-cd D:\DO\WEB\TOOLS\L0-CANON\VOLTX
+cd ${ECOS_ROOT}/L0-CANON/VOLTX
 python scorecard.py --curx
 → Noter les scores actuels par niveau
 → Identifier les metriques < cible 100%

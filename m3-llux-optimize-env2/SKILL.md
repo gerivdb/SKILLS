@@ -49,9 +49,9 @@ Pas d'allocation à chaque forward.
 
 ```powershell
 # Depuis la racine de votre repo LLUX
-cp D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-llux-optimize-env2\llux_matmul_sse4.c src/
-cp D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-llux-optimize-env2\llux_matmul_sse4.h src/
-cp D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-llux-optimize-env2\build_fast.ps1 .
+cp ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-llux-optimize-env2/llux_matmul_sse4.c src/
+cp ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-llux-optimize-env2/llux_matmul_sse4.h src/
+cp ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-llux-optimize-env2/build_fast.ps1 .
 ```
 
 ### Étape 2 : Intégrer le matmul dans votre forward pass

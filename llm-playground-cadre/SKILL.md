@@ -6,7 +6,7 @@ status: draft
 intent_hash: 0xLLM_PLAYGROUND_CADRE_20261202
 description: Cadre plusieurs playgrounds LLM (Gemini, Qwen, DeepSeek) via CDP pour obtenir des réponses formatées selon un template avec variables.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\llm-playground-cadre
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/llm-playground-cadre
 trigger: cdp, cadre, playground, llm, gemini, qwen, deepseek, format, variable
 anti_trigger: push, gh, github_actions
 author: kilo

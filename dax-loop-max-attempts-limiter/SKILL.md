@@ -61,5 +61,5 @@ Compter le nombre d'envois consécutifs sans réponse. Si >= limite (défaut: 3)
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-max-attempts-limiter/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-max-attempts-limiter/dax_loop_max_attempts_limiter.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-max-attempts-limiter/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-max-attempts-limiter/dax_loop_max_attempts_limiter.py` |

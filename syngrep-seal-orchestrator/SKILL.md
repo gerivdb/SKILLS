@@ -8,7 +8,7 @@ citizen: L0-CANON
 layer: L4
 author: gerivdb
 source_repo: gerivdb/GATEWAY-MANAGER
-source_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\syngrep-seal-orchestrator\SKILL.md
+source_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/syngrep-seal-orchestrator/SKILL.md
 ---
 
 # Skill — syngrep-seal-orchestrator
@@ -73,9 +73,9 @@ python scripts/seal_syngrep.py --source <source.json> --vault-dir <vault> --seal
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\syngrep-seal-orchestrator\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\syngrep-seal-orchestrator\impl\seal_syngrep.py` |
-| sc_seal_engine | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\scripts\engines\sc_seal_engine.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/syngrep-seal-orchestrator/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/syngrep-seal-orchestrator/impl/seal_syngrep.py` |
+| sc_seal_engine | `${ECOS_ROOT}/L0-CANON/ENV3-repo/scripts/engines/sc_seal_engine.py` |
 
 ## Hash de ce skill
 

@@ -63,6 +63,6 @@ pwsh -NoProfile -WindowStyle Hidden -File m3-template-compiler.ps1 `
   -TemplatePath "templates/dax-table-template.yaml" `
   -EntityId "CUBE_COMPILER" `
   -EntityType "third-party" `
-  -TargetPath "D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\cybernetic-mapping-registry.yaml" `
+  -TargetPath "${ECOS_ROOT}/L4-TOOLS/CTULU/cybernetic-mapping-registry.yaml" `
   -Variables @{ entity_id="CUBE_COMPILER"; entity_type="third-party"; mapping_mode="TRANSPOSE" }
 ```

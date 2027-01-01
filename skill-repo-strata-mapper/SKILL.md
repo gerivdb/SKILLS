@@ -29,7 +29,7 @@ wal_reference: "WAL-0x243-REPO-STRATA-MAPPER-001"
 
 ## Objectif
 
-Assigner chaque entité (dossier, fichier) d'un gros dossier à une strate canonique (L0-CANON à L6-WORK) selon le référentiel `unified-design`. Résout l'incohérence `stratum: '?'` observée pour `C:\DevTools` dans `known_repositories.yaml`.
+Assigner chaque entité (dossier, fichier) d'un gros dossier à une strate canonique (L0-CANON à L6-WORK) selon le référentiel `unified-design`. Résout l'incohérence `stratum: '?'` observée pour `${DEVTOOLS_HUB}` dans `known_repositories.yaml`.
 
 ## Déclencheur
 
@@ -53,7 +53,7 @@ Pour chaque dossier racine du cible, assigner la strate selon le contenu dominan
 
 ### GESTE-3 — Résolution de stratum: '?'
 
-Pour l'entité racine (`devtools-root`), assigner `L0-CANON` (hub central opérationnel) tout en respectant `out_of_L_strates: true` (le dossier reste physiquement à `C:\DevTools`).
+Pour l'entité racine (`devtools-root`), assigner `L0-CANON` (hub central opérationnel) tout en respectant `out_of_L_strates: true` (le dossier reste physiquement à `${DEVTOOLS_HUB}`).
 
 ### GESTE-4 — Rapport d'assignation
 
@@ -62,7 +62,7 @@ Produire un rapport JSON avec : `entity`, `stratum_assigné`, `source_mapping`, 
 ## Règles d'or
 
 - **P-03** : Toute entité doit avoir un `stratum` renseigné (pas de `'?'`).
-- **R-2** : `C:\DevTools` reste à `C:\DevTools` (`must_not_relocate: true`).
+- **R-2** : `${DEVTOOLS_HUB}` reste à `${DEVTOOLS_HUB}` (`must_not_relocate: true`).
 - **Logging** : `logging.getLogger(__name__)`, pas de `print()`.
 - **IntentHash** : présent en frontmatter (0xSKILL_REPO_STRATA_MAPPER_20261203).
 
@@ -74,5 +74,5 @@ Rapport JSON de sortie avec `stratum_assigné`, `utc`, `exit_code`.
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-strata-mapper/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-strata-mapper/map_strata.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-strata-mapper/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-strata-mapper/map_strata.py` |

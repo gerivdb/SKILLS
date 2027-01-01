@@ -43,7 +43,7 @@ Avant tout commit modifiant `DAX_REGISTRE.yaml` ou toute section de preuve DAX.
 ## Prérequis
 
 - Python 3.x avec module `yaml` (PyYAML)
-- Fichier `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml` présent
+- Fichier `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml` présent
 
 ## GESTES (séquence atomique)
 
@@ -79,12 +79,12 @@ Pour chaque section `resultats_*`, vérifier la présence de `timestamp_utc` (IS
 - Date/heure : 2026-11-30T05:21:00Z
 - WAL : 0x243
 - IntentHash : 0xDAX_SKILL_REGISTRE_VALIDATOR_20261130
-- Fichier validé : `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml`
+- Fichier validé : `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml`
 
 ## Fichiers associés
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script validation | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_registre_validator.py` (à créer) |
-| Registre | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml` |
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-registre-validator/SKILL.md` |
+| Script validation | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_registre_validator.py` (à créer) |
+| Registre | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-registre-validator/SKILL.md` |

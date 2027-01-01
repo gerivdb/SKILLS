@@ -27,7 +27,7 @@ L'extension ACT (act-vscode-0.2.0) est distribuee sous forme de VSIX signe GPG. 
 ## Cibles
 - L2-PLATFORM/GeriCode/act-vscode-0.2.0.vsix
 - Cle GPG locale (gpg.exe)
-- Caches L1/L2 (D:\DO\WEB\TOOLS\L1-*, L2-PLATFORM/*)
+- Caches L1/L2 (${ECOS_ROOT}/L1-*, L2-PLATFORM/*)
 
 ## Script d'investigation
 `scripts/act_preflight.ps1` - PowerShell, encodage CP1252, pas de caracteres Unicode speciaux.

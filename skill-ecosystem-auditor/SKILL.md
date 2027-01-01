@@ -14,7 +14,7 @@ Audite l'écosystème complet des skills L4 : détecte les doublons, les skills 
 - Pas de dépendance circulaire entre skills (via `dependencies`)
 
 ## Flux d'exécution
-1. Scanner `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\`
+1. Scanner `${ECOS_ROOT}/L4-TOOLS/SKILLS/`
 2. Comparer avec `REGISTRY.yaml`
 3. Produire un rapport : skills orphelins, skills manquants, doublons, conflits
 4. Écrire un WAL d'audit si `SKILL-REGISTRY` citoyen est actif

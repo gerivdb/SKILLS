@@ -2,7 +2,7 @@
 name: mcp-filesystem-server
 description: >
   Serveur MCP filesystem scope par strate L*. Restreint les acces fichiers
-  aux racines declares (C:\DevTools et D:\DO\WEB\TOOLS\L{0-6}) afin d'eviter
+  aux racines declares (${DEVTOOLS_HUB} et ${ECOS_ROOT}/L{0-6}) afin d'eviter
   toute recherche glob vaste hors des strates connues.
 version: "1.0.0"
 status: active
@@ -30,8 +30,8 @@ layer: "L4"
 
 ## Objectif
 
-Declarer un serveur MCP filesystem dans `C:\DevTools\.mcp.json` dont
-`allowedDirectories` couvre `C:\DevTools` et `D:\DO\WEB\TOOLS\L{0-6}`.
+Declarer un serveur MCP filesystem dans `${DEVTOOLS_HUB}/.mcp.json` dont
+`allowedDirectories` couvre `${DEVTOOLS_HUB}` et `${ECOS_ROOT}/L{0-6}`.
 Toute operation filesystem via MCP est cantonnee aux racines declarees, ce qui
 supprime le besoin de recherches glob vastes sur l'arborescence entière.
 
@@ -41,8 +41,8 @@ supprime le besoin de recherches glob vastes sur l'arborescence entière.
 
 | Entree | Type | Description |
 |--------|------|-------------|
-| `mcp_json_path` | Path | Chemin du .mcp.json a editer (defaut: `C:\DevTools\.mcp.json`) |
-| `allowed_directories` | list[str] | Racines autorisees (defaut: strates L* + C:\DevTools) |
+| `mcp_json_path` | Path | Chemin du .mcp.json a editer (defaut: `${DEVTOOLS_HUB}/.mcp.json`) |
+| `allowed_directories` | list[str] | Racines autorisees (defaut: strates L* + ${DEVTOOLS_HUB}) |
 
 ---
 
@@ -50,7 +50,7 @@ supprime le besoin de recherches glob vastes sur l'arborescence entière.
 
 | Sortie | Type | Description |
 |--------|------|-------------|
-| `C:\DevTools\.mcp.json` | file | Fichier MCP mis a jour avec le serveur filesystem |
+| `${DEVTOOLS_HUB}/.mcp.json` | file | Fichier MCP mis a jour avec le serveur filesystem |
 | `mcp_server.py` | file | Implentation du serveur MCP filesystem |
 
 ---
@@ -88,7 +88,7 @@ supprime le besoin de recherches glob vastes sur l'arborescence entière.
 1. `allowedDirectories` doit couvrir exactement les racines declarees, sans joker.
 2. Toute requete MCP `read`/`write`/`glob`/`grep` doit valider que la cible est
    sous l'une des racines autorisees (sinon refus).
-3. Ne jamais ajouter de racine hors `C:\DevTools` et `D:\DO\WEB\TOOLS\L*`.
+3. Ne jamais ajouter de racine hors `${DEVTOOLS_HUB}` et `${ECOS_ROOT}/L*`.
 4. Sauvegarder `.mcp.json` avant modification (rollback possible).
 5. Le serveur utilise `pythonw` / creation de processus sans fenetre visible
    (règle win32-hidden-window-enforcement).
@@ -120,8 +120,8 @@ python mcp_server.py --declare --mcp-json C:/DevTools/.mcp.json
 +-----------------------------------------------------------------------------+
 | PROBE    CONDITION -> COMPORTEMENT ATTENDU                                   |
 +-----------------------------------------------------------------------------+
-| P-2001   C:\DevTools\.mcp.json declare un serveur filesystem                |
-| P-2002   allowedDirectories couvre C:\DevTools + 7 strates L*               |
+| P-2001   ${DEVTOOLS_HUB}/.mcp.json declare un serveur filesystem                |
+| P-2002   allowedDirectories couvre ${DEVTOOLS_HUB} + 7 strates L*               |
 | P-2003   Aucun chemin hors racines declarees n'est accessible               |
 +-----------------------------------------------------------------------------+
 ```
@@ -140,12 +140,12 @@ python mcp_server.py --declare --mcp-json C:/DevTools/.mcp.json
 
 ## Rollback
 
-Restaurer la sauvegarde de `C:\DevTools\.mcp.json` faite avant modification.
+Restaurer la sauvegarde de `${DEVTOOLS_HUB}/.mcp.json` faite avant modification.
 
 ---
 
 ## References
 
-- `C:\DevTools\.mcp.json`
-- `C:\Users\GG\.kilocode\rules\win32-hidden-window-enforcement.md`
-- `C:\Users\GG\.kilocode\rules\explicit-path-compliance.md`
+- `${DEVTOOLS_HUB}/.mcp.json`
+- `${HOME}/.kilocode/rules/win32-hidden-window-enforcement.md`
+- `${HOME}/.kilocode/rules/explicit-path-compliance.md`

@@ -70,5 +70,5 @@ Produire une alerte avec : message répétitif, nombre de répétitions, timesta
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-repair-break-cycle/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-repair-break-cycle/dax_loop_repair_break_cycle.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-repair-break-cycle/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-repair-break-cycle/dax_loop_repair_break_cycle.py` |

@@ -57,7 +57,7 @@ Ce skill s'active quand :
 ### Étape 2 — Génération du SKILL.md
 
 ```
-→ Créer le répertoire du skill sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\
+→ Créer le répertoire du skill sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/
 → Écrire le SKILL.md avec frontmatter (name, description, version, intent_hash)
 → Définir les triggers et anti_triggers basés sur le workflow
 → Spécifier le protocole obligatoire étape par étape

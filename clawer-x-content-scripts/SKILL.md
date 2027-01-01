@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CLAWX_CONTENT_SCRIPTS_20261201
 status: active
 name: clawer-x-content-scripts
 description: "Content scripts MV3 pour CLAW-X v1.0.0 sur 3 cibles : Gemini, DeepSeek, Qwen. Inject, extract, info, claw_status par interface."
-location: "D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo-clawx-dombridge\chrome-ext-clawx/"
+location: "${ECOS_ROOT}/L0-CANON/ENV3-repo-clawx-dombridge/chrome-ext-clawx/"
 targets: ["gemini", "deepseek", "qwen"]
 claws: ["inject", "extract", "info", "claw_status"]
 untracked: false

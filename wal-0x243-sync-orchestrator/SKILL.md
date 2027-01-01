@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_WAL_0x243_SYNC_ORCHESTRATOR_20261201
 status: active
 name: wal-0x243-sync-orchestrator
 description: "Orchestrateur de synchronisation WAL 0x243 bidirectionnelle (Extension → KEEP-X Core ↔ CLAW-X). Gère le flux complet : walWrite local → sync_wal_0x243 → POST /wal → SQLite idempotent → requêtage unifié."
-location: "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\wal-0x243-sync-orchestrator\scripts\wal_sync.py"
+location: "${ECOS_ROOT}/L4-TOOLS/SKILLS/wal-0x243-sync-orchestrator/scripts/wal_sync.py"
 adr_ref: "ADR-2026-12-01-003-WAL-0x243-SYNC"
 intent_hash_adr: "0xADR_WAL_0x243_SYNC_20261201"
 keep_x_core_url: "http://127.0.0.1:8822"

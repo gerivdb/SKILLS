@@ -71,5 +71,5 @@ Si le dernier bloc contient une marque de question, d'instruction ou de demande 
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-dom-turn-aligner/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-dom-turn-aligner/dax_dom_turn_aligner.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-dom-turn-aligner/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-dom-turn-aligner/dax_dom_turn_aligner.py` |

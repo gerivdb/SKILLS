@@ -46,9 +46,9 @@ installes et declares dans l'ecosysteme Kilocode/GeriCode.
 
 | Source | Chemin |
 |--------|--------|
-| **mcp.json principal** | `C:\DevTools\.mcp.json` |
-| **mcp.json utilisateur** | `C:\Users\GG\.kilocode\mcp.json` |
-| **Binaire CBM** | `C:\DevTools\bin\codebase-memory-mcp\codebase-memory-mcp.exe` |
+| **mcp.json principal** | `${DEVTOOLS_HUB}/.mcp.json` |
+| **mcp.json utilisateur** | `${HOME}/.kilocode/mcp.json` |
+| **Binaire CBM** | `${DEVTOOLS_HUB}/bin/codebase-memory-mcp/codebase-memory-mcp.exe` |
 | **Index ecosysteme** | `ecosystem-index.json` -> `installed_mcps` |
 
 ### Commandes de scan
@@ -68,17 +68,17 @@ python .kilo/scripts/index-ecosystem.py --query "mcp"
 
 | Verification | Commande |
 |--------------|----------|
-| Fichier mcp.json existe | `Test-Path C:\DevTools\.mcp.json` |
-| Serveur declare | `python -c "import json; json.load(open('C:\DevTools\.kilocode\mcp.json'))['mcpServers']"` |
-| Binaire CBM existe | `Test-Path C:\DevTools\bin\codebase-memory-mcp\codebase-memory-mcp.exe` |
-| Cache CBM present | `Test-Path C:\DevTools\.cache\codebase-memory-mcp` |
+| Fichier mcp.json existe | `Test-Path ${DEVTOOLS_HUB}/.mcp.json` |
+| Serveur declare | `python -c "import json; json.load(open('${DEVTOOLS_HUB}/.kilocode/mcp.json'))['mcpServers']"` |
+| Binaire CBM existe | `Test-Path ${DEVTOOLS_HUB}/bin/codebase-memory-mcp/codebase-memory-mcp.exe` |
+| Cache CBM present | `Test-Path ${DEVTOOLS_HUB}/.cache/codebase-memory-mcp` |
 | Processus MCP actif | `Get-Process -Name "codebase-memory-mcp*" -ErrorAction SilentlyContinue` |
 
 ### Probe de connectivite
 
 ```powershell
 # Verifier que le MCP filesystem repond
-$mcp = Get-Content "C:\DevTools\.mcp.json" -Raw | ConvertFrom-Json
+$mcp = Get-Content "${DEVTOOLS_HUB}/.mcp.json" -Raw | ConvertFrom-Json
 $filesystem = $mcp.mcpServers.filesystem
 Write-Output "[MCP-GUARDIAN] filesystem command: $($filesystem.command)"
 Write-Output "[MCP-GUARDIAN] allowed dirs: $($filesystem.allowedDirectories -join ', ')"
@@ -102,15 +102,15 @@ Write-Output "[MCP-GUARDIAN] allowed dirs: $($filesystem.allowedDirectories -joi
 +-----------------------------------------------------------------------------+
 | PROBE    CONDITION -> COMPORTEMENT ATTENDU                                   |
 +-----------------------------------------------------------------------------+
-| P-1201   C:\DevTools\.kilocode\mcp.json existe et est valide JSON           |
+| P-1201   ${DEVTOOLS_HUB}/.kilocode/mcp.json existe et est valide JSON           |
 | P-1202   Tous les serveurs declares ont une commande/args valide             |
-| P-1203   codebase-memory-mcp.exe existe dans C:\DevTools\bin\               |
+| P-1203   codebase-memory-mcp.exe existe dans ${DEVTOOLS_HUB}/bin/               |
 | P-1204   CBM_CACHE_DIR existe et est accessible                             |
-| P-1205   C:\Users\GG\.kilocode\mcp.json existe et est valide JSON           |
+| P-1205   ${HOME}/.kilocode/mcp.json existe et est valide JSON           |
 | P-1206   Aucun processus MCP fantome (zombie)                               |
 | P-1207   allowedDirectories coherents entre mcp.json et globalSettings      |
-| P-1208   Serveur filesystem declare dans C:\DevTools\.mcp.json              |
-| P-1209   allowedDirectories couvre C:\DevTools + 7 strates L*               |
+| P-1208   Serveur filesystem declare dans ${DEVTOOLS_HUB}/.mcp.json              |
+| P-1209   allowedDirectories couvre ${DEVTOOLS_HUB} + 7 strates L*               |
 +-----------------------------------------------------------------------------+
 ```
 
@@ -145,9 +145,9 @@ Write-Output "[MCP-GUARDIAN] allowed dirs: $($filesystem.allowedDirectories -joi
 
 ## References
 
-- `C:\DevTools\.mcp.json`
-- `C:\Users\GG\.kilocode\mcp.json`
-- `C:\DevTools\bin\codebase-memory-mcp\codebase-memory-mcp.exe`
+- `${DEVTOOLS_HUB}/.mcp.json`
+- `${HOME}/.kilocode/mcp.json`
+- `${DEVTOOLS_HUB}/bin/codebase-memory-mcp/codebase-memory-mcp.exe`
 - `ecosystem-index.json` -> `installed_mcps`
 - `unified-design/designs/mcp-integration.yaml`
-- `C:\DevTools\.mcp.json` -> serveur filesystem declare (mcp-filesystem-server)
+- `${DEVTOOLS_HUB}/.mcp.json` -> serveur filesystem declare (mcp-filesystem-server)

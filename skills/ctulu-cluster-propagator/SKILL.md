@@ -5,7 +5,7 @@ Le stage PROPAGATE du pipeline REPOSCOPE-COMPARE. Propage les partitions Louvain
 
 ## Outil CTULU
 - **Package**: `cluster_propagator` (PRD-081)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\cluster-propagator\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/cluster-propagator/`
 - **CLI**: `cluster-propagator --partitions <louvain.json> --out NEXUS/metacluster/ [--scores <scores.json>] [--dry-run] [--wal]`
 
 ## Contrat CLI (PRD-019)

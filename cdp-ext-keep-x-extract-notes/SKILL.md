@@ -21,7 +21,7 @@ Extraire les notes Google Keep via l'extension KEEP-X Bridge (content script con
 - **Type** : Extraction de contenu DOM (content script)
 - **Cible** : `https://keep.google.com/*`
 - **Mécanisme** : Lecture des notes Keep via le content script de l'extension
-- **Extension cible** : `chrome-ext-keep-x` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-keep-x\)
+- **Extension cible** : `chrome-ext-keep-x` (${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-keep-x/)
 
 ## Entrées
 

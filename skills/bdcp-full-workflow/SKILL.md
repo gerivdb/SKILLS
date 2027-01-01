@@ -131,7 +131,7 @@ git -C "<repo_path>" status --short
 ## Exemple d'application (GATEWAY-MANAGER)
 ```powershell
 # Session de remediation RSS-v2.3 sur GATEWAY-MANAGER
-$repo = "D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER"
+$repo = "${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER"
 
 # ETAPE 1 - Clapet ferme (verifie)
 # ETAPE 2 - Proxy CDP sur 18000 (verifie)

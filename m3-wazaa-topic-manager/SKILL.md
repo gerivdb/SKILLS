@@ -6,7 +6,7 @@ status: active
 intent_hash: 0xM3_WAZAA_TOPIC_MANAGER_20261202
 description: Gestionnaire de topics WAZAA M3 : synchronise et valide les topics L4-TOOLS/SKILLS/shard.{playground} dans channels.index.yaml et channels/. Chaque mise à jour de canal est tracée sur le bus WAZAA avec hash du registre.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-wazaa-topic-manager
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-wazaa-topic-manager
 trigger: wazaa, topic, channel, registry, validate, sync
 anti_trigger: push, gh, github_actions, remote
 author: kilo

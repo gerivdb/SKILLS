@@ -101,5 +101,5 @@ if detector.check("gemini.google.com|inject_prompt|[aria-label='Titre']", result
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cyclic-error-detector/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo-clawx-v2\chrome-ext-clawx\cyclic_error_detector.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cyclic-error-detector/SKILL.md` |
+| Script | `${ECOS_ROOT}/L0-CANON/ENV3-repo-clawx-v2/chrome-ext-clawx/cyclic_error_detector.py` |

@@ -66,5 +66,5 @@ Permettre à `cdp_gateway_kilo.py` de communiquer avec le Proxy Synaptique DOM B
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dom-bridge-adapter/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\dom_bridge_adapter.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dom-bridge-adapter/SKILL.md` |
+| Script | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/dom_bridge_adapter.py` |

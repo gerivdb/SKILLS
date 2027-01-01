@@ -70,5 +70,5 @@ Bloquer toute nouvelle action tant qu'aucune preuve de lecture n'est produite po
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-repair-premature-close/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-repair-premature-close/dax_loop_repair_premature_close.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-repair-premature-close/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-repair-premature-close/dax_loop_repair_premature_close.py` |

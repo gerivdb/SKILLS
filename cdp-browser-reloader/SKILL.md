@@ -25,8 +25,8 @@ Relance Chromium Profil 2 avec `--load-extension` pour une liste d'extensions do
 ## Prérequis
 
 - Windows avec PowerShell 7+
-- Chromium installé à `C:\Users\GG\AppData\Local\Chromium\Application\chrome.exe`
-- Profil 2 existant à `C:\Users\GG\AppData\Local\Chromium\User Data\Profile 2`
+- Chromium installé à `${HOME}/AppData/Local/Chromium/Application/chrome.exe`
+- Profil 2 existant à `${HOME}/AppData/Local/Chromium/User Data\Profile 2`
 
 ## GESTES (séquence atomique)
 

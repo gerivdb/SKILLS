@@ -88,5 +88,5 @@ Daemon d'orchestration CLAW-X v2.0.0 exposant toutes les commandes des claws, un
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\claw-x-v2/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\cdp_gateway_kilo.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/claw-x-v2/SKILL.md` |
+| Script | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/cdp_gateway_kilo.py` |

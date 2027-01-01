@@ -7,11 +7,11 @@ Procédure d'industrialisation autopoïétique des réflexions procédurales M3.
 Toute mention de : 'autopoietique', 'industrialisation', 'm3 procedurale', 'durable', 'reproductible', 'skill', 'citizen', 'm3 primitives', 'm3 branch', 'm3 tree', 'm3 synapse', 'm3 loops', 'm3 auto-chainer', 'm3 intent-latch', 'm3 gate-suppressor', 'm3tree', '4 regles d'or', 'wal', 'seal'.
 
 ## Référence globale
-- **Repo skills** : `D:\DO\WEB\TOOLS\SKILLS` (gerivdb/SKILLS, versionné)
-- **Repo citizens** : `D:\DO\WEB\TOOLS\L3-CITIZENS` (gerivdb/L3-CITIZENS, versionné)
-- **Repo ENV3** : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo` (gerivdb/ENV3-repo)
-- **Repo GOST** : `D:\DO\WEB\TOOLS\L0-CANON\GOST` (gerivdb/GOST)
-- **Repo WEBX** : `D:\DO\WEB\TOOLS\L2-PLATFORM\WEBX` (gerivdb/WEBX)
+- **Repo skills** : `${ECOS_ROOT}/SKILLS` (gerivdb/SKILLS, versionné)
+- **Repo citizens** : `${ECOS_ROOT}/L3-CITIZENS` (gerivdb/L3-CITIZENS, versionné)
+- **Repo ENV3** : `${ECOS_ROOT}/L0-CANON/ENV3-repo` (gerivdb/ENV3-repo)
+- **Repo GOST** : `${ECOS_ROOT}/L0-CANON/GOST` (gerivdb/GOST)
+- **Repo WEBX** : `${ECOS_ROOT}/L2-PLATFORM/WEBX` (gerivdb/WEBX)
 
 ## Primitives M3 mobilisées
 
@@ -30,8 +30,8 @@ Toute mention de : 'autopoietique', 'industrialisation', 'm3 procedurale', 'dura
 ## Règle d'or autopoïétique (checklist post-action)
 
 Après chaque action, vérifier :
-- [ ] Le skill existe-t-il dans `D:\DO\WEB\TOOLS\SKILLS\` ?
-- [ ] Le citizen existe-t-il dans `D:\DO\WEB\TOOLS\L3-CITIZENS\` ?
+- [ ] Le skill existe-t-il dans `${ECOS_ROOT}/SKILLS/` ?
+- [ ] Le citizen existe-t-il dans `${ECOS_ROOT}/L3-CITIZENS/` ?
 - [ ] Le script canonique existe-t-il dans un repo versionné ?
 - [ ] Le hash SHA-256 est-il calculé et enregistré ?
 - [ ] La procédure est-elle reproductible depuis n'importe quel shard ?

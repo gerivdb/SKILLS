@@ -14,17 +14,17 @@ source_path: skills/ctulu-inventory/SKILL.md
 
 ## Objectif
 
-Inventaire du repo CTULU (D:\DO\WEB\TOOLS\CTULU). CTULU est essentiellement un repo shell (coquille vide) contenant uniquement un répertoire `.githooks`. Cet inventaire documente l'état actuel pour traçabilité dans DAX.
+Inventaire du repo CTULU (${ECOS_ROOT}/CTULU). CTULU est essentiellement un repo shell (coquille vide) contenant uniquement un répertoire `.githooks`. Cet inventaire documente l'état actuel pour traçabilité dans DAX.
 
 ## Déclencheur
 
-- Modification structurelle dans D:\DO\WEB\TOOLS\CTULU.
+- Modification structurelle dans ${ECOS_ROOT}/CTULU.
 - Demande d'inventaire du repo CTULU pour synchronisation avec DAX.
 - Vérification de l'état du repo CTULU avant intégration dans l'architecture M3.
 
 ## Entrées
 
-- Chemin racine : `D:\DO\WEB\TOOLS\CTULU`
+- Chemin racine : `${ECOS_ROOT}/CTULU`
 - Contenu actuel : répertoire `.githooks` uniquement
 
 ## Sorties
@@ -56,6 +56,6 @@ L'absence de code dans CTULU est documentée comme un état attendu (coquille d'
 
 ## Permissions Accordées
 
-- Lecture de `D:\DO\WEB\TOOLS\CTULU`.
+- Lecture de `${ECOS_ROOT}/CTULU`.
 - Écriture dans la table `ctulu_inventory` de `skills_database.db`.
 - Écriture d'entrées WAL dans `EVIDENCE.md`.

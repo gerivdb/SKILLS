@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CLAWX_DOM_BRIDGE_20261201
 status: active
 name: clawer-x-dom-bridge
 description: "Pont CLAW-X ↔ Proxy Synaptique DOM Bridge via CDP (Runtime.evaluate). Claws : inject_prompt, extract_response, get_dom_bridge_state, write_idb_shared, read_idb_shared. IndexedDB partagé clawx_dom_sync."
-location: "D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo-clawx-dombridge\.kilo\scripts\clawx_dombridge_bridge.py"
+location: "${ECOS_ROOT}/L0-CANON/ENV3-repo-clawx-dombridge/.kilo/scripts/clawx_dombridge_bridge.py"
 corridor_target: "bae6bd6aab4e9ecf#clawx-dombridge-kilo1"
 corridor_logic: "bae6bd6aab4e9ecf"
 instance_version: "Kilo_v1.0.1.1"

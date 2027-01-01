@@ -61,5 +61,5 @@ Après un envoi échoué, imposer une pause minimale (défaut: 10 secondes) avan
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-cooldown-enforcer/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-cooldown-enforcer/dax_loop_cooldown_enforcer.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-cooldown-enforcer/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-cooldown-enforcer/dax_loop_cooldown_enforcer.py` |

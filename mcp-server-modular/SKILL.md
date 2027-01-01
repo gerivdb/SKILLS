@@ -58,7 +58,7 @@ Ce skill s'active quand :
 ### Étape 2 — Génération de l'outil MCP
 
 ```
-→ Créer le répertoire de l'outil sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\mcp-server-modular\tools\
+→ Créer le répertoire de l'outil sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/mcp-server-modular/tools/
 → Générer la définition JSON de l'outil MCP (inputSchema, outputSchema, handler)
 → Lier l'outil à un skill existant dans skills-index.json (si applicable)
 → Valider que l'outil est invoquable via MCP local

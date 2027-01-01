@@ -28,7 +28,7 @@ extension:
   display_name: "Nom Affiché"
   description: "Description de l'extension"
   stratum: "L4-TOOLS"
-  local_path: "D:\DO\WEB\TOOLS\...\extension\"
+  local_path: "${ECOS_ROOT}/.../extension/"
   interface_type: "CLI" | "API"
   interface_url: "http://127.0.0.1:PORT" | "ws://127.0.0.1:PORT" | "postMessage"
   authentification_requise: true | false
@@ -59,7 +59,7 @@ primitives:
 Pour chaque primitive définie, le generator produit un skill canonique dans :
 
 ```
-D:\DO\WEB\TOOLS\SKILLS\cdp-ext-<nom_extension>-<primitive>/
+${ECOS_ROOT}/SKILLS/cdp-ext-<nom_extension>-<primitive>/
   SKILL.md
   impl/cdp_ext_<nom_extension>_<primitive>.py
 ```

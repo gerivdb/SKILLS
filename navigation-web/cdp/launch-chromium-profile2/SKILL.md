@@ -28,13 +28,13 @@ Lancer Chromium (Ungoogled-Chromium ou Chromium) en **Profil 2** avec le **port 
 
 ## Pré-requis
 
-- Chromium installé à `C:\Users\GG\AppData\Local\Chromium\Application\chrome.exe`
-- Le dossier `C:\Users\GG\AppData\Local\Chromium\User Data\Profile 2` existe
+- Chromium installé à `${HOME}/AppData/Local/Chromium/Application/chrome.exe`
+- Le dossier `${HOME}/AppData/Local/Chromium/User Data\Profile 2` existe
 - PowerShell 7+ disponible
 
 ## Implémentation
 
-Le script `scripts/launch_profile2_wrapper.ps1` appelle le script canonique `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\navigation-web\cdp\chromium-extension-cockpit\scripts\launch_profile2.ps1` qui :
+Le script `scripts/launch_profile2_wrapper.ps1` appelle le script canonique `${ECOS_ROOT}/L4-TOOLS/SKILLS/navigation-web/cdp/chromium-extension-cockpit/scripts/launch_profile2.ps1` qui :
 
 1. Vérifie si le port 9222 répond déjà → si oui, retourne succès immédiatement
 2. Purge les verrous LOCK orphelins du Profil 2
@@ -64,7 +64,7 @@ Le script `scripts/launch_profile2_wrapper.ps1` appelle le script canonique `D:\
 
 ```powershell
 # Depuis ENV3-repo ou tout agent de l'écosystème
-pwsh -File "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\navigation-web\cdp\launch-chromium-profile2\scripts\launch_profile2_wrapper.ps1"
+pwsh -File "${ECOS_ROOT}/L4-TOOLS/SKILLS/navigation-web/cdp/launch-chromium-profile2/scripts/launch_profile2_wrapper.ps1"
 ```
 
 ## Vérification post-lancement

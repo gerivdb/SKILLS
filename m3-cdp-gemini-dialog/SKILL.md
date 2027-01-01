@@ -102,11 +102,11 @@ Résultat attendu : `""` (champ vidé = message envoyé).
 ## Fichiers associés sur disque
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Client CDP Profil 2 | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-profile-2\chromium_cdp_client.py` |
-| Lanceur Profil 2 | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\launch_profile2.ps1` |
-| Index CDP Profil 2 | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\INDEX_CDP_PROFIL2.md` |
-| Ontologie Skill CDP | `D:\DO\WEB\TOOLS\L0-CANON\ONTOLOGY\concepts\m3-skill-cdp-env3-communication.md` |
-| Ontologie Citizen CDP | `D:\DO\WEB\TOOLS\L0-CANON\ONTOLOGY\concepts\m3-citizen-env2-cdp-relay.md` |
+| Client CDP Profil 2 | `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-profile-2/chromium_cdp_client.py` |
+| Lanceur Profil 2 | `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit/scripts/launch_profile2.ps1` |
+| Index CDP Profil 2 | `${ECOS_ROOT}/L0-CANON/ENV3-repo/INDEX_CDP_PROFIL2.md` |
+| Ontologie Skill CDP | `${ECOS_ROOT}/L0-CANON/ONTOLOGY/concepts/m3-skill-cdp-env3-communication.md` |
+| Ontologie Citizen CDP | `${ECOS_ROOT}/L0-CANON/ONTOLOGY/concepts/m3-citizen-env2-cdp-relay.md` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-22T23:39:00Z | WAL: 0x243 | IntentHash: 0xM3_SKILL_CDP_GEMINI_DIALOG_20261122

@@ -16,7 +16,7 @@ WISPX est référencé à deux endroits dans le super-projet WAZAA :
 Recommandation : garder uniquement `L1-INFRA/WISPX/` comme middleware de pont unique.
 
 ## Prérequis
-- Repo WAZAA cloné localement : `D:\DO\WEB\TOOLS\WAZAA` (chemin SOT connu_repositories.yaml)
+- Repo WAZAA cloné localement : `${ECOS_ROOT}/WAZAA` (chemin SOT connu_repositories.yaml)
 - Port CDP 9222 actif (Profil 2) pour validation croisée
 - Port WISPX 9333 actif (middleware de pont)
 - Python avec modules subprocess, json, hashlib, urllib.request, sqlite3, pathlib
@@ -25,7 +25,7 @@ Recommandation : garder uniquement `L1-INFRA/WISPX/` comme middleware de pont un
 
 ### GESTE-1 — Audit de l'état du bus WAZAA
 ```
-Vérifier que D:\DO\WEB\TOOLS\WAZAA existe et est un repo git
+Vérifier que ${ECOS_ROOT}/WAZAA existe et est un repo git
 Lister les sous-modules WISPX référencés (L1-INFRA/WISPX et L2-PLATFORM/WISPX)
 → Détecter le doublon WISPX
 → Recommander la suppression de L2-PLATFORM/WISPX
@@ -80,7 +80,7 @@ Produire le rapport de validation JSON
 ## Paramètres d'entrée
 | Paramètre | Type | Description |
 |-----------|------|-------------|
-| wazaa_path | string | Chemin absolu vers le repo WAZAA (défaut: D:\DO\WEB\TOOLS\WAZAA) |
+| wazaa_path | string | Chemin absolu vers le repo WAZAA (défaut: ${ECOS_ROOT}/WAZAA) |
 | fix_duplicate_wispX | boolean | Si true, supprimer le sous-module L2-PLATFORM/WISPX (défaut: false, audit uniquement) |
 
 ## Résultat de sortie
@@ -89,7 +89,7 @@ Produire le rapport de validation JSON
   "ok": true,
   "skill": "wazaa-bus-integration",
   "playground": "gemini",
-  "wazaa_path": "D:\\DO\\WEB\\TOOLS\\WAZAA",
+  "wazaa_path": "${ECOS_ROOT}/WAZAA",
   "wispX_locations": ["L1-INFRA/WISPX", "L2-PLATFORM/WISPX"],
   "wispX_duplicate_detected": true,
   "recommendation": "Supprimer L2-PLATFORM/WISPX, garder L1-INFRA/WISPX comme middleware de pont unique",
@@ -117,8 +117,8 @@ Produire le rapport de validation JSON
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\wazaa-bus-integration\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\wazaa-bus-integration\impl\wazaa_bus_integration.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/wazaa-bus-integration/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/wazaa-bus-integration/impl/wazaa_bus_integration.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T03:XX:XXZ | WAL: 0x243 | IntentHash: 0xSKILL_WAZAA_BUS_INTEGRATION_20261125

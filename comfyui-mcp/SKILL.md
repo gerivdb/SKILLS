@@ -58,7 +58,7 @@ Ce skill s'active quand :
 ```
 → Pour chaque nœud, générer une action MCP appelable
 → Décomposer les nœuds complexes en étapes atomiques (règle slm-fragmented-approach)
-→ Créer le répertoire de chaque action sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\comfyui-mcp\actions\
+→ Créer le répertoire de chaque action sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/comfyui-mcp/actions/
 → Générer le SKILL.md pour chaque action avec frontmatter et protocole
 ```
 

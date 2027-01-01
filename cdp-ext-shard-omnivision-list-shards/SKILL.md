@@ -22,7 +22,7 @@ Lister les shards ENV6 (A-H) et leur statut via l'API HTTP locale de l'extension
 - **Endpoint** : `GET http://127.0.0.1:8243/api/shards`
 - **Méthode** : GET
 - **Authentification** : aucun (localhost)
-- **Extension cible** : `chrome-ext-shard-omnivision` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-shard-omnivision\)
+- **Extension cible** : `chrome-ext-shard-omnivision` (${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-shard-omnivision/)
 
 ## Entrées
 

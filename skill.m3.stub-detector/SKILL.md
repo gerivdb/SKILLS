@@ -75,7 +75,7 @@ Le skill est en lecture seule. Il ne modifie aucun fichier du dépôt cible.
 
 ## Fichier de référence
 
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizen.stub-eradicator` : consommateur du rapport généré par ce skill.
+- `${ECOS_ROOT}/L3-CITIZENS/CITIZENS/citizen.stub-eradicator` : consommateur du rapport généré par ce skill.
 
 ## Référence ADR
 

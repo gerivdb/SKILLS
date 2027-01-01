@@ -19,7 +19,7 @@ SGR produces `GAP_REPORT_{timestamp}.json` with `by_priority` sections (P1/P2/P3
 ### Step 1 - Locate latest report
 
 ```powershell
-$report = Get-ChildItem "D:\DO\WEB\TOOLS\L0-CANON\NEXUS\citizens\SystemicGapReasoner\reports\GAP_REPORT_*.json" |
+$report = Get-ChildItem "${ECOS_ROOT}/L0-CANON/NEXUS/citizens/SystemicGapReasoner/reports/GAP_REPORT_*.json" |
     Sort-Object LastWriteTime -Descending | Select-Object -First 1
 ```
 

@@ -80,7 +80,7 @@ compteur de répétitions, permettant de générer des règles de prévention ci
 python drift_pattern_analyzer.py --rapport drift-rapport.json
 # 1 nouveau(x) pattern(s), 1 enregistrement(s) nouveau(x)
 
-python drift_pattern_analyzer.py --scan-alertes D:\DO\WEB\TOOLS\L3-CITIZENS\VEX\logs
+python drift_pattern_analyzer.py --scan-alertes ${ECOS_ROOT}/L3-CITIZENS/VEX/logs
 ```
 
 ---
@@ -124,5 +124,5 @@ python drift_pattern_analyzer.py --scan-alertes D:\DO\WEB\TOOLS\L3-CITIZENS\VEX\
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\drift-patterns-registry.yaml`
-- `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\native\gericode\prevention-rule-generator\`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/drift-patterns-registry.yaml`
+- `${ECOS_ROOT}/L4-TOOLS/SKILLS/native/gericode/prevention-rule-generator/`

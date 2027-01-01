@@ -95,7 +95,7 @@ GET gerivdb/GOVERNANCE-HUB/known_repositories.yaml
 audit_repo:
   repo_name: KORX
   exists: true
-  local_path: D:\DO\WEB\TOOLS\L4-TOOLS\KORX
+  local_path: ${ECOS_ROOT}/L4-TOOLS/KORX
   layer: L4_TOOLS
   role: State Machine Compiler
   language: Zig 0.15.2

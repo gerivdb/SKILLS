@@ -96,7 +96,7 @@ $env:NO_PROXY    = "127.0.0.1,localhost"
 $clapetState = Join-Path $env:TEMP "ecos_clapet_state"
 if (Test-Path $clapetState) {
     Write-Error "CLAPET OUVERT - fermeture requise"
-    & "C:\DevTools\bin\clapet.ps1" close
+    & "${DEVTOOLS_HUB}/bin/clapet.ps1" close
     exit 1
 }
 

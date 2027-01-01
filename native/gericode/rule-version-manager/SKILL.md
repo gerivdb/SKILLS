@@ -128,4 +128,4 @@ python rule_version_manager.py --rollback P-STATUS-UPPERCASE
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\prevention-rules.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/prevention-rules.json`

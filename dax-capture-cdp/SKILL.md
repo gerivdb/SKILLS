@@ -76,7 +76,7 @@ Extraire body_val, calculer dom_hash_sha256, dom_length
 
 ### GESTE-4 — Écriture des preuves
 
-Écrire dans `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_captures/` :
+Écrire dans `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_captures/` :
 - `dax_<timestamp>_<safe_url>.dom.html` — DOM brut verbatim
 - `dax_<timestamp>_<safe_url>.preuve.json` — métadonnées (wal, capture_type, tab_id, target_url, window_location, title, timestamp_utc, dom_hash_sha256, dom_length, source, note)
 
@@ -99,6 +99,6 @@ Extraire body_val, calculer dom_hash_sha256, dom_length
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script principal | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_capture_cdp.py` |
-| Répertoire preuves | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_captures/` |
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-capture-cdp/SKILL.md` |
+| Script principal | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_capture_cdp.py` |
+| Répertoire preuves | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_captures/` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-capture-cdp/SKILL.md` |

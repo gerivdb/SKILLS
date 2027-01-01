@@ -57,7 +57,7 @@ Ce skill s'active quand :
 ### Étape 2 — Transformation en brique typée
 
 ```
-→ Créer le répertoire de la brique sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\
+→ Créer le répertoire de la brique sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/
 → Générer le SKILL.md avec frontmatter et signature typée
 → Envelopper le script dans une interface skill standardisée
 → Valider que l'exécution retourne un code de retour (0 = succès)

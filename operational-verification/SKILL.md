@@ -21,7 +21,7 @@ Réduit les cycles de correction/validation de ~60% en évitant les re-jeux manu
 
 ## Prérequis
 - Node.js ≥ 18 installé
-- `npm install` effectué dans `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode`
+- `npm install` effectué dans `${ECOS_ROOT}/L2-PLATFORM/GeriCode`
 - Remote `origin` configuré sur `https://github.com/gerivdb/GeriCode.git`
 - Pas de processus zombies bloquant les fichiers (`git.exe`, `node.exe`)
 

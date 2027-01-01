@@ -54,7 +54,7 @@ Intégration RAGX : génère une réponse augmentée via l'API HTTP LLUX.
 
 ## Preuve matérielle attendue
 
-Chaque action génère un fichier dans `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\logs\proofs\proof-<timestamp>.json` avec :
+Chaque action génère un fichier dans `${ECOS_ROOT}/L3-CITIZENS/LLUX/logs/proofs/proof-<timestamp>.json` avec :
 - `targetId` : `llux-inference-citizen`
 - `sha256` : hash SHA-256 de la sortie
 - `timestamp_utc` : ISO-8601 UTC
@@ -64,12 +64,12 @@ Chaque action génère un fichier dans `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\logs\pr
 
 ## Dépendances
 
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\VEX\vex.yaml` : déclaration du citoyen `llux-inference-citizen` (T-1)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\scripts\llux_preflight.ps1` : pré-lancement (T-2)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\src\m3_primitives.zig` : primitives M3 (T-3)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\src\m3_procedure_compiler.zig` : compilateur de procédure (T-4)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\src\m3_meta_procedure_engine.zig` : moteur d'exécution (T-5)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\src\m3_synapse_engine.zig` : synapses inter-citoyens (T-6)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\scripts\keel_verify.ps1` : vérification absence de cycle (T-7)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\scripts\proof_material.ps1` : preuve matérielle (T-8)
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\LLUX\scripts\loopx_llux_inference.ps1` : loop d'inférence continu (T-10)
+- `${ECOS_ROOT}/L3-CITIZENS/VEX/vex.yaml` : déclaration du citoyen `llux-inference-citizen` (T-1)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/scripts/llux_preflight.ps1` : pré-lancement (T-2)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/src/m3_primitives.zig` : primitives M3 (T-3)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/src/m3_procedure_compiler.zig` : compilateur de procédure (T-4)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/src/m3_meta_procedure_engine.zig` : moteur d'exécution (T-5)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/src/m3_synapse_engine.zig` : synapses inter-citoyens (T-6)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/scripts/keel_verify.ps1` : vérification absence de cycle (T-7)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/scripts/proof_material.ps1` : preuve matérielle (T-8)
+- `${ECOS_ROOT}/L3-CITIZENS/LLUX/scripts/loopx_llux_inference.ps1` : loop d'inférence continu (T-10)

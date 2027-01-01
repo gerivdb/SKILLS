@@ -6,7 +6,7 @@ status: active
 intent_hash: 0xM3_VSCODE_BRIDGE_MANAGER_20261202
 description: Gestionnaire de pont VS Code M3 : projette les balises/événements L4-TOOLS/SKILLS/shard.{playground} vers l'affichage VS Code. Maintient la correspondance event_id ↔ sha256 ↔ balise affichée dans VS Code.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-vscode-bridge-manager
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-vscode-bridge-manager
 trigger: vscode, bridge, tag, view, display, waaza
 anti_trigger: push, gh, github_actions, remote
 author: kilo

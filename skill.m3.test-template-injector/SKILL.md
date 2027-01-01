@@ -65,7 +65,7 @@ Le skill produit un fichier `test_<module_name>.py` contenant :
 
 ## Fichier de référence
 
-- Template : `D:\DO\WEB\TOOLS\L4-TOOLS\ROOTX\src\test_causal_validator.py`
+- Template : `${ECOS_ROOT}/L4-TOOLS/ROOTX/src/test_causal_validator.py`
 - Skill consommateur : `citizen.test-generator` (à créer)
 
 ## Référence ADR

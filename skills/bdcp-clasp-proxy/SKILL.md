@@ -22,7 +22,7 @@ Sans ces variables, `clasp push` et `gas-direct-sync.js` tentent une connexion d
 ## Prerequisites
 - Clapet BDCP ferme (verifie via `bdcp-clapet-guard` : fichier `$env:TEMP\ecos_clapet_state` absent)
 - Proxy CDP en ecoute sur `localhost:18000` (port du proxy local)
-- `.clasprc.json` present a `C:\Users\GG\.clasprc.json` (tokens d'authentification Google)
+- `.clasprc.json` present a `${HOME}/.clasprc.json` (tokens d'authentification Google)
 - Repo GAS cible avec `.clasprc.json` ou scriptId configure
 
 ## Workflow
@@ -58,8 +58,8 @@ clasp push
 
 ### 5. Executer gas-direct-sync.js (via le proxy)
 ```powershell
-# Depuis D:\DO\WEB\TOOLS\L0-CANON\ENV3
-cd D:\DO\WEB\TOOLS\L0-CANON\ENV3
+# Depuis ${ECOS_ROOT}/L0-CANON/ENV3
+cd ${ECOS_ROOT}/L0-CANON/ENV3
 $env:HTTPS_PROXY = "http://localhost:18000"
 $env:HTTP_PROXY  = "http://localhost:18000"
 $env:NO_PROXY    = "127.0.0.1,localhost"
@@ -103,7 +103,7 @@ Remove-Item Env:\NO_PROXY    -ErrorAction SilentlyContinue
 $clapetState = Join-Path $env:TEMP "ecos_clapet_state"
 if (Test-Path $clapetState) {
     Write-Error "CLAPET OUVERT - fermeture requise avant toute operation"
-    & "C:\DevTools\bin\clapet.ps1" close
+    & "${DEVTOOLS_HUB}/bin/clapet.ps1" close
 }
 
 # 2. Verifier proxy CDP
@@ -124,7 +124,7 @@ Write-Host "[BDCP-CLASP-PROXY] Execution de clasp push via proxy CDP..." -Foregr
 clasp push
 
 # 5. Ou executer gas-direct-sync.js
-# Set-Location "D:\DO\WEB\TOOLS\L0-CANON\ENV3"
+# Set-Location "${ECOS_ROOT}/L0-CANON/ENV3"
 # node gas-direct-sync.js
 
 # 6. Nettoyage

@@ -59,7 +59,7 @@ Ce skill s'active quand :
 → Ordonner les actions par séquence chronologique
 → Paramétrer les variables (chemins absolus, noms de repos, IntentHash)
 → Dédupliquer les séquences identiques
-→ Stocker sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\agent-memory-techniques\templates\
+→ Stocker sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/agent-memory-techniques/templates/
 ```
 
 ### Étape 3 — Paramétrisation du template

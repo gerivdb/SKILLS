@@ -77,5 +77,5 @@ Produire un rapport listant chaque cycle détecté avec : tour, message répét�
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-cycle-detector/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-cycle-detector/dax_loop_cycle_detector.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-cycle-detector/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-cycle-detector/dax_loop_cycle_detector.py` |

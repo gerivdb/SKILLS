@@ -142,7 +142,7 @@ git push origin <branch_name>
 
 ```powershell
 $ts = (Get-Date).ToUniversalTime().ToString("o")
-python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo SKILLS --branch <branch_name> --action merge --auto --skill git-pr-conflict-resolver --citizen git-push-sentinel --status ok --details '{"conflicts_resolved":<N>,"files_resolved":["<f1>","<f2>"],"manual_files":["<m1>"]}'
+python ${ECOS_ROOT}/L1-INFRA/DAX/scripts/record_git_proof.py --repo SKILLS --branch <branch_name> --action merge --auto --skill git-pr-conflict-resolver --citizen git-push-sentinel --status ok --details '{"conflicts_resolved":<N>,"files_resolved":["<f1>","<f2>"],"manual_files":["<m1>"]}'
 ```
 
 ## Usage

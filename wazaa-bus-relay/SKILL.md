@@ -136,8 +136,8 @@ WebSocket close
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\wazaa-bus-relay\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\wazaa-bus-relay\impl\wazaa_bus_relay.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/wazaa-bus-relay/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/wazaa-bus-relay/impl/wazaa_bus_relay.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T03:XX:XXZ | WAL: 0x243 | IntentHash: 0xSKILL_WAZAA_BUS_RELAY_20261125

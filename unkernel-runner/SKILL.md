@@ -72,7 +72,7 @@ Sans argument, utilise `js/unkernel.wasm` par défaut.
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\unkernel-runner/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\unkernel_runner.py` |
-| Wrapper JS | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\js\unkernel_wrapper.js` |
-| Wasm | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\js\unkernel.wasm` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/unkernel-runner/SKILL.md` |
+| Script | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/unkernel_runner.py` |
+| Wrapper JS | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/js/unkernel_wrapper.js` |
+| Wasm | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/js/unkernel.wasm` |

@@ -71,13 +71,13 @@ Write-Output "  - post-merge: not found in deploy/"
 
 ```powershell
 # 1. Define hook source
-$hookSource = "C:\DevTools\SCRIPTS\hooks\"
+$hookSource = "${DEVTOOLS_HUB}/SCRIPTS/hooks/"
 
 # 2. Deploy to target repos
 $targets = @(
-    "D:\DO\WEB\BRAIN",
-    "D:\DO\WEB\FLUENCE",
-    "D:\DO\WEB\ECOYSTEM"
+    "${ECOS_WEB}/BRAIN",
+    "${ECOS_WEB}/FLUENCE",
+    "${ECOS_WEB}/ECOYSTEM"
 )
 
 foreach ($repo in $targets) {

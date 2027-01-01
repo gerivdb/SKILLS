@@ -49,7 +49,7 @@ Ce skill s'active quand :
 ### Étape 1 — Création de la structure modulaire
 
 ```
-→ Créer le répertoire du skill sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS/<skill_name>/
+→ Créer le répertoire du skill sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/<skill_name>/
 → Créer le fichier SKILL.md avec frontmatter complet
 → Créer le sous-répertoire scripts/ pour les scripts exécutables
 → Créer le sous-répertoire templates/ pour les templates d'exécution

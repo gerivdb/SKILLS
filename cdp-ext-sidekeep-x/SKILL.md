@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **Sidekeep-X** (manifest v3). Barre 
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\sidekeep-x\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/sidekeep-x/`
 - Cible hôte : `https://keep.google.com/*`
 - Side panel : `panel/index.html`
 
@@ -60,7 +60,7 @@ Toute mention de : 'sidekeep-x', 'extension sidekeep', 'barre laterale keep', 'g
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\sidekeep-x\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/sidekeep-x/`
 - Background : `background/background.js`
 - Net request rules : `net_request.json`
 - Règle territoire : `chromium-profile2-territory-respect.md`

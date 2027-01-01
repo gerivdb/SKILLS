@@ -22,7 +22,7 @@ Récupérer le statut de l'extension QWX (M3 Sovereign Extension pour Qwen, dép
 - **Endpoint** : `GET http://127.0.0.1:8810/api/status`
 - **Méthode** : GET
 - **Authentification** : aucun (localhost)
-- **Extension cible** : `deploy/extensions/QWX` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\deploy\extensions\QWX\)
+- **Extension cible** : `deploy/extensions/QWX` (${ECOS_ROOT}/L0-CANON/ENV3-repo/deploy/extensions/QWX/)
 
 ## Entrées
 

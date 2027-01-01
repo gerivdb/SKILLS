@@ -84,7 +84,7 @@ Si CDP échoue, utiliser PowerShell pour tuer et relancer le processus Chromium 
 
 ## Permissions Accordées
 
-- Modification des fichiers `.json` et `.js` dans `D:\DO\WEB\TOOLS\L4-TOOLS\`.
+- Modification des fichiers `.json` et `.js` dans `${ECOS_ROOT}/L4-TOOLS/`.
 - Lancement de commandes de validation de syntaxe (Python).
 - Tentative d'injection CDP sur `ws://127.0.0.1:9222`.
 - Escalade vers l'HITL uniquement en dernier recours, avec preuves brutes.

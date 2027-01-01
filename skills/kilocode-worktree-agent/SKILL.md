@@ -21,7 +21,7 @@ KiloCode Agent Manager launches separate KiloCode sessions with their own contex
 | RAM | 18 GB DDR3 | 4 agents x ~3 GB = 12 GB, leaves 6 GB for OS |
 | CPU | 8 cores / 16 threads | 4 agents x 2 threads = 8 threads, leaves 8 for OS |
 | No GPU | CPU-only inference | SLM Owl Alpha ~200 tokens/sec, prompts must be short (< 200 tokens) |
-| Disk | SSD 1 To (C:), SSD 2 To (D:) | Worktrees on D:\, source on C:\DevTools |
+| Disk | SSD 1 To (C:), SSD 2 To (D:) | Worktrees on ${ECOS_WEB}, source on ${DEVTOOLS_HUB} |
 
 ## Protocol
 
@@ -73,7 +73,7 @@ Verify: Test-Path {repo_root}/STRATUM_RELAY.md
 ```powershell
 # Check all worktrees completed
 foreach ($wt in @("WORKTREE-L3-CITIZENS","WORKTREE-L1-INFRA","WORKTREE-L2-PLATFORM","WORKTREE-L0-CANON")) {
-    $changes = git -C "D:\DO\WEB\TOOLS\$wt" diff --stat
+    $changes = git -C "${ECOS_ROOT}/$wt" diff --stat
     Write-Host "$wt : $changes"
 }
 ```

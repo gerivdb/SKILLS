@@ -1,6 +1,6 @@
 ---
 name: kilo-rule-auditor
-description: Audite et sanitize les règles Kilo dans C:\Users\GG\.kilocode\rules\ et .kilo/rules/. Vérifie la cohérence avec les ADRs, détecte les contradictions, et trace les modifications dans git. Utilise ce skill quand tu dois vérifier l'état des règles Kilo, corriger une règle, ou auditer la conformité avant une session.
+description: Audite et sanitize les règles Kilo dans ${HOME}/.kilocode/rules/ et .kilo/rules/. Vérifie la cohérence avec les ADRs, détecte les contradictions, et trace les modifications dans git. Utilise ce skill quand tu dois vérifier l'état des règles Kilo, corriger une règle, ou auditer la conformité avant une session.
 version: 1.0.0
 intent_hash: 0xKILO_RULE_AUDITOR_20260810
 ---
@@ -17,7 +17,7 @@ Garantir que les règles Kilo sont complètes, cohérentes, tracées git, et con
 - Nettoyage de règles orphelines
 
 ## Périmètre
-- `C:\Users\GG\.kilocode\rules\` (règles globales)
+- `${HOME}/.kilocode/rules/` (règles globales)
 - `.kilo/rules/` (règles projet GeriCode)
 - Toute règle avec impact architectural (ADR backing requis)
 
@@ -25,7 +25,7 @@ Garantir que les règles Kilo sont complètes, cohérentes, tracées git, et con
 
 ### Étape 1 — Inventaire
 ```powershell
-$globalRules = Get-ChildItem "C:\Users\GG\.kilocode\rules\*.md" -ErrorAction SilentlyContinue
+$globalRules = Get-ChildItem "${HOME}/.kilocode/rules/*.md" -ErrorAction SilentlyContinue
 $projectRules = Get-ChildItem ".kilo\rules\*.md" -ErrorAction SilentlyContinue
 ```
 
@@ -48,7 +48,7 @@ Pour chaque règle avec impact architectural :
 ### Étape 5 — Traçabilité git
 Toute modification de règle :
 ```powershell
-git add "C:\Users\GG\.kilocode\rules\<rule>.md"
+git add "${HOME}/.kilocode/rules/<rule>.md"
 git commit -m "chore(kilo-rules): sanitize <rule> — <raison>"
 ```
 

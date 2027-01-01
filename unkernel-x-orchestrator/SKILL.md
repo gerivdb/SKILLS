@@ -5,12 +5,12 @@ intent_hash: 0xSKILL_UNKERNEL_X_ORCHESTRATOR_20261201
 status: active
 name: unkernel-x-orchestrator
 description: "Orchestrateur léger unkernel.wasm pour CLAW-X v1.0.0 (ENV2). File de tâches asynchrones, traçabilité WAL 0x243, 0 réseau. Noyau Linux 7.x en WebAssembly (~70ms boot, ~48 MiB)."
-location: "D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo-clawx-dombridge\.kilo\scripts\unkernel_runner.py"
+location: "${ECOS_ROOT}/L0-CANON/ENV3-repo-clawx-dombridge/.kilo/scripts/unkernel_runner.py"
 corridor_target: "bae6bd6aab4e9ecf#clawx-dombridge-kilo1"
 corridor_logic: "bae6bd6aab4e9ecf"
 instance_version: "Kilo_v1.0.1.1"
 worktree: "feat/clawx-dombridge-integration"
-unkernel_repo: "D:\DO\WEB\TOOLS\L4-TOOLS\UNKERNEL-X"
+unkernel_repo: "${ECOS_ROOT}/L4-TOOLS/UNKERNEL-X"
 unkernel_wasm: "js\unkernel.wasm"
 node_bin: "node"
 untracked: false

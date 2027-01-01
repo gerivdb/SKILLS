@@ -56,7 +56,7 @@ Ce skill s'active quand :
 ### Étape 2 — Création de la structure du toolkit
 
 ```
-→ Créer le répertoire sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS/<toolkit_name>/
+→ Créer le répertoire sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/<toolkit_name>/
 → Créer le fichier SKILL.md avec frontmatter (name, description, version, intent_hash)
 → Créer le sous-répertoire scripts/ pour les scripts
 → Créer le sous-répertoire references/ pour les références

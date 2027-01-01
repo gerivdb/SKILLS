@@ -69,5 +69,5 @@ Sortie : `exit_code` (0 = autorisé, 1 = refusé), `utc`, `entité_cible`, `hash
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-idempotency-guard/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-idempotency-guard/check_idempotency.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-idempotency-guard/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-idempotency-guard/check_idempotency.py` |

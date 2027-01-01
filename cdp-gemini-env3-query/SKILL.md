@@ -89,11 +89,11 @@ Toute réponse ENV3 doit être capturée avec :
 
 ## Références
 
-- `D:\DO\WEB\TOOLS\SKILLS\cdp-qwen-injection\SKILL.md` (modèle de procédure CDP)
-- `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\inject_qwen_m3.py` (script canonique de référence, à adapter pour Gemini)
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\chromium-profile2-territory-respect.md`
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\chromium-runtime-invariants.md`
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\skill-citizen-prealable.md`
+- `${ECOS_ROOT}/SKILLS/cdp-qwen-injection/SKILL.md` (modèle de procédure CDP)
+- `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit/scripts/inject_qwen_m3.py` (script canonique de référence, à adapter pour Gemini)
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/chromium-profile2-territory-respect.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/chromium-runtime-invariants.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/skill-citizen-prealable.md`
 
 ## IntentHash
 

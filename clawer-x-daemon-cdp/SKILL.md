@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CLAWX_DAEMON_CDP_20261201
 status: active
 name: clawer-x-daemon-cdp
 description: "Daemon CDP ENV2<->agents LLM. Protocole d'Exécution Atomique, gatekeeper, WAL 0x243, garde-fou fragment d'URL corridor, unkernel-x orchestrateur intégré."
-location: "D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo-clawx-dombridge\.kilo\scripts\cdp_gateway_kilo.py"
+location: "${ECOS_ROOT}/L0-CANON/ENV3-repo-clawx-dombridge/.kilo/scripts/cdp_gateway_kilo.py"
 corridor_target: "bae6bd6aab4e9ecf#clawx-dombridge-kilo1"
 corridor_logic: "bae6bd6aab4e9ecf"
 instance_version: "Kilo_v1.0.1.1"

@@ -6,7 +6,7 @@ status: active
 intent_hash: 0xM3_CDP_CADRE_MANAGER_20261202
 description: Gestionnaire de cadre CDP M3 : encapsule l'exécution bornée de llm-playground-cadre sur CDP 127.0.0.1:9222 (Profil 2). Chaque invocation génère un cadre_capture avec raw_text, utc et response_sha256.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-cdp-cadre-manager
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-cdp-cadre-manager
 trigger: cdp, cadre, playwright, profile2, invocation, bounded
 anti_trigger: push, gh, github_actions, remote, headless, temp_profile
 author: kilo

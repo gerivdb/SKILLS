@@ -14,7 +14,7 @@ trigger: "recherche fichier, recherche contenu, audit strate, détection doublon
 # Skill bounded-search-protocol
 
 ## Objet
-Éviter le ratissage global sur `D:\DO\WEB\` qui génère des faux positifs et noie le signal. Imposer une recherche bornée, strate par strate.
+Éviter le ratissage global sur `${ECOS_WEB}/` qui génère des faux positifs et noie le signal. Imposer une recherche bornée, strate par strate.
 
 ## Règles obligatoires
 - 1 appel non-récursif par strate (`Get-ChildItem -Directory -Name` profondeur 1 sur L0–L6)

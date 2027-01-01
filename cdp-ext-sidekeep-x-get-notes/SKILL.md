@@ -21,7 +21,7 @@ Récupérer les notes via l'extension Sidekeep-X (barre latérale souveraine pou
 - **Type** : Extraction via sidePanel (content script + side panel)
 - **Cible** : `https://keep.google.com/*`
 - **Mécanisme** : Lecture des notes via le side panel Sidekeep-X
-- **Extension cible** : `sidekeep-x` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\sidekeep-x\)
+- **Extension cible** : `sidekeep-x` (${ECOS_ROOT}/L0-CANON/ENV3-repo/sidekeep-x/)
 
 ## Entrées
 

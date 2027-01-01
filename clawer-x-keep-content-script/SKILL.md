@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CLAWX_KEEP_CONTENT_SCRIPT_20261201
 status: active
 name: clawer-x-keep-content-script
 description: "Content script CLAW-X MV3 pour Google Keep (keep.google.com). Claws : inject_keep, extract_keep, info_keep, claw_status_keep. Sélecteurs Keep-specific, corridor #clawx-keep-kilo1."
-location: "D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\content_keep.js"
+location: "${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/content_keep.js"
 corridor_target: "bae6bd6aab4e9ecf#clawx-keep-kilo1"
 corridor_logic: "bae6bd6aab4e9ecf"
 instance_version: "Kilo_v1.0.1.1"

@@ -91,6 +91,6 @@ Vérifier la présence des skills DAX attendus.
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-self-heal/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-self-heal/dax-self-heal.py` |
-| Copie opérationnelle | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax-self-heal.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-self-heal/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-self-heal/dax-self-heal.py` |
+| Copie opérationnelle | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax-self-heal.py` |

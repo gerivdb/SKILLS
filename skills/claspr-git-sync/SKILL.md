@@ -25,15 +25,15 @@ Apres un deploiement securise valide par claspr-safe-deploy, ou avant un nouveau
 ### Etape 1 - Verifier le statut du working tree
 
 ```powershell
-git -C "D:\DO\WEB\TOOLS\L0-CANON\ENV3" status --porcelain
+git -C "${ECOS_ROOT}/L0-CANON/ENV3" status --porcelain
 # Doit retourner vide (working tree propre)
 ```
 
 ### Etape 2 - Verifier l'alignement local/distant
 
 ```powershell
-git -C "D:\DO\WEB\TOOLS\L0-CANON\ENV3" log --oneline main..origin/main
-git -C "D:\DO\WEB\TOOLS\L0-CANON\ENV3" log --oneline origin/main..main
+git -C "${ECOS_ROOT}/L0-CANON/ENV3" log --oneline main..origin/main
+git -C "${ECOS_ROOT}/L0-CANON/ENV3" log --oneline origin/main..main
 # Les deux doivent etre vides (identiques)
 ```
 
@@ -44,7 +44,7 @@ Si le distant a avance, faire un rebase local sur origin/main sans ecraser l'his
 ### Etape 4 - Confirmer l'alignement
 
 ```powershell
-git -C "D:\DO\WEB\TOOLS\L0-CANON\ENV3" log --oneline main origin/main
+git -C "${ECOS_ROOT}/L0-CANON/ENV3" log --oneline main origin/main
 # Les deux branches doivent pointer vers le meme commit
 ```
 

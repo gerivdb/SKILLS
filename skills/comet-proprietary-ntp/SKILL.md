@@ -56,7 +56,7 @@ Générer une New Tab Page propriétaire avec preconnect vers les CDN du projet,
 
 ## Localisation
 
-`D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skills\comet-proprietary-ntp/`
+`${ECOS_ROOT}/L4-TOOLS/SKILLS/skills/comet-proprietary-ntp/`
 
 ## Fichiers du skill
 

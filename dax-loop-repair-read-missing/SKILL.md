@@ -71,5 +71,5 @@ Créer un fichier `*.read.proof.json` associé au fichier d'envoi, contenant : r
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-repair-read-missing/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-repair-read-missing/dax_loop_repair_read_missing.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-repair-read-missing/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-repair-read-missing/dax_loop_repair_read_missing.py` |

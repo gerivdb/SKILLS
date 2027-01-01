@@ -36,7 +36,7 @@ Maximum 3 fichiers .gs par deploiement. Si plus de 3 fichiers, creer plusieurs d
 ### Etape 3 - Executer le deploiement
 
 ```powershell
-# Depuis D:\DO\WEB\TOOLS\L0-CANON\ENV3
+# Depuis ${ECOS_ROOT}/L0-CANON/ENV3
 clasp push
 # ou
 node gas-direct-sync.js

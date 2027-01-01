@@ -21,7 +21,7 @@ Injecter un prompt dans une conversation DeepSeek via l'extension ENV6 Bridge (c
 - **Type** : Injection de contenu DOM (content script)
 - **Cible** : `https://chat.deepseek.com/a/chat/s/*`
 - **Mécanisme** : Injection directe de texte dans la zone de saisie DeepSeek via le content script de l'extension
-- **Extension cible** : `chrome-ext-env6-bridge` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-env6-bridge\)
+- **Extension cible** : `chrome-ext-env6-bridge` (${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-env6-bridge/)
 
 ## Entrées
 

@@ -64,15 +64,15 @@ CDP `Runtime.enable` sur `ws://127.0.0.1:9222/devtools/page/<tab_id>`.
 
 ## Preuve d'exécution (cette session)
 - Date/heure : 2026-12-01T00:49:00Z
-- Fichier : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-qwen-shard-adapter\extract_qwen_shard.py`
+- Fichier : `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-qwen-shard-adapter/extract_qwen_shard.py`
 - Syntaxe Python : OK (`py_compile`)
 - Commit groupe .py + SKILL.md : ce commit
 
 ## Fichiers associés sur disque
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Extracteur shard QWEN | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-qwen-shard-adapter\extract_qwen_shard.py` |
-| Lanceur Profil 2 | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\launch_profile2.ps1` |
+| Extracteur shard QWEN | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-qwen-shard-adapter/extract_qwen_shard.py` |
+| Lanceur Profil 2 | `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit/scripts/launch_profile2.ps1` |
 
 ## Hash de ce skill
 Horodatage: 2026-12-01T00:49:00Z | WAL: 0x243 | IntentHash: 0xCDP_QWEN_SHARD_ADAPTER_20261201

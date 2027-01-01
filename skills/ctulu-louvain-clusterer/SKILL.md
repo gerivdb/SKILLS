@@ -5,7 +5,7 @@ Detection de communautes Louvain sur le graphe ecosysteme. Produit les partition
 
 ## Outil CTULU
 - **Package**: `louvain_clusterer` (PRD-082)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\louvain-clusterer\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/louvain-clusterer/`
 - **CLI**: `louvain-clusterer --graph <graphml> --out partitions/ [--dry-run] [--wal] [--output json|text]`
 
 ## Contrat CLI (PRD-019)

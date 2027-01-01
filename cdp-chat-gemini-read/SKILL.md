@@ -8,7 +8,7 @@ Lit le sélecteur CSS depuis la base de données UI cartographie (chat-playgroun
 Utilise du polling avec détection de stabilité pour capturer la réponse complète.
 
 ## Source
-- base_de_donnees: D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chat-playground-ui.db
+- base_de_donnees: ${ECOS_ROOT}/L0-CANON/ENV3-repo/chat-playground-ui.db
 - table: ui_elements (playground_id=2, label='Message assistant')
 - table: selectors_validation (is_valid=1, validation_method='cdp_dom_explore')
 
@@ -104,9 +104,9 @@ Logique de stabilité:
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-read\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-read\impl\cdp_chat_gemini_read.py` |
-| Base de données UI | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chat-playground-ui.db` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-read/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-read/impl/cdp_chat_gemini_read.py` |
+| Base de données UI | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chat-playground-ui.db` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-24T06:29:00Z | WAL: 0x243 | IntentHash: 0xM3_SKILL_CDP_CHAT_GEMINI_READ_20261124

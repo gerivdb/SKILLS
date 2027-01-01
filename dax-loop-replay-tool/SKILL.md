@@ -62,5 +62,5 @@ Sélectionner un tour de l'historique, réinjecter le même message via CDP, et 
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-replay-tool/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-replay-tool/dax_loop_replay_tool.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-replay-tool/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-replay-tool/dax_loop_replay_tool.py` |

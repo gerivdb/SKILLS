@@ -7,7 +7,7 @@ Injection d'un prompt dans la zone de saisie du chat Gemini via CDP (port 9222, 
 Lit le sélecteur CSS depuis la base de données UI cartographie (chat-playground-ui.db).
 
 ## Source
-- base_de_donnees: D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chat-playground-ui.db
+- base_de_donnees: ${ECOS_ROOT}/L0-CANON/ENV3-repo/chat-playground-ui.db
 - table: ui_elements (playground_id=2, label='Saisissez un prompt pour Gemini')
 - table: selectors_validation (is_valid=1, validation_method='cdp_dom_explore')
 
@@ -93,9 +93,9 @@ returnByValue: true
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-inject\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-inject\impl\cdp_chat_gemini_inject.py` |
-| Base de données UI | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chat-playground-ui.db` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-inject/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-inject/impl/cdp_chat_gemini_inject.py` |
+| Base de données UI | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chat-playground-ui.db` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-24T06:29:00Z | WAL: 0x243 | IntentHash: 0xM3_SKILL_CDP_CHAT_GEMINI_INJECT_20261124

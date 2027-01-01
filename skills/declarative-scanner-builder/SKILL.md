@@ -65,8 +65,8 @@ scanners:
 
 ```powershell
 python -m engine.declarative_runner scanners/declared/my_scanner_health.yaml `
-  root=D:\DO\WEB\TOOLS\L3-CITIZENS\MY-REPO `
-  gov_root=D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB
+  root=${ECOS_ROOT}/L3-CITIZENS/MY-REPO `
+  gov_root=${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB
 ```
 
 Expected: `{"healthy": true, "score": 1.0}`

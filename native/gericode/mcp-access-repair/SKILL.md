@@ -4,7 +4,7 @@ description: >
   Reparation causale des acces MCP filesystem refuses pour chemins hors workspace root.
   Cree une jonction NTFS `unified-design` vers `L0-CANON/unified-design` pour rendre
   les chemins L0 accessibles au MCP sans modifier allowedDirectories.
-  Utiliser quand le MCP filesystem renvoie "Access denied" pour un chemin sous D:\DO\WEB\TOOLS\L0-CANON\.
+  Utiliser quand le MCP filesystem renvoie "Access denied" pour un chemin sous ${ECOS_ROOT}/L0-CANON/.
 version: "1.0.0"
 status: active
 intent_hash: 0xMCP_ACCESS_REPAIR_20260806
@@ -34,7 +34,7 @@ layer: "L4"
 
 ## Objectif
 
-Quand le MCP filesystem refuse l'acces a `D:\DO\WEB\TOOLS\L0-CANON\unified-design\` parce que le workspace root est `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode`, ce skill cree une jonction NTFS a l'interieur du workspace pour rendre le chemin accessible **sans modifier** `allowedDirectories`.
+Quand le MCP filesystem refuse l'acces a `${ECOS_ROOT}/L0-CANON/unified-design/` parce que le workspace root est `${ECOS_ROOT}/L2-PLATFORM/GeriCode`, ce skill cree une jonction NTFS a l'interieur du workspace pour rendre le chemin accessible **sans modifier** `allowedDirectories`.
 
 ---
 
@@ -51,7 +51,7 @@ L'ecriture/lecture passe donc sans restriction.
 
 ## Prerequis
 
-- Windows avec droits d'ecriture sur `D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\`
+- Windows avec droits d'ecriture sur `${ECOS_ROOT}/L2-PLATFORM/GeriCode/`
 - PowerShell 7+ (pwsh)
 - Git Bash ou PowerShell pour executer le script
 - Aucune modification de `mcp.json` necessaire
@@ -64,7 +64,7 @@ L'ecriture/lecture passe donc sans restriction.
 
 ```powershell
 # Verifier que la jonction n'existe pas deja
-$junction = "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design"
+$junction = "${ECOS_ROOT}/L2-PLATFORM/GeriCode/unified-design"
 if (Test-Path $junction) {
   $item = Get-Item $junction -Force
   if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) {
@@ -85,19 +85,19 @@ if (Test-Path $junction) {
 
 ```powershell
 # Test lecture MCP
-Get-Content "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design\designs\actprotocol-fractal-nomenclature.yaml" -Head 5
+Get-Content "${ECOS_ROOT}/L2-PLATFORM/GeriCode/unified-design/designs/actprotocol-fractal-nomenclature.yaml" -Head 5
 
 # Test ecriture via bash
 $test = "test-mcp-access-repair"
-Set-Content -Path "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design\$test.txt" -Value "OK"
-Remove-Item "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design\$test.txt"
+Set-Content -Path "${ECOS_ROOT}/L2-PLATFORM/GeriCode/unified-design/$test.txt" -Value "OK"
+Remove-Item "${ECOS_ROOT}/L2-PLATFORM/GeriCode/unified-design/$test.txt"
 ```
 
 ### Etape 4 - Nettoyage (optionnel)
 
 ```powershell
 # Supprimer la jonction
-Remove-Item "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design" -Force
+Remove-Item "${ECOS_ROOT}/L2-PLATFORM/GeriCode/unified-design" -Force
 ```
 
 ---
@@ -148,10 +148,10 @@ Remove-Item "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design" -Force
 
 ```powershell
 # Supprimer la jonction
-Remove-Item "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design" -Force
+Remove-Item "${ECOS_ROOT}/L2-PLATFORM/GeriCode/unified-design" -Force
 
 # Verifier
-Test-Path "D:\DO\WEB\TOOLS\L2-PLATFORM\GeriCode\unified-design"  # Doit retourner False
+Test-Path "${ECOS_ROOT}/L2-PLATFORM/GeriCode/unified-design"  # Doit retourner False
 ```
 
 ---

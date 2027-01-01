@@ -68,7 +68,7 @@ Parser le JSON, prendre le dernier élément de la liste, extraire id/title/last
 
 ## Preuve d'exécution (cette session)
 - Date/heure : 2026-12-01T00:44:00Z
-- Fichier : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-deepseek-shard-adapter\extract_deepseek_shard.py`
+- Fichier : `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-deepseek-shard-adapter/extract_deepseek_shard.py`
 - Syntaxe Python : OK (`py_compile`)
 - SHA-256 : OK (`6f7ac1823da81d2e52d1a1549ee69c85bbf8bb56d06682849e7c09da2785ce3b` pour "deepseek")
 - Commit .py : `3565614` [HOTL-STEP] feat(cdp-deepseek-shard-adapter): etape 1
@@ -76,9 +76,9 @@ Parser le JSON, prendre le dernier élément de la liste, extraire id/title/last
 ## Fichiers associés sur disque
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Extracteur shard DeepSeek | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-deepseek-shard-adapter\extract_deepseek_shard.py` |
-| Skill CDP référence (Gemini) | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-cdp-gemini-dialog\gemini_cdp_dialog.py` |
-| Lanceur Profil 2 | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\launch_profile2.ps1` |
+| Extracteur shard DeepSeek | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-deepseek-shard-adapter/extract_deepseek_shard.py` |
+| Skill CDP référence (Gemini) | `${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-cdp-gemini-dialog/gemini_cdp_dialog.py` |
+| Lanceur Profil 2 | `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit/scripts/launch_profile2.ps1` |
 
 ## Hash de ce skill
 Horodatage: 2026-12-01T00:44:00Z | WAL: 0x243 | IntentHash: 0xCDP_DEEPSEEK_SHARD_ADAPTER_20261201

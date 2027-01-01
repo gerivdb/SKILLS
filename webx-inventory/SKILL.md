@@ -24,7 +24,7 @@ Inventaire et documentation de l'absence du repo WEBX. WEBX n'existe pas en tant
 
 ## Entrées
 
-- Chemin recherché : `D:\DO\WEB\WEBX` (n'existe pas)
+- Chemin recherché : `${ECOS_WEB}/WEBX` (n'existe pas)
 - Références historiques : fichiers `webxr.js` dans `.TRASH`
 
 ## Sorties
@@ -56,6 +56,6 @@ Les fichiers faisant référence à WEBX (ex: `webxr.js` dans `.TRASH`) sont inv
 
 ## Permissions Accordées
 
-- Lecture de `D:\DO\WEB` et de ses sous-répertoires (recherche de références WEBX).
+- Lecture de `${ECOS_WEB}` et de ses sous-répertoires (recherche de références WEBX).
 - Écriture dans la table `webx_inventory` de `skills_database.db`.
 - Écriture d'entrées WAL dans `EVIDENCE.md`.

@@ -134,6 +134,6 @@ python stratum_enum_validator.py --file mon-depot/REPO.yaml
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\strata-enum.json`
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\stratum-index.json`
-- `C:\Users\GG\.kilocode\rules\explicit-path-compliance.md`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/strata-enum.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/stratum-index.json`
+- `${HOME}/.kilocode/rules/explicit-path-compliance.md`

@@ -25,7 +25,7 @@ Assurer la synchronisation isomorphique entre la station physique ENV2 (HP Z600)
 
 ## Entrees
 
-- Chemin vers le repertoire de staging local (ex: D:\DO\WEB\GAS_STAGING).
+- Chemin vers le repertoire de staging local (ex: ${ECOS_WEB}/GAS_STAGING).
 - Chemin vers le depot distant ENV0 (gerivdb/SKILLS).
 - Liste des fichiers a pousser.
 - Vecteur synaptique s associe a la modification.

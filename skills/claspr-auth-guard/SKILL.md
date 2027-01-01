@@ -14,7 +14,7 @@ entropy: 0.0
 
 ## Role
 
-Verifier que le fichier d'authentification C:\Users\GG\.clasprc.json est present et contient des tokens OAuth valides (refresh_token et access_token) avant toute operation clasp.
+Verifier que le fichier d'authentification ${HOME}/.clasprc.json est present et contient des tokens OAuth valides (refresh_token et access_token) avant toute operation clasp.
 
 ## Declencheur
 
@@ -25,7 +25,7 @@ Toute operation clasp (push, pull, status, login) necessitant une authentificati
 ### Etape 1 - Verifier la presence du fichier
 
 ```powershell
-Test-Path -LiteralPath "C:\Users\GG\.clasprc.json"
+Test-Path -LiteralPath "${HOME}/.clasprc.json"
 # Doit retourner True
 ```
 
@@ -34,7 +34,7 @@ Test-Path -LiteralPath "C:\Users\GG\.clasprc.json"
 Le fichier doit contenir une cle tokens avec au moins une entree default possedant refresh_token et access_token.
 
 ```powershell
-$rc = Get-Content -LiteralPath "C:\Users\GG\.clasprc.json" -Raw | ConvertFrom-Json
+$rc = Get-Content -LiteralPath "${HOME}/.clasprc.json" -Raw | ConvertFrom-Json
 $tokens = $rc.tokens
 if (-not $tokens -or -not $tokens.default -or -not $tokens.default.refresh_token) {
     throw "[CLASPR-AUTH-GUARD] refresh_token manquant dans .clasprc.json"

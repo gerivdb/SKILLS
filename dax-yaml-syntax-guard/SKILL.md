@@ -38,7 +38,7 @@ Contrôler la syntaxe YAML de `DAX_REGISTRE.yaml` avant toute opération de regi
 ## Prérequis
 
 - Python 3.x avec module `yaml` (PyYAML)
-- Fichier `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml` présent
+- Fichier `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml` présent
 
 ## GESTES (séquence atomique)
 
@@ -77,6 +77,6 @@ Scanner chaque valeur scalar contenant `:` non protégé (ex: `ex: capture` doit
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-yaml-syntax-guard/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-yaml-syntax-guard/dax_yaml_syntax_guard.py` |
-| Registre cible | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-yaml-syntax-guard/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-yaml-syntax-guard/dax_yaml_syntax_guard.py` |
+| Registre cible | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml` |

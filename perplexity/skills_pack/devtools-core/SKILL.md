@@ -12,7 +12,7 @@ nexusTags: ["CONFORME_NEXUS"]
 
 ## Domaine et périmètre
 
-Ce skill couvre la gestion du hub central **DevTools** (`C:\DevTools`) :
+Ce skill couvre la gestion du hub central **DevTools** (`${DEVTOOLS_HUB}`) :
 - Modules PowerShell (ECOS CLI, health checks, MCP)
 - CI Gate (validation avant commit/push)
 - MCP (Model Context Protocol) — configuration et dépannage
@@ -33,7 +33,7 @@ Ce skill couvre la gestion du hub central **DevTools** (`C:\DevTools`) :
 
 ### Phase 3 : Validation
 - Vérifier que les modifications n'ont pas cassé les dépendances.
-- Tester l'accès cross-repo (DevTools ↔ D:\DO\WEB).
+- Tester l'accès cross-repo (DevTools ↔ ${ECOS_WEB}).
 - Documenter les changements dans le changelog DevTools.
 
 ## Règles de décision
@@ -57,6 +57,6 @@ Ce skill couvre la gestion du hub central **DevTools** (`C:\DevTools`) :
 - "Liste les repos du registre" → `ecos registry`.
 
 ## Intégration avec l'écosystème
-- Dépôts concernés : DevTools (C:\DevTools), tous les repos D:\DO\WEB
+- Dépôts concernés : DevTools (${DEVTOOLS_HUB}), tous les repos ${ECOS_WEB}
 - Couche EECS : L1_CAUSALITY
 - Tags NEXUS : [CONFORME_NEXUS]

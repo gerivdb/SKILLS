@@ -21,7 +21,7 @@ Collecte des notes Google Keep via l'extension Chrome MV3 SideKeep-X (frontend/c
 ## Protocole
 
 ### Étape 1 — Installer l'extension
-Charger l'extension non empaquetée depuis `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\sidekeep-x\` dans Chrome (mode développeur).
+Charger l'extension non empaquetée depuis `${ECOS_ROOT}/L0-CANON/ENV3-repo/sidekeep-x/` dans Chrome (mode développeur).
 
 ### Étape 2 — Ouvrir Keep
 Ouvrir `keep.google.com` dans Chrome. L'extension SideKeep-X (side panel) devient disponible.

@@ -81,7 +81,7 @@ Après suppression, réexécuter la détection car de nouveaux dossiers vides pe
   "intent_hash": "0xSKILL_EMPTY_FOLDER_REMOVER_20261105",
   "data": {
     "folders_removed": [
-      {"path": "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\old-skill\empty_subdir"}
+      {"path": "${ECOS_ROOT}/L4-TOOLS/SKILLS/old-skill/empty_subdir"}
     ],
     "total_removed": 1,
     "wal_logged": true

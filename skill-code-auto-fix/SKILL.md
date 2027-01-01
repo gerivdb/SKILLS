@@ -74,9 +74,9 @@ Sortie JSON :
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script principal | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-code-auto-fix\auto_fix.py` |
-| Config patterns | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-code-auto-fix\patterns.json` |
-| Tests | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-code-auto-fix\test_auto_fix.py` |
+| Script principal | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-code-auto-fix/auto_fix.py` |
+| Config patterns | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-code-auto-fix/patterns.json` |
+| Tests | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-code-auto-fix/test_auto_fix.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-23T22:55:00Z | WAL: 0x243 | IntentHash: 0xM3_SKILL_CODE_AUTO_FIX_20261123

@@ -123,5 +123,5 @@ python prevention_rule_tester.py --tester-toutes
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\prevention-rules.json`
-- `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\native\gericode\prevention-rule-generator\`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/prevention-rules.json`
+- `${ECOS_ROOT}/L4-TOOLS/SKILLS/native/gericode/prevention-rule-generator/`

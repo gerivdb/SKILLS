@@ -31,7 +31,7 @@ Gerer la citoyennisation des repos et l'enregistrement des skills :
 - declarer le repo dans `citizens.yaml`,
 - creer le verse dans `VERSES/verses/`,
 - creer le bridge dans `BRIDGES.yaml`,
-- enregistrer le skill dans `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\REGISTRY.yaml`.
+- enregistrer le skill dans `${ECOS_ROOT}/L4-TOOLS/SKILLS/REGISTRY.yaml`.
 
  ---
 

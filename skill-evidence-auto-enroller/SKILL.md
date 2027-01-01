@@ -67,9 +67,9 @@ Relire le fichier EVIDENCE.md, recalculer le hash, vérifier correspondance.
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script principal | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-evidence-auto-enroller\evidence_enroller.py` |
-| EVIDENCE.md global | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\EVIDENCE.md` |
-| Config | `D:\DO\WEB\TOOLS\SKILLS\skill-evidence-auto-enroller\config.json` |
+| Script principal | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-evidence-auto-enroller/evidence_enroller.py` |
+| EVIDENCE.md global | `${ECOS_ROOT}/L4-TOOLS/SKILLS/EVIDENCE.md` |
+| Config | `${ECOS_ROOT}/SKILLS/skill-evidence-auto-enroller/config.json` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-23T23:10:00Z | WAL: 0x243 | IntentHash: 0xM3_SKILL_EVIDENCE_AUTO_ENROLLER_20261123

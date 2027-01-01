@@ -76,7 +76,7 @@ Remove-Item -Path "<chemin>\fichier.tmp" -Force
   "intent_hash": "0xSKILL_TEMP_FILE_CLEANER_20261105",
   "data": {
     "files_purged": [
-      {"name": "interception-log.txt", "path": "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\interception-log.txt", "size_mb": 22.5}
+      {"name": "interception-log.txt", "path": "${ECOS_ROOT}/L4-TOOLS/SKILLS/interception-log.txt", "size_mb": 22.5}
     ],
     "total_size_freed_mb": 45.2,
     "wal_logged": true

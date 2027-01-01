@@ -46,8 +46,8 @@ Toute mention de : 'découvrir cible CDP', 'gemini target 9222', 'attach CDP gem
 
 ## Références
 
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\chromium-runtime-invariants.md`
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\skill-citizen-prealable.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/chromium-runtime-invariants.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/skill-citizen-prealable.md`
 
 ## IntentHash
 

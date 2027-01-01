@@ -73,5 +73,5 @@ Enregistrer pour chaque tentative : heure de début, heure de fin, durée, statu
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-cdp-timeout-handler/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-cdp-timeout-handler/dax_cdp_timeout_handler.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-cdp-timeout-handler/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-cdp-timeout-handler/dax_cdp_timeout_handler.py` |

@@ -121,38 +121,38 @@ Step 4: Archive
 
 ```powershell
 # Full pipeline
-cd D:\DO\WEB\TOOLS\L1-INFRA\KIVA-CLI
+cd ${ECOS_ROOT}/L1-INFRA/KIVA-CLI
 python -m kiva run pipelines/tina-sgr-daily.yaml
 
 # Or step by step:
 # Step 1
-cd D:\DO\WEB\TOOLS\L3-CITIZENS\TINA
+cd ${ECOS_ROOT}/L3-CITIZENS/TINA
 python -m symbol_graph --ingest-all `
-  --trit-registry D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\TritRegistry.yaml `
-  --extra-registries D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\TritRegistry-political-compass.yaml `
-  --known-repos D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\known_repositories.yaml `
-  --skills D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\perplexity\skills\ `
-  --output D:\DO\WEB\TOOLS\reports\tina\symbolgraph-latest.json
+  --trit-registry ${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/TritRegistry.yaml `
+  --extra-registries ${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/TritRegistry-political-compass.yaml `
+  --known-repos ${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/known_repositories.yaml `
+  --skills ${ECOS_ROOT}/L4-TOOLS/SKILLS/perplexity/skills/ `
+  --output ${ECOS_ROOT}/reports/tina/symbolgraph-latest.json
 
 # Step 2
-cd D:\DO\WEB\TOOLS\L0-CANON\NEXUS\citizens\SystemicGapReasoner
+cd ${ECOS_ROOT}/L0-CANON/NEXUS/citizens/SystemicGapReasoner
 python run_sgr.py
 
 # Step 3
-cd D:\DO\WEB\TOOLS\L3-CITIZENS\ARGUS
+cd ${ECOS_ROOT}/L3-CITIZENS/ARGUS
 $env:PYTHONPATH = "."
 python -m engine.declarative_runner scanners/declared/mc_rnn_health.yaml
 python -m engine.declarative_runner scanners/declared/kiva_pipeline_health.yaml `
-  kiva_root=D:\DO\WEB\TOOLS\L1-INFRA\KIVA-CLI `
-  reports_root=D:\DO\WEB\TOOLS\reports
+  kiva_root=${ECOS_ROOT}/L1-INFRA/KIVA-CLI `
+  reports_root=${ECOS_ROOT}/reports
 python -m engine.declarative_runner scanners/declared/gateway_manager_health.yaml `
-  gm_root=D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER
+  gm_root=${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER
 python -m engine.declarative_runner scanners/declared/repo_coverage_health.yaml `
-  repo_name=KIVA-CLI repo_root=D:\DO\WEB\TOOLS\L1-INFRA\KIVA-CLI `
-  gov_root=D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB
+  repo_name=KIVA-CLI repo_root=${ECOS_ROOT}/L1-INFRA/KIVA-CLI `
+  gov_root=${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB
 python -m engine.declarative_runner scanners/declared/skill_trit_coverage.yaml `
-  skills_dir=D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\perplexity\skills `
-  gov_root=D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB
+  skills_dir=${ECOS_ROOT}/L4-TOOLS/SKILLS/perplexity/skills `
+  gov_root=${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB
 ```
 
 ### Validation

@@ -8,25 +8,25 @@ status: active
 
 # Skill: combo-dependency-resolver
 
-## Rôle
-Calcule le graphe de dépendances (DAG) avant d'exécuter un Combo, afin de déterminer l'ordre d'exécution valide et de détecter les cycles.
+## Rï¿½le
+Calcule le graphe de dï¿½pendances (DAG) avant d'exï¿½cuter un Combo, afin de dï¿½terminer l'ordre d'exï¿½cution valide et de dï¿½tecter les cycles.
 
 ## Objectif
-Analyser les dépendances entre les skills d'un combo, construire le DAG associé, vérifier l'absence de cycle, et retourner un ordre d'exécution topologiquement trié.
+Analyser les dï¿½pendances entre les skills d'un combo, construire le DAG associï¿½, vï¿½rifier l'absence de cycle, et retourner un ordre d'exï¿½cution topologiquement triï¿½.
 
 ## Script
-`scripts/resolve.ps1` — résout les dépendances d'un combo
+`scripts/resolve.ps1` ï¿½ rï¿½sout les dï¿½pendances d'un combo
 
 ## Usage
 ```powershell
-# Résoudre les dépendances d'un combo depuis un fichier JSON
-.\scripts\resolve.ps1 -ComboFile "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\combos\combo-incident-triage.json"
+# Rï¿½soudre les dï¿½pendances d'un combo depuis un fichier JSON
+.\scripts\resolve.ps1 -ComboFile "${ECOS_ROOT}/L4-TOOLS/SKILLS/combos/combo-incident-triage.json"
 
-# Valider un DAG sans exécuter
+# Valider un DAG sans exï¿½cuter
 .\scripts\resolve.ps1 -Skills @("skill-a","skill-b","skill-c") -Dependencies @{ "skill-b"="skill-a"; "skill-c"="skill-b" }
 ```
 
-## Format de définition des dépendances (JSON)
+## Format de dï¿½finition des dï¿½pendances (JSON)
 ```json
 {
   "comboId": "combo-incident-triage",
@@ -39,24 +39,24 @@ Analyser les dépendances entre les skills d'un combo, construire le DAG associé,
 ```
 
 ## WAL NEXUS
-- Entité : COMBO_DEPENDENCY_RESOLVER
+- Entitï¿½ : COMBO_DEPENDENCY_RESOLVER
 - Action : resolve_dag
 - WAL path : WAL/combo/dependency-resolver.wal
 - Preuve : `[COMBO_DAG] comboId=<id> skills=<N> edges=<N> hasCycle=<true|false> order=<JSON> ts=<UTC>`
-- Contrat : aucun cycle n'est toléré ; si un cycle est détecté, le code de sortie est 3 et l'exécution est bloquée.
+- Contrat : aucun cycle n'est tolï¿½rï¿½ ; si un cycle est dï¿½tectï¿½, le code de sortie est 3 et l'exï¿½cution est bloquï¿½e.
 
 ## Algorithme
-1. Lecture de la liste des skills et de leurs dépendances
+1. Lecture de la liste des skills et de leurs dï¿½pendances
 2. Construction de la matrice d'adjacence
-3. Détection de cycle (DFS avec marquage blanc/gris/noir)
+3. Dï¿½tection de cycle (DFS avec marquage blanc/gris/noir)
 4. Tri topologique (Kahn's algorithm)
-5. Retour de l'ordre d'exécution et du graphe
+5. Retour de l'ordre d'exï¿½cution et du graphe
 
 ## Anti-patterns
-- Dépendance circulaire entre deux skills (cycle de longueur 2)
-- Dépendance transitive implicite non déclarée
-- Skill référencé mais absent de la liste des skills du combo
+- Dï¿½pendance circulaire entre deux skills (cycle de longueur 2)
+- Dï¿½pendance transitive implicite non dï¿½clarï¿½e
+- Skill rï¿½fï¿½rencï¿½ mais absent de la liste des skills du combo
 
-## Références
-- ADR : PRD-MOC-GEN-012 DESIGN-D (graphe de dépendances DAG)
+## Rï¿½fï¿½rences
+- ADR : PRD-MOC-GEN-012 DESIGN-D (graphe de dï¿½pendances DAG)
 - INTENT : INTENT-COMBO-DEPENDENCY-RESOLVER (GOVERNANCE-HUB/INTENTS/)

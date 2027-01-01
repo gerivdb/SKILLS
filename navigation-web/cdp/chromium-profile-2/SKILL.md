@@ -26,7 +26,7 @@ anti_triggers:
 Piloter l'instance Chromium déjà ouverte en profil 2 (port 9222) via le Chrome DevTools Protocol (CDP) : ouvrir un onglet, naviguer, évaluer du JS, cliquer physiquement, lire bookmarks/historique, scanner les extensions.
 
 ## Localisation
-`D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-profile-2/`
+`${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-profile-2/`
 
 ## Fichiers du skill
 - `chromium_cdp_client.py` — client CDP basé sur `cdp-use` (57 domaines générés automatiquement).
@@ -35,7 +35,7 @@ Piloter l'instance Chromium déjà ouverte en profil 2 (port 9222) via le Chrome
 
 ## Prérequis
 - Chromium lancé avec les flags :
-  `C:\Users\GG\AppData\Local\Chromium\Application\chrome.exe --user-data-dir="C:\Users\GG\AppData\Local\Chromium\User Data" --profile-directory="Profile 2" --remote-debugging-port=9222 --remote-allow-origins=*`
+  `${HOME}/AppData/Local/Chromium/Application/chrome.exe --user-data-dir="${HOME}/AppData/Local/Chromium/User Data" --profile-directory="Profile 2" --remote-debugging-port=9222 --remote-allow-origins=*`
 - Le port 9222 doit répondre (`http://localhost:9222/json/version`).
 - Python 3 avec `cdp-use` installé (`pip install cdp-use`).
 
@@ -127,7 +127,7 @@ print(result)
 
 ```python
 import sys, asyncio
-sys.path.insert(0, r'D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-profile-2')
+sys.path.insert(0, r'${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-profile-2')
 from chromium_cdp_client import ChromiumCDPClient
 
 client = ChromiumCDPClient()

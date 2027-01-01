@@ -11,7 +11,7 @@ source_repo: gerivdb/SKILLS
 source_path: L4-TOOLS/SKILLS/skill-repo-manifest-builder/SKILL.md
 path: skill-repo-manifest-builder
 name: skill-repo-manifest-builder
-description: "Construit le manifeste d'un gros dossier (ex. C:\DevTools) en lecture seule : dossiers racines, types de fichiers dominants, hash SHA-256 du manifeste. Aucune modification de fichier."
+description: "Construit le manifeste d'un gros dossier (ex. ${DEVTOOLS_HUB}) en lecture seule : dossiers racines, types de fichiers dominants, hash SHA-256 du manifeste. Aucune modification de fichier."
 trigger: repo_manifest_build
 anti_triggers: []
 gericode_version: "1.0"
@@ -29,7 +29,7 @@ wal_reference: "WAL-0x243-REPO-MANIFEST-BUILDER-001"
 
 ## Objectif
 
-Construire un manifeste complet et déterministe d'un gros dossier (ex. `C:\DevTools`) en **lecture seule** : liste des dossiers racines, types de fichiers dominants, hash SHA-256 du manifeste. Aucune modification, déplacement ou suppression de fichier n'est effectuée.
+Construire un manifeste complet et déterministe d'un gros dossier (ex. `${DEVTOOLS_HUB}`) en **lecture seule** : liste des dossiers racines, types de fichiers dominants, hash SHA-256 du manifeste. Aucune modification, déplacement ou suppression de fichier n'est effectuée.
 
 ## Déclencheur
 
@@ -82,5 +82,5 @@ Rapport JSON de sortie avec :
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-manifest-builder/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-manifest-builder/build_manifest.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-manifest-builder/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-manifest-builder/build_manifest.py` |

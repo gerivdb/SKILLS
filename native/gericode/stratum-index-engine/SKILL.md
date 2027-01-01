@@ -31,7 +31,7 @@ layer: "L4"
 
 ## Objectif
 
-Parcourir `D:\DO\WEB\TOOLS\L{0-6}\*`, lire chaque `REPO.yaml` et `.repo-identity.yaml`,
+Parcourir `${ECOS_ROOT}/L{0-6}/*`, lire chaque `REPO.yaml` et `.repo-identity.yaml`,
 et produire un `stratum-index.json` consolide par strate. Cet index permet de
 router les corrections `strate → stratum → version` sans effectuer de recherche
 glob vaste sur l'arborescence entière.
@@ -42,7 +42,7 @@ glob vaste sur l'arborescence entière.
 
 | Entree | Type | Description |
 |--------|------|-------------|
-| `search_root` | Path | Racine de recherche (defaut: `D:\DO\WEB\TOOLS`) |
+| `search_root` | Path | Racine de recherche (defaut: `${ECOS_WEB}/TOOLS`) |
 | `strates` | list[str] | Strates a scanner (defaut: L0-CANON..L6-WORK) |
 | `output_path` | Path | Chemin du fichier index genere |
 
@@ -163,6 +163,6 @@ Supprimer `stratum-index.json`. L'index est regenerable a la demande.
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\known_repositories.yaml`
-- `C:\Users\GG\.kilocode\rules\explicit-path-compliance.md`
-- `C:\Users\GG\.kilocode\rules\slm-fragmented-approach.md`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/known_repositories.yaml`
+- `${HOME}/.kilocode/rules/explicit-path-compliance.md`
+- `${HOME}/.kilocode/rules/slm-fragmented-approach.md`

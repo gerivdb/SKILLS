@@ -78,5 +78,5 @@ Produire un rapport listant chaque rupture avec : tour, timestamp UTC, type de r
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-rupture-detector/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-rupture-detector/dax_loop_rupture_detector.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-rupture-detector/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-rupture-detector/dax_loop_rupture_detector.py` |

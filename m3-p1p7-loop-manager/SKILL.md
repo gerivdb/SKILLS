@@ -6,7 +6,7 @@ status: active
 intent_hash: 0xM3_P1P7_LOOP_MANAGER_20261202
 description: Gestionnaire de boucle P1-P7 M3 : pilote les transitions P1→P7 et le refus de clôture (P1bis) sur les artefacts de shard. Journalise chaque transition de phase sur WAZAA + registre DAX / MIMIR.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-p1p7-loop-manager
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-p1p7-loop-manager
 trigger: p1p7, loop, phase, transition, p1bis, cycle, mimic
 anti_trigger: push, gh, github_actions, remote
 author: kilo

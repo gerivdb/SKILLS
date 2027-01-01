@@ -28,7 +28,7 @@ Injecter le content script universel Comet dans l'ISOLATED world sur toutes les 
 
 ## Localisation
 
-`D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\comet-universal-content-script/`
+`${ECOS_ROOT}/L4-TOOLS/SKILLS/comet-universal-content-script/`
 
 ## Fichiers du skill
 
@@ -81,4 +81,4 @@ python scripts/inject_universal_content_script.py --cdp-port 9222 --world ISOLAT
 - **ADR** : ADR-ENV2-010 (cadre M3 Tree/Branch pour content script universel)
 - **IntentHash** : 0xCOMET_UNIVERSAL_CONTENT_SCRIPT_20261126
 - **WAL** : WAL-0x243
-- **SOT Driver** : `D:\DO\WEB\TOOLS\L2-PLATFORM\WEBX\SOT\drivers\comet-universal-content-script.yaml`
+- **SOT Driver** : `${ECOS_ROOT}/L2-PLATFORM/WEBX/SOT/drivers/comet-universal-content-script.yaml`

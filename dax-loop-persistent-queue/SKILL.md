@@ -79,5 +79,5 @@ Marque une tâche comme `termine` avec un horodatage de fin UTC.
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-persistent-queue/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_loop_persistent_queue.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-persistent-queue/SKILL.md` |
+| Script | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_loop_persistent_queue.py` |

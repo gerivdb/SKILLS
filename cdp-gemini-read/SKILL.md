@@ -58,9 +58,9 @@ Longueur      : 1901 caractères
 
 ## Références
 
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\rule-proof-recalculation.md`
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\rule-verbatim-fidelity.md`
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\skill-citizen-prealable.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/rule-proof-recalculation.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/rule-verbatim-fidelity.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/skill-citizen-prealable.md`
 
 ## IntentHash
 

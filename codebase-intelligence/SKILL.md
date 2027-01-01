@@ -169,5 +169,5 @@ Livrable : réponse unifiée.
 - `.kilo/skills/mcp-guardian/SKILL.md`
 - `.kilo/scripts/index-ecosystem.py`
 - `ecosystem-index.json`
-- `C:\DevTools\.kilocode\mcp.json`
-- `C:\DevTools\bin\codebase-memory-mcp\codebase-memory-mcp.exe`
+- `${DEVTOOLS_HUB}/.kilocode/mcp.json`
+- `${DEVTOOLS_HUB}/bin/codebase-memory-mcp/codebase-memory-mcp.exe`

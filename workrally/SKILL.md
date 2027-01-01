@@ -57,7 +57,7 @@ Ce skill s'active quand :
 ### Étape 2 — Génération de l'interface
 
 ```
-→ Créer le répertoire de l'interface sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\
+→ Créer le répertoire de l'interface sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/
 → Générer le SKILL.md avec frontmatter et spécification API
 → Envelopper la chaîne de traitements dans l'interface choisie (skill, CLI, MCP, API)
 → Valider que chaque maillon de la chaîne est exécutable indépendamment

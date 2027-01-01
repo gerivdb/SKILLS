@@ -119,5 +119,5 @@ Calculer `hashlib.sha256(reponse.encode("utf-8")).hexdigest()` et horodatage UTC
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-cdp-send/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-cdp-send\dax_cdp_send.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-cdp-send/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-cdp-send/dax_cdp_send.py` |

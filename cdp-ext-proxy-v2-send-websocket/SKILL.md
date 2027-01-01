@@ -20,7 +20,7 @@ Envoyer un message via le WebSocket local de l'extension Proxy Synaptic DOM Brid
 
 - **Type** : API WebSocket locale
 - **Endpoint** : `ws://localhost:8796`
-- **Extension cible** : `chromium-proxy-v2` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chromium-proxy-v2\)
+- **Extension cible** : `chromium-proxy-v2` (${ECOS_ROOT}/L0-CANON/ENV3-repo/chromium-proxy-v2/)
 - **Cible hôte** : `https://gemini.google.com/app/*` + `http://127.0.0.1:8796/*`
 
 ## Entrées

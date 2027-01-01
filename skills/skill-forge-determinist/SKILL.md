@@ -18,7 +18,7 @@ Scaffolder unitaire : créer un skill L4 en une transaction atomique (template `
 
 ## Déclencheur
 
-- Création d'un nouveau skill L4 dans `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS/`
+- Création d'un nouveau skill L4 dans `${ECOS_ROOT}/L4-TOOLS/SKILLS/`
 - Demande de scaffolding d'une compétence déterministe
 
 ## Entrées
@@ -26,7 +26,7 @@ Scaffolder unitaire : créer un skill L4 en une transaction atomique (template `
 - `skill_name`: nom du skill à créer (format kebab-case)
 - `skill_description`: description fonctionnelle courte
 - `skill_triggers`: liste des déclencheurs (optionnel)
-- `target_repo`: chemin du dépôt cible (défaut : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS`)
+- `target_repo`: chemin du dépôt cible (défaut : `${ECOS_ROOT}/L4-TOOLS/SKILLS`)
 
 ## Sorties
 

@@ -8,7 +8,7 @@ citizen: L1-INFRA
 layer: L4
 author: gerivdb
 source_repo: gerivdb/GATEWAY-MANAGER
-source_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\pipeline-continuity-engine\SKILL.md
+source_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/pipeline-continuity-engine/SKILL.md
 ---
 
 # Skill — pipeline-continuity-engine
@@ -35,7 +35,7 @@ l'auto-guérison, le hash SHA-256 par étage, et l'injection Syngrep (Q243 + pia
 | repo_root | string | Racine du repo cible | répertoire courant |
 | stop_on_failure | boolean | Arrêter au premier étage échoué | true |
 | dry_run | boolean | Simulation sans exécution | false |
-| syngrep_vault | string | Dossier vault Syngrep | C:\Users\GG\syngrep\vault |
+| syngrep_vault | string | Dossier vault Syngrep | ${HOME}/syngrep/vault |
 
 ## Sorties
 
@@ -95,12 +95,12 @@ python scripts/pending_queue_manager.py report
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\pipeline-continuity-engine\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\pipeline-continuity-engine\impl\pipeline_continuity_engine.py` |
-| Dev Continuity Loop | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\scripts\dev_continuity_loop.py` |
-| Pending Queue Manager | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\scripts\pending_queue_manager.py` |
-| PRD-MOC | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\PRD-MOC\PRD-MOC-CONTINUITY-PIPELINE-20261203.md` |
-| ADR Backing | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\ADR\ADR-0045-dev-continuity-pipeline.md` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/pipeline-continuity-engine/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/pipeline-continuity-engine/impl/pipeline_continuity_engine.py` |
+| Dev Continuity Loop | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/scripts/dev_continuity_loop.py` |
+| Pending Queue Manager | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/scripts/pending_queue_manager.py` |
+| PRD-MOC | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/PRD-MOC/PRD-MOC-CONTINUITY-PIPELINE-20261203.md` |
+| ADR Backing | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/ADR/ADR-0045-dev-continuity-pipeline.md` |
 
 ## Hash de ce skill
 

@@ -19,7 +19,7 @@ Valide les endpoints MCP Filesystem nouvellement débloqués via GATEWAY-MANAGER
 ## Déclencheurs
 
 - Modification de `config/mcp-servers.yaml` dans GATEWAY-MANAGER.
-- Modification de `C:\Users\GG\.kilocode\mcp.json`.
+- Modification de `${HOME}/.kilocode/mcp.json`.
 - Échec d'un appel `tools/call` via le gateway MCP.
 - Nouveau serveur MCP déclaré dans la configuration.
 
