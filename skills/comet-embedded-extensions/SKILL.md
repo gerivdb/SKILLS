@@ -84,7 +84,7 @@ Lire le registre `external_extensions.json` de Comet.exe, installer les 3 extens
 
 - Ne JAMAIS modifier l'ID d'une extension (IDs fixes canoniques : `mcjlamohcooanphmebaiigheeeoplihb`, `mjdcklhepheaaemphcopihnmjlmjpcnh`, `npclhjbddhklpbnacpjloidibaggcgon`).
 - Ne JAMAIS lancer Chromium avec `--headless`.
-- Ne JAMAIS utiliser un profil temporaire (`--user-data-dir=C:\Temp\`).
+- Ne JAMAIS utiliser un profil temporaire (`--user-data-dir=${TEMP}/`).
 - Utiliser l'`update_url` commun (`https://www.perplexity.ai/rest/browser/update-crx?channel=stable`) pour les mises à jour.
 - Respecter l'invariant ALLUMÉ du M3TREE : le port CDP 9222 reste actif pendant toute l'opération.
 
