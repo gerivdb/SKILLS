@@ -31,7 +31,7 @@ Commande utilisateur : `review résoud PR` ou `review résoud PR #<num>`, ou dem
 4. **prouver** — preuve horodatée et hashée de chaque étape. Implémentations connues : DAX git_proofs en ENV2, journal et mémoire hashés en ENV7, commits et HEAD recalculé en ENV0.
 5. **nettoyer** — branches et session fermées après test déterministe de branche mergée, type git-merge-safety-gate. Implémentation connue : session-closeout en ENV2.
 
-Écarts nommés au 2027-01-01 : pr-lifecycle-gate, session-closeout et les trois guards ci-dessous sont cités sans SKILL.md trouvé sous ces noms dans ce repo. Les capacités existent, les skills dédiés restent à créer ou les références à retirer, arbitrage Geri.
+Écarts nommés au 2027-01-01 : les trois guards ci-dessous sont cités sans SKILL.md trouvé sous ces noms dans ce repo, skills dédiés à créer ou références à retirer, arbitrage Geri. pr-lifecycle-gate et session-closeout, cités sans skill, ont été créés en statut proposed le 2027-01-01 dans skills/pr-lifecycle-gate/ et skills/session-closeout/, non canoniques sans vérification ENV2. Registres générés à régénérer dans leur environnement propriétaire, non édités à la main.
 
 ## Métamapping
 
