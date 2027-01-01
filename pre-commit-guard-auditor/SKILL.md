@@ -91,6 +91,6 @@ Produire un rapport listant :
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script audit | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\pre_commit_guard_auditor.py` (à créer) |
-| Hook audité | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\.githooks\pre-commit.ps1` |
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\pre-commit-guard-auditor/SKILL.md` |
+| Script audit | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/pre_commit_guard_auditor.py` (à créer) |
+| Hook audité | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/.githooks/pre-commit.ps1` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/pre-commit-guard-auditor/SKILL.md` |

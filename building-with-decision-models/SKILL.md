@@ -66,7 +66,7 @@ Ce skill s'active quand :
 ### Étape 3 — Ancrage dans un modèle explicite
 
 ```
-→ Créer le fichier de modèle de décision sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\building-with-decision-models\decisions\
+→ Créer le fichier de modèle de décision sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/building-with-decision-models/decisions/
 → Inclure le contexte, les options, les critères, le choix et la justification
 → Calculer le hash SHA-256 du modèle de décision
 → Créer une entrée WAL avec le hash et l'horodatage UTC

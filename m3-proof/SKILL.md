@@ -54,6 +54,6 @@ du registre, horodate UTC, met à jour le statut de preuve.
 ## Usage
 ```powershell
 pwsh -NoProfile -WindowStyle Hidden -File m3-proof.ps1 `
-  -TargetPath "D:\DO\WEB\TOOLS\L0-CANON\CUBE-A\validate_cube_a.py" `
+  -TargetPath "${ECOS_ROOT}/L0-CANON/CUBE-A/validate_cube_a.py" `
   -ExpectedHash "3FCDDF3BD3BC02D309BFE0F925B4CDF05790D2E8979698C5E6B14F33098C3D4D"
 ```

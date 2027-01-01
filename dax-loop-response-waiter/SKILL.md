@@ -67,5 +67,5 @@ Après tout envoi, attendre une réponse dans le DOM avec un timeout maximal de 
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-response-waiter/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-response-waiter/dax_loop_response_waiter.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-response-waiter/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-response-waiter/dax_loop_response_waiter.py` |

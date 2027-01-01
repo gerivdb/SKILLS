@@ -65,5 +65,5 @@ Produire un rapport de santé avec statut global (sain, dégradé, critique).
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-health-check/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-health-check/dax_loop_health_check.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-health-check/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-health-check/dax_loop_health_check.py` |

@@ -50,7 +50,7 @@ Avant tout script inline (Python, PowerShell, Bash, Zig) ou toute commande syst�
 Exécuter le script de vérification :
 
 ```powershell
-python .kilocode/skills/dax-skill-citizen-prealable/check_skill.py --need "<besoin>" --dax-db "D:\DO\WEB\TOOLS\L1-INFRA\DAX\data\skills_database.db" --skills-index "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skills-index.json"
+python .kilocode/skills/dax-skill-citizen-prealable/check_skill.py --need "<besoin>" --dax-db "${ECOS_ROOT}/L1-INFRA/DAX/data/skills_database.db" --skills-index "${ECOS_ROOT}/L4-TOOLS/SKILLS/skills-index.json"
 ```
 
 Le script retourne :
@@ -108,8 +108,8 @@ Si `existant=OUI` et `invoque=NON` (script inline ou processus ad hoc malgré un
 
 - Script de vérification : `.kilocode/skills/dax-skill-citizen-prealable/check_skill.py`
 - Règle parente : `.kilocode/rules/skill-citizen-prealable.md`
-- Registre central : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skills-index.json`
-- Registre tabulaire : `D:\DO\WEB\TOOLS\L1-INFRA\DAX\data\skills_database.db` (table `entities`)
+- Registre central : `${ECOS_ROOT}/L4-TOOLS/SKILLS/skills-index.json`
+- Registre tabulaire : `${ECOS_ROOT}/L1-INFRA/DAX/data/skills_database.db` (table `entities`)
 - Design Skill : `gerivdb/SKILLS/designs/skill-ontology/design.yaml`
 - IntentHash : 0xDAX_SKILL_CITIZEN_PREALABLE_20261126
 - WAL : WAL-0x243-DAX-SKILL-CITIZEN-PREALABLE-001

@@ -44,7 +44,7 @@ Total: < 200 tokens.
 
 ```
 [KO] "Find the right config file"
-[OK] "Read D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\config\argus.yaml"
+[OK] "Read ${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/config/argus.yaml"
 ```
 
 ### 3. Include verification
@@ -64,7 +64,7 @@ Total: < 200 tokens.
 
 ```
 [KO] Loop 16 times: "Process repo1... repo2... repo3..."
-[OK] "Process all repos in D:\DO\WEB\TOOLS\L3-CITIZENS. For each: create STRATUM_RELAY.md. Report: count OK/FAIL."
+[OK] "Process all repos in ${ECOS_ROOT}/L3-CITIZENS. For each: create STRATUM_RELAY.md. Report: count OK/FAIL."
 ```
 
 ### 6. Deterministic > creative

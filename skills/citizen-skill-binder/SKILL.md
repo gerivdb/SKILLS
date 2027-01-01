@@ -19,7 +19,7 @@ Liaison formelle d'un Citoyen L3 a un trousseau de Skills autorises (RBAC agenti
 L3-CITIZENS definit les citoyens et leurs mandats (roles, responsabilites, goals). Ce skill L4-TOOLS lie un citizen a un ensemble de skills L4 dont il est habilite a invoquer, via une matrice RBAC derivee de son mandat.
 
 ## Inputs
-- chemin vers CITIZENS.yaml (default: D:\DO\WEB\TOOLS\L3-CITIZENS\LORX\citizens.yaml)
+- chemin vers CITIZENS.yaml (default: ${ECOS_ROOT}/L3-CITIZENS/LORX/citizens.yaml)
 - identifiant du citizen cible (ex: LORX)
 - identifiant du skill a verifier (optionnel)
 

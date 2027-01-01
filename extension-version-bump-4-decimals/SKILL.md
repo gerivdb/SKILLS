@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_EXTENSION_VERSION_BUMP_4_DECIMALS_20261201
 status: active
 name: extension-version-bump-4-decimals
 description: "Automatise le bump de version 4 décimales (MAJOR.MINOR.PATCH.BUILD) pour extensions Chromium MV3 selon ADR-043. Gère manifest.json, _adr, _intent_hash, validation pré-commit, et commit atomique."
-location: "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\extension-version-bump-4-decimals\scripts\bump_version.py"
+location: "${ECOS_ROOT}/L4-TOOLS/SKILLS/extension-version-bump-4-decimals/scripts/bump_version.py"
 adr_ref: "ADR-043-EXTENSION-VERSIONING-4-DECIMALS"
 intent_hash_adr: "0xADR_043_EXTENSION_VERSIONING_4_DECIMALS_20261201"
 targets: ["chrome-ext-clawx", "sidekeep-x", "chrome-ext-profile-manager", "chrome-ext-shard-omnivision", "chrome-ext-env6-bridge", "chromium-dom-bridge", "chromium-proxy-v2", "chrome-ext-keep-x", "deploy/extensions/QWX", "deploy/extensions/GEM-X", "QWX", "DEEP-X"]

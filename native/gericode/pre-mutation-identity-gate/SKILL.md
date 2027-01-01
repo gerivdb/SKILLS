@@ -137,7 +137,7 @@ python pre_mutation_identity_gate.py gate mon-depot/REPO.yaml
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\strata-enum.json`
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\repo-identity.schema.json`
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\prevention-rules.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/strata-enum.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/repo-identity.schema.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/prevention-rules.json`
 - `.githooks/pre-commit`, `.githooks/pre-push`

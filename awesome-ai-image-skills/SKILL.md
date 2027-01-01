@@ -58,7 +58,7 @@ Ce skill s'active quand :
 ### Étape 2 — Création du skill figé
 
 ```
-→ Créer le répertoire sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\awesome-ai-image-skills\
+→ Créer le répertoire sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/awesome-ai-image-skills/
 → Générer le SKILL.md avec frontmatter (name, description, version, intent_hash)
 → Définir les triggers et anti_triggers basés sur la séquence
 → Spécifier le protocole obligatoire étape par étape

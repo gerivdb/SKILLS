@@ -70,5 +70,5 @@ Si aucune preuve de lecture n'est présente, bloquer toute déclaration de succ�
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-hotl-reprompt-enforcer/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-hotl-reprompt-enforcer/dax_hotl_reprompt_enforcer.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-hotl-reprompt-enforcer/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-hotl-reprompt-enforcer/dax_hotl_reprompt_enforcer.py` |

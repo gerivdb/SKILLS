@@ -81,5 +81,5 @@ Si le YAML ne passe pas la validation, GATEWAY-MANAGER doit refuser de démarrer
 
 ## Permissions Accordées
 
-- Lecture des fichiers `*.yaml` dans `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\config\`.
+- Lecture des fichiers `*.yaml` dans `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/config/`.
 - Écriture d'entrées WAL dans `EVIDENCE.md`.

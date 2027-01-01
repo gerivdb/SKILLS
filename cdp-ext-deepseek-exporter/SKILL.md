@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **DeepSeek Exporter** (upstream, man
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L6-WORK\deepseek-exporter-upstream\chrome\`
+- Extension : `${ECOS_ROOT}/L6-WORK/deepseek-exporter-upstream/chrome/`
 - Cible hôte : `https://chat.deepseek.com/*`
 - Popup : `popup.html`, Action avec icône
 
@@ -59,7 +59,7 @@ Toute mention de : 'deepseek exporter', 'extension deepseek exporter', 'export c
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L6-WORK\deepseek-exporter-upstream\chrome\`
+- Extension : `${ECOS_ROOT}/L6-WORK/deepseek-exporter-upstream/chrome/`
 - Content script : `content.js`, `utils.js`
 - Background : `background.js`
 - Popup : `popup.html`

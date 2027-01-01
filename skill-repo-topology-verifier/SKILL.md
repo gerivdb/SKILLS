@@ -72,5 +72,5 @@ Rapport JSON de sortie avec `exit_code`, `utc`, et le détail des vérifications
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-topology-verifier/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-topology-verifier/verify_topology.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-topology-verifier/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-topology-verifier/verify_topology.py` |

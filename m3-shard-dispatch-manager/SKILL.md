@@ -6,7 +6,7 @@ status: active
 intent_hash: 0xM3_SHARD_DISPATCH_MANAGER_20261202
 description: Gestionnaire de dispatch de shard M3 : ordonne les requêtes/réponses de shard entre gemini, qwen, deepseek et le cycle P1-P7. Publie un ack sur le bus WAZAA après chaque dispatch.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-shard-dispatch-manager
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-shard-dispatch-manager
 trigger: shard, dispatch, route, playground, ack, cycle_id
 anti_trigger: push, gh, github_actions, remote
 author: kilo

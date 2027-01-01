@@ -79,10 +79,10 @@ x-forge narrate weave     --graph "spidx-graph.xml" --output "story.html"
 x-forge narrate export    --format video --output "story.mp4"
 
 # ── Analyse cross-repo (nouveau v1.1.0) ───────────────────────────
-x-forge analyze ecosystem --root D:\DO\WEB --output report.json
-x-forge analyze repo      --name SKILLS --root D:\DO\WEB
-x-forge analyze triangulate --target SKILL:talex --root D:\DO\WEB
-x-forge analyze strata    --root D:\DO\WEB
+x-forge analyze ecosystem --root ${ECOS_WEB} --output report.json
+x-forge analyze repo      --name SKILLS --root ${ECOS_WEB}
+x-forge analyze triangulate --target SKILL:talex --root ${ECOS_WEB}
+x-forge analyze strata    --root ${ECOS_WEB}
 ```
 
 ## Architecture — Unified Semantic Graph

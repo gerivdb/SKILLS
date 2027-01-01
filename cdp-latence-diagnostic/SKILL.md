@@ -87,8 +87,8 @@ psutil : CPU %, mémoire du processus Chromium
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-latence-diagnostic\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-latence-diagnostic\impl\cdp_latence_diagnostic.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-latence-diagnostic/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-latence-diagnostic/impl/cdp_latence_diagnostic.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T02:XX:XXZ | WAL: 0x243 | IntentHash: 0xSKILL_CDP_LATENCE_DIAGNOSTIC_20261125

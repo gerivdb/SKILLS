@@ -7,8 +7,8 @@ Benchmarque l'exploitation des skills dans SQLite sur ENV2 (HP Z600) : création
 
 ## Prérequis
 - Python 3 avec module sqlite3
-- skills-index.json existant dans D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\
-- Écriture autorisée dans D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\
+- skills-index.json existant dans ${ECOS_ROOT}/L4-TOOLS/SKILLS/
+- Écriture autorisée dans ${ECOS_ROOT}/L0-CANON/ENV3-repo/
 
 ## GESTES (séquence atomique)
 ### GESTE-1 — Créer la base DAX et charger les skills
@@ -43,9 +43,9 @@ Rapport JSON avec : explain_query_plan, using_covering_index, latency (indexed v
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax_sqlite_bench\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax_sqlite_bench\impl\dax_sqlite_bench.py` |
-| Base d'essai | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\dax_bench.db` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax_sqlite_bench/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax_sqlite_bench/impl/dax_sqlite_bench.py` |
+| Base d'essai | `${ECOS_ROOT}/L0-CANON/ENV3-repo/dax_bench.db` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T01:XX:XXZ | WAL: 0x243 | IntentHash: 0xSKILL_DAX_SQLITE_BENCH_20261125

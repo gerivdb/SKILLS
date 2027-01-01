@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **GERIVDB Profile Manager Cockpit** 
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-profile-manager\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-profile-manager/`
 - Cible hôte : `http://127.0.0.1:8244/*` (API Profile Manager locale)
 - Side panel : `index.html`
 
@@ -59,7 +59,7 @@ Toute mention de : 'profile manager', 'extension profile', 'cockpit profile', 'm
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-profile-manager\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-profile-manager/`
 - Background : `background.js`
 - Règle territoire : `chromium-profile2-territory-respect.md`
 

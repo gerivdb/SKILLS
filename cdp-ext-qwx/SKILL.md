@@ -18,8 +18,8 @@ Reference et documente l'extension Chromium **QWX** (manifest v3). M3 Sovereign 
 
 ## URL / cible
 
-- Extension source : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\QWX\`
-- Extension déployée : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\deploy\extensions\QWX\`
+- Extension source : `${ECOS_ROOT}/L0-CANON/ENV3-repo/QWX/`
+- Extension déployée : `${ECOS_ROOT}/L0-CANON/ENV3-repo/deploy/extensions/QWX/`
 - Cible hôte : `http://127.0.0.1:8810/*`
 - Action : popup avec icône, background service worker (type module)
 
@@ -61,8 +61,8 @@ Toute mention de : 'qwx', 'extension qwx', 'm3 sovereign qwen', 'port 8810', 'qw
 
 ## Références
 
-- Extension source : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\QWX\`
-- Extension déployée : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\deploy\extensions\QWX\`
+- Extension source : `${ECOS_ROOT}/L0-CANON/ENV3-repo/QWX/`
+- Extension déployée : `${ECOS_ROOT}/L0-CANON/ENV3-repo/deploy/extensions/QWX/`
 - Content script : `content.js`
 - Background : `background.js`
 - Skill lié : `cdp-qwen-navigation`

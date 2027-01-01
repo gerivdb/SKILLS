@@ -18,7 +18,7 @@ source_path: skills/strata-boundary-enforcer/SKILL.md
 Interdit formellement a un skill L4 de modifier un fichier L0 sans mandat explicite d'un Citoyen habilite. Garantit l'integrite du socle inviolable (L0-CANON) en appliquant les limites de strate de l'ecosysteme gerivdb.
 
 ## Declencheur
-- Un skill L4 tente d'ecrire dans un fichier sous D:\DO\WEB\TOOLS\L0-CANON\
+- Un skill L4 tente d'ecrire dans un fichier sous ${ECOS_ROOT}/L0-CANON/
 - Une modification de fichier L0 est demandee sans mandat Citoyen
 - Une tentative de contournement des limites de strate est detectee
 - Un audit de conformite des strates est requis

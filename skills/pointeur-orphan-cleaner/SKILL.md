@@ -25,5 +25,5 @@ Déclenché périodiquement ou sur demande pour nettoyer les pointeurs orphelins
 
 ```powershell
 # Vérifier et réparer les pointeurs orphelins dans un répertoire
-.\check.ps1 -Directory "D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\ADR"
+.\check.ps1 -Directory "${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/ADR"
 ```

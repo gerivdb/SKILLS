@@ -59,7 +59,7 @@ Ce skill s'active quand :
 → Identifier les verbes d'action ordonnés (A → B → C)
 → Paramétrer les variables (chemins, noms de repos, IntentHash)
 → Dédupliquer les séquences identiques
-→ Stocker dans la mémoire procédurale locale (D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cass-memory-system\memories\)
+→ Stocker dans la mémoire procédurale locale (${ECOS_ROOT}/L4-TOOLS/SKILLS/cass-memory-system/memories/)
 ```
 
 ### Étape 3 — Détection des anti-patterns

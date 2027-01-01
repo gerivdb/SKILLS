@@ -49,10 +49,10 @@ tags:
   - "shard-ENV2"
 ---
 
-# Skill : distill-skill-from-phago — Phagocytose depuis D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\distill\distill-skill.ps1
+# Skill : distill-skill-from-phago — Phagocytose depuis ${ECOS_ROOT}/L4-TOOLS/SKILLS/distill/distill-skill.ps1
 
 ## Objectif
-Skill produit par phagocytose profonde de la source : D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\distill\distill-skill.ps1
+Skill produit par phagocytose profonde de la source : ${ECOS_ROOT}/L4-TOOLS/SKILLS/distill/distill-skill.ps1
 
 ## Localisation
 $skillDir
@@ -87,6 +87,6 @@ Ce skill a été produit par phagocytose profonde. Les étapes ci-dessous sont e
 - Tester la procédure décrite dans un shard cible (ENV2 ou ENV3).
 
 ## Historique
-- v0.1.0 : Phagocytose depuis D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\distill\distill-skill.ps1 le 2026-11-23T04:30:03.0017831Z (statut: draft).
+- v0.1.0 : Phagocytose depuis ${ECOS_ROOT}/L4-TOOLS/SKILLS/distill/distill-skill.ps1 le 2026-11-23T04:30:03.0017831Z (statut: draft).
 - Voir HISTORY.md après promotion vers ctive.
 

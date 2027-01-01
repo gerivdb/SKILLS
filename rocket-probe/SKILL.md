@@ -41,9 +41,9 @@ Actuellement : Rocket non trouvé sur disque, le mapping reste une hypothèse no
 
 ## Prérequis
 
-- Accès en lecture à `D:\DO\WEB\TOOLS\` et `D:\DO\WEB\`
-- `known_repositories.yaml` : `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\known_repositories.yaml`
-- `DAX_REGISTRE.yaml` : `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml`
+- Accès en lecture à `${ECOS_ROOT}/` et `${ECOS_WEB}/`
+- `known_repositories.yaml` : `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/known_repositories.yaml`
+- `DAX_REGISTRE.yaml` : `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml`
 
 ## GESTES (séquence atomique)
 
@@ -56,13 +56,13 @@ Rechercher `full_name = gerivdb/ROCKET` dans `known_repositories.yaml`.
 ### GESTE-2 — Recherche sur disque
 
 Vérifier les chemins :
-- `D:\DO\WEB\TOOLS\L4-TOOLS\ROCKET`
-- `D:\DO\WEB\TOOLS\ROCKET`
-- Tout dossier nommé `ROCKET` sous `D:\DO\WEB\TOOLS\L*`
+- `${ECOS_ROOT}/L4-TOOLS/ROCKET`
+- `${ECOS_ROOT}/ROCKET`
+- Tout dossier nommé `ROCKET` sous `${ECOS_ROOT}/L*`
 
 ### GESTE-3 — Recherche hors-strate (clone illegitime)
 
-Vérifier si un dossier `ROCKET` existe sous `D:\DO\WEB\TOOLS\` sans préfixe `L*` (clone illégitime selon Clone Causal Prevention).
+Vérifier si un dossier `ROCKET` existe sous `${ECOS_ROOT}/` sans préfixe `L*` (clone illégitime selon Clone Causal Prevention).
 
 ### GESTE-4 — Documentation dans DAX_REGISTRE.yaml
 
@@ -83,14 +83,14 @@ Mettre à jour la section `correspondance_rocket` :
 - Date/heure : 2026-11-30T05:25:00Z
 - WAL : 0x243
 - IntentHash : 0xDAX_SKILL_ROCKET_PROBE_20261130
-- Résultat : `depot_non_trouve` sur `D:\DO\WEB\TOOLS\L4-TOOLS\ROCKET` et `D:\DO\WEB\TOOLS\ROCKET`
+- Résultat : `depot_non_trouve` sur `${ECOS_ROOT}/L4-TOOLS/ROCKET` et `${ECOS_ROOT}/ROCKET`
 - Mapping DAX↔ROCKET : hypothèse non vérifiée
 
 ## Fichiers associés
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script probe | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\rocket_probe.py` (à créer) |
-| SOT | `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\known_repositories.yaml` |
-| Registre | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml` |
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\rocket-probe/SKILL.md` |
+| Script probe | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/rocket_probe.py` (à créer) |
+| SOT | `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/known_repositories.yaml` |
+| Registre | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/rocket-probe/SKILL.md` |

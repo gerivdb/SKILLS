@@ -101,8 +101,8 @@ Répéter GESTE-4 jusqu'à stabilité :
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-read-v2\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-read-v2\impl\cdp_chat_gemini_read_v2.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-read-v2/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-read-v2/impl/cdp_chat_gemini_read_v2.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T01:XX:XXZ | WAL: 0x243 | IntentHash: 0xM3_SKILL_CDP_CHAT_GEMINI_READ_V2_20261125

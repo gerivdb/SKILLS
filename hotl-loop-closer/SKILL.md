@@ -98,12 +98,12 @@ Calculer l'empreinte SHA-256 du texte brut de la réponse lue, avec horodatage U
 - Date/heure : 2026-11-30T05:23:00Z
 - WAL : 0x243
 - IntentHash : 0xDAX_SKILL_HOTL_LOOP_CLOSER_20261130
-- Diagnostic source : `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DIAGNOSTIC_BOUCLEROULE_ENV2.md`
+- Diagnostic source : `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DIAGNOSTIC_BOUCLEROULE_ENV2.md`
 
 ## Fichiers associés
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\hotl_loop_closer.py` (à créer) |
-| Diagnostic | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DIAGNOSTIC_BOUCLEROULE_ENV2.md` |
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\hotl-loop-closer/SKILL.md` |
+| Script | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/hotl_loop_closer.py` (à créer) |
+| Diagnostic | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DIAGNOSTIC_BOUCLEROULE_ENV2.md` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/hotl-loop-closer/SKILL.md` |

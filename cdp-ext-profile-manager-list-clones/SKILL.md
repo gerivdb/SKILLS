@@ -22,7 +22,7 @@ Lister les clones Master-to-Clone gérés par l'extension GERIVDB Profile Manage
 - **Endpoint** : `GET http://127.0.0.1:8244/api/clones`
 - **Méthode** : GET
 - **Authentification** : aucun (localhost)
-- **Extension cible** : `chrome-ext-profile-manager` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-profile-manager\)
+- **Extension cible** : `chrome-ext-profile-manager` (${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-profile-manager/)
 
 ## Entrées
 

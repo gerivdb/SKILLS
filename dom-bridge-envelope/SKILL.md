@@ -45,7 +45,7 @@ L'enveloppe impose :
 ## Prérequis
 
 - Python 3.x avec module `hashlib`, `uuid`, `dataclasses`
-- Fichier `dom_bridge_envelope.py` présent dans `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\`
+- Fichier `dom_bridge_envelope.py` présent dans `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/`
 
 ## Format d'enveloppe
 
@@ -74,5 +74,5 @@ L'enveloppe impose :
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dom-bridge-envelope/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\dom_bridge_envelope.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dom-bridge-envelope/SKILL.md` |
+| Script | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/dom_bridge_envelope.py` |

@@ -54,9 +54,9 @@ CDP: Runtime.evaluate {"expression":"'preflight_ok'","returnByValue":true}
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script principal | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-preflight-sentinel\preflight_sentinel.py` |
+| Script principal | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-preflight-sentinel/preflight_sentinel.py` |
 | Hook pre-commit | `.git/hooks/pre-push` (optionnel, appelle preflight avant push) |
-| Config | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-preflight-sentinel\config.json` |
+| Config | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-preflight-sentinel/config.json` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-23T22:45:00Z | WAL: 0x243 | IntentHash: 0xM3_SKILL_CDP_PREFLIGHT_SENTINEL_20261123

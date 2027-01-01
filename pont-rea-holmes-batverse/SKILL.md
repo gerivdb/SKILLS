@@ -14,11 +14,11 @@ Orchestrer une validation virtuelle en lecture seule + simulation : REA extrait 
 - `test-arête-causale` — Validation virtuelle préalable à l'injection REA→ROOTX→DAG-3
 
 ## Dépendances
-- `D:\DO\WEB\TOOLS\L3-CITIZENS\CITIZENS\citizens\rea\inject_rea_causal_edge.py` — indices REA
-- `D:\DO\WEB\TOOLS\L4-TOOLS\HOLMES\src\engines\causal_engine.py` — déduction causale HOLMES
-- `D:\DO\WEB\TOOLS\L4-TOOLS\BATVERSE\core\verse_causal.py` — VerseCausalEngine BATVERSE (simulation d'impact causal)
-- `D:\DO\WEB\TOOLS\L4-TOOLS\KG-CAUSAL` — graphe causal (lecture seule)
-- `D:\DO\WEB\TOOLS\L2-PLATFORM\DAG-3` — instructions TALEX (lecture seule)
+- `${ECOS_ROOT}/L3-CITIZENS/CITIZENS/citizens/rea/inject_rea_causal_edge.py` — indices REA
+- `${ECOS_ROOT}/L4-TOOLS/HOLMES/src/engines/causal_engine.py` — déduction causale HOLMES
+- `${ECOS_ROOT}/L4-TOOLS/BATVERSE/core/verse_causal.py` — VerseCausalEngine BATVERSE (simulation d'impact causal)
+- `${ECOS_ROOT}/L4-TOOLS/KG-CAUSAL` — graphe causal (lecture seule)
+- `${ECOS_ROOT}/L2-PLATFORM/DAG-3` — instructions TALEX (lecture seule)
 
 ## Règles de gouvernance
 - **Aucune écriture** dans KG-CAUSAL, DAG-3, CURX, ROOTX depuis ce pont (lecture seule + simulation)

@@ -5,7 +5,7 @@ Le stage ARTEFACT du pipeline REPOSCOPE-COMPARE. Genere le rapport final Markdow
 
 ## Outil CTULU
 - **Package**: `artifact_builder` (PRD-081)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\artifact-builder\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/artifact-builder/`
 - **CLI**: `artifact-builder --scores <scores.json> --clusters <clusters.json> [--extract <yaml>] --out artifacts/ [--dry-run] [--wal]`
 
 ## Contrat CLI (PRD-019)

@@ -25,21 +25,21 @@ Un deploiement atomique valide par claspr-atomic-deploy.
 ### Etape 1 - Verifier le remote
 
 ```powershell
-git -C "D:\DO\WEB\TOOLS\L0-CANON\ENV3" remote -v
+git -C "${ECOS_ROOT}/L0-CANON/ENV3" remote -v
 # Doit retourner origin -> https://github.com/gerivdb/ENV3.git
 ```
 
 ### Etape 2 - Verifier la branche
 
 ```powershell
-git -C "D:\DO\WEB\TOOLS\L0-CANON\ENV3" branch --show-current
+git -C "${ECOS_ROOT}/L0-CANON/ENV3" branch --show-current
 # Doit retourner main
 ```
 
 ### Etape 3 - Verifier l'historique distant
 
 ```powershell
-git -C "D:\DO\WEB\TOOLS\L0-CANON\ENV3" log origin/main --oneline -5
+git -C "${ECOS_ROOT}/L0-CANON/ENV3" log origin/main --oneline -5
 # Verifier que le distant n'a pas ete ecrase
 ```
 

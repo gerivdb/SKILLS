@@ -64,7 +64,7 @@ updates = {
     "P0_REPOS": [
         {
             "name": "NEW-REPO",
-            "local_path": "D:\\DO\\WEB\\TOOLS\\L4-TOOLS\\NEW-REPO",
+            "local_path": "${ECOS_ROOT}/L4-TOOLS//NEW-REPO",
             "layer": "L4",
         }
     ]

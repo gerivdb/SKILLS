@@ -5,8 +5,8 @@ intent_hash: 0xSKILL_VEX_CITIZEN_REGISTRAR_20261201
 status: active
 name: vex-citizen-registrar
 description: "Registre automatisé des citizens VEX. Déclare, valide, met à jour, supprime les citizens dans vex.yaml. Intègre env2_core.verify_intent_hash() et health checks CDP/HTTP. Génère daemons standardisés (nssm/schtasks)."
-location: "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\vex-citizen-registrar\scripts\citizen_registrar.py"
-vex_yaml: "D:\DO\WEB\TOOLS\L3-CITIZENS\VEX\vex.yaml"
+location: "${ECOS_ROOT}/L4-TOOLS/SKILLS/vex-citizen-registrar/scripts/citizen_registrar.py"
+vex_yaml: "${ECOS_ROOT}/L3-CITIZENS/VEX/vex.yaml"
 untracked: false
 ---
 
@@ -120,7 +120,7 @@ Validation que clusters existent dans registre connu.
 ### NSSM (services)
 ```cmd
 nssm install keep-x-core "python.exe" "keep-x-core.py"
-nssm set keep-x-core AppDirectory "D:\DO\WEB\TOOLS\L2-PLATFORM\KEEP-X\src"
+nssm set keep-x-core AppDirectory "${ECOS_ROOT}/L2-PLATFORM/KEEP-X/src"
 nssm set keep-x-core AppStdout "logs\keep_x_core.log"
 nssm set keep-x-core AppStderr "logs\keep_x_core.err"
 nssm set keep-x-core AppExit Default Restart

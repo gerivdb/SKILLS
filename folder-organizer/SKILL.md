@@ -100,7 +100,7 @@ Mettre à jour les chemins dans les fichiers de configuration, SKILL.md, et regi
   "intent_hash": "0xSKILL_FOLDER_ORGANIZER_20261105",
   "data": {
     "folders_moved": [
-      {"from": "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\old-name", "to": "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\new-name", "category": "hygiene"}
+      {"from": "${ECOS_ROOT}/L4-TOOLS/SKILLS/old-name", "to": "${ECOS_ROOT}/L4-TOOLS/SKILLS/new-name", "category": "hygiene"}
     ],
     "references_updated": [],
     "wal_logged": true

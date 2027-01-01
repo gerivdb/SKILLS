@@ -62,5 +62,5 @@ Si aucune réponse n'a été reçue après un envoi, modifier le message (ajoute
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-message-diversifier/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-message-diversifier/dax_loop_message_diversifier.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-message-diversifier/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-message-diversifier/dax_loop_message_diversifier.py` |

@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CROSS_REPO_PR_ORCHESTRATOR_20261201
 status: active
 name: cross-repo-pr-orchestrator
 description: "Orchestrateur de PR cross-repo. Automatise création, validation, merge de PRs sur multiples dépôts. Intègre ECOS-CLI, KIVA-CLI, GitHub API (via keyring), bdcp-kiva-workflow. Gère dépendances inter-repo, checks pre-merge, cleanup post-merge."
-location: "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cross-repo-pr-orchestrator\scripts\pr_orchestrator.py"
+location: "${ECOS_ROOT}/L4-TOOLS/SKILLS/cross-repo-pr-orchestrator/scripts/pr_orchestrator.py"
 untracked: false
 ---
 

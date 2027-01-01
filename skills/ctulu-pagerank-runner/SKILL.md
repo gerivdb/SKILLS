@@ -5,7 +5,7 @@ Calcule le Personalized PageRank sur le graphe ecosysteme. Les noeuds strate L0/
 
 ## Outil CTULU
 - **Package**: `pagerank_runner` (PRD-082)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\pagerank-runner\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/pagerank-runner/`
 - **CLI**: `pagerank-runner --graph <graphml> --alpha 0.85 --out scores/ [--dry-run] [--wal] [--output json|text]`
 
 ## Contrat CLI (PRD-019)

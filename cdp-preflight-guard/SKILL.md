@@ -67,7 +67,7 @@ if not result["ok"]:
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-preflight-guard/SKILL.md` |
-| Script (intégré) | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\cdp_gateway_kilo.py` |
-| Script (intégré) | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\dom_bridge_adapter.py` |
-| Script (intégré) | `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-clawx\idb_sync.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-preflight-guard/SKILL.md` |
+| Script (intégré) | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/cdp_gateway_kilo.py` |
+| Script (intégré) | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/dom_bridge_adapter.py` |
+| Script (intégré) | `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-clawx/idb_sync.py` |

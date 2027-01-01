@@ -7,9 +7,9 @@ Pilotage de la navigation web souveraine via WEBX (gerivdb/WEBX, strate L2-PLATF
 Toute mention de : 'navigateur', 'browser', 'Chromium', 'Playwright', 'CDP', 'profil', 'session web', 'WEBX', 'profil 2', 'cookies', 'authentifié', 'headless', 'Gemini', 'Qwen', 'accès externe LLM', 'contournement quota'.
 
 ## Référence globale
-- **Repo skills** : `D:\DO\WEB\TOOLS\SKILLS` (gerivdb/SKILLS, versionné)
-- **Repo citizens** : `D:\DO\WEB\TOOLS\L3-CITIZENS` (gerivdb/L3-CITIZENS, versionné)
-- **Repo WEBX** : `D:\DO\WEB\TOOLS\L2-PLATFORM\WEBX` (gerivdb/WEBX)
+- **Repo skills** : `${ECOS_ROOT}/SKILLS` (gerivdb/SKILLS, versionné)
+- **Repo citizens** : `${ECOS_ROOT}/L3-CITIZENS` (gerivdb/L3-CITIZENS, versionné)
+- **Repo WEBX** : `${ECOS_ROOT}/L2-PLATFORM/WEBX` (gerivdb/WEBX)
 
 ## Capacités
 - Lister les drivers disponibles : `webx drivers list`
@@ -44,7 +44,7 @@ Le port `127.0.0.1:9222` est un **serveur CDP natif** (HTTP + WebSocket). Il n'a
 4. Aucun cookie, aucune authentification supplémentaire requise : l'instance sur 9222 utilise déjà le vrai profil 2 avec ses cookies de session.
 
 ### Helper canonique
-**Fichier** : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\dump_cdp_page.py`  
+**Fichier** : `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit/scripts/dump_cdp_page.py`  
 **Usage** :
 ```powershell
 # Lister les targets CDP disponibles
@@ -59,7 +59,7 @@ python dump_cdp_page.py --url qwen.ai
 **Dépendances** : `websockets` (déjà installé), bibliothèque standard Python uniquement.
 
 ### Preuve d'extraction réussie
-Le dump de `https://chat.qwen.ai/c/edf26c0c-2f45-41ff-9579-283573de1b18` a été extrait via ce procédé et enregistré dans `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\qwen_conversation_dump.md` (SHA-256 : `b806d95757dd0dc3295dd5766b6d8191ac5fa86d90d0e66a71badce251a2769e`).
+Le dump de `https://chat.qwen.ai/c/edf26c0c-2f45-41ff-9579-283573de1b18` a été extrait via ce procédé et enregistré dans `${ECOS_ROOT}/L0-CANON/ENV3-repo/qwen_conversation_dump.md` (SHA-256 : `b806d95757dd0dc3295dd5766b6d8191ac5fa86d90d0e66a71badce251a2769e`).
 
 ## Limite connue (WEBX)
 WEBX crée des profils temporaires isolés. Pour accéder à un playground authentifié (ex: `https://chat.qwen.ai/c/...` sur un compte personnel) **via WEBX**, il faut un profil utilisateur chargé avec ses cookies, ce qui sort du périmètre WEBX. L'accès au vrai profil 2 se fait **directement via le CDP natif sur le port 9222**, pas via WEBX.

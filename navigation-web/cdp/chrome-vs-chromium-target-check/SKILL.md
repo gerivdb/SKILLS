@@ -32,7 +32,7 @@ anti_triggers:
 ## Règles (numérotées, impératives)
 
 1. Vérifier le chemin exact de l'exécutable : `chrome.exe` (Google Chrome) et `chrome.exe` (Chromium/ungoogled-chromium) sont des binaires différents.
-2. Vérifier `--user-data-dir` : ne jamais supposer que c'est `C:\Users\GG\AppData\Local\Chromium\User Data`. Vérifier le chemin exact.
+2. Vérifier `--user-data-dir` : ne jamais supposer que c'est `${HOME}/AppData/Local/Chromium/User Data`. Vérifier le chemin exact.
 3. Vérifier `--profile-directory` : ne pas supposer "Default". Le profil peut être "Profile 2", "Default", ou tout autre nom.
 4. Vérifier `--remote-debugging-port` : spécifier explicitement le port (ex: 9222). Ne pas supposer qu'il est déjà occupé par une autre instance.
 5. Avant toute opération de débugging CDP, vérifier que le port est accessible et que le bon profil est chargé.
@@ -49,9 +49,9 @@ anti_triggers:
 
 - `Test-Path` sur le chemin exact de l'exécutable Chrome/Chromium.
 - `Test-Path` sur le répertoire `--user-data-dir`.
-- `Test-Path` sur `C:\Users\GG\AppData\Local\Chromium\User Data\Profile 2\Cookies` (preuve que le profil contient des données).
+- `Test-Path` sur `${HOME}/AppData/Local/Chromium/User Data\Profile 2\Cookies` (preuve que le profil contient des données).
 - `Get-Process chrome` ou `Get-Process chromium` (vérifier que l'instance est lancée).
-- `Get-Content` sur `C:\Users\GG\AppData\Local\Chromium\User Data\Profile 2\Default\Cookies` (si applicable) ou sur le fichier de cookies du profil cible.
+- `Get-Content` sur `${HOME}/AppData/Local/Chromium/User Data\Profile 2\Default\Cookies` (si applicable) ou sur le fichier de cookies du profil cible.
 
 ## Configuration
 

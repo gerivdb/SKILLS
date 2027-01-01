@@ -52,7 +52,7 @@ ou
 
 ## Références
 
-- `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\skill-citizen-prealable.md`
+- `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/skill-citizen-prealable.md`
 
 ## IntentHash
 

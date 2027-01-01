@@ -76,7 +76,7 @@ git diff --cached --name-only
 
 ### Étape 5 — Vérifier les fichiers non suivis cross-repo
 ```powershell
-# Vérifier les fichiers non suivis dans D:\DO\WEB\TOOLS\*
+# Vérifier les fichiers non suivis dans ${ECOS_ROOT}/*
 # Si fichiers présents dans un repo mais appartenant à un autre → **STOP**
 ```
 

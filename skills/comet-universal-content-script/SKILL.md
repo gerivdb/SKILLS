@@ -57,7 +57,7 @@ Générer un content script universel injecté sur `<all_urls>` en world ISOLATE
 
 ## Localisation
 
-`D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skills\comet-universal-content-script/`
+`${ECOS_ROOT}/L4-TOOLS/SKILLS/skills/comet-universal-content-script/`
 
 ## Fichiers du skill
 

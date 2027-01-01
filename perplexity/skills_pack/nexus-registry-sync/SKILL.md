@@ -23,7 +23,7 @@ Ce skill couvre la **synchronisation du registre ECOS_ROOT** :
 ### Phase 1 : Scan
 - Lire ECOS_ROOT.json et lister les dépôts enregistrés.
 - Scanner les remotes GitHub (API) pour détecter les nouveaux dépôts.
-- Comparer avec les clones locaux (D:\DO\WEB).
+- Comparer avec les clones locaux (${ECOS_WEB}).
 
 ### Phase 2 : Analyse des écarts
 - Dépôts dans le registre mais pas sur GitHub → marquer [HORS_NEXUS].

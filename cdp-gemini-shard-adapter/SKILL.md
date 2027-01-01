@@ -65,7 +65,7 @@ CDP `Runtime.enable` sur `ws://127.0.0.1:9222/devtools/page/<tab_id>`.
 
 ## Preuve d'exécution (cette session)
 - Date/heure : 2026-12-01T00:42:00Z
-- Fichier : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-gemini-shard-adapter\extract_gemini_shard.py`
+- Fichier : `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-gemini-shard-adapter/extract_gemini_shard.py`
 - Syntaxe Python : OK (`py_compile`)
 - SHA-256 : OK (`9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08` pour "test")
 - Commit : `37cdda7` [HOTL-STEP] feat(cdp-gemini-shard-adapter): etape 1
@@ -73,9 +73,9 @@ CDP `Runtime.enable` sur `ws://127.0.0.1:9222/devtools/page/<tab_id>`.
 ## Fichiers associés sur disque
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Extracteur shard Gemini | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-gemini-shard-adapter\extract_gemini_shard.py` |
-| Skill CDP référence | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-cdp-gemini-dialog\gemini_cdp_dialog.py` |
-| Lanceur Profil 2 | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\chromium-extension-cockpit\scripts\launch_profile2.ps1` |
+| Extracteur shard Gemini | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-gemini-shard-adapter/extract_gemini_shard.py` |
+| Skill CDP référence | `${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-cdp-gemini-dialog/gemini_cdp_dialog.py` |
+| Lanceur Profil 2 | `${ECOS_ROOT}/L4-TOOLS/SKILLS/chromium-extension-cockpit/scripts/launch_profile2.ps1` |
 
 ## Hash de ce skill
 Horodatage: 2026-12-01T00:42:00Z | WAL: 0x243 | IntentHash: 0xCDP_GEMINI_SHARD_ADAPTER_20261201

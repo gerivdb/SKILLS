@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CONTENT_SCRIPT_GENERATOR_20261201
 status: active
 name: content-script-generator
 description: "Générateur de content scripts MV3 pour nouveaux targets LLM (Gemini, DeepSeek, Qwen, Keep, etc.). Basé sur rule-dom-empiricism : dumpe le DOM réel, extrait sélecteurs valides, génère content script CLAW-X standard (inject, extract, info, claw_status). Intègre corridor, WAL 0x243, externally_connectable."
-location: "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\content-script-generator\scripts\generate_content_script.py"
+location: "${ECOS_ROOT}/L4-TOOLS/SKILLS/content-script-generator/scripts/generate_content_script.py"
 untracked: false
 ---
 

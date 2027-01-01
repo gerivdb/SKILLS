@@ -8,25 +8,25 @@ status: active
 
 # Skill: combo-pipeline-executor
 
-## Rôle
-Moteur d'exécution synaptique qui enchaîne une série de skills unitaires avec passage déterministe de contexte via mémoire partagée (JSON-RPC/stdin).
+## Rï¿½le
+Moteur d'exï¿½cution synaptique qui enchaï¿½ne une sï¿½rie de skills unitaires avec passage dï¿½terministe de contexte via mï¿½moire partagï¿½e (JSON-RPC/stdin).
 
 ## Objectif
-Exécuter un pipeline de skills en séquence, où la sortie JSON-RPC de chaque skill devient l'entrée déterministe du suivant, avec isolation de contexte et traçabilité WAL à chaque étape.
+Exï¿½cuter un pipeline de skills en sï¿½quence, oï¿½ la sortie JSON-RPC de chaque skill devient l'entrï¿½e dï¿½terministe du suivant, avec isolation de contexte et traï¿½abilitï¿½ WAL ï¿½ chaque ï¿½tape.
 
 ## Script
-`scripts/execute.ps1` — exécute un pipeline de skills en séquence
+`scripts/execute.ps1` ï¿½ exï¿½cute un pipeline de skills en sï¿½quence
 
 ## Usage
 ```powershell
-# Exécuter un combo depuis un fichier de définition
-.\scripts\execute.ps1 -ComboFile "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\combos\combo-incident-triage.json" -Context @{"sessionId"="sess-001"}
+# Exï¿½cuter un combo depuis un fichier de dï¿½finition
+.\scripts\execute.ps1 -ComboFile "${ECOS_ROOT}/L4-TOOLS/SKILLS/combos/combo-incident-triage.json" -Context @{"sessionId"="sess-001"}
 
-# Exécuter avec contexte inline
+# Exï¿½cuter avec contexte inline
 .\scripts\execute.ps1 -Skills @("skill-a","skill-b") -Context @{"userId"="u42"}
 ```
 
-## Format de définition de combo (JSON)
+## Format de dï¿½finition de combo (JSON)
 ```json
 {
   "comboId": "combo-incident-triage",
@@ -40,17 +40,17 @@ Exécuter un pipeline de skills en séquence, où la sortie JSON-RPC de chaque skil
 ```
 
 ## WAL NEXUS
-- Entité : COMBO_PIPELINE_EXECUTOR
+- Entitï¿½ : COMBO_PIPELINE_EXECUTOR
 - Action : execute_pipeline
 - WAL path : WAL/combo/pipeline-executor.wal
 - Preuve : `[COMBO_EXEC] comboId=<id> skill=<id> status=OK|FAIL contextHash=<SHA256> ts=<UTC>`
-- Contrat : chaque compétence du pipeline écrit son propre enregistrement WAL avant de passer le contexte au suivant.
+- Contrat : chaque compï¿½tence du pipeline ï¿½crit son propre enregistrement WAL avant de passer le contexte au suivant.
 
 ## Anti-patterns
-- Ne jamais exécuter deux compétences en parallèle sans isolation de contexte
-- Ne jamais modifier le contexte intermédiaire entre deux compétences du même pipeline
+- Ne jamais exï¿½cuter deux compï¿½tences en parallï¿½le sans isolation de contexte
+- Ne jamais modifier le contexte intermï¿½diaire entre deux compï¿½tences du mï¿½me pipeline
 - Ne pas omettre l'enregistrement WAL avant le passage de contexte
 
-## Références
+## Rï¿½fï¿½rences
 - ADR : PRD-MOC-GEN-012 DESIGN-C (pipelines synaptiques)
 - INTENT : INTENT-COMBO-PIPELINE-EXECUTOR (GOVERNANCE-HUB/INTENTS/)

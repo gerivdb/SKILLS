@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CLAWX_SIDEKEEP_BRIDGE_20261201
 status: active
 name: clawer-x-sidekeep-bridge
 description: "Pont CLAW-X ↔ Sidekeep-X (Keep) via postMessage. Claws : discover_sidekeep, inject_via_synaptic, extract_via_synaptic, sync_wal_0x243, health_check_core. Corridor #clawx-keep-kilo1."
-location: "D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\sidekeep-x\scripts\clawer_bridge.js"
+location: "${ECOS_ROOT}/L0-CANON/ENV3-repo/sidekeep-x/scripts/clawer_bridge.js"
 corridor_target: "bae6bd6aab4e9ecf#clawx-keep-kilo1"
 corridor_logic: "bae6bd6aab4e9ecf"
 instance_version: "Kilo_v1.0.1.1"

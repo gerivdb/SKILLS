@@ -76,7 +76,7 @@ Infer `trit_primitive` from keyword matches in skill name:
 
 ```powershell
 python scripts/patch_skill_frontmatter.py `
-  --skills-dir D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\perplexity\skills `
+  --skills-dir ${ECOS_ROOT}/L4-TOOLS/SKILLS/perplexity/skills `
   --dry-run
 ```
 
@@ -86,14 +86,14 @@ Review output. All 95 orphan skills should appear with assigned trits.
 
 ```powershell
 python scripts/patch_skill_frontmatter.py `
-  --skills-dir D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\perplexity\skills
+  --skills-dir ${ECOS_ROOT}/L4-TOOLS/SKILLS/perplexity/skills
 ```
 
 ### Step 3 - Force re-patch (if mapping changed)
 
 ```powershell
 python scripts/patch_skill_frontmatter.py `
-  --skills-dir D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\perplexity\skills `
+  --skills-dir ${ECOS_ROOT}/L4-TOOLS/SKILLS/perplexity/skills `
   --force
 ```
 
@@ -102,8 +102,8 @@ python scripts/patch_skill_frontmatter.py `
 ```powershell
 python -m engine.declarative_runner `
   ARGUS/scanners/declared/skill_trit_coverage.yaml `
-  skills_dir=D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\perplexity\skills `
-  gov_root=D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB
+  skills_dir=${ECOS_ROOT}/L4-TOOLS/SKILLS/perplexity/skills `
+  gov_root=${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB
 ```
 
 Expected: score 1.0, SKL-001 healthy (0 orphans).

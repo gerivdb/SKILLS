@@ -1,6 +1,6 @@
 ---
 name: devtools-branch-taxonomy
-description: "Enforce DevTools-specific branch naming: authorized prefixes and unified taxonomy format. Use when creating branches in C:\\DevTools."
+description: "Enforce DevTools-specific branch naming: authorized prefixes and unified taxonomy format. Use when creating branches in ${DEVTOOLS_HUB}."
 triggers:
   - "create branch devtools"
   - "devtools branch"
@@ -35,7 +35,7 @@ deps:
 
 ## Objectif
 
-Verrouiller le nommage des branches dans `C:\DevTools` selon :
+Verrouiller le nommage des branches dans `${DEVTOOLS_HUB}` selon :
 - Les préfixes autorisés par `ALFRED` / `BRGS`
 - Le format unifié `type/jurisdiction-slug-id`
 

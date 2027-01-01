@@ -7,7 +7,7 @@ Passerelle WAZAA unifiée pour le Shard Manager Supérieur du métacluster ENV2.
 
 ## Prérequis
 - Daemon WAZAA lancé (`src/bus_runner.py`) sur `http://localhost:8200` (port 8200)
-- Module `wazaabus` importable depuis `D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA\src\bus`
+- Module `wazaabus` importable depuis `${ECOS_ROOT}/L4-TOOLS/WAZAA/src/bus`
 - Les 4 adaptateurs shard publient sur leurs topics respectifs
 
 ## Topics WAZAA (format {strate}/{repo}/{event})
@@ -52,17 +52,17 @@ Extraire `playground`, `session_id`, `status`, `title`, `url`, `last_message_has
 
 ## Preuve d'exécution (cette session)
 - Date/heure : 2026-12-01T00:46:00Z
-- Fichier : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\waaza-shard-bus-gateway\waaza_shard_bus_gateway.py`
+- Fichier : `${ECOS_ROOT}/L4-TOOLS/SKILLS/waaza-shard-bus-gateway/waaza_shard_bus_gateway.py`
 - Syntaxe Python : OK (`py_compile`)
 - Commit .py : `eaf31ec` [HOTL-STEP] feat(waaza-shard-bus-gateway): etape 1
 
 ## Fichiers associés sur disque
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Passerelle WAZAA shard | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\waaza-shard-bus-gateway\waaza_shard_bus_gateway.py` |
-| Bus WAZAA (reference) | `D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA\src\bus\wazaabus.py` |
-| Publisher WAZAA ENV3 (modele) | `D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA\wazaa_env3_publisher.py` |
-| Topics WAZAA | `D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA\topics.yaml` |
+| Passerelle WAZAA shard | `${ECOS_ROOT}/L4-TOOLS/SKILLS/waaza-shard-bus-gateway/waaza_shard_bus_gateway.py` |
+| Bus WAZAA (reference) | `${ECOS_ROOT}/L4-TOOLS/WAZAA/src/bus/wazaabus.py` |
+| Publisher WAZAA ENV3 (modele) | `${ECOS_ROOT}/L4-TOOLS/WAZAA/wazaa_env3_publisher.py` |
+| Topics WAZAA | `${ECOS_ROOT}/L4-TOOLS/WAZAA/topics.yaml` |
 
 ## Hash de ce skill
 Horodatage: 2026-12-01T00:46:00Z | WAL: 0x243 | IntentHash: 0xWAZA_SHARD_BUS_GATEWAY_20261201

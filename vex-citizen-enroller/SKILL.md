@@ -5,7 +5,7 @@ description: Procédure de déclaration d'un daemon de shard (consumer, worker) 
 # vex-citizen-enroller
 
 ## Rôle
-Enrôler tout processus résident (consumer, worker, bridge, daemon) sous le citoyen VEX (`D:\DO\WEB\TOOLS\L3-CITIZENS\VEX\vex.yaml`), afin qu'il soit supervisé, supervisable et auto-redémarré. Interdit le lancement sauvage en terminal interactif sans déclaration VEX.
+Enrôler tout processus résident (consumer, worker, bridge, daemon) sous le citoyen VEX (`${ECOS_ROOT}/L3-CITIZENS/VEX/vex.yaml`), afin qu'il soit supervisé, supervisable et auto-redémarré. Interdit le lancement sauvage en terminal interactif sans déclaration VEX.
 
 ## Cause racine
 Les daemons lancés manuellement via `python scripts/shard_a_consumer.py` créent des processus orphelins (8 instances `shard_a_consumer.py` trouvées simultanément), des verrous `.kilo/locks/consumer_A.lock` orphelins, et aucune supervision de santé.
@@ -13,7 +13,7 @@ Les daemons lancés manuellement via `python scripts/shard_a_consumer.py` créen
 ## Contrat obligatoire
 
 ### 1. Todo fichier VEX avant lancement
-Tout processus résident doit avoir une entrée dans [`vex.yaml`](file:///D:\DO\WEB\TOOLS\L3-CITIZENS\VEX\vex.yaml) avec :
+Tout processus résident doit avoir une entrée dans [`vex.yaml`](file:///${ECOS_ROOT}/L3-CITIZENS/VEX/vex.yaml) avec :
 - `name` : nom du citoyen (ex: `env3-shard-a-consumer`)
 - `type` : `citizen`
 - `command` : commande de lancement

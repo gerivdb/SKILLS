@@ -38,7 +38,7 @@ if ($RepoUrl -notmatch '^[\w-]+/[\w-]+$') {
 
 ```powershell
 $slug = $RepoUrl.Replace("/", "_")
-$lockPath = "C:\DevTools\bin\.locks\reposcope_${slug}.lock"
+$lockPath = "${DEVTOOLS_HUB}/bin/.locks/reposcope_${slug}.lock"
 $lockDir = Split-Path $lockPath
 
 if (-not (Test-Path $lockDir)) {

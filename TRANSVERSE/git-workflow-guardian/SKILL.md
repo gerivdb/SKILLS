@@ -36,7 +36,7 @@ deps:
 > **IntentHash**: `0xGIT_WORKFLOW_GUARDIAN_20260912`  
 > **Version**: 1.0.0  
 > **Domain**: transverse  
-> **Scope**: tous les repos `D:\DO\WEB\TOOLS\*` et `C:\DevTools`
+> **Scope**: tous les repos `${ECOS_ROOT}/*` et `${DEVTOOLS_HUB}`
 
 ---
 

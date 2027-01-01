@@ -100,7 +100,7 @@ preuves DAX, erreurs éventuelles.
 skill-router.ps1 --skill git-branch-orchestrator --repo SKILLS --branch-list "feat/a-001,feat/b-002" --target-branch main
 
 # Exemple d'invocation directe
-python git-branch-orchestrator.py --repo-path "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS" --branches "feat/a-001" --target main
+python git-branch-orchestrator.py --repo-path "${ECOS_ROOT}/L4-TOOLS/SKILLS" --branches "feat/a-001" --target main
 ```
 
 ## Anti-patterns

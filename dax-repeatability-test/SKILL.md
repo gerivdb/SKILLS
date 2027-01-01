@@ -96,6 +96,6 @@ Pour chaque essai (1..N) :
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-repeatability-test/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-repeatability-test/dax_repeatability_test.py` |
-| Copie opérationnelle | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_repeatability_test.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-repeatability-test/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-repeatability-test/dax_repeatability_test.py` |
+| Copie opérationnelle | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_repeatability_test.py` |

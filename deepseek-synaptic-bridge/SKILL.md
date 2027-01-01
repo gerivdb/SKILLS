@@ -53,7 +53,7 @@ Chaque réponse extraite via `getLastResponse()` ou `exportSessionWAL()` est aut
 - `chromium-profile-2` (pilotage CDP Chromium Profil 2)
 
 ## Référence ADR
-- **ADR** : Charte du Pôle Web (`D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\docs\CHARTE-POLE-WEB-EXTENSIONS.md`)
+- **ADR** : Charte du Pôle Web (`${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/docs/CHARTE-POLE-WEB-EXTENSIONS.md`)
 - **IntentHash** : `0xSKILL_DEEPSEEK_SYNAPTIC_BRIDGE_20261128`
 - **Dépôt** : gerivdb/DEEP-X (L4-TOOLS)
-- **Fichier source** : `D:\DO\WEB\TOOLS\L4-TOOLS\DEEP-X\chrome\content.js`
+- **Fichier source** : `${ECOS_ROOT}/L4-TOOLS/DEEP-X/chrome/content.js`

@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **ENV6 Bridge** (manifest v3). Multi
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-env6-bridge\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-env6-bridge/`
 - Cible hôte : `https://chat.deepseek.com/*` (notamment `/a/chat/s/*`)
 - Side panel : `sidepanel/sidepanel.html`
 
@@ -59,7 +59,7 @@ Toute mention de : 'env6 bridge', 'extension env6', 'deepseek bridge', 'multi-sh
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-env6-bridge\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-env6-bridge/`
 - Content script : `content_deepseek.js`
 - Skill lié : `cdp-deepseek-navigation`
 

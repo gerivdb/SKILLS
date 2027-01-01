@@ -22,7 +22,7 @@ Récupérer le statut de l'extension DeepSeek Exporter (upstream) via son API HT
 - **Endpoint** : `GET http://127.0.0.1:8810/api/export/status`
 - **Méthode** : GET
 - **Authentification** : aucun (localhost)
-- **Extension cible** : `deepseek-exporter-upstream/chrome` (D:\DO\WEB\TOOLS\L6-WORK\deepseek-exporter-upstream\chrome\)
+- **Extension cible** : `deepseek-exporter-upstream/chrome` (${ECOS_ROOT}/L6-WORK/deepseek-exporter-upstream/chrome/)
 
 ## Entrées
 

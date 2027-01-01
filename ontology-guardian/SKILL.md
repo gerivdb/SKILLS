@@ -72,7 +72,7 @@ $terms | Sort-Object -Unique
 
 ```powershell
 # Charger ONTOLOGY.yaml
-$ontology = Get-Content "D:\DO\WEB\ONTOLOGY\ONTOLOGY.yaml" -Raw | ConvertFrom-Yaml
+$ontology = Get-Content "${ECOS_WEB}/ONTOLOGY/ONTOLOGY.yaml" -Raw | ConvertFrom-Yaml
 $declaredTerms = $ontology.entities.terms.PSObject.Properties.Name
 
 # Vérifier chaque terme

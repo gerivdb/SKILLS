@@ -24,7 +24,7 @@ Tisseur topologique : analyse les entrées/sorties de tous les skills existants 
 
 ## Entrées
 
-- `skills_repo`: chemin vers le dépôt SKILLS (défaut : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS`)
+- `skills_repo`: chemin vers le dépôt SKILLS (défaut : `${ECOS_ROOT}/L4-TOOLS/SKILLS`)
 - `output_path`: chemin du fichier de sortie de la carte synaptique (optionnel)
 
 ## Sorties

@@ -48,7 +48,7 @@ Ce skill s'active quand :
 ### Étape 1 — Création de la structure découpée
 
 ```
-→ Créer le répertoire sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS/<skill_name>/
+→ Créer le répertoire sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/<skill_name>/
 → Créer le fichier SKILL.md avec frontmatter complet (name, description, version, intent_hash)
 → Créer le sous-répertoire references/ pour les références documentaires
 → Créer le sous-répertoire assets/ pour les assets associés

@@ -5,7 +5,7 @@ Le stage EXTRACT du pipeline REPOSCOPE-COMPARE. Extrait les dimensions semantiqu
 
 ## Outil CTULU
 - **Package**: `reposcope_extractor` (PRD-081)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\reposcope-extractor\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/reposcope-extractor/`
 - **CLI**: `reposcope-extractor --target <owner/repo|yaml> --out data/ [--dry-run] [--wal] [--output json|text]`
 
 ## Contrat CLI (PRD-019)
@@ -52,7 +52,7 @@ reposcope-extractor --target known_repositories.yaml --out data/ --dry-run --wal
 
 ## Tests
 ```bash
-cd D:\DO\WEB\TOOLS\L4-TOOLS\CTULU
+cd ${ECOS_ROOT}/L4-TOOLS/CTULU
 python scripts/run_unit_tests.py
 # 56 tests, tous passing
 ```

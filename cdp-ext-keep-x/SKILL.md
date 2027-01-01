@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **KEEP-X Bridge** (manifest v3). Ext
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-keep-x\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-keep-x/`
 - Cible hôte : `https://keep.google.com/*` + `https://chat.deepseek.com/*`
 - Side panel : `sidepanel/sidepanel.html`
 
@@ -59,7 +59,7 @@ Toute mention de : 'keep-x', 'extension keep', 'extraction notes keep', 'google 
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-keep-x\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-keep-x/`
 - Content scripts : `content_keep.js`, `content_deepseek.js`
 - Skill lié : `cdp-deepseek-navigation`
 

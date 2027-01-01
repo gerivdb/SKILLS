@@ -83,8 +83,8 @@ Preuve brute : timestamp UTC, hash SHA-256 du contenu extrait, longueur, URL ver
 ## Références
 
 - URL canonique : `https://chat.deepseek.com/`
-- Règle territoire : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\chromium-profile2-territory-respect.md`
-- Règle invariants runtime : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilocode\rules\chromium-runtime-invariants.md`
+- Règle territoire : `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/chromium-profile2-territory-respect.md`
+- Règle invariants runtime : `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilocode/rules/chromium-runtime-invariants.md`
 
 ## IntentHash
 

@@ -119,5 +119,5 @@ python auto_doc_generator.py --verifier-coherence
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\strata-enum.json`
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\repo-identity.schema.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/strata-enum.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/repo-identity.schema.json`

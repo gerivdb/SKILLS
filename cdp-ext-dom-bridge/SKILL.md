@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **Proxy Synaptic DOM Bridge - Gemini
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chromium-dom-bridge\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chromium-dom-bridge/`
 - Cible hôte : `https://gemini.google.com/app/*`
 - Port local associé : aucun (pas de background service worker dans v1)
 
@@ -59,7 +59,7 @@ Toute mention de : 'dom-bridge gemini', 'extension dom bridge', 'injection promp
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chromium-dom-bridge\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chromium-dom-bridge/`
 - Content script : `content.js`
 - Règle territoire : `chromium-profile2-territory-respect.md`
 

@@ -79,5 +79,5 @@ Rapport JSON de sortie avec `exit_code`, `sha256`, `utc`, `target`, `wal_seal: 0
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-wal-sealer/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-repo-wal-sealer/seal_wal.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-wal-sealer/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-repo-wal-sealer/seal_wal.py` |

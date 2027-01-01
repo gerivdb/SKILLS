@@ -61,5 +61,5 @@ Comparer les deux captures DOM et identifier les différences (ajouts, suppressi
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-diff-tool/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-diff-tool/dax_loop_diff_tool.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-diff-tool/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-diff-tool/dax_loop_diff_tool.py` |

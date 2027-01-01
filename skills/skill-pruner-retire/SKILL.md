@@ -44,7 +44,7 @@ Avant de retirer un skill, vérifier qu'il n'est pas référencé par un Combo a
 
 ### 2. Archivage plutôt que suppression
 
-Par défaut, le skill est déplacé vers un dossier d'archivage (`D:\DO\WEB\TOOLS\L5-ARCHIVE\skills\`) plutôt que supprimé définitivement.
+Par défaut, le skill est déplacé vers un dossier d'archivage (`${ECOS_ROOT}/L5-ARCHIVE/skills/`) plutôt que supprimé définitivement.
 
 ### 3. Nettoyage des jonctions NTFS
 

@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **Proxy Synaptic DOM Bridge - Gemini
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chromium-proxy-v2\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chromium-proxy-v2/`
 - Cible hôte : `https://gemini.google.com/app/*` + `http://127.0.0.1:8796/*`
 - Serveur local : `ws://localhost:8796`
 
@@ -62,7 +62,7 @@ Toute mention de : 'proxy v2', 'dom-bridge v2', 'websocket 8796', 'wal 0x244', '
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chromium-proxy-v2\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chromium-proxy-v2/`
 - Content script : `content.js`
 - DomService : `dom-service.js`
 - Règle territoire : `chromium-profile2-territory-respect.md`

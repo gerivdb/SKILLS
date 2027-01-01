@@ -20,7 +20,7 @@ Injecter un prompt dans l'interface Gemini via l'extension Proxy Synaptic DOM Br
 
 - **Type** : API postMessage (extension DOM Bridge)
 - **Canal** : `window.postMessage({ source: 'dom-bridge-external', type: 'INJECT_PROMPT', payload: { prompt: ... } }, '*')`
-- **Extension cible** : `chromium-dom-bridge` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chromium-dom-bridge\)
+- **Extension cible** : `chromium-dom-bridge` (${ECOS_ROOT}/L0-CANON/ENV3-repo/chromium-dom-bridge/)
 - **Cible hôte** : `https://gemini.google.com/app/*`
 
 ## Entrées

@@ -8,7 +8,7 @@
 - **IntentHash** : `0xMANAGER_ENGINE_SKILL_20261126`
 - **Auteur** : Kilocode (Shard G, ENV3)
 - **Dépôt source** : gerivdb/ENV3-repo
-- **Chemin source** : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\manager-engine\SKILL.md`
+- **Chemin source** : `${ECOS_ROOT}/L4-TOOLS/SKILLS/manager-engine/SKILL.md`
 - **Couche** : L4-TOOLS
 
 ## Description
@@ -35,7 +35,7 @@ Orchestrateur de haut niveau qui fait le pont entre le Shard Manager (logique/se
 - `kilo.db` (ENV3-repo/.kilo/, source de vérité des sessions)
 
 ## Interface
-Le skill invoque le script `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilo\scripts\manager-engine.ps1` avec les fonctions suivantes :
+Le skill invoque le script `${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilo/scripts/manager-engine.ps1` avec les fonctions suivantes :
 - `Invoke-ShardClose` — Détecte la fermeture de session (kilo.db / WAZAA)
 - `Invoke-WorktreeCleanup` — Nettoie le worktree physique via l'AM de GeriCode
 - `Invoke-SwarmLease` — Prend un bail swarm via balise.ps1 avant mutation cross-repo
@@ -57,7 +57,7 @@ Chaque action du skill produit une entrée WAL 0x243 dans `EVIDENCE.md` avec :
 
 ## Exemple d'invocation
 ```powershell
-pwsh -File "D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilo\scripts\manager-engine.ps1" -Context ENV3
+pwsh -File "${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilo/scripts/manager-engine.ps1" -Context ENV3
 ```
 
 ## Preuve d'exécution

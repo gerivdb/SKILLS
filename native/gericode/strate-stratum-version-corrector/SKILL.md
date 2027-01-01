@@ -164,6 +164,6 @@ Restaurer chaque fichier depuis sa sauvegarde faite avant modification, ou via
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\stratum-index.json`
-- `C:\Users\GG\.kilocode\rules\hotl-execution-guardrails.md`
-- `C:\Users\GG\.kilocode\rules\explicit-path-compliance.md`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/stratum-index.json`
+- `${HOME}/.kilocode/rules/hotl-execution-guardrails.md`
+- `${HOME}/.kilocode/rules/explicit-path-compliance.md`

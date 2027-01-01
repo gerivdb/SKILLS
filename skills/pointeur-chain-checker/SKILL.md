@@ -23,5 +23,5 @@ Déclenché sur tout commit contenant des déclarations de pointeurs.
 
 ```powershell
 # Vérifier les chaînes de pointeurs dans un répertoire
-.\check.ps1 -Directory "D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\ADR"
+.\check.ps1 -Directory "${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/ADR"
 ```

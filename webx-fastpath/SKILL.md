@@ -23,7 +23,7 @@ Fournir un point d'entrée unifié et mémorisable pour interagir avec Chromium 
 
 ## Fichier d'implémentation
 
-`D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\.kilo\scripts\webx.ps1`
+`${ECOS_ROOT}/L0-CANON/ENV3-repo/.kilo/scripts/webx.ps1`
 
 ## Verbes supportés
 
@@ -45,7 +45,7 @@ Fournir un point d'entrée unifié et mémorisable pour interagir avec Chromium 
 
 ## Lien symbolique
 
-`.kilocode/skills/webx-fastpath` → `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\webx-fastpath`
+`.kilocode/skills/webx-fastpath` → `${ECOS_ROOT}/L4-TOOLS/SKILLS/webx-fastpath`
 
 ## Référence
 

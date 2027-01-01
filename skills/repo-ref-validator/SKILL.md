@@ -30,14 +30,14 @@ Pour tout PRD/EPIC/INTENT modifie :
 EPIC KIVA-CLI reference :
   - `kiva_cli/commands/github_commands.py`
   - repo: gerivdb/KIVA-CLI
--> repo-path-resolver : D:\DO\WEB\TOOLS\L1-INFRA\KIVA-CLI
+-> repo-path-resolver : ${ECOS_ROOT}/L1-INFRA/KIVA-CLI
 -> Test-Path kiva_cli/commands/github_commands.py : OK
 -> known_repositories.yaml : gerivdb/KIVA-CLI trouve
 -> Validation : PASS
 ---
 PRD reference :
   - `specs/pr_review_pipeline.yaml` dans NEXUS
--> NEXUS local_path : D:\DO\WEB\TOOLS\L0-CANON\NEXUS
+-> NEXUS local_path : ${ECOS_ROOT}/L0-CANON/NEXUS
 -> Test-Path specs/pr_review_pipeline.yaml : OK
 -> Validation : PASS
 ```

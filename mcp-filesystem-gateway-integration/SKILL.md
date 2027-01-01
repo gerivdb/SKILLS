@@ -20,15 +20,15 @@ Intégrer le serveur MCP `filesystem` dans GATEWAY-MANAGER (port 9000) et le câ
 
 - GATEWAY-MANAGER démarré sur `127.0.0.1:9000`, `/health` retourne 200.
 - Backend `filesystem` déclaré dans `config/mcp-servers.yaml` (type stdio, commande `node.exe` + `server-filesystem` dist).
-- `C:\Users\GG\.kilocode\mcp.json` contient une entrée `ecos-gateway` pointant vers `http://127.0.0.1:9000`.
+- `${HOME}/.kilocode/mcp.json` contient une entrée `ecos-gateway` pointant vers `http://127.0.0.1:9000`.
 - `tools/call` sur `filesystem` (ex: `list_directory`, `read_text_file`) réussit via le gateway.
 
 ## Fichiers modifiés
 
 | Fichier | Action | SHA-256 |
 |---------|--------|---------|
-| `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\config\mcp-servers.yaml` | Ajout backend `filesystem` stdio | `6185B04014C7C78F016973FADC4DCB44FAE98B7C662C956BFC5C3A0720A9D7DB` |
-| `C:\Users\GG\.kilocode\mcp.json` | Ajout entrée `ecos-gateway` + fix échappements JSON | `97CC76C7B90D1BB5A2C9B6FB838FF6C007C63EE1C92BB0A7B0F6F49D1C443983` |
+| `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/config/mcp-servers.yaml` | Ajout backend `filesystem` stdio | `6185B04014C7C78F016973FADC4DCB44FAE98B7C662C956BFC5C3A0720A9D7DB` |
+| `${HOME}/.kilocode/mcp.json` | Ajout entrée `ecos-gateway` + fix échappements JSON | `97CC76C7B90D1BB5A2C9B6FB838FF6C007C63EE1C92BB0A7B0F6F49D1C443983` |
 
 ## Règle de gouvernance respectée
 
@@ -38,7 +38,7 @@ La modification du `mcp.json` de Kilocode a été justifiée et tracée dans `EV
 
 ## Traçabilité WAL 0x243
 
-Entrées consignées dans `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\EVIDENCE.md` :
+Entrées consignées dans `${ECOS_ROOT}/L0-CANON/ENV3-repo/EVIDENCE.md` :
 - `gateway-manager-mcp-filesystem-cabling` — `0xMCP_FILESYSTEM_CABLING_20261128` — 2 entrées (mcp-servers.yaml + mcp.json)
 - `gateway-manager-stdio-fix` — `0xSTDIO_CLIENT_ASYNCIO_FIX_20261128` — 1 entrée (stdio_client.py)
 

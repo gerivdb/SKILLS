@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **DEEP-X** (manifest v3). Fork souve
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L4-TOOLS\DEEP-X\chrome\`
+- Extension : `${ECOS_ROOT}/L4-TOOLS/DEEP-X/chrome/`
 - Cible hôte : `https://chat.deepseek.com/*` + `http://127.0.0.1:8810/*`
 - Popup : `popup.html`, Action avec icône
 
@@ -60,7 +60,7 @@ Toute mention de : 'deep-x', 'extension deep-x', 'export deepseek', 'markdown js
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L4-TOOLS\DEEP-X\chrome\`
+- Extension : `${ECOS_ROOT}/L4-TOOLS/DEEP-X/chrome/`
 - Content script : `content.js`, `m3-thin.js`, `utils.js`
 - Background : `background.js`
 - Popup : `popup.html`

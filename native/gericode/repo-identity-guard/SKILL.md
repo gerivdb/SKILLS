@@ -128,7 +128,7 @@ python repo_identity_guard.py validate mon-fichier.yaml
 
 ## References
 
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\strata-enum.json`
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\repo-identity.schema.json`
-- `D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\sot\autopoietic-identity-contract.md`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/strata-enum.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/repo-identity.schema.json`
+- `${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/sot/autopoietic-identity-contract.md`
 - `.githooks/` (intégration pre-commit / pre-push)

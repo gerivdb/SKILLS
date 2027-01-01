@@ -63,9 +63,9 @@ Sortie JSON structurée :
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Script principal | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-debug-enforcer\debug_enforcer.py` |
+| Script principal | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-debug-enforcer/debug_enforcer.py` |
 | Hook pre-commit | `.git/hooks/pre-commit` (appelle debug_enforcer.py) |
-| Config patterns | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skill-debug-enforcer\patterns.json` |
+| Config patterns | `${ECOS_ROOT}/L4-TOOLS/SKILLS/skill-debug-enforcer/patterns.json` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-23T22:35:00Z | WAL: 0x243 | IntentHash: 0xM3_SKILL_DEBUG_ENFORCER_20261123

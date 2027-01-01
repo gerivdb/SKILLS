@@ -76,7 +76,7 @@ conformity_hash = sha256(json.dumps(rapport, ensure_ascii=False).encode("utf-8")
 ## Exemple d'utilisation
 
 ```powershell
-python validate_manifest.py --extension-path "D:\DO\WEB\TOOLS\L4-TOOLS\GEM-X" --output validation_report.yaml
+python validate_manifest.py --extension-path "${ECOS_ROOT}/L4-TOOLS/GEM-X" --output validation_report.yaml
 ```
 
 ## Lien avec citoyens VEX

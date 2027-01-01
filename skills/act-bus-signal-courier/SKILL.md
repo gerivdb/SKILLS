@@ -20,13 +20,13 @@ La communication entre worktrees GeriCode repose sur des signaux atomiques depos
 
 ## Scope
 - Validation de la structure atomique des signaux (eNN-completed.json)
-- Pontage avec le bus WAZAA en L4 (D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA)
+- Pontage avec le bus WAZAA en L4 (${ECOS_ROOT}/L4-TOOLS/WAZAA)
 - Fallback WAL 0x243 en cas d indisponibilite du bus
 - Rapport de livraison (LIVRE / FALLBACK / ECHOUE)
 
 ## Cibles
 - .kilo/bus/
-- D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA
+- ${ECOS_ROOT}/L4-TOOLS/WAZAA
 - WAL (0x243)
 
 ## Script d'investigation

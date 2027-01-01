@@ -70,7 +70,7 @@ cleanup_hash = sha256(json.dumps(rapport, ensure_ascii=False).encode("utf-8")).h
 ## Exemple d'utilisation
 
 ```powershell
-python clean_extension.py --extension-path "D:\DO\WEB\TOOLS\L4-TOOLS\GEM-X" --output cleanup_log.yaml
+python clean_extension.py --extension-path "${ECOS_ROOT}/L4-TOOLS/GEM-X" --output cleanup_log.yaml
 ```
 
 ## Lien avec citoyens VEX

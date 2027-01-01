@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **GEM-X** (manifest v3). M3 Sovereig
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\deploy\extensions\GEM-X\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/deploy/extensions/GEM-X/`
 - Cible hôte : `https://gemini.google.com/*` + `http://127.0.0.1:8810/*`
 - Action : popup avec icône, background service worker (type module)
 
@@ -59,7 +59,7 @@ Toute mention de : 'gem-x', 'extension gem-x', 'm3 sovereign gemini', 'port 8810
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\deploy\extensions\GEM-X\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/deploy/extensions/GEM-X/`
 - Content script : `content.js`
 - Background : `background.js`
 - Règle territoire : `chromium-profile2-territory-respect.md`

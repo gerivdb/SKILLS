@@ -28,7 +28,7 @@ Gérer la New Tab Page (NTP) propriétaire souverain ENV3, servie via CDP sur le
 
 ## Localisation
 
-`D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\comet-proprietary-ntp/`
+`${ECOS_ROOT}/L4-TOOLS/SKILLS/comet-proprietary-ntp/`
 
 ## Fichiers du skill
 
@@ -83,4 +83,4 @@ python scripts/activate_ntp.py --cdp-port 9222 --ntp-path spa/ntp.html
 - **ADR** : ADR-ENV2-010 (cadre M3 Tree/Branch pour NTP propriétaire)
 - **IntentHash** : 0xCOMET_PROPRIETARY_NTP_20261126
 - **WAL** : WAL-0x243
-- **Profile Template** : `D:\DO\WEB\TOOLS\L2-PLATFORM\WEBX\SOT\profile-templates\comet-sovereign.yaml`
+- **Profile Template** : `${ECOS_ROOT}/L2-PLATFORM/WEBX/SOT/profile-templates/comet-sovereign.yaml`

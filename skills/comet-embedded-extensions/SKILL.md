@@ -56,7 +56,7 @@ Lire le registre `external_extensions.json` de Comet.exe, installer les 3 extens
 
 ## Localisation
 
-`D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\skills\comet-embedded-extensions/`
+`${ECOS_ROOT}/L4-TOOLS/SKILLS/skills/comet-embedded-extensions/`
 
 ## Fichiers du skill
 

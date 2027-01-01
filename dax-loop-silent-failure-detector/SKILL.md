@@ -71,5 +71,5 @@ Produire une alerte pour chaque envoi sans réponse : tour, timestamp, message e
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-silent-failure-detector/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-silent-failure-detector/dax_loop_silent_failure_detector.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-silent-failure-detector/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-silent-failure-detector/dax_loop_silent_failure_detector.py` |

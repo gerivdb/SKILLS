@@ -70,5 +70,5 @@ Produire un rapport listant : citizens trouvés, citizens manquants, et statut g
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-citizen-crosscheck/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_citizen_crosscheck.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-citizen-crosscheck/SKILL.md` |
+| Script | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_citizen_crosscheck.py` |

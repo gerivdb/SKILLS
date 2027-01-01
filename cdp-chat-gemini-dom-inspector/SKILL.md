@@ -104,8 +104,8 @@ returnByValue: true
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-dom-inspector\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-chat-gemini-dom-inspector\impl\cdp_chat_gemini_dom_inspector.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-dom-inspector/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-chat-gemini-dom-inspector/impl/cdp_chat_gemini_dom_inspector.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T00:XX:XXZ | WAL: 0x243 | IntentHash: 0xM3_SKILL_CDP_CHAT_GEMINI_DOM_INSPECTOR_20261124

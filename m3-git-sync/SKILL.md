@@ -59,7 +59,7 @@ vérification préalable du remote et de la branche (règle git-remote-safety).
 ## Usage
 ```powershell
 pwsh -NoProfile -WindowStyle Hidden -File m3-git-sync.ps1 `
-  -RepoPath "D:\DO\WEB\TOOLS\L4-TOOLS\CTULU" `
+  -RepoPath "${ECOS_ROOT}/L4-TOOLS/CTULU" `
   -Files @("cybernetic-mapping-registry.yaml", "PRD-MOC\PRD-MOC-M3-CUBES-TRANSPOSITION-CTULU.md") `
   -CommitMessage "feat(CTULU): add M3 template-compiler skill"
 ```

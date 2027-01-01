@@ -74,7 +74,7 @@ Remove-Item -Path "<chemin_dupliqué>" -Force
   "data": {
     "duplicates_found": 12,
     "duplicates_removed": [
-      {"hash": "a1b2c3...", "removed": "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\copy\file.txt", "kept": "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\file.txt"}
+      {"hash": "a1b2c3...", "removed": "${ECOS_ROOT}/L4-TOOLS/SKILLS/copy/file.txt", "kept": "${ECOS_ROOT}/L4-TOOLS/SKILLS/file.txt"}
     ],
     "total_size_freed_mb": 15.3,
     "wal_logged": true

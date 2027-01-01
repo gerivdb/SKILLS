@@ -85,9 +85,9 @@ Si le bus WAZAA (wazaabus.WazaaBusCore) est disponible, publier sur `kilo.sessio
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Worker CDP-WAZAA | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\waaza-shard-bus-gateway\cdp_bridge\waaza_cdp_bridge_worker.py` |
-| Passerelle WAZAA | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\waaza-shard-bus-gateway\waaza_shard_bus_gateway.py` |
-| Bus WAZAA (référence) | `D:\DO\WEB\TOOLS\L4-TOOLS\WAZAA\src\bus\wazaabus.py` |
+| Worker CDP-WAZAA | `${ECOS_ROOT}/L4-TOOLS/SKILLS/waaza-shard-bus-gateway/cdp_bridge/waaza_cdp_bridge_worker.py` |
+| Passerelle WAZAA | `${ECOS_ROOT}/L4-TOOLS/SKILLS/waaza-shard-bus-gateway/waaza_shard_bus_gateway.py` |
+| Bus WAZAA (référence) | `${ECOS_ROOT}/L4-TOOLS/WAZAA/src/bus/wazaabus.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-12-02T03:50:00Z | WAL: 0x243 | IntentHash: 0xWAZA_CDP_BRIDGE_WORKER_20261202

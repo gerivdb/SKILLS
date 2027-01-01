@@ -49,7 +49,7 @@ Couvre :
 - Station ENV2 (HP Z600, double Xeon E5620, 24 Go DDR3 ECC, SSE4.2 sans AVX2)
 - Python 3.x + module `websocket` + `yaml`
 - Port CDP 9222 exposé (Chromium Profil 2)
-- `CHECKLIST_ENV2_TEST.md` présent dans `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER/`
+- `CHECKLIST_ENV2_TEST.md` présent dans `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/`
 - `DAX_REGISTRE.yaml` en écriture
 
 ## GESTES (séquence atomique)
@@ -76,7 +76,7 @@ Vérifier REPO.yaml, compter les topics (> 50), tester le daemon sur port 8200 (
 
 ### GESTE-6 — Vérification Rocket
 
-Vérifier les chemins `D:\DO\WEB\TOOLS\L4-TOOLS\ROCKET` et `D:\DO\WEB\TOOLS\ROCKET`.
+Vérifier les chemins `${ECOS_ROOT}/L4-TOOLS/ROCKET` et `${ECOS_ROOT}/ROCKET`.
 
 ### GESTE-7 — Injection dans DAX_REGISTRE.yaml
 
@@ -102,8 +102,8 @@ Mettre à jour `etape_6` (statut FAIT) et ajouter/remplacer la section `resultat
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Check-list | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\CHECKLIST_ENV2_TEST.md` |
-| Script capture | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_capture_cdp.py` |
-| Script répétabilité | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_repeatability_test.py` |
-| Registre | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\DAX_REGISTRE.yaml` |
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\env2-checklist-executor/SKILL.md` |
+| Check-list | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/CHECKLIST_ENV2_TEST.md` |
+| Script capture | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_capture_cdp.py` |
+| Script répétabilité | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_repeatability_test.py` |
+| Registre | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/DAX_REGISTRE.yaml` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/env2-checklist-executor/SKILL.md` |

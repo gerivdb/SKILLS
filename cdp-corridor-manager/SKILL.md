@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_CDP_CORRIDOR_MANAGER_20261201
 status: active
 name: cdp-corridor-manager
 description: "Gestionnaire de cycle de vie des corridors CDP (isolated tabs). Crée, valide, liste, nettoie les corridors. Garde-fou verify_tab_url_fragment() centralisé. Intégré à cdp_gateway_kilo.py."
-location: "D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-corridor-manager\scripts\corridor_manager.py"
+location: "${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-corridor-manager/scripts/corridor_manager.py"
 corridor_logic: "bae6bd6aab4e9ecf"
 cdp_port: 9222
 cdp_host: "127.0.0.1"

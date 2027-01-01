@@ -5,7 +5,7 @@ intent_hash: 0xSKILL_KEEP_X_CORE_CDP_CLIENT_20261201
 status: active
 name: keep-x-core-cdp-client
 description: "Client HTTP REST pour KEEP-X Core (localhost:8822). Claws : wal_post, health_check, query_wal_sqlite. Format WAL 0x243 (SHA-256, UTC, provider=keep)."
-location: "D:\DO\WEB\TOOLS\L2-PLATFORM\KEEP-X\src\keep-x-core.py"
+location: "${ECOS_ROOT}/L2-PLATFORM/KEEP-X/src/keep-x-core.py"
 corridor_target: "bae6bd6aab4e9ecf#clawx-keep-kilo1"
 corridor_logic: "bae6bd6aab4e9ecf"
 instance_version: "Kilo_v1.0.1.1"
@@ -86,7 +86,7 @@ def wal_post(entry: dict) -> tuple[int, str]:
 ## Dépendances
 
 - **KEEP-X Core daemon** actif : `python src/keep-x-core.py` (port 8822)
-- **SQLite** : `D:\DO\WEB\TOOLS\L2-PLATFORM\KEEP-X\keep_x.db` (table `wal_entries`)
+- **SQLite** : `${ECOS_ROOT}/L2-PLATFORM/KEEP-X/keep_x.db` (table `wal_entries`)
 - **IntentHash KEEP-X Core** : `0xKEEP_X_CORE_20261128`
 - **Citizen DAX** : `keep-x-core` (actif)
 

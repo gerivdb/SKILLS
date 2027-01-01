@@ -5,7 +5,7 @@ Calcule le diff entre deux snapshots du graphe ecosysteme. Detecte les noeuds/ar
 
 ## Outil CTULU
 - **Package**: `graph_delta_exporter` (PRD-082)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\graph-delta-exporter\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/graph-delta-exporter/`
 - **CLI**: `graph-delta-exporter --t0 <graphml> --t1 <graphml> --out NEXUS/graphs/deltas/ [--dry-run] [--wal] [--output json|text]`
 
 ## Contrat CLI (PRD-019)

@@ -22,7 +22,7 @@ Récupérer le statut de l'extension GEM-X (M3 Sovereign Extension pour Gemini) 
 - **Endpoint** : `GET http://127.0.0.1:8810/api/status`
 - **Méthode** : GET
 - **Authentification** : aucun (localhost)
-- **Extension cible** : `deploy/extensions/GEM-X` (D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\deploy\extensions\GEM-X\)
+- **Extension cible** : `deploy/extensions/GEM-X` (${ECOS_ROOT}/L0-CANON/ENV3-repo/deploy/extensions/GEM-X/)
 
 ## Entrées
 

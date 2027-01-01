@@ -84,8 +84,8 @@ Si WISPX actif mais pas d'API de relay → WISPX est un middleware indépendant,
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\wispX-middleware-eval\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\wispX-middleware-eval\impl\wispX_middleware_eval.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/wispX-middleware-eval/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/wispX-middleware-eval/impl/wispX_middleware_eval.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T02:XX:XXZ | WAL: 0x243 | IntentHash: 0xSKILL_WISPX_MIDDLEWARE_EVAL_20261125

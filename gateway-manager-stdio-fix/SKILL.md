@@ -22,7 +22,7 @@ Corriger le conflit de boucle d'événements asyncio dans `StdioMCPClient` qui e
 
 ## Fichier corrigé
 
-`D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\src\gateway_manager\stdio_client.py` (SHA-256: `90FE1B67EDC87EA71DA4D793D3B83F063B86FF59EFC8C3B46DA8C385084F2BC4`)
+`${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/src/gateway_manager/stdio_client.py` (SHA-256: `90FE1B67EDC87EA71DA4D793D3B83F063B86FF59EFC8C3B46DA8C385084F2BC4`)
 
 ## Correction apportée
 
@@ -46,9 +46,9 @@ Les exceptions sont capturées avec `traceback.format_exc()` et le traceback com
 
 | Test | Endpoint | Résultat |
 |------|----------|----------|
-| `list_directory` sur `D:\DO\WEB` | `POST /mcp/filesystem` (JSON-RPC) | ✅ Liste de dossiers retournée |
+| `list_directory` sur `${ECOS_WEB}` | `POST /mcp/filesystem` (JSON-RPC) | ✅ Liste de dossiers retournée |
 | `read_text_file` sur README.md | `POST /mcp/filesystem` (JSON-RPC) | ✅ Contenu du fichier retourné |
-| `list_directory` sur `C:\DevTools` | `POST /mcp/filesystem/filesystem/list_directory` | ✅ Liste de dossiers retournée |
+| `list_directory` sur `${DEVTOOLS_HUB}` | `POST /mcp/filesystem/filesystem/list_directory` | ✅ Liste de dossiers retournée |
 
 ## Règles associées
 

@@ -37,7 +37,7 @@ Intégrer le moteur de boucle LOOPX (déployé dans L3-CITIZENS\LOOPX) comme mot
 
 ## Prérequis
 
-- LOOPX déployé dans D:\DO\WEB\TOOLS\L3-CITIZENS\LOOPX
+- LOOPX déployé dans ${ECOS_ROOT}/L3-CITIZENS/LOOPX
 - Module Python `loopx` accessible depuis le PYTHONPATH
 
 ## GESTE (séquence atomique)
@@ -70,7 +70,7 @@ L'exécution de chaque boucle passe par LoopExecutor avec tick loop, détection 
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loopx-integration/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loopx-integration/dax_loopx_integration.py` |
-| Script opérationnel | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\dax_loopx_integration.py` |
-| LOOPX | `D:\DO\WEB\TOOLS\L3-CITIZENS\LOOPX` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loopx-integration/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loopx-integration/dax_loopx_integration.py` |
+| Script opérationnel | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/dax_loopx_integration.py` |
+| LOOPX | `${ECOS_ROOT}/L3-CITIZENS/LOOPX` |

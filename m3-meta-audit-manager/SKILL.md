@@ -6,7 +6,7 @@ status: active
 intent_hash: 0xM3_META_AUDIT_MANAGER_20261202
 description: Gestionnaire d'audit méta M3 : exécute et consolide les détections méta (SKILLS, GOVERNANCE-HUB, LOOPX). Publie les anomalies détectées (routine_missing, dérives) sur le bus WAZAA.
 depot: gerivdb/SKILLS
-local_path: D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\m3-meta-audit-manager
+local_path: ${ECOS_ROOT}/L4-TOOLS/SKILLS/m3-meta-audit-manager
 trigger: meta, audit, detection, anomaly, routine_missing, drift
 anti_trigger: push, gh, github_actions, remote
 author: kilo

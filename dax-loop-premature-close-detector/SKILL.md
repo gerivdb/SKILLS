@@ -70,5 +70,5 @@ Bloquer toute nouvelle action tant qu'une déclaration prématurée n'est pas r�
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-premature-close-detector/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-premature-close-detector/dax_loop_premature_close_detector.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-premature-close-detector/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-premature-close-detector/dax_loop_premature_close_detector.py` |

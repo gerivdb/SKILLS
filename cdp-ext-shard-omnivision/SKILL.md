@@ -18,7 +18,7 @@ Reference et documente l'extension Chromium **ENV6 Shard Omnivision** (manifest 
 
 ## URL / cible
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-shard-omnivision\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-shard-omnivision/`
 - Cible hôte : `http://127.0.0.1:8243/*` (observabilité shards ENV6)
 - Popup : `index.html`, Side panel : `index.html`
 
@@ -60,7 +60,7 @@ Toute mention de : 'shard omnivision', 'extension omnivision', 'observabilite en
 
 ## Références
 
-- Extension : `D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\chrome-ext-shard-omnivision\`
+- Extension : `${ECOS_ROOT}/L0-CANON/ENV3-repo/chrome-ext-shard-omnivision/`
 - Règle territoire : `chromium-profile2-territory-respect.md`
 
 ## IntentHash

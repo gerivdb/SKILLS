@@ -83,8 +83,8 @@ WS close
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill definition | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-batch-ecriture\SKILL.md` |
-| Implémentation | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-batch-ecriture\impl\cdp_batch_ecriture.py` |
+| Skill definition | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-batch-ecriture/SKILL.md` |
+| Implémentation | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-batch-ecriture/impl/cdp_batch_ecriture.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-11-25T02:XX:XXZ | WAL: 0x243 | IntentHash: 0xSKILL_CDP_BATCH_ECRITURE_20261125

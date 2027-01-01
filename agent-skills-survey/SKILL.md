@@ -75,7 +75,7 @@ Ce skill s'active quand :
 
 ```
 → Ajouter l'entrée dans skills-index.json
-→ Créer le répertoire du skill sous D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\
+→ Créer le répertoire du skill sous ${ECOS_ROOT}/L4-TOOLS/SKILLS/
 → Valider le frontmatter avec frontmatter-guardian
 ```
 

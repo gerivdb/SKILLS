@@ -22,7 +22,7 @@ Récupérer le statut de l'extension DEEP-X (fork souverain de DeepSeek Exporter
 - **Endpoint** : `GET http://127.0.0.1:8810/api/status`
 - **Méthode** : GET
 - **Authentification** : aucun (localhost)
-- **Extension cible** : `DEEP-X/chrome` (D:\DO\WEB\TOOLS\L4-TOOLS\DEEP-X\chrome\)
+- **Extension cible** : `DEEP-X/chrome` (${ECOS_ROOT}/L4-TOOLS/DEEP-X/chrome/)
 
 ## Entrées
 

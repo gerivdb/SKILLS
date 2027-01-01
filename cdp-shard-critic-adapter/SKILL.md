@@ -71,10 +71,10 @@ Produire le document JSON complet avec hash SHA-256 de preuve d'intégrité.
 ## Fichiers associés
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Contrat JSON | `D:\DO\WEB\TOOLS\L1-INFRA\GATEWAY-MANAGER\schemas\champion_transition_rules.json` |
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-shard-critic-adapter\SKILL.md` (référence croisée) |
-| Référence auto-dev | `D:\DO\WEB\TOOLS\L2-PLATFORM\auto-dev\agents\champion.py` |
-| Référence auto-dev | `D:\DO\WEB\TOOLS\L2-PLATFORM\auto-dev\agents\champion_phase4.py` |
+| Contrat JSON | `${ECOS_ROOT}/L1-INFRA/GATEWAY-MANAGER/schemas/champion_transition_rules.json` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-shard-critic-adapter/SKILL.md` (référence croisée) |
+| Référence auto-dev | `${ECOS_ROOT}/L2-PLATFORM/auto-dev/agents/champion.py` |
+| Référence auto-dev | `${ECOS_ROOT}/L2-PLATFORM/auto-dev/agents/champion_phase4.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-12-02T03:47:00Z | WAL: 0x243 | IntentHash: 0xCHAMPION_TRANSITION_RULES_20261202

@@ -65,5 +65,5 @@ Si le nombre d'envois dépasse le nombre de réponses de plus de 1, signaler un 
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-turn-tracker/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-loop-turn-tracker/dax_loop_turn_tracker.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-turn-tracker/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-loop-turn-tracker/dax_loop_turn_tracker.py` |

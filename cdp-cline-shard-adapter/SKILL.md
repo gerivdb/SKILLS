@@ -58,14 +58,14 @@ Lire `title`, dernier `content` de `messages[]`, `workspace`.
 
 ## Preuve d'exécution (cette session)
 - Date/heure : 2026-12-01T00:56:00Z
-- Fichier : `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-cline-shard-adapter\extract_cline_shard.py`
+- Fichier : `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-cline-shard-adapter/extract_cline_shard.py`
 - Syntaxe Python : OK (`py_compile` a confirmer)
 - Commit groupe .py + SKILL.md : ce commit
 
 ## Fichiers associés sur disque
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Extracteur shard Cline | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\cdp-cline-shard-adapter\extract_cline_shard.py` |
+| Extracteur shard Cline | `${ECOS_ROOT}/L4-TOOLS/SKILLS/cdp-cline-shard-adapter/extract_cline_shard.py` |
 
 ## Hash de ce skill
 Horodatage: 2026-12-01T00:56:00Z | WAL: 0x243 | IntentHash: 0xCDP_CLINE_SHARD_ADAPTER_20261201

@@ -5,7 +5,7 @@ Le stage SCORE du pipeline REPOSCOPE-COMPARE. Calcule les scores multicriteres p
 
 ## Outil CTULU
 - **Package**: `reposcope_scorer` (PRD-081)
-- **Chemin**: `D:\DO\WEB\TOOLS\L4-TOOLS\CTULU\tools\reposcope-scorer\`
+- **Chemin**: `${ECOS_ROOT}/L4-TOOLS/CTULU/tools/reposcope-scorer/`
 - **CLI**: `reposcope-scorer --data <parquet> --weights <yaml> [--dry-run] [--wal] [--output json|text]`
 
 ## Contrat CLI (PRD-019)

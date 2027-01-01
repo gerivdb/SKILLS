@@ -43,7 +43,7 @@ Insérer chaque note dans la table `keep_entities` avec :
 `ON CONFLICT (hash_sha256) DO NOTHING` pour éviter les doublons.
 
 ## Dépendances
-- `WEBX` (D:\DO\WEB\TOOLS\L2-PLATFORM\WEBX\src) — bibliothèques Python
+- `WEBX` (${ECOS_ROOT}/L2-PLATFORM/WEBX/src) — bibliothèques Python
 - `duckdb` — base de données locale
 - `playwright` — pour connexion CDP
 

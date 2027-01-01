@@ -76,5 +76,5 @@ Calculer `hashlib.sha256(reponse.encode("utf-8")).hexdigest()` et horodatage UTC
 
 | Fichier | Chemin absolu |
 |---------|--------------|
-| Skill | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-dom-full-reader/SKILL.md` |
-| Script | `D:\DO\WEB\TOOLS\L4-TOOLS\SKILLS\dax-dom-full-reader/dax_dom_full_reader.py` |
+| Skill | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-dom-full-reader/SKILL.md` |
+| Script | `${ECOS_ROOT}/L4-TOOLS/SKILLS/dax-dom-full-reader/dax_dom_full_reader.py` |

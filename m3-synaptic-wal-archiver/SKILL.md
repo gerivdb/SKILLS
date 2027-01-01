@@ -21,7 +21,7 @@ Toute opération d'archivation de preuve WAL (hash SHA-256, timestamp UTC, provi
 ## Protocole
 
 ### Étape 1 — Vérifier que DAX est accessible
-Vérifier que le fichier `D:\DO\WEB\TOOLS\L1-INFRA\DAX\data\skills_database.db` existe et que la table `proofs` est accessible.
+Vérifier que le fichier `${ECOS_ROOT}/L1-INFRA/DAX/data/skills_database.db` existe et que la table `proofs` est accessible.
 
 ### Étape 2 — Archiver une réponse
 Utiliser `wal_archiver.archive_entry()` pour archiver une réponse :
@@ -55,7 +55,7 @@ Requêter la table `proofs` dans `skills_database.db` pour vérifier que l'entr�
 - `DAX` (base de données SQLite `skills_database.db`)
 
 ## Référence ADR
-- **ADR** : Charte du Pôle Web (`D:\DO\WEB\TOOLS\L0-CANON\GOVERNANCE-HUB\docs\CHARTE-POLE-WEB-EXTENSIONS.md`)
+- **ADR** : Charte du Pôle Web (`${ECOS_ROOT}/L0-CANON/GOVERNANCE-HUB/docs/CHARTE-POLE-WEB-EXTENSIONS.md`)
 - **IntentHash** : `0xSKILL_M3_WAL_ARCHIVER_20261128`
 - **Dépôt** : gerivdb/QUANTX (L2-PLATFORM)
-- **Fichier source** : `D:\DO\WEB\TOOLS\L2-PLATFORM\QUANTX\src\wal_archiver.py`
+- **Fichier source** : `${ECOS_ROOT}/L2-PLATFORM/QUANTX/src/wal_archiver.py`
