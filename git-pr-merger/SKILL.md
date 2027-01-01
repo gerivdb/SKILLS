@@ -1,149 +1,93 @@
 ---
 name: git-pr-merger
 description: >
-  Merger une PR sur `main` via API GitHub (PUT /merges), vérifier le résultat,
-  et enregistrer la preuve DAX.
-version: "1.0.0"
+  Merger une PR sur la branche cible via l'API de la forge, vérifier le
+  résultat, et enregistrer la preuve. Agnostique multi-env : capacités
+  déclarées, résolution par environnement, gate review verte avant merge.
+version: "1.1.0"
 status: active
 layer: L0
 intent_hash: 0xSKILL_GIT_PR_MERGER_20261211
+amended: "2027-01-01"
 triggers:
   - "merge PR"
   - "merger pull request"
   - "git-pr-merger"
 inputs:
-  - type: repo_path
-    description: "Chemin absolu du dépôt git cible"
+  - type: repo
+    description: "Dépôt cible désigné par pointeur déclaré (cible, résolution, validation), jamais par chemin absolu machine"
   - type: pr_number
-    description: "Numéro de la PR à merger sur GitHub"
+    description: "Numéro de la PR à merger sur la forge"
   - type: target_branch
     description: "Branche cible (défaut: main)"
-  - type: token_source
-    description: "Source du token GitHub (keyring)"
+  - type: verdict_review
+    description: "Verdict de review indépendante, vert exigé avant merge, jamais d'auto-approbation"
+  - type: capacite_secret_forge
+    description: "Accès authentifié à la forge, résolu par l'environnement courant, source jamais nommée ni exposée"
 outputs:
   - type: merge_commit_sha
-    description: "SHA du commit de merge sur main"
+    description: "SHA du commit de merge sur la branche cible"
   - type: merge_status
     description: "Statut du merge (merged, blocked, failed)"
-  - type: proof_dax
-    description: "Enregistrement DAX git_proofs (action=pr-merge)"
+  - type: preuve
+    description: "Preuve horodatée et hashée de l'action pr-merge, puits de preuve résolu par environnement"
 tools:
-  - python
-  - git
-  - requests
+  - capacite_http
+  - capacite_git
 governance:
   adr: ADR-GOVERNANCE-GATE
   design: pr-merge-strategy
   design: git-push-orchestrator
   primitive: git-pr-api-primitive
-  primitive: git-dax-proof-primitive
+  primitive: git-proof-primitive
   citizen: git-push-sentinel
   citizen: git-repo-guardian
 ---
-# Skill : Git PR Merger
+# Skill : Git PR Merger, agnostique multi-env
 
 ## Description
 
-Merger une Pull Request sur `main` via l'API GitHub directe (`PUT /repos/gerivdb/<repo>/pulls/<N>/merge`), vérifier le résultat du merge, et enregistrer la preuve DAX. Extrait automatiquement le SHA de commit et retry en cas de head modifié.
+Merger une Pull Request sur la branche cible via l'API de la forge, vérifier le résultat, enregistrer la preuve. Aucun hard code d'environnement dans ce contrat : ni chemin absolu, ni source de secret nommée, ni outil d'un seul environnement. Chaque environnement résout les capacités. Exemples d'implémentations connues, non normatives : ENV2 secret local et preuve DAX, ENV7 bot API et journal hashé, ENV0 bouton humain en dernier recours.
 
 ## When to use
 
-- Une fois la PR reviewée et approuvée.
-- Pour intégrer la branche feature sur `main` sans push direct.
-- Après merge, vérifier que `main` est à jour et enregistrer la preuve DAX.
+- Une fois la PR reviewée, verdict vert d'une review indépendante du producteur.
+- Pour intégrer la branche feature sur la branche cible sans push direct.
+- Après merge, vérifier que la branche cible est à jour et enregistrer la preuve.
 
 ## Process
 
-### ÉTAPE-1 — Vérifier que la PR est approuvée et sans conflit
+### ÉTAPE-1 — Vérifier le gate
 
-```python
-import requests, keyring
+PR ouverte, mergeable, verdict de review verte relu, aucun veto humain en cours. Sans verdict vert, pas de merge, retour à la résolution.
 
-token = keyring.get_password("gh:github.com", "user")
-headers = {
-    "Authorization": f"token {token}",
-    "Accept": "application/vnd.github.v3+json"
-}
-pr_resp = requests.get(
-    f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}",
-    headers=headers
-)
-pr = pr_resp.json()
-if pr["state"] != "open":
-    raise SystemExit(f"PR #{pr_number} n'est pas ouverte (état: {pr['state']})")
-if pr.get("mergeable") is False:
-    raise SystemExit(f"PR #{pr_number} a des conflits non résolus")
-head_sha = pr["head"]["sha"]
+### ÉTAPE-2 — Merger via l'API de la forge
 
-### ÉTAPE-2 — Merger la PR via API GitHub (avec retry si head modifié)
+Appel authentifié par la capacité secret de l'environnement, jamais de secret en clair. En cas de head modifié entre review et merge, re-vérifier le diff avant de retenter, jamais de retry aveugle.
 
-```python
-merge_resp = requests.put(
-    f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}/merge",
-    headers=headers,
-    json={
-        "commit_title": f"Merge pull request #{pr_number}",
-        "commit_message": "Merge via API GitHub (mode BDCP)",
-        "sha": head_sha,
-        "merge_method": "merge"
-    }
-)
-# Retry si le head a été modifié entre la vérification et le merge
-if merge_resp.status_code == 409 or "head was modified" in merge_resp.text:
-    pr_resp = requests.get(
-        f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}",
-        headers=headers
-    )
-    pr = pr_resp.json()
-    head_sha = pr["head"]["sha"]
-    merge_resp = requests.put(
-        f"https://api.github.com/repos/gerivdb/<repo>/pulls/{pr_number}/merge",
-        headers=headers,
-        json={
-            "commit_title": f"Merge pull request #{pr_number}",
-            "commit_message": "Merge via API GitHub (mode BDCP, retry head modifié)",
-            "sha": head_sha,
-            "merge_method": "merge"
-        }
-    )
-merge_resp.raise_for_status()
-merge_data = merge_resp.json()
-merge_commit_sha = merge_data["sha"]
-merge_status = merge_data["merged"]
-```
+### ÉTAPE-3 — Vérifier le résultat
 
-### ÉTAPE-3 — Vérifier le résultat sur main
+Relire la branche cible sur la source, HEAD recalculé, contenu mergé relu. Un statut de merge accepté ne vaut pas preuve, seul le contenu relu clôt.
 
-```powershell
-git checkout main
-git pull origin main
-git log --oneline main | Select-Object -First 5
-```
+### ÉTAPE-4 — Enregistrer la preuve
 
-### ÉTAPE-4 — Enregistrer preuve DAX (pr-merge)
+Preuve horodatée UTC et hashée de l'action pr-merge, format stable entre environnements : action, dépôt, branche, numéro de PR, SHA de merge, statut, hash, timestamp. Puits de preuve résolu par l'environnement courant.
 
-```powershell
-$ts = (Get-Date).ToUniversalTime().ToString("o")
-python D:\DO\WEB\TOOLS\L1-INFRA\DAX\scripts\record_git_proof.py --repo <repo> --branch main --action pr-merge --auto --skill git-pr-merger --citizen git-push-sentinel --status ok --details '{"pr_number":<N>,"merge_commit_sha":"<sha>"}'
-```
+### ÉTAPE-5 — Nettoyer
 
-## Usage
-
-```powershell
-# Via le skill router
-skill-router.ps1 --skill git-pr-merger --repo SKILLS --pr-number <N> --target-branch main
-```
+Branche source supprimée seulement après test déterministe de branche mergée, type git-merge-safety-gate. Journal et registres mis à jour.
 
 ## Anti-patterns
 
-- Merger une PR sans avoir vérifié qu'elle est approuvée et sans conflit.
-- Pousser directement sur `main` au lieu de merger via la PR.
-- Merger une PR avec des conflits non résolus.
-- Oublier l'enregistrement de preuve DAX après merge.
+- Merger sans verdict vert de review indépendante, ou s'auto-approuver.
+- Hard coder un chemin machine, une source de secret ou un outil d'un seul environnement.
+- Pousser directement sur la branche cible.
+- Oublier la vérification du contenu après merge ou l'enregistrement de preuve.
+- Supprimer une branche sans test déterministe de merge.
 
 ## References
 
-- **Design** : `designs/pr-merge-strategy/`
-- **Design** : `designs/git-push-orchestrator/`
+- **Pipeline** : `skills/pr-review-resolver/SKILL.md`, version canonique unique
+- **Gate nettoyage** : `skills/git-merge-safety-gate/SKILL.md`
 - **Citizen** : `citizens/git-push-sentinel/validate.py`
 - **Citizen** : `citizens/git-repo-guardian/scan.py`

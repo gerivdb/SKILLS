@@ -1,38 +1,17 @@
 ---
 name: pr-review-resolver
-description: "Review + resolve PR via diffscope + auto-merge gate + cleanup across all ecosystem repos"
+description: "Pointeur vers la version canonique unique du skill pr-review-resolver"
 intent_hash: 0xPR_REVIEW_RESOLVE_UNIVERSAL_20260730
+amended: "2027-01-01"
 scope: ecosystem
-guards:
-  - agent-budget-check
-  - adr-governance-gate
-  - checkout-canonicality
+pointeur:
+  cible: "skills/pr-review-resolver/SKILL.md"
+  resolution: "chemin relatif à la racine de ce repo, quel que soit l'environnement"
+  validation: "le fichier cible existe et porte le même intent_hash"
 ---
 
-# pr-review-resolver — Skill transverse universel
+# pr-review-resolver — pointeur
 
-## Déclencheur
-Commande utilisateur : `review résoud PR` ou `review résoud PR #<num>`
+Ce fichier n'est plus une copie. La version canonique unique du skill vit dans `skills/pr-review-resolver/SKILL.md`, à la racine de ce repo. Pointeur plutôt que copie : toute évolution se fait là-bas, ici rien ne doit diverger.
 
-## Pipeline orchestré
-1. **diffscope-review** → Analyse diff + commentaires inline
-2. **pr-lifecycle-gate** → Vérifie checks CI, merge si OK
-3. **merge-conflict-resolver** → Résout conflits si merge bloque
-4. **session-closeout (D5)** → Nettoyage branches locales/distantes + WAL update
-
-## Portée
-- Fonctionne sur **tous les dépôts** de `D:\DO\WEB`
-- Détection automatique du repo courant via `git rev-parse --show-toplevel`
-- Utilise `gitmcp` ou `gh CLI` pour opérations GitHub
-- Respecte les guards transversaux avant toute action
-
-## Exécution
-```bash
-# Invocation via commande Kilo
-review résoud PR [#<num>] [--mode=review-only|auto-merge|interactive]
-```
-
-## Guards appliqués
-- `agent-budget-check` : Vérifie RAM/CPU avant délégation
-- `adr-governance-gate` : Bloque si merge impacte pattern cross-repo sans ADR
-- `checkout-canonicality` : Vérifie clone canonique (CTULU/ECOYSTEM)
+Historique : doublon quasi identique résolu en pointeur le 2027-01-01, pilote chaîne PR agnostique multi-env, arbitrage Geri.
