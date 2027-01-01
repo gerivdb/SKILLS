@@ -26,12 +26,12 @@ Commande utilisateur : `review résoud PR` ou `review résoud PR #<num>`, ou dem
 ## Pipeline orchestré, en capacités
 
 1. **analyser_diff** — diff relu en entier, écarts nommés, verdict structuré. Implémentations connues : diffscope-review en ENV2, review sceptique indépendante du producteur en ENV7, diff PR en ENV0.
-2. **gate_merge** — merge seulement si verdict vert et checks informatifs relus. Implémentations connues : pr-lifecycle-gate et KIVA en ENV2, verdict VERT/ROUGE en ENV7, checks de la forge en ENV0, jamais vérité à eux seuls.
+2. **gate_merge** — merge seulement si verdict vert et checks informatifs relus. Skill écosystème : pr-lifecycle-gate. Implémentations connues : KIVA en ENV2, verdict VERT/ROUGE en ENV7, checks de la forge en ENV0, jamais vérité à eux seuls.
 3. **resoudre_conflits** — si le merge est bloqué, amendement sur la branche puis re-review après correction prouvée, jamais de force-push silencieux. Implémentation connue : merge-conflict-resolver.
 4. **prouver** — preuve horodatée et hashée de chaque étape. Implémentations connues : DAX git_proofs en ENV2, journal et mémoire hashés en ENV7, commits et HEAD recalculé en ENV0.
-5. **nettoyer** — branches et session fermées après test déterministe de branche mergée, type git-merge-safety-gate. Implémentation connue : session-closeout en ENV2.
+5. **nettoyer** — branches et session fermées après test déterministe de branche mergée, type git-merge-safety-gate. Skill écosystème : session-closeout.
 
-Écarts nommés au 2027-01-01 : les trois guards ci-dessous sont cités sans SKILL.md trouvé sous ces noms dans ce repo, skills dédiés à créer ou références à retirer, arbitrage Geri. pr-lifecycle-gate et session-closeout, cités sans skill, ont été créés en statut proposed le 2027-01-01 dans skills/pr-lifecycle-gate/ et skills/session-closeout/, non canoniques sans vérification ENV2. Registres générés à régénérer dans leur environnement propriétaire, non édités à la main.
+État au 2027-01-01 : toutes les pièces citées par ce pipeline existent en skill. pr-lifecycle-gate, session-closeout et les trois guards agent-budget-check, adr-governance-gate, checkout-canonicality ont été créés en statut proposed le 2027-01-01 dans skills/, non canoniques sans vérification ENV2. Registres générés à régénérer dans leur environnement propriétaire, non édités à la main.
 
 ## Métamapping
 
